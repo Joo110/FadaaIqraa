@@ -1,0 +1,35 @@
+{
+  "main": {
+    "home": "Início",
+    "quran": "Alcorão",
+    "sunnah": "Suna",
+    "stations": "Canais",
+    "academies": "Academias",
+    "library": "Biblioteca",
+    "watch": "Assistir",
+    "listen": "Ouvir",
+    "learn": "Aprender",
+    "questions": "Perguntar",
+    "live": "Ao vivo",
+    "children": "Crianças",
+    "events": "Eventos",
+    "search": "Buscar"
+  },
+  "account": {
+    "login": "Entrar",
+    "profile": "Minha conta",
+    "myCourses": "Meus cursos",
+    "myQuestions": "Minhas perguntas",
+    "admin": "Painel de controle",
+    "logout": "Sair",
+    "viewSite": "Ver o site"
+  },
+  "footer": {
+    "about": "Uma única plataforma que reúne transmissão ao vivo, exibição sob demanda, canais de áudio, academias e bibliotecas digitais.",
+    "sections": "Seções da plataforma",
+    "knowledge": "Aprendizado e conhecimento",
+    "contact": "Fale conosco",
+    "follow": "Siga-nos",
+    "rights": "Todos os direitos reservados"
+  }
+}

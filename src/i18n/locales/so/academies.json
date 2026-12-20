@@ -1,0 +1,60 @@
+{
+  "academies": {
+    "title": "Akadeemiyadaha FADAA IQRAA",
+    "subtitle": "Akadeemiyado takhasus leh oo leh hal nidaam oo loogu talagalay fasallo toos ah, casharro duuban iyo la socodka horumarka.",
+    "number": "Akadeemiyadda {{number}}",
+    "courseCount": "Koorsooyin: {{count}}",
+    "view": "Eeg akadeemiyadda",
+    "about": "Ku saabsan akadeemiyadda",
+    "courses": "Koorsooyinka akadeemiyadda",
+    "noCourses": "Weli koorsooyin laguma daabicin akadeemiyaddan",
+    "noDescription": "Weli sharraxaad looguma darin akadeemiyaddan."
+  },
+  "learn": {
+    "title": "Baro",
+    "subtitle": "Koorsooyin iyo barnaamijyo waxbarasho oo ka socda akadeemiyadaha madasha, xawaarahaaga gaarka ah.",
+    "catalogueLabel": "Liiska koorsooyinka",
+    "searchLabel": "Raadi koorso",
+    "empty": "Weli koorsooyin lama daabicin",
+    "emptyHint": "Koorsooyinku halkan ayay ka soo muuqdaan isla marka laga daabaco guddiga xakamaynta."
+  },
+  "course": {
+    "instructor": "Macallin",
+    "lessonCount": "Casharro: {{count}}",
+    "totalMinutes": "Muddada oo daqiiqado ah: {{count}}",
+    "enrollmentCount": "Ardayda diiwaangashan: {{count}}",
+    "about": "Ku saabsan koorsada",
+    "outline": "Nuxurka koorsada",
+    "noOutline": "Weli casharro laguma darin koorsadan.",
+    "enroll": "Isku diiwaangeli koorsada",
+    "loginToEnroll": "Soo gal si aad isu diiwaangeliso",
+    "enrolled": "Waad ku diiwaangashan tahay koorsadan",
+    "cancelEnrollment": "Jooji diiwaangelinta",
+    "cancelConfirm": "Ma rabtaa inaad joojiso diiwaangelintaada koorsadan?",
+    "enrollSuccess": "Hadda waad ku diiwaangashan tahay koorsada",
+    "cancelSuccess": "Diiwaangelinta waa la joojiyay",
+    "progress": "Horumar: {{percent}}%",
+    "freePreview": "Horudhac bilaash ah",
+    "enrolledOnly": "Ardayda diiwaangashan oo keliya",
+    "completed": "La dhammaystiray",
+    "scheduledAt": "Waqtiga kulanka"
+  },
+  "lesson": {
+    "materials": "Agabka casharka",
+    "markComplete": "Casharka u calaamadee inuu dhammaaday",
+    "completedMessage": "Casharka waxaa loo calaamadeeyay inuu dhammaaday",
+    "loginRequired": "Soo gal si aad ula socoto casharkan",
+    "enrollRequired": "Casharkan waxaa heli kara ardayda ku diiwaangashan koorsada",
+    "backToCourse": "Ku noqo koorsada",
+    "noContent": "Weli nuxur laguma darin casharkan."
+  },
+  "myCourses": {
+    "title": "Koorsooyinkayga",
+    "subtitle": "Koorsooyinka aad ku diiwaangashan tahay iyo horumarkaaga mid kasta.",
+    "empty": "Weli kuma diiwaangashanid koorso",
+    "browse": "Daalaco koorsooyinka",
+    "continue": "Sii wad barashada",
+    "enrolledAt": "Taariikhda diiwaangelinta",
+    "lessonsDone": "Casharrada la dhammaystiray: {{completed}} ee {{total}}"
+  }
+}

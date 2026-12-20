@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "世界的な慈善ワクフ・プラットフォーム",
+    "subtitle": "チャンネル、アカデミー、デジタル図書館、ライブ配信をひとつのプラットフォームに集め、イスラームのメッセージを世界へ届けます。",
+    "primaryCta": "今すぐ観る",
+    "secondaryCta": "チャンネルを見る",
+    "stationsStat": "チャンネル",
+    "academiesStat": "アカデミー",
+    "languagesStat": "コンテンツの言語"
+  },
+  "tiles": {
+    "label": "プラットフォームのセクション"
+  },
+  "stations": {
+    "title": "FADAA IQRAA のチャンネル",
+    "subtitle": "あらゆる知識分野に向けた専門チャンネル。"
+  },
+  "live": {
+    "title": "ただいま放送中",
+    "none": "現在、ライブ配信はありません。",
+    "browse": "ライブ配信ページ"
+  },
+  "content": {
+    "title": "プラットフォームから",
+    "tabsLabel": "コンテンツのセクション",
+    "featured": "注目",
+    "latest": "新着",
+    "popular": "人気",
+    "videos": "動画",
+    "audio": "音声コンテンツ",
+    "articles": "記事",
+    "lessons": "講義",
+    "documentaries": "ドキュメンタリー",
+    "empty": "このセクションにはまだコンテンツが公開されていません"
+  },
+  "academies": {
+    "title": "FADAA IQRAA のアカデミー",
+    "subtitle": "ライブ授業、録画レッスン、進捗の記録を備えた体系的な学び。",
+    "featuredCourses": "注目のコース"
+  },
+  "portals": {
+    "title": "知識への扉",
+    "quran": "朗誦、読誦法、タフスィール、熟考。",
+    "sunnah": "ハディースとその解説、預言者の伝記。",
+    "children": "幼い子どものための安全な教育コンテンツ。",
+    "library": "読書と研究のための書籍と記事。",
+    "documentaries": "検証済みのドキュメンタリー映画とシリーズ。",
+    "atlas": "二聖モスクの名所とその歴史。"
+  },
+  "events": {
+    "title": "最新のイベント",
+    "empty": "現在、公開中のイベントはありません。"
+  },
+  "questions": {
+    "title": "質問する",
+    "subtitle": "専門家が回答した質問。",
+    "empty": "回答はまだ公開されていません。最初の質問をしてみませんか。"
+  }
+}

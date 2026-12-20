@@ -1,0 +1,35 @@
+{
+  "main": {
+    "home": "首頁",
+    "quran": "古蘭經",
+    "sunnah": "聖訓",
+    "stations": "頻道",
+    "academies": "學院",
+    "library": "圖書館",
+    "watch": "觀看",
+    "listen": "收聽",
+    "learn": "學習",
+    "questions": "發問",
+    "live": "直播",
+    "children": "兒童",
+    "events": "活動",
+    "search": "搜尋"
+  },
+  "account": {
+    "login": "登入",
+    "profile": "我的帳號",
+    "myCourses": "我的課程",
+    "myQuestions": "我的提問",
+    "admin": "管理後台",
+    "logout": "登出",
+    "viewSite": "檢視網站"
+  },
+  "footer": {
+    "about": "一個平台，匯集直播、隨選觀看、音訊頻道、學院和數位圖書館。",
+    "sections": "平台專區",
+    "knowledge": "學習與知識",
+    "contact": "聯絡我們",
+    "follow": "追蹤我們",
+    "rights": "版權所有"
+  }
+}

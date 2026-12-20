@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "Jukwaa la kimataifa la wakfu wa hisani",
+    "subtitle": "Chaneli, akademia, maktaba ya kidijitali na matangazo ya moja kwa moja katika jukwaa moja linalopeleka ujumbe wa Uislamu duniani.",
+    "primaryCta": "Tazama sasa",
+    "secondaryCta": "Gundua chaneli",
+    "stationsStat": "Chaneli",
+    "academiesStat": "Akademia",
+    "languagesStat": "Lugha za maudhui"
+  },
+  "tiles": {
+    "label": "Sehemu za jukwaa"
+  },
+  "stations": {
+    "title": "Chaneli za FADAA IQRAA",
+    "subtitle": "Chaneli maalumu kwa kila nyanja ya maarifa."
+  },
+  "live": {
+    "title": "Hewani sasa",
+    "none": "Hakuna matangazo ya moja kwa moja kwa sasa.",
+    "browse": "Ukurasa wa mubashara"
+  },
+  "content": {
+    "title": "Kutoka kwenye jukwaa",
+    "tabsLabel": "Sehemu za maudhui",
+    "featured": "Imeangaziwa",
+    "latest": "Mpya zaidi",
+    "popular": "Zilizotazamwa zaidi",
+    "videos": "Video",
+    "audio": "Rekodi za sauti",
+    "articles": "Makala",
+    "lessons": "Masomo",
+    "documentaries": "Filamu za hali halisi",
+    "empty": "Bado hakuna maudhui yaliyochapishwa katika sehemu hii"
+  },
+  "academies": {
+    "title": "Akademia za FADAA IQRAA",
+    "subtitle": "Mafunzo yenye mpangilio kupitia madarasa ya moja kwa moja, masomo yaliyorekodiwa na ufuatiliaji wa maendeleo.",
+    "featuredCourses": "Kozi zilizoangaziwa"
+  },
+  "portals": {
+    "title": "Milango ya maarifa",
+    "quran": "Visomo, qiraa, tafsiri ya Qur’ani na tafakuri.",
+    "sunnah": "Hadithi, maelezo yake na sira ya Mtume.",
+    "children": "Maudhui salama ya kielimu kwa watoto wadogo.",
+    "library": "Vitabu na makala kwa ajili ya kusoma na utafiti.",
+    "documentaries": "Filamu na mfululizo wa hali halisi uliothibitishwa.",
+    "atlas": "Alama za Misikiti Miwili Mitukufu na historia yake."
+  },
+  "events": {
+    "title": "Matukio ya hivi karibuni",
+    "empty": "Hakuna matukio yaliyochapishwa kwa sasa."
+  },
+  "questions": {
+    "title": "Uliza",
+    "subtitle": "Maswali yanayojibiwa na wataalamu.",
+    "empty": "Bado hakuna majibu yaliyochapishwa. Kuwa wa kwanza kuuliza swali."
+  }
+}

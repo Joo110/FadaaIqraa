@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "Canais FADAA IQRAA",
+    "subtitle": "Canais especializados organizados em categorias claras, lançados um a um à medida que ficam prontos.",
+    "searchLabel": "Buscar um canal",
+    "categoryLabel": "Categoria de canais",
+    "statusLabel": "Status de lançamento",
+    "allCategories": "Todas as categorias",
+    "liveNow": "Transmitindo agora",
+    "stationCount": "Canais: {{count}}",
+    "empty": "Nenhum canal correspondente"
+  },
+  "card": {
+    "view": "Ver canal",
+    "number": "Canal {{number}}"
+  },
+  "details": {
+    "about": "Sobre o canal",
+    "liveTitle": "Transmissão ao vivo",
+    "contentTitle": "Conteúdo do canal",
+    "contentCount": "Itens publicados: {{count}}",
+    "relatedTitle": "Canais da mesma categoria",
+    "noDescription": "Nenhuma descrição foi adicionada para este canal ainda."
+  }
+}

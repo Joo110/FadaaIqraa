@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "La plateforme mondiale de waqf caritatif",
+    "subtitle": "Des chaînes, des académies, une bibliothèque numérique et la diffusion en direct sur une seule plateforme qui porte le message de l’islam au monde.",
+    "primaryCta": "Regarder maintenant",
+    "secondaryCta": "Découvrir les chaînes",
+    "stationsStat": "Chaînes",
+    "academiesStat": "Académies",
+    "languagesStat": "Langues du contenu"
+  },
+  "tiles": {
+    "label": "Sections de la plateforme"
+  },
+  "stations": {
+    "title": "Chaînes FADAA IQRAA",
+    "subtitle": "Des chaînes spécialisées pour chaque domaine du savoir."
+  },
+  "live": {
+    "title": "En direct maintenant",
+    "none": "Aucune diffusion en direct pour le moment.",
+    "browse": "Page du direct"
+  },
+  "content": {
+    "title": "De la plateforme",
+    "tabsLabel": "Rubriques de contenu",
+    "featured": "À la une",
+    "latest": "Les plus récents",
+    "popular": "Les plus vus",
+    "videos": "Vidéos",
+    "audio": "Audios",
+    "articles": "Articles",
+    "lessons": "Leçons",
+    "documentaries": "Documentaires",
+    "empty": "Aucun contenu n’a encore été publié dans cette rubrique"
+  },
+  "academies": {
+    "title": "Académies FADAA IQRAA",
+    "subtitle": "Un apprentissage structuré avec des cours en direct, des leçons enregistrées et un suivi de la progression.",
+    "featuredCourses": "Cours à la une"
+  },
+  "portals": {
+    "title": "Portes du savoir",
+    "quran": "Récitations, lectures, tafsir et méditation.",
+    "sunnah": "Le hadith, ses commentaires et la biographie du Prophète.",
+    "children": "Des contenus éducatifs sûrs pour les jeunes enfants.",
+    "library": "Des livres et des articles pour la lecture et la recherche.",
+    "documentaries": "Des films et des séries documentaires vérifiés.",
+    "atlas": "Les hauts lieux des Deux Saintes Mosquées et leur histoire."
+  },
+  "events": {
+    "title": "Derniers événements",
+    "empty": "Aucun événement n’est publié pour le moment."
+  },
+  "questions": {
+    "title": "Poser une question",
+    "subtitle": "Des questions auxquelles répondent des spécialistes.",
+    "empty": "Aucune réponse n’a encore été publiée. Soyez le premier à poser une question."
+  }
+}

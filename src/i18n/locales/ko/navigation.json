@@ -1,0 +1,35 @@
+{
+  "main": {
+    "home": "홈",
+    "quran": "꾸란",
+    "sunnah": "순나",
+    "stations": "채널",
+    "academies": "아카데미",
+    "library": "도서관",
+    "watch": "보기",
+    "listen": "듣기",
+    "learn": "배우기",
+    "questions": "질문하기",
+    "live": "생방송",
+    "children": "어린이",
+    "events": "행사",
+    "search": "검색"
+  },
+  "account": {
+    "login": "로그인",
+    "profile": "내 계정",
+    "myCourses": "내 강좌",
+    "myQuestions": "내 질문",
+    "admin": "관리 화면",
+    "logout": "로그아웃",
+    "viewSite": "사이트 보기"
+  },
+  "footer": {
+    "about": "생방송, 다시보기, 오디오 채널, 아카데미, 디지털 도서관을 한데 모은 하나의 플랫폼.",
+    "sections": "플랫폼 섹션",
+    "knowledge": "배움과 지식",
+    "contact": "문의하기",
+    "follow": "팔로우하기",
+    "rights": "모든 권리 보유"
+  }
+}

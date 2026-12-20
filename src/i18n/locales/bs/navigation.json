@@ -1,0 +1,35 @@
+{
+  "main": {
+    "home": "Početna",
+    "quran": "Kur’an",
+    "sunnah": "Sunnet",
+    "stations": "Kanali",
+    "academies": "Akademije",
+    "library": "Biblioteka",
+    "watch": "Gledaj",
+    "listen": "Slušaj",
+    "learn": "Uči",
+    "questions": "Pitaj",
+    "live": "Uživo",
+    "children": "Djeca",
+    "events": "Događaji",
+    "search": "Pretraga"
+  },
+  "account": {
+    "login": "Prijava",
+    "profile": "Moj račun",
+    "myCourses": "Moji kursevi",
+    "myQuestions": "Moja pitanja",
+    "admin": "Kontrolna ploča",
+    "logout": "Odjava",
+    "viewSite": "Pogledaj web-stranicu"
+  },
+  "footer": {
+    "about": "Jedna platforma koja objedinjuje prijenos uživo, gledanje na zahtjev, audio kanale, akademije i digitalne biblioteke.",
+    "sections": "Odjeljci platforme",
+    "knowledge": "Učenje i znanje",
+    "contact": "Kontaktirajte nas",
+    "follow": "Pratite nas",
+    "rights": "Sva prava zadržana"
+  }
+}

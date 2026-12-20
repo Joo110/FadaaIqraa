@@ -1,0 +1,60 @@
+{
+  "watch": {
+    "title": "Shiko",
+    "subtitle": "Videoteka: ligjërata, mësime dhe dokumentarë për t’i parë kur të doni."
+  },
+  "listen": {
+    "title": "Dëgjo",
+    "subtitle": "Recitime, mësime dhe programe audio që ju shoqërojnë kudo që jeni."
+  },
+  "live": {
+    "title": "Drejtpërdrejt",
+    "subtitle": "Kanale që po transmetojnë tani dhe programe të drejtpërdrejta.",
+    "badge": "Drejtpërdrejt",
+    "stationsTitle": "Po transmeton tani",
+    "broadcastsTitle": "Programe të drejtpërdrejta",
+    "noStations": "Asnjë kanal s’po transmeton drejtpërdrejt tani",
+    "noStationsHint": "Kanali shfaqet këtu pasi të nisë dhe pasi burimi i tij i transmetimit të jetë caktuar nga paneli i kontrollit.",
+    "notConfiguredTitle": "Burimi i transmetimit s’është konfiguruar ende",
+    "notConfiguredBody": "Deri tani për këtë kanal s’është caktuar burim transmetimi. Transmetimi do të shfaqet këtu sapo të shtohet nga paneli i kontrollit.",
+    "plannedBody": "Ky kanal po përgatitet dhe do të nisë së shpejti, në dashtë Zoti."
+  },
+  "events": {
+    "title": "Ngjarje",
+    "subtitle": "Konferenca, seminare dhe ngjarje të platformës anembanë botës."
+  },
+  "player": {
+    "audioTitle": "Lojtës audio",
+    "play": "Luaje",
+    "pause": "Ndale",
+    "mute": "Hiqi zërin",
+    "unmute": "Riktheji zërin",
+    "seek": "Pozicioni i luajtjes",
+    "speed": "Shpejtësia e luajtjes",
+    "unavailableTitle": "Media s’është e disponueshme",
+    "unavailableBody": "Për këtë përmbajtje s’është shtuar ende burim luajtjeje.",
+    "errorBody": "Ky burim s’u luajt dot në shfletues.",
+    "openSource": "Hape burimin"
+  },
+  "content": {
+    "searchLabel": "Kërkoni në përmbajtje",
+    "typeLabel": "Lloji i përmbajtjes",
+    "allTypes": "Krejt llojet",
+    "sortLabel": "Renditi sipas",
+    "sort": {
+      "Latest": "Më të rejat",
+      "Oldest": "Më të vjetrat",
+      "Popular": "Më të shikuarat",
+      "Title": "Titull"
+    },
+    "empty": "Në këtë seksion s’ka ende përmbajtje të publikuar",
+    "emptyHint": "Përmbajtja shfaqet këtu sapo publikohet nga paneli i kontrollit.",
+    "related": "Përmbajtje e afërt",
+    "about": "Rreth kësaj përmbajtjeje",
+    "eventDetails": "Hollësi të ngjarjes",
+    "openFile": "Hape skedarin",
+    "fileUnavailable": "Për këtë element s’është shtuar ende skedar.",
+    "latestByType": "Përmbajtja më e re",
+    "featured": "Përmbajtje e veçuar"
+  }
+}

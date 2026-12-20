@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "Kanali FADAA IQRAA",
+    "subtitle": "Specijalizirani kanali raspoređeni u jasne kategorije, koji se pokreću redom kako budu spremni.",
+    "searchLabel": "Potraži kanal",
+    "categoryLabel": "Kategorija kanala",
+    "statusLabel": "Status pokretanja",
+    "allCategories": "Sve kategorije",
+    "liveNow": "Trenutno emituje",
+    "stationCount": "Kanali: {{count}}",
+    "empty": "Nema odgovarajućih kanala"
+  },
+  "card": {
+    "view": "Pogledaj kanal",
+    "number": "Kanal {{number}}"
+  },
+  "details": {
+    "about": "O kanalu",
+    "liveTitle": "Prijenos uživo",
+    "contentTitle": "Sadržaj kanala",
+    "contentCount": "Objavljeni elementi: {{count}}",
+    "relatedTitle": "Kanali u istoj kategoriji",
+    "noDescription": "Za ovaj kanal još nije dodan opis."
+  }
+}

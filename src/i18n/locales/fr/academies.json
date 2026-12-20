@@ -1,0 +1,60 @@
+{
+  "academies": {
+    "title": "Académies FADAA IQRAA",
+    "subtitle": "Des académies spécialisées dotées d’un système unique pour les cours en direct, les leçons enregistrées et le suivi de la progression.",
+    "number": "Académie {{number}}",
+    "courseCount": "Cours : {{count}}",
+    "view": "Voir l’académie",
+    "about": "À propos de l’académie",
+    "courses": "Cours de l’académie",
+    "noCourses": "Aucun cours n’est encore publié dans cette académie",
+    "noDescription": "Aucune description n’a encore été ajoutée pour cette académie."
+  },
+  "learn": {
+    "title": "Apprendre",
+    "subtitle": "Des cours et des programmes d’apprentissage proposés par les académies de la plateforme, à votre rythme.",
+    "catalogueLabel": "Liste des cours",
+    "searchLabel": "Rechercher un cours",
+    "empty": "Aucun cours n’est encore publié",
+    "emptyHint": "Les cours apparaissent ici dès leur publication depuis le tableau de bord."
+  },
+  "course": {
+    "instructor": "Formateur",
+    "lessonCount": "Leçons : {{count}}",
+    "totalMinutes": "Durée en minutes : {{count}}",
+    "enrollmentCount": "Apprenants inscrits : {{count}}",
+    "about": "À propos du cours",
+    "outline": "Contenu du cours",
+    "noOutline": "Aucune leçon n’a encore été ajoutée à ce cours.",
+    "enroll": "S’inscrire au cours",
+    "loginToEnroll": "Connectez-vous pour vous inscrire",
+    "enrolled": "Vous êtes inscrit à ce cours",
+    "cancelEnrollment": "Annuler l’inscription",
+    "cancelConfirm": "Voulez-vous annuler votre inscription à ce cours ?",
+    "enrollSuccess": "Vous êtes maintenant inscrit au cours",
+    "cancelSuccess": "Inscription annulée",
+    "progress": "Progression : {{percent}} %",
+    "freePreview": "Aperçu gratuit",
+    "enrolledOnly": "Réservé aux apprenants inscrits",
+    "completed": "Terminée",
+    "scheduledAt": "Horaire de la séance"
+  },
+  "lesson": {
+    "materials": "Supports de la leçon",
+    "markComplete": "Marquer la leçon comme terminée",
+    "completedMessage": "Leçon marquée comme terminée",
+    "loginRequired": "Connectez-vous pour suivre cette leçon",
+    "enrollRequired": "Cette leçon est réservée aux apprenants inscrits au cours",
+    "backToCourse": "Retour au cours",
+    "noContent": "Aucun contenu n’a encore été ajouté à cette leçon."
+  },
+  "myCourses": {
+    "title": "Mes cours",
+    "subtitle": "Les cours auxquels vous êtes inscrit et votre progression dans chacun.",
+    "empty": "Vous n’êtes encore inscrit à aucun cours",
+    "browse": "Parcourir les cours",
+    "continue": "Poursuivre l’apprentissage",
+    "enrolledAt": "Inscrit le",
+    "lessonsDone": "Leçons terminées : {{completed}} sur {{total}}"
+  }
+}

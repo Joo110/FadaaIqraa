@@ -1,0 +1,35 @@
+{
+  "main": {
+    "home": "Ana səhifə",
+    "quran": "Quran",
+    "sunnah": "Sünnə",
+    "stations": "Kanallar",
+    "academies": "Akademiyalar",
+    "library": "Kitabxana",
+    "watch": "İzlə",
+    "listen": "Dinlə",
+    "learn": "Öyrən",
+    "questions": "Soruş",
+    "live": "Canlı yayım",
+    "children": "Uşaqlar",
+    "events": "Tədbirlər",
+    "search": "Axtar"
+  },
+  "account": {
+    "login": "Daxil ol",
+    "profile": "Hesabım",
+    "myCourses": "Kurslarım",
+    "myQuestions": "Suallarım",
+    "admin": "İdarəetmə paneli",
+    "logout": "Çıxış",
+    "viewSite": "Sayta bax"
+  },
+  "footer": {
+    "about": "Canlı yayımı, istənilən vaxt izləməni, audio kanalları, akademiyaları və rəqəmsal kitabxanaları bir araya gətirən vahid platforma.",
+    "sections": "Platformanın bölmələri",
+    "knowledge": "Təhsil və bilik",
+    "contact": "Bizimlə əlaqə",
+    "follow": "Bizi izləyin",
+    "rights": "Bütün hüquqlar qorunur"
+  }
+}

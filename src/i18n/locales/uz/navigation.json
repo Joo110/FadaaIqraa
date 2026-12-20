@@ -1,0 +1,35 @@
+{
+  "main": {
+    "home": "Bosh sahifa",
+    "quran": "Qurʼon",
+    "sunnah": "Sunnat",
+    "stations": "Kanallar",
+    "academies": "Akademiyalar",
+    "library": "Kutubxona",
+    "watch": "Tomosha qilish",
+    "listen": "Tinglash",
+    "learn": "Oʻrganish",
+    "questions": "Savol berish",
+    "live": "Jonli efir",
+    "children": "Bolalar",
+    "events": "Tadbirlar",
+    "search": "Qidirish"
+  },
+  "account": {
+    "login": "Kirish",
+    "profile": "Mening hisobim",
+    "myCourses": "Mening kurslarim",
+    "myQuestions": "Mening savollarim",
+    "admin": "Boshqaruv paneli",
+    "logout": "Chiqish",
+    "viewSite": "Saytni koʻrish"
+  },
+  "footer": {
+    "about": "Jonli efir, istalgan vaqtda tomosha qilish, audio kanallar, akademiyalar va raqamli kutubxonalarni birlashtirgan yagona platforma.",
+    "sections": "Platforma boʻlimlari",
+    "knowledge": "Taʼlim va bilim",
+    "contact": "Biz bilan bogʻlanish",
+    "follow": "Bizni kuzatib boring",
+    "rights": "Barcha huquqlar himoyalangan"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "academies": {
+    "title": "Akademia za FADAA IQRAA",
+    "subtitle": "Akademia maalumu zenye mfumo mmoja wa madarasa ya moja kwa moja, masomo yaliyorekodiwa na ufuatiliaji wa maendeleo.",
+    "number": "Akademia {{number}}",
+    "courseCount": "Kozi: {{count}}",
+    "view": "Tazama akademia",
+    "about": "Kuhusu akademia",
+    "courses": "Kozi za akademia",
+    "noCourses": "Bado hakuna kozi zilizochapishwa katika akademia hii",
+    "noDescription": "Bado hakuna maelezo yaliyoongezwa kwa akademia hii."
+  },
+  "learn": {
+    "title": "Jifunze",
+    "subtitle": "Kozi na programu za mafunzo kutoka akademia za jukwaa, kwa kasi yako mwenyewe.",
+    "catalogueLabel": "Orodha ya kozi",
+    "searchLabel": "Tafuta kozi",
+    "empty": "Bado hakuna kozi zilizochapishwa",
+    "emptyHint": "Kozi huonekana hapa mara tu zinapochapishwa kutoka kwenye paneli ya udhibiti."
+  },
+  "course": {
+    "instructor": "Mkufunzi",
+    "lessonCount": "Masomo: {{count}}",
+    "totalMinutes": "Muda kwa dakika: {{count}}",
+    "enrollmentCount": "Wanafunzi waliojiandikisha: {{count}}",
+    "about": "Kuhusu kozi",
+    "outline": "Maudhui ya kozi",
+    "noOutline": "Bado hakuna masomo yaliyoongezwa kwenye kozi hii.",
+    "enroll": "Jiandikishe kwenye kozi",
+    "loginToEnroll": "Ingia ili ujiandikishe",
+    "enrolled": "Umejiandikisha kwenye kozi hii",
+    "cancelEnrollment": "Ghairi usajili",
+    "cancelConfirm": "Ungependa kughairi usajili wako kwenye kozi hii?",
+    "enrollSuccess": "Sasa umejiandikisha kwenye kozi",
+    "cancelSuccess": "Usajili umeghairiwa",
+    "progress": "Maendeleo: {{percent}}%",
+    "freePreview": "Hakikisho la bure",
+    "enrolledOnly": "Kwa wanafunzi waliojiandikisha pekee",
+    "completed": "Imekamilika",
+    "scheduledAt": "Muda wa kikao"
+  },
+  "lesson": {
+    "materials": "Nyenzo za somo",
+    "markComplete": "Weka alama kuwa somo limekamilika",
+    "completedMessage": "Somo limewekwa alama kuwa limekamilika",
+    "loginRequired": "Ingia ili kufuatilia somo hili",
+    "enrollRequired": "Somo hili linapatikana kwa wanafunzi waliojiandikisha kwenye kozi",
+    "backToCourse": "Rudi kwenye kozi",
+    "noContent": "Bado hakuna maudhui yaliyoongezwa kwenye somo hili."
+  },
+  "myCourses": {
+    "title": "Kozi zangu",
+    "subtitle": "Kozi ulizojiandikisha na maendeleo yako katika kila moja.",
+    "empty": "Bado hujajiandikisha kwenye kozi yoyote",
+    "browse": "Vinjari kozi",
+    "continue": "Endelea kujifunza",
+    "enrolledAt": "Tarehe ya kujiandikisha",
+    "lessonsDone": "Masomo yaliyokamilika: {{completed}} kati ya {{total}}"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "watch": {
+    "title": "Assistir",
+    "subtitle": "A videoteca: palestras, aulas e documentários para assistir quando quiser."
+  },
+  "listen": {
+    "title": "Ouvir",
+    "subtitle": "Recitações, aulas e programas de áudio para acompanhar você onde estiver."
+  },
+  "live": {
+    "title": "Ao vivo",
+    "subtitle": "Canais transmitindo agora e programas ao vivo.",
+    "badge": "Ao vivo",
+    "stationsTitle": "Transmitindo agora",
+    "broadcastsTitle": "Programas ao vivo",
+    "noStations": "Nenhum canal está transmitindo ao vivo agora",
+    "noStationsHint": "Um canal aparece aqui depois de ser lançado e de sua fonte de transmissão ser definida no painel de controle.",
+    "notConfiguredTitle": "A fonte de transmissão ainda não foi configurada",
+    "notConfiguredBody": "Nenhuma fonte de transmissão foi definida para este canal até agora. A transmissão aparecerá aqui assim que for adicionada pelo painel de controle.",
+    "plannedBody": "Este canal está sendo preparado e será lançado em breve, se Deus quiser."
+  },
+  "events": {
+    "title": "Eventos",
+    "subtitle": "Conferências, seminários e eventos da plataforma em todo o mundo."
+  },
+  "player": {
+    "audioTitle": "Reprodutor de áudio",
+    "play": "Reproduzir",
+    "pause": "Pausar",
+    "mute": "Silenciar",
+    "unmute": "Ativar som",
+    "seek": "Posição da reprodução",
+    "speed": "Velocidade da reprodução",
+    "unavailableTitle": "Mídia indisponível",
+    "unavailableBody": "Nenhuma fonte de reprodução foi adicionada para este conteúdo ainda.",
+    "errorBody": "Não foi possível reproduzir esta fonte no navegador.",
+    "openSource": "Abrir a fonte"
+  },
+  "content": {
+    "searchLabel": "Buscar no conteúdo",
+    "typeLabel": "Tipo de conteúdo",
+    "allTypes": "Todos os tipos",
+    "sortLabel": "Ordenar por",
+    "sort": {
+      "Latest": "Mais recentes",
+      "Oldest": "Mais antigos",
+      "Popular": "Mais vistos",
+      "Title": "Título"
+    },
+    "empty": "Nenhum conteúdo publicado nesta seção ainda",
+    "emptyHint": "O conteúdo aparece aqui assim que é publicado pelo painel de controle.",
+    "related": "Conteúdo relacionado",
+    "about": "Sobre este conteúdo",
+    "eventDetails": "Detalhes do evento",
+    "openFile": "Abrir arquivo",
+    "fileUnavailable": "Nenhum arquivo foi adicionado para este item ainda.",
+    "latestByType": "Conteúdo mais recente",
+    "featured": "Conteúdo em destaque"
+  }
+}

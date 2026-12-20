@@ -1,0 +1,60 @@
+{
+  "academies": {
+    "title": "FADAA IQRAA academies",
+    "subtitle": "Specialized academies with one system for live classes, recorded lessons and progress tracking.",
+    "number": "Academy {{number}}",
+    "courseCount": "Courses: {{count}}",
+    "view": "View academy",
+    "about": "About the academy",
+    "courses": "Academy courses",
+    "noCourses": "No courses are published in this academy yet",
+    "noDescription": "No description has been added for this academy yet."
+  },
+  "learn": {
+    "title": "Learn",
+    "subtitle": "Courses and learning programmes from the platform academies, at your own pace.",
+    "catalogueLabel": "Course list",
+    "searchLabel": "Search for a course",
+    "empty": "No courses are published yet",
+    "emptyHint": "Courses appear here as soon as they are published from the dashboard."
+  },
+  "course": {
+    "instructor": "Instructor",
+    "lessonCount": "Lessons: {{count}}",
+    "totalMinutes": "Duration in minutes: {{count}}",
+    "enrollmentCount": "Enrolled learners: {{count}}",
+    "about": "About the course",
+    "outline": "Course content",
+    "noOutline": "No lessons have been added to this course yet.",
+    "enroll": "Enroll in the course",
+    "loginToEnroll": "Sign in to enroll",
+    "enrolled": "You are enrolled in this course",
+    "cancelEnrollment": "Cancel enrollment",
+    "cancelConfirm": "Do you want to cancel your enrollment in this course?",
+    "enrollSuccess": "You are now enrolled in the course",
+    "cancelSuccess": "Enrollment cancelled",
+    "progress": "Progress: {{percent}}%",
+    "freePreview": "Free preview",
+    "enrolledOnly": "Enrolled learners only",
+    "completed": "Completed",
+    "scheduledAt": "Session time"
+  },
+  "lesson": {
+    "materials": "Lesson materials",
+    "markComplete": "Mark lesson as complete",
+    "completedMessage": "Lesson marked as complete",
+    "loginRequired": "Sign in to follow this lesson",
+    "enrollRequired": "This lesson is available to learners enrolled in the course",
+    "backToCourse": "Back to the course",
+    "noContent": "No content has been added to this lesson yet."
+  },
+  "myCourses": {
+    "title": "My courses",
+    "subtitle": "The courses you are enrolled in and your progress in each.",
+    "empty": "You are not enrolled in any course yet",
+    "browse": "Browse courses",
+    "continue": "Continue learning",
+    "enrolledAt": "Enrolled on",
+    "lessonsDone": "Completed lessons: {{completed}} of {{total}}"
+  }
+}

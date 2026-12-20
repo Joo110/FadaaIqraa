@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "FADAA IQRAA のチャンネル",
+    "subtitle": "わかりやすいカテゴリに整理された専門チャンネル。準備が整い次第、順次開始します。",
+    "searchLabel": "チャンネルを検索",
+    "categoryLabel": "チャンネルのカテゴリ",
+    "statusLabel": "開始状況",
+    "allCategories": "すべてのカテゴリ",
+    "liveNow": "配信中",
+    "stationCount": "チャンネル数：{{count}}",
+    "empty": "一致するチャンネルがありません"
+  },
+  "card": {
+    "view": "チャンネルを見る",
+    "number": "チャンネル {{number}}"
+  },
+  "details": {
+    "about": "チャンネルについて",
+    "liveTitle": "ライブ配信",
+    "contentTitle": "チャンネルのコンテンツ",
+    "contentCount": "公開済みコンテンツ：{{count}}",
+    "relatedTitle": "同じカテゴリのチャンネル",
+    "noDescription": "このチャンネルの説明はまだ追加されていません。"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "main": {
+    "home": "Shafin farko",
+    "quran": "Alƙur’ani",
+    "sunnah": "Sunnah",
+    "stations": "Tashoshi",
+    "academies": "Akademiyyoyi",
+    "library": "Ɗakin karatu",
+    "watch": "Kalla",
+    "listen": "Saurara",
+    "learn": "Koya",
+    "questions": "Yi tambaya",
+    "live": "Kai tsaye",
+    "children": "Yara",
+    "events": "Taruka",
+    "search": "Bincika"
+  },
+  "account": {
+    "login": "Shiga",
+    "profile": "Asusuna",
+    "myCourses": "Kwasa-kwasaina",
+    "myQuestions": "Tambayoyina",
+    "admin": "Allon sarrafawa",
+    "logout": "Fita",
+    "viewSite": "Duba gidan yanar gizo"
+  },
+  "footer": {
+    "about": "Dandali ɗaya da ya haɗa watsa shirye-shirye kai tsaye, kallo a lokacin da ake so, tashoshin sauti, akademiyyoyi da ɗakunan karatu na dijital.",
+    "sections": "Sassan dandalin",
+    "knowledge": "Koyo da ilimi",
+    "contact": "Tuntuɓe mu",
+    "follow": "Ku biyo mu",
+    "rights": "An kiyaye dukkan haƙƙoƙi"
+  }
+}

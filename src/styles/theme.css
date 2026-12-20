@@ -1,0 +1,52 @@
+@theme {
+  --color-primary: #094b39;
+  --color-deep: #082d26;
+  --color-gold: #c5a25b;
+  --color-mist: #e4efe3;
+  --color-ivory: #f4efe3;
+  --color-white: #ffffff;
+
+  --color-primary-soft: color-mix(in srgb, var(--color-primary) 84%, #ffffff);
+  --color-primary-strong: color-mix(in srgb, var(--color-primary) 55%, var(--color-deep));
+  --color-deep-raised: color-mix(in srgb, var(--color-primary) 38%, var(--color-deep));
+  --color-gold-soft: color-mix(in srgb, var(--color-gold) 28%, #ffffff);
+  --color-gold-strong: color-mix(in srgb, var(--color-gold) 80%, var(--color-deep));
+  --color-ink: var(--color-deep);
+  --color-ink-muted: color-mix(in srgb, var(--color-deep) 66%, #ffffff);
+  --color-line: color-mix(in srgb, var(--color-primary) 16%, #ffffff);
+  --color-on-deep-muted: color-mix(in srgb, var(--color-mist) 78%, var(--color-deep));
+
+  --color-danger: #b42318;
+  --color-danger-soft: #fdecea;
+  --color-live: #d92d20;
+  --color-warning: #8a5a00;
+  --color-warning-soft: #fbf1dc;
+
+  --font-sans: var(--font-stack);
+
+  --shadow-card: 0 1px 2px rgb(8 45 38 / 0.06), 0 8px 24px rgb(8 45 38 / 0.08);
+  --shadow-raised: 0 12px 40px rgb(8 45 38 / 0.22);
+
+  --animate-shimmer: shimmer 1.6s linear infinite;
+  --animate-rise: rise 0.25s ease-out both;
+
+  @keyframes shimmer {
+    from {
+      background-position: 200% 0;
+    }
+    to {
+      background-position: -200% 0;
+    }
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(0.5rem);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

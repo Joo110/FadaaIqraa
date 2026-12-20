@@ -1,0 +1,30 @@
+{
+  "title": "Iqraa Yas’alunak",
+  "subtitle": "Navendeke cîhanî ku pirsan werdigire û bi rêya pisporan bersiva wan dide.",
+  "principle": "Pispor piştî nirxandina delîlan bersiva pirsan didin, û platform fetwayên otomatîk nade.",
+  "ask": "Pirsa xwe bipirse",
+  "archiveLabel": "Arşîva pirsên weşandî",
+  "searchLabel": "Di pirsan de bigere",
+  "empty": "Hê pirs nehatine weşandin",
+  "question": "Pirs",
+  "answer": "Bersiv",
+  "answeredAt": "Dîroka bersivê",
+  "readAnswer": "Bersivê bixwîne",
+  "form": {
+    "intro": "Pirsa te digihîje tîma pisporan, û bersivên giştî bêyî ku pirsyar bê naskirin tên weşandin.",
+    "subject": "Sernavê pirsê",
+    "body": "Nivîsa pirsê",
+    "categoryPlaceholder": "Bê kategorî",
+    "languageAuto": "Otomatîk",
+    "submitted": "Pirsa te hat wergirtin. Tu yê bersivê di rûpela “Pirsên min” de bibînî.",
+    "languageHint": "Di hilbijartina otomatîk de, heke zimanê navrûyê li platformê çalak be ew tê bikaranîn, wekî din zimanê te yê tercîhkirî an zimanê standard."
+  },
+  "mine": {
+    "title": "Pirsên min",
+    "subtitle": "Rewşa pirsên te û bersivên ku te wergirtine.",
+    "empty": "Te hê tu pirs nepirsiye",
+    "submittedAt": "Dîroka şandinê",
+    "awaiting": "Hê bersiv negihîştiye.",
+    "rejectionReason": "Sedema redkirinê"
+  }
+}

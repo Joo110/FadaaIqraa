@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "La plataforma mundial de waqf benéfico",
+    "subtitle": "Canales, academias, una biblioteca digital y emisión en directo en una sola plataforma que lleva el mensaje del islam al mundo.",
+    "primaryCta": "Ver ahora",
+    "secondaryCta": "Explorar los canales",
+    "stationsStat": "Canales",
+    "academiesStat": "Academias",
+    "languagesStat": "Idiomas del contenido"
+  },
+  "tiles": {
+    "label": "Secciones de la plataforma"
+  },
+  "stations": {
+    "title": "Canales de FADAA IQRAA",
+    "subtitle": "Canales especializados para cada ámbito del conocimiento."
+  },
+  "live": {
+    "title": "En emisión ahora",
+    "none": "No hay ninguna emisión en directo en este momento.",
+    "browse": "Página del directo"
+  },
+  "content": {
+    "title": "De la plataforma",
+    "tabsLabel": "Secciones de contenido",
+    "featured": "Destacado",
+    "latest": "Lo más reciente",
+    "popular": "Lo más visto",
+    "videos": "Vídeos",
+    "audio": "Audios",
+    "articles": "Artículos",
+    "lessons": "Lecciones",
+    "documentaries": "Documentales",
+    "empty": "Todavía no se ha publicado contenido en esta sección"
+  },
+  "academies": {
+    "title": "Academias de FADAA IQRAA",
+    "subtitle": "Aprendizaje estructurado con clases en directo, lecciones grabadas y seguimiento del progreso.",
+    "featuredCourses": "Cursos destacados"
+  },
+  "portals": {
+    "title": "Puertas al conocimiento",
+    "quran": "Recitaciones, lecturas coránicas, tafsir y reflexión.",
+    "sunnah": "El hadiz, sus explicaciones y la biografía del Profeta.",
+    "children": "Contenido educativo seguro para los más pequeños.",
+    "library": "Libros y artículos para la lectura y la investigación.",
+    "documentaries": "Películas y series documentales verificadas.",
+    "atlas": "Los lugares emblemáticos de las Dos Mezquitas Sagradas y su historia."
+  },
+  "events": {
+    "title": "Últimos eventos",
+    "empty": "No hay eventos publicados en este momento."
+  },
+  "questions": {
+    "title": "Preguntar",
+    "subtitle": "Preguntas respondidas por especialistas.",
+    "empty": "Todavía no se ha publicado ninguna respuesta. Sé el primero en hacer una pregunta."
+  }
+}

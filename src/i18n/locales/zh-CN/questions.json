@@ -1,0 +1,30 @@
+{
+  "title": "Iqraa Yas’alunak",
+  "subtitle": "一个接收提问并由专业学者解答的全球中心。",
+  "principle": "专业学者在审阅证据后解答问题，平台不发布自动生成的教法判令。",
+  "ask": "提出您的问题",
+  "archiveLabel": "已发布问题存档",
+  "searchLabel": "在问题中搜索",
+  "empty": "尚未发布任何问题",
+  "question": "问题",
+  "answer": "解答",
+  "answeredAt": "解答时间",
+  "readAnswer": "阅读解答",
+  "form": {
+    "intro": "您的问题将送交专业学者团队；具有普遍意义的解答在发布时不会透露提问者的身份。",
+    "subject": "问题标题",
+    "body": "问题内容",
+    "categoryPlaceholder": "无分类",
+    "languageAuto": "自动",
+    "submitted": "已收到您的问题。您可以在“我的提问”页面查看解答。",
+    "languageHint": "选择“自动”时，如果界面语言已在平台启用，则使用界面语言；否则使用您的首选语言或默认语言。"
+  },
+  "mine": {
+    "title": "我的提问",
+    "subtitle": "您的提问状态和收到的解答。",
+    "empty": "您尚未提出任何问题",
+    "submittedAt": "提交时间",
+    "awaiting": "尚未收到解答。",
+    "rejectionReason": "拒绝原因"
+  }
+}

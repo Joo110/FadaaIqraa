@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "Dandalin wakafi na alheri na duniya",
+    "subtitle": "Tashoshi, akademiyyoyi, ɗakin karatu na dijital da watsa shirye-shirye kai tsaye a dandali ɗaya da ke isar da saƙon Musulunci ga duniya.",
+    "primaryCta": "Kalla yanzu",
+    "secondaryCta": "Zagaya tashoshin",
+    "stationsStat": "Tashoshi",
+    "academiesStat": "Akademiyyoyi",
+    "languagesStat": "Harsunan abun ciki"
+  },
+  "tiles": {
+    "label": "Sassan dandalin"
+  },
+  "stations": {
+    "title": "Tashoshin FADAA IQRAA",
+    "subtitle": "Tashoshi na musamman ga kowane fannin ilimi."
+  },
+  "live": {
+    "title": "A kan iska yanzu",
+    "none": "Babu watsa shiri kai tsaye a halin yanzu.",
+    "browse": "Shafin watsa shiri kai tsaye"
+  },
+  "content": {
+    "title": "Daga dandalin",
+    "tabsLabel": "Sassan abun ciki",
+    "featured": "Fitacce",
+    "latest": "Na baya-bayan nan",
+    "popular": "Waɗanda aka fi kallo",
+    "videos": "Bidiyoyi",
+    "audio": "Sautuka",
+    "articles": "Maƙaloli",
+    "lessons": "Darussa",
+    "documentaries": "Fina-finan gaskiya",
+    "empty": "Ba a wallafa wani abun ciki a wannan sashen ba tukuna"
+  },
+  "academies": {
+    "title": "Akademiyyoyin FADAA IQRAA",
+    "subtitle": "Koyo mai tsari tare da azuzuwa kai tsaye, darussan da aka naɗa da bibiyar ci gaba.",
+    "featuredCourses": "Fitattun kwasa-kwasai"
+  },
+  "portals": {
+    "title": "Ƙofofin ilimi",
+    "quran": "Karatun Alƙur’ani, ƙira’o’i, tafsiri da tadabburi.",
+    "sunnah": "Hadisi, sharhinsa da sirar Annabi.",
+    "children": "Abun ciki na ilimi mai aminci ga ƙananan yara.",
+    "library": "Littattafai da maƙaloli don karatu da bincike.",
+    "documentaries": "Fina-finai da jerin shirye-shiryen gaskiya da aka tantance.",
+    "atlas": "Wuraren tarihi na Masallatai Biyu Masu Alfarma da tarihinsu."
+  },
+  "events": {
+    "title": "Tarukan baya-bayan nan",
+    "empty": "Babu tarukan da aka wallafa a halin yanzu."
+  },
+  "questions": {
+    "title": "Yi tambaya",
+    "subtitle": "Tambayoyin da ƙwararru suka amsa.",
+    "empty": "Ba a wallafa wata amsa ba tukuna. Ku zama na farko da zai yi tambaya."
+  }
+}

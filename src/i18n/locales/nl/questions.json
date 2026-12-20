@@ -1,0 +1,30 @@
+{
+  "title": "Iqraa Yas’alunak",
+  "subtitle": "Een wereldwijd centrum dat vragen ontvangt en via specialisten beantwoordt.",
+  "principle": "Specialisten beantwoorden de vragen na het bestuderen van de bewijzen; het platform geeft geen geautomatiseerde fatwa’s.",
+  "ask": "Stel je vraag",
+  "archiveLabel": "Archief van gepubliceerde vragen",
+  "searchLabel": "Zoeken in de vragen",
+  "empty": "Er zijn nog geen vragen gepubliceerd",
+  "question": "Vraag",
+  "answer": "Antwoord",
+  "answeredAt": "Beantwoord op",
+  "readAnswer": "Lees het antwoord",
+  "form": {
+    "intro": "Je vraag gaat naar het team van specialisten; algemene antwoorden worden gepubliceerd zonder de vraagsteller bekend te maken.",
+    "subject": "Titel van de vraag",
+    "body": "Tekst van de vraag",
+    "categoryPlaceholder": "Geen categorie",
+    "languageAuto": "Automatisch",
+    "submitted": "Je vraag is ontvangen. Het antwoord vind je op de pagina ‘Mijn vragen’.",
+    "languageHint": "Bij de automatische keuze wordt de taal van de interface gebruikt als die op het platform is ingeschakeld, en anders je voorkeurstaal of de standaardtaal."
+  },
+  "mine": {
+    "title": "Mijn vragen",
+    "subtitle": "De status van je vragen en de antwoorden die je hebt ontvangen.",
+    "empty": "Je hebt nog geen vraag gesteld",
+    "submittedAt": "Verzonden op",
+    "awaiting": "Er is nog geen antwoord binnengekomen.",
+    "rejectionReason": "Reden van afwijzing"
+  }
+}

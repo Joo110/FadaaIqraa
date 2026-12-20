@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "全球慈善瓦克夫平台",
+    "subtitle": "频道、学院、数字图书馆和直播汇于一个平台，把伊斯兰的讯息带给世界。",
+    "primaryCta": "立即观看",
+    "secondaryCta": "浏览频道",
+    "stationsStat": "频道",
+    "academiesStat": "学院",
+    "languagesStat": "内容语言"
+  },
+  "tiles": {
+    "label": "平台栏目"
+  },
+  "stations": {
+    "title": "FADAA IQRAA 频道",
+    "subtitle": "面向各个知识领域的专业频道。"
+  },
+  "live": {
+    "title": "正在播出",
+    "none": "目前没有直播。",
+    "browse": "直播页面"
+  },
+  "content": {
+    "title": "平台精选",
+    "tabsLabel": "内容栏目",
+    "featured": "精选",
+    "latest": "最新",
+    "popular": "最多观看",
+    "videos": "视频",
+    "audio": "音频节目",
+    "articles": "文章",
+    "lessons": "讲课",
+    "documentaries": "纪录片",
+    "empty": "此栏目尚未发布任何内容"
+  },
+  "academies": {
+    "title": "FADAA IQRAA 学院",
+    "subtitle": "系统化的学习：直播课堂、录播课程与学习进度跟踪。",
+    "featuredCourses": "精选课程"
+  },
+  "portals": {
+    "title": "知识之门",
+    "quran": "诵读、读法、经注与参悟。",
+    "sunnah": "圣训及其注解，以及先知生平。",
+    "children": "适合幼儿的安全教育内容。",
+    "library": "供阅读与研究的书籍和文章。",
+    "documentaries": "经过核实的纪录影片与系列片。",
+    "atlas": "两圣寺的名胜及其历史。"
+  },
+  "events": {
+    "title": "最新活动",
+    "empty": "目前没有已发布的活动。"
+  },
+  "questions": {
+    "title": "提问",
+    "subtitle": "由专业学者解答的问题。",
+    "empty": "尚未发布任何解答。来做第一个提问的人吧。"
+  }
+}

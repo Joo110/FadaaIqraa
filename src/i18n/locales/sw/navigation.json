@@ -1,0 +1,35 @@
+{
+  "main": {
+    "home": "Mwanzo",
+    "quran": "Qur’ani",
+    "sunnah": "Sunnah",
+    "stations": "Chaneli",
+    "academies": "Akademia",
+    "library": "Maktaba",
+    "watch": "Tazama",
+    "listen": "Sikiliza",
+    "learn": "Jifunze",
+    "questions": "Uliza",
+    "live": "Moja kwa moja",
+    "children": "Watoto",
+    "events": "Matukio",
+    "search": "Tafuta"
+  },
+  "account": {
+    "login": "Ingia",
+    "profile": "Akaunti yangu",
+    "myCourses": "Kozi zangu",
+    "myQuestions": "Maswali yangu",
+    "admin": "Paneli ya udhibiti",
+    "logout": "Toka",
+    "viewSite": "Tazama tovuti"
+  },
+  "footer": {
+    "about": "Jukwaa moja linalokusanya matangazo ya moja kwa moja, kutazama unapotaka, chaneli za sauti, akademia na maktaba za kidijitali.",
+    "sections": "Sehemu za jukwaa",
+    "knowledge": "Kujifunza na maarifa",
+    "contact": "Wasiliana nasi",
+    "follow": "Tufuate",
+    "rights": "Haki zote zimehifadhiwa"
+  }
+}

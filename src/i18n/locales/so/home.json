@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "Madasha waqafka samafalka ee caalamiga ah",
+    "subtitle": "Kanaallo, akadeemiyado, maktabad dijitaal ah iyo baahin toos ah oo ku wada jira hal madal oo farriinta Islaamka u gudbisa adduunka.",
+    "primaryCta": "Hadda daawo",
+    "secondaryCta": "Sahami kanaallada",
+    "stationsStat": "Kanaallo",
+    "academiesStat": "Akadeemiyado",
+    "languagesStat": "Luqadaha nuxurka"
+  },
+  "tiles": {
+    "label": "Waaxyaha madasha"
+  },
+  "stations": {
+    "title": "Kanaallada FADAA IQRAA",
+    "subtitle": "Kanaallo takhasus leh oo loogu talagalay qayb kasta oo aqoonta ka mid ah."
+  },
+  "live": {
+    "title": "Hadda hawada ku jira",
+    "none": "Hadda ma jirto baahin toos ah.",
+    "browse": "Bogga baahinta tooska ah"
+  },
+  "content": {
+    "title": "Ka socda madasha",
+    "tabsLabel": "Waaxyaha nuxurka",
+    "featured": "La xulay",
+    "latest": "Kuwii ugu dambeeyay",
+    "popular": "Kuwa ugu daawashada badan",
+    "videos": "Fiidiyowyo",
+    "audio": "Maqallo",
+    "articles": "Maqaallo",
+    "lessons": "Casharro",
+    "documentaries": "Dokumentariyaal",
+    "empty": "Weli nuxur laguma daabicin waaxdan"
+  },
+  "academies": {
+    "title": "Akadeemiyadaha FADAA IQRAA",
+    "subtitle": "Waxbarasho habaysan oo leh fasallo toos ah, casharro duuban iyo la socodka horumarka.",
+    "featuredCourses": "Koorsooyinka la xulay"
+  },
+  "portals": {
+    "title": "Albaabbada aqoonta",
+    "quran": "Akhrisyo, qiraa’aad, tafsiir iyo fiirsasho.",
+    "sunnah": "Xadiiska, sharraxaaddiisa iyo siirada Nebiga.",
+    "children": "Nuxur waxbarasho oo ammaan ah oo loogu talagalay carruurta yaryar.",
+    "library": "Buugaag iyo maqaallo akhris iyo cilmi-baaris loogu talagalay.",
+    "documentaries": "Filimaan iyo taxaneyaal dokumentari ah oo la xaqiijiyay.",
+    "atlas": "Astaamaha Labada Xaram ee Sharafta leh iyo taariikhdooda."
+  },
+  "events": {
+    "title": "Munaasabadihii ugu dambeeyay",
+    "empty": "Hadda ma jiraan munaasabado la daabacay."
+  },
+  "questions": {
+    "title": "Weydii",
+    "subtitle": "Su’aalo ay khabiirro ka jawaabeen.",
+    "empty": "Weli jawaabo lama daabicin. Noqo qofka ugu horreeya ee su’aal weydiiya."
+  }
+}

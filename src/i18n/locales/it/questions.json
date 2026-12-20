@@ -1,0 +1,30 @@
+{
+  "title": "Iqraa Yas’alunak",
+  "subtitle": "Un centro mondiale che riceve domande e risponde tramite specialisti.",
+  "principle": "Gli specialisti rispondono alle domande dopo aver esaminato le prove; la piattaforma non emette fatwa automatiche.",
+  "ask": "Poni la tua domanda",
+  "archiveLabel": "Archivio delle domande pubblicate",
+  "searchLabel": "Cerca tra le domande",
+  "empty": "Non è ancora stata pubblicata alcuna domanda",
+  "question": "Domanda",
+  "answer": "Risposta",
+  "answeredAt": "Risposta data il",
+  "readAnswer": "Leggi la risposta",
+  "form": {
+    "intro": "La tua domanda arriva al gruppo di specialisti; le risposte di interesse generale vengono pubblicate senza identificare chi l’ha posta.",
+    "subject": "Titolo della domanda",
+    "body": "Testo della domanda",
+    "categoryPlaceholder": "Nessuna categoria",
+    "languageAuto": "Automatica",
+    "submitted": "La tua domanda è stata ricevuta. Troverai la risposta nella pagina «Le mie domande».",
+    "languageHint": "Con la scelta automatica viene usata la lingua dell’interfaccia se è abilitata sulla piattaforma, altrimenti la tua lingua preferita o la lingua predefinita."
+  },
+  "mine": {
+    "title": "Le mie domande",
+    "subtitle": "Lo stato delle tue domande e le risposte ricevute.",
+    "empty": "Non hai ancora posto alcuna domanda",
+    "submittedAt": "Inviata il",
+    "awaiting": "Non è ancora arrivata alcuna risposta.",
+    "rejectionReason": "Motivo del rifiuto"
+  }
+}

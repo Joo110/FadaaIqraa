@@ -1,0 +1,35 @@
+{
+  "main": {
+    "home": "ホーム",
+    "quran": "クルアーン",
+    "sunnah": "スンナ",
+    "stations": "チャンネル",
+    "academies": "アカデミー",
+    "library": "図書館",
+    "watch": "観る",
+    "listen": "聴く",
+    "learn": "学ぶ",
+    "questions": "質問する",
+    "live": "ライブ配信",
+    "children": "子ども",
+    "events": "イベント",
+    "search": "検索"
+  },
+  "account": {
+    "login": "ログイン",
+    "profile": "マイアカウント",
+    "myCourses": "マイコース",
+    "myQuestions": "自分の質問",
+    "admin": "管理画面",
+    "logout": "ログアウト",
+    "viewSite": "サイトを見る"
+  },
+  "footer": {
+    "about": "ライブ配信、オンデマンド視聴、音声チャンネル、アカデミー、デジタル図書館をひとつにまとめたプラットフォーム。",
+    "sections": "プラットフォームのセクション",
+    "knowledge": "学びと知識",
+    "contact": "お問い合わせ",
+    "follow": "フォローする",
+    "rights": "無断転載を禁じます"
+  }
+}

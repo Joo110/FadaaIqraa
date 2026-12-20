@@ -1,0 +1,60 @@
+{
+  "watch": {
+    "title": "Ansehen",
+    "subtitle": "Die Videothek: Vorträge, Lektionen und Dokumentationen, die Sie jederzeit ansehen können."
+  },
+  "listen": {
+    "title": "Anhören",
+    "subtitle": "Rezitationen, Lektionen und Audioprogramme, die Sie überallhin begleiten."
+  },
+  "live": {
+    "title": "Live",
+    "subtitle": "Sender, die gerade senden, und Liveprogramme.",
+    "badge": "Live",
+    "stationsTitle": "Sendet gerade",
+    "broadcastsTitle": "Liveprogramme",
+    "noStations": "Zurzeit sendet kein Sender live",
+    "noStationsHint": "Ein Sender erscheint hier, nachdem er gestartet ist und seine Streamquelle im Verwaltungsbereich eingerichtet wurde.",
+    "notConfiguredTitle": "Die Streamquelle ist noch nicht eingerichtet",
+    "notConfiguredBody": "Für diesen Sender wurde bisher keine Streamquelle festgelegt. Die Übertragung erscheint hier, sobald sie im Verwaltungsbereich hinzugefügt wird.",
+    "plannedBody": "Dieser Sender wird vorbereitet und startet in Kürze, so Gott will."
+  },
+  "events": {
+    "title": "Veranstaltungen",
+    "subtitle": "Konferenzen, Seminare und Veranstaltungen der Plattform in aller Welt."
+  },
+  "player": {
+    "audioTitle": "Audioplayer",
+    "play": "Wiedergabe",
+    "pause": "Pause",
+    "mute": "Stummschalten",
+    "unmute": "Ton einschalten",
+    "seek": "Wiedergabeposition",
+    "speed": "Wiedergabegeschwindigkeit",
+    "unavailableTitle": "Medium nicht verfügbar",
+    "unavailableBody": "Für diesen Inhalt wurde noch keine Wiedergabequelle hinzugefügt.",
+    "errorBody": "Diese Quelle konnte im Browser nicht abgespielt werden.",
+    "openSource": "Quelle öffnen"
+  },
+  "content": {
+    "searchLabel": "Inhalte durchsuchen",
+    "typeLabel": "Inhaltstyp",
+    "allTypes": "Alle Typen",
+    "sortLabel": "Sortieren nach",
+    "sort": {
+      "Latest": "Neueste",
+      "Oldest": "Älteste",
+      "Popular": "Meistgesehen",
+      "Title": "Titel"
+    },
+    "empty": "In dieser Rubrik sind noch keine Inhalte veröffentlicht",
+    "emptyHint": "Inhalte erscheinen hier, sobald sie im Verwaltungsbereich veröffentlicht werden.",
+    "related": "Verwandte Inhalte",
+    "about": "Über diesen Inhalt",
+    "eventDetails": "Details zur Veranstaltung",
+    "openFile": "Datei öffnen",
+    "fileUnavailable": "Für diesen Beitrag wurde noch keine Datei hinzugefügt.",
+    "latestByType": "Neueste Inhalte",
+    "featured": "Hervorgehobene Inhalte"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "FADAA IQRAA 频道",
+    "subtitle": "按清晰分类编排的专业频道，准备就绪后陆续开播。",
+    "searchLabel": "搜索频道",
+    "categoryLabel": "频道分类",
+    "statusLabel": "开播状态",
+    "allCategories": "全部分类",
+    "liveNow": "正在播出",
+    "stationCount": "频道数：{{count}}",
+    "empty": "没有符合条件的频道"
+  },
+  "card": {
+    "view": "查看频道",
+    "number": "第 {{number}} 频道"
+  },
+  "details": {
+    "about": "频道简介",
+    "liveTitle": "直播",
+    "contentTitle": "频道内容",
+    "contentCount": "已发布内容：{{count}}",
+    "relatedTitle": "同一分类的频道",
+    "noDescription": "尚未为该频道添加简介。"
+  }
+}

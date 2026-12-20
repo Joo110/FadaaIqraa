@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "Het wereldwijde liefdadige waqf-platform",
+    "subtitle": "Kanalen, academies, een digitale bibliotheek en live-uitzendingen op één platform dat de boodschap van de islam naar de wereld brengt.",
+    "primaryCta": "Nu kijken",
+    "secondaryCta": "Ontdek de kanalen",
+    "stationsStat": "Kanalen",
+    "academiesStat": "Academies",
+    "languagesStat": "Talen van de inhoud"
+  },
+  "tiles": {
+    "label": "Onderdelen van het platform"
+  },
+  "stations": {
+    "title": "Kanalen van FADAA IQRAA",
+    "subtitle": "Gespecialiseerde kanalen voor elk kennisgebied."
+  },
+  "live": {
+    "title": "Nu in de uitzending",
+    "none": "Er is op dit moment geen live-uitzending.",
+    "browse": "Livepagina"
+  },
+  "content": {
+    "title": "Van het platform",
+    "tabsLabel": "Inhoudsrubrieken",
+    "featured": "Uitgelicht",
+    "latest": "Nieuwste",
+    "popular": "Meest bekeken",
+    "videos": "Video’s",
+    "audio": "Audiofragmenten",
+    "articles": "Artikelen",
+    "lessons": "Lessen",
+    "documentaries": "Documentaires",
+    "empty": "In deze rubriek is nog geen inhoud gepubliceerd"
+  },
+  "academies": {
+    "title": "Academies van FADAA IQRAA",
+    "subtitle": "Gestructureerd leren met livelessen, opgenomen lessen en voortgangsregistratie.",
+    "featuredCourses": "Uitgelichte cursussen"
+  },
+  "portals": {
+    "title": "Poorten naar kennis",
+    "quran": "Recitaties, leeswijzen, tafsir en overdenking.",
+    "sunnah": "Hadith, de toelichtingen daarop en de biografie van de Profeet.",
+    "children": "Veilige educatieve inhoud voor jonge kinderen.",
+    "library": "Boeken en artikelen om te lezen en te onderzoeken.",
+    "documentaries": "Geverifieerde documentaires en documentairereeksen.",
+    "atlas": "Bezienswaardigheden van de Twee Heilige Moskeeën en hun geschiedenis."
+  },
+  "events": {
+    "title": "Nieuwste evenementen",
+    "empty": "Er zijn op dit moment geen evenementen gepubliceerd."
+  },
+  "questions": {
+    "title": "Vragen",
+    "subtitle": "Vragen die door specialisten zijn beantwoord.",
+    "empty": "Er zijn nog geen antwoorden gepubliceerd. Stel als eerste een vraag."
+  }
+}

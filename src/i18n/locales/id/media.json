@@ -1,0 +1,60 @@
+{
+  "watch": {
+    "title": "Tonton",
+    "subtitle": "Pustaka video: ceramah, pelajaran, dan dokumenter yang dapat ditonton kapan saja."
+  },
+  "listen": {
+    "title": "Dengarkan",
+    "subtitle": "Tilawah, pelajaran, dan program audio yang menemani Anda di mana pun berada."
+  },
+  "live": {
+    "title": "Siaran langsung",
+    "subtitle": "Saluran yang sedang siaran dan program langsung.",
+    "badge": "Langsung",
+    "stationsTitle": "Sedang siaran",
+    "broadcastsTitle": "Program langsung",
+    "noStations": "Saat ini tidak ada saluran yang siaran langsung",
+    "noStationsHint": "Saluran muncul di sini setelah diluncurkan dan sumber siarannya diatur dari panel kendali.",
+    "notConfiguredTitle": "Sumber siaran belum diatur",
+    "notConfiguredBody": "Sejauh ini belum ada sumber siaran yang ditetapkan untuk saluran ini. Siaran akan muncul di sini segera setelah ditambahkan dari panel kendali.",
+    "plannedBody": "Saluran ini sedang disiapkan dan insyaallah segera diluncurkan."
+  },
+  "events": {
+    "title": "Acara",
+    "subtitle": "Konferensi, seminar, dan acara platform di seluruh dunia."
+  },
+  "player": {
+    "audioTitle": "Pemutar audio",
+    "play": "Putar",
+    "pause": "Jeda",
+    "mute": "Bisukan",
+    "unmute": "Bunyikan",
+    "seek": "Posisi pemutaran",
+    "speed": "Kecepatan pemutaran",
+    "unavailableTitle": "Media tidak tersedia",
+    "unavailableBody": "Belum ada sumber pemutaran yang ditambahkan untuk konten ini.",
+    "errorBody": "Sumber ini tidak dapat diputar di peramban.",
+    "openSource": "Buka sumber"
+  },
+  "content": {
+    "searchLabel": "Cari dalam konten",
+    "typeLabel": "Jenis konten",
+    "allTypes": "Semua jenis",
+    "sortLabel": "Urutkan menurut",
+    "sort": {
+      "Latest": "Terbaru",
+      "Oldest": "Terlama",
+      "Popular": "Paling banyak ditonton",
+      "Title": "Judul"
+    },
+    "empty": "Belum ada konten yang diterbitkan di bagian ini",
+    "emptyHint": "Konten muncul di sini segera setelah diterbitkan dari panel kendali.",
+    "related": "Konten terkait",
+    "about": "Tentang konten ini",
+    "eventDetails": "Rincian acara",
+    "openFile": "Buka berkas",
+    "fileUnavailable": "Belum ada berkas yang ditambahkan untuk item ini.",
+    "latestByType": "Konten terbaru",
+    "featured": "Konten unggulan"
+  }
+}

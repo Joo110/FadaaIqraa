@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "Platform Wakaf Amal Global",
+    "subtitle": "Saluran, akademi, perpustakaan digital, dan siaran langsung dalam satu platform yang membawa pesan Islam ke seluruh dunia.",
+    "primaryCta": "Tonton sekarang",
+    "secondaryCta": "Jelajahi saluran",
+    "stationsStat": "Saluran",
+    "academiesStat": "Akademi",
+    "languagesStat": "Bahasa konten"
+  },
+  "tiles": {
+    "label": "Bagian platform"
+  },
+  "stations": {
+    "title": "Saluran FADAA IQRAA",
+    "subtitle": "Saluran khusus untuk setiap bidang ilmu."
+  },
+  "live": {
+    "title": "Sedang mengudara",
+    "none": "Saat ini tidak ada siaran langsung.",
+    "browse": "Halaman siaran langsung"
+  },
+  "content": {
+    "title": "Dari platform",
+    "tabsLabel": "Bagian konten",
+    "featured": "Unggulan",
+    "latest": "Terbaru",
+    "popular": "Paling banyak ditonton",
+    "videos": "Video",
+    "audio": "Audio",
+    "articles": "Artikel",
+    "lessons": "Pelajaran",
+    "documentaries": "Dokumenter",
+    "empty": "Belum ada konten yang diterbitkan di bagian ini"
+  },
+  "academies": {
+    "title": "Akademi FADAA IQRAA",
+    "subtitle": "Pembelajaran terstruktur dengan kelas langsung, pelajaran rekaman, dan pemantauan kemajuan.",
+    "featuredCourses": "Kursus unggulan"
+  },
+  "portals": {
+    "title": "Gerbang pengetahuan",
+    "quran": "Tilawah, qiraat, tafsir, dan tadabur.",
+    "sunnah": "Hadis, syarahnya, dan sirah Nabi.",
+    "children": "Konten edukatif yang aman untuk anak-anak kecil.",
+    "library": "Buku dan artikel untuk dibaca dan diteliti.",
+    "documentaries": "Film dan serial dokumenter yang terverifikasi.",
+    "atlas": "Tempat-tempat bersejarah Dua Masjid Suci dan sejarahnya."
+  },
+  "events": {
+    "title": "Acara terbaru",
+    "empty": "Saat ini tidak ada acara yang diterbitkan."
+  },
+  "questions": {
+    "title": "Bertanya",
+    "subtitle": "Pertanyaan yang dijawab oleh para ahli.",
+    "empty": "Belum ada jawaban yang diterbitkan. Jadilah yang pertama bertanya."
+  }
+}

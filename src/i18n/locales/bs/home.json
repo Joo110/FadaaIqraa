@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "Globalna vakufska dobrotvorna platforma",
+    "subtitle": "Kanali, akademije, digitalna biblioteka i prijenos uživo na jednoj platformi koja poruku islama prenosi svijetu.",
+    "primaryCta": "Gledaj sada",
+    "secondaryCta": "Istražite kanale",
+    "stationsStat": "Kanali",
+    "academiesStat": "Akademije",
+    "languagesStat": "Jezici sadržaja"
+  },
+  "tiles": {
+    "label": "Odjeljci platforme"
+  },
+  "stations": {
+    "title": "Kanali FADAA IQRAA",
+    "subtitle": "Specijalizirani kanali za svaku oblast znanja."
+  },
+  "live": {
+    "title": "Sada u eteru",
+    "none": "Trenutno nema prijenosa uživo.",
+    "browse": "Stranica prijenosa uživo"
+  },
+  "content": {
+    "title": "S platforme",
+    "tabsLabel": "Odjeljci sadržaja",
+    "featured": "Istaknuto",
+    "latest": "Najnovije",
+    "popular": "Najgledanije",
+    "videos": "Videozapisi",
+    "audio": "Audio zapisi",
+    "articles": "Članci",
+    "lessons": "Lekcije",
+    "documentaries": "Dokumentarni filmovi",
+    "empty": "U ovom odjeljku još nije objavljen nikakav sadržaj"
+  },
+  "academies": {
+    "title": "Akademije FADAA IQRAA",
+    "subtitle": "Strukturirano učenje uz nastavu uživo, snimljene lekcije i praćenje napretka.",
+    "featuredCourses": "Istaknuti kursevi"
+  },
+  "portals": {
+    "title": "Kapije znanja",
+    "quran": "Učenja Kur’ana, kiraeti, tefsir i promišljanje.",
+    "sunnah": "Hadis, njegova tumačenja i životopis Poslanika.",
+    "children": "Siguran edukativni sadržaj za malu djecu.",
+    "library": "Knjige i članci za čitanje i istraživanje.",
+    "documentaries": "Provjereni dokumentarni filmovi i serijali.",
+    "atlas": "Znamenitosti Dva časna harema i njihova historija."
+  },
+  "events": {
+    "title": "Najnoviji događaji",
+    "empty": "Trenutno nema objavljenih događaja."
+  },
+  "questions": {
+    "title": "Pitaj",
+    "subtitle": "Pitanja na koja su odgovorili stručnjaci.",
+    "empty": "Još nije objavljen nijedan odgovor. Budite prvi koji će postaviti pitanje."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "main": {
+    "home": "Home",
+    "quran": "Quran",
+    "sunnah": "Sunnah",
+    "stations": "Stations",
+    "academies": "Academies",
+    "library": "Library",
+    "watch": "Watch",
+    "listen": "Listen",
+    "learn": "Learn",
+    "questions": "Ask",
+    "live": "Live",
+    "children": "Children",
+    "events": "Events",
+    "search": "Search"
+  },
+  "account": {
+    "login": "Sign in",
+    "profile": "My account",
+    "myCourses": "My courses",
+    "myQuestions": "My questions",
+    "admin": "Dashboard",
+    "logout": "Sign out",
+    "viewSite": "View site"
+  },
+  "footer": {
+    "about": "One platform that brings together live broadcasting, on-demand viewing, audio stations, academies and digital libraries.",
+    "sections": "Platform sections",
+    "knowledge": "Learning and knowledge",
+    "contact": "Contact us",
+    "follow": "Follow us",
+    "rights": "All rights reserved"
+  }
+}

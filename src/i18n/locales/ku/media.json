@@ -1,0 +1,60 @@
+{
+  "watch": {
+    "title": "Temaşe bike",
+    "subtitle": "Pirtûkxaneya vîdyoyan: gotarên zanistî, ders û belgefîlm ku kengî bixwazî temaşe bikî."
+  },
+  "listen": {
+    "title": "Guhdarî bike",
+    "subtitle": "Tilawet, ders û bernameyên dengî ku li ku derê bî bi te re ne."
+  },
+  "live": {
+    "title": "Weşana zindî",
+    "subtitle": "Kanalên ku niha weşanê dikin û bernameyên zindî.",
+    "badge": "Zindî",
+    "stationsTitle": "Niha weşanê dike",
+    "broadcastsTitle": "Bernameyên zindî",
+    "noStations": "Niha tu kanal weşana zindî nake",
+    "noStationsHint": "Kanal piştî ku dest pê dike û çavkaniya weşana wê ji panela kontrolê tê diyarkirin li vir xuya dibe.",
+    "notConfiguredTitle": "Çavkaniya weşanê hê nehatiye sazkirin",
+    "notConfiguredBody": "Heta niha ji bo vê kanalê çavkaniya weşanê nehatiye diyarkirin. Weşan gava ku ji panela kontrolê bê zêdekirin li vir xuya dibe.",
+    "plannedBody": "Ev kanal tê amadekirin û bi destûra Xwedê di demeke nêzîk de dest pê dike."
+  },
+  "events": {
+    "title": "Bûyer",
+    "subtitle": "Konferans, semîner û bûyerên platformê li seranserê cîhanê."
+  },
+  "player": {
+    "audioTitle": "Lêdera dengî",
+    "play": "Lê bide",
+    "pause": "Rawestîne",
+    "mute": "Dengê bibire",
+    "unmute": "Dengê veke",
+    "seek": "Cihê lêdanê",
+    "speed": "Leza lêdanê",
+    "unavailableTitle": "Medya ne berdest e",
+    "unavailableBody": "Ji bo vê naverokê hê çavkaniya lêdanê nehatiye zêdekirin.",
+    "errorBody": "Ev çavkanî di gerokê de nehat lêdan.",
+    "openSource": "Çavkaniyê veke"
+  },
+  "content": {
+    "searchLabel": "Di naverokê de bigere",
+    "typeLabel": "Cureyê naverokê",
+    "allTypes": "Hemû cure",
+    "sortLabel": "Rêz bike li gor",
+    "sort": {
+      "Latest": "Yên herî nû",
+      "Oldest": "Yên herî kevn",
+      "Popular": "Yên herî zêde hatine temaşekirin",
+      "Title": "Sernav"
+    },
+    "empty": "Di vê beşê de hê naveroka weşandî tune ye",
+    "emptyHint": "Naverok gava ku ji panela kontrolê tê weşandin li vir xuya dibe.",
+    "related": "Naveroka têkildar",
+    "about": "Derbarê vê naverokê de",
+    "eventDetails": "Hûrgiliyên bûyerê",
+    "openFile": "Pelê veke",
+    "fileUnavailable": "Ji bo vê hêmanê hê pel nehatiye zêdekirin.",
+    "latestByType": "Naveroka herî nû",
+    "featured": "Naveroka bijarte"
+  }
+}

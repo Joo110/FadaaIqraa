@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "FADAA IQRAA kanalları",
+    "subtitle": "Aydın kateqoriyalara bölünmüş, hazır olduqca növbə ilə fəaliyyətə başlayan ixtisaslaşmış kanallar.",
+    "searchLabel": "Kanal axtar",
+    "categoryLabel": "Kanal kateqoriyası",
+    "statusLabel": "Başlama vəziyyəti",
+    "allCategories": "Bütün kateqoriyalar",
+    "liveNow": "Hazırda yayımdadır",
+    "stationCount": "Kanallar: {{count}}",
+    "empty": "Uyğun kanal yoxdur"
+  },
+  "card": {
+    "view": "Kanala bax",
+    "number": "Kanal {{number}}"
+  },
+  "details": {
+    "about": "Kanal haqqında",
+    "liveTitle": "Canlı yayım",
+    "contentTitle": "Kanalın məzmunu",
+    "contentCount": "Dərc edilmiş elementlər: {{count}}",
+    "relatedTitle": "Eyni kateqoriyadakı kanallar",
+    "noDescription": "Bu kanal üçün hələ təsvir əlavə edilməyib."
+  }
+}

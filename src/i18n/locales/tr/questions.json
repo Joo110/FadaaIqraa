@@ -1,0 +1,30 @@
+{
+  "title": "Iqraa Yas’alunak",
+  "subtitle": "Soruları alan ve uzmanlar aracılığıyla yanıtlayan küresel bir merkez.",
+  "principle": "Soruları, delilleri inceledikten sonra uzmanlar yanıtlar; platform otomatik fetva vermez.",
+  "ask": "Sorunuzu sorun",
+  "archiveLabel": "Yayımlanmış sorular arşivi",
+  "searchLabel": "Sorularda ara",
+  "empty": "Henüz yayımlanmış soru yok",
+  "question": "Soru",
+  "answer": "Cevap",
+  "answeredAt": "Yanıtlanma tarihi",
+  "readAnswer": "Cevabı oku",
+  "form": {
+    "intro": "Sorunuz uzman ekibine iletilir; genel nitelikteki cevaplar, soruyu soran kişi belirtilmeden yayımlanır.",
+    "subject": "Soru başlığı",
+    "body": "Soru metni",
+    "categoryPlaceholder": "Kategori yok",
+    "languageAuto": "Otomatik",
+    "submitted": "Sorunuz alındı. Cevabı “Sorularım” sayfasında bulacaksınız.",
+    "languageHint": "Otomatik seçimde, platformda etkinse arayüz dili kullanılır; değilse tercih ettiğiniz dil veya varsayılan dil kullanılır."
+  },
+  "mine": {
+    "title": "Sorularım",
+    "subtitle": "Sorularınızın durumu ve aldığınız cevaplar.",
+    "empty": "Henüz hiç soru sormadınız",
+    "submittedAt": "Gönderilme tarihi",
+    "awaiting": "Henüz bir cevap gelmedi.",
+    "rejectionReason": "Ret nedeni"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Iqraa Yas’alunak",
+  "subtitle": "Pusat sedunia untuk menerima soalan dan menjawabnya melalui pakar.",
+  "principle": "Pakar menjawab soalan selepas meneliti dalil, dan platform tidak mengeluarkan fatwa automatik.",
+  "ask": "Kemukakan soalan anda",
+  "archiveLabel": "Arkib soalan yang diterbitkan",
+  "searchLabel": "Cari dalam soalan",
+  "empty": "Belum ada soalan diterbitkan",
+  "question": "Soalan",
+  "answer": "Jawapan",
+  "answeredAt": "Dijawab pada",
+  "readAnswer": "Baca jawapan",
+  "form": {
+    "intro": "Soalan anda disampaikan kepada pasukan pakar, dan jawapan umum diterbitkan tanpa mendedahkan identiti penanya.",
+    "subject": "Tajuk soalan",
+    "body": "Teks soalan",
+    "categoryPlaceholder": "Tiada kategori",
+    "languageAuto": "Automatik",
+    "submitted": "Soalan anda telah diterima. Anda akan menemui jawapannya di halaman “Soalan saya”.",
+    "languageHint": "Dengan pilihan automatik, bahasa antara muka digunakan jika diaktifkan di platform; jika tidak, bahasa pilihan anda atau bahasa lalai."
+  },
+  "mine": {
+    "title": "Soalan saya",
+    "subtitle": "Status soalan anda dan jawapan yang anda terima.",
+    "empty": "Anda belum mengemukakan sebarang soalan",
+    "submittedAt": "Dihantar pada",
+    "awaiting": "Belum ada jawapan diterima.",
+    "rejectionReason": "Sebab penolakan"
+  }
+}

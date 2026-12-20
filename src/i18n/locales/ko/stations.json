@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "FADAA IQRAA 채널",
+    "subtitle": "명확한 분류로 정리된 전문 채널이 준비되는 대로 차례로 시작됩니다.",
+    "searchLabel": "채널 검색",
+    "categoryLabel": "채널 분류",
+    "statusLabel": "시작 상태",
+    "allCategories": "전체 분류",
+    "liveNow": "방송 중",
+    "stationCount": "채널 수: {{count}}",
+    "empty": "일치하는 채널이 없습니다"
+  },
+  "card": {
+    "view": "채널 보기",
+    "number": "채널 {{number}}"
+  },
+  "details": {
+    "about": "채널 소개",
+    "liveTitle": "생방송",
+    "contentTitle": "채널 콘텐츠",
+    "contentCount": "게시된 항목: {{count}}",
+    "relatedTitle": "같은 분류의 채널",
+    "noDescription": "이 채널에는 아직 설명이 추가되지 않았습니다."
+  }
+}

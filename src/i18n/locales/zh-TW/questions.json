@@ -1,0 +1,30 @@
+{
+  "title": "Iqraa Yas’alunak",
+  "subtitle": "一個接收提問並由專業學者解答的全球中心。",
+  "principle": "專業學者在審閱證據後解答問題，平台不發布自動產生的教法判令。",
+  "ask": "提出您的問題",
+  "archiveLabel": "已發布問題的典藏",
+  "searchLabel": "在問題中搜尋",
+  "empty": "尚未發布任何問題",
+  "question": "問題",
+  "answer": "解答",
+  "answeredAt": "解答時間",
+  "readAnswer": "閱讀解答",
+  "form": {
+    "intro": "您的問題會送交專業學者團隊；具普遍性的解答在發布時不會透露發問者的身分。",
+    "subject": "問題標題",
+    "body": "問題內容",
+    "categoryPlaceholder": "無分類",
+    "languageAuto": "自動",
+    "submitted": "已收到您的問題。您可以在「我的提問」頁面查看解答。",
+    "languageHint": "選擇「自動」時，如果介面語言已在平台啟用，就使用介面語言；否則使用您的偏好語言或預設語言。"
+  },
+  "mine": {
+    "title": "我的提問",
+    "subtitle": "您的提問狀態和收到的解答。",
+    "empty": "您尚未提出任何問題",
+    "submittedAt": "送出時間",
+    "awaiting": "尚未收到解答。",
+    "rejectionReason": "拒絕原因"
+  }
+}

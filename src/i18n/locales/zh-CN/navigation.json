@@ -1,0 +1,35 @@
+{
+  "main": {
+    "home": "首页",
+    "quran": "古兰经",
+    "sunnah": "圣训",
+    "stations": "频道",
+    "academies": "学院",
+    "library": "图书馆",
+    "watch": "观看",
+    "listen": "收听",
+    "learn": "学习",
+    "questions": "提问",
+    "live": "直播",
+    "children": "儿童",
+    "events": "活动",
+    "search": "搜索"
+  },
+  "account": {
+    "login": "登录",
+    "profile": "我的账户",
+    "myCourses": "我的课程",
+    "myQuestions": "我的提问",
+    "admin": "管理后台",
+    "logout": "退出登录",
+    "viewSite": "查看网站"
+  },
+  "footer": {
+    "about": "一个平台，汇集直播、点播观看、音频频道、学院和数字图书馆。",
+    "sections": "平台栏目",
+    "knowledge": "学习与知识",
+    "contact": "联系我们",
+    "follow": "关注我们",
+    "rights": "版权所有"
+  }
+}

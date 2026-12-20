@@ -1,0 +1,30 @@
+{
+  "title": "Iqraa Yas’alunak",
+  "subtitle": "Globalni centar koji prima pitanja i na njih odgovara putem stručnjaka.",
+  "principle": "Stručnjaci odgovaraju na pitanja nakon razmatranja dokaza, a platforma ne izdaje automatizirane fetve.",
+  "ask": "Postavite svoje pitanje",
+  "archiveLabel": "Arhiva objavljenih pitanja",
+  "searchLabel": "Pretražite pitanja",
+  "empty": "Još nije objavljeno nijedno pitanje",
+  "question": "Pitanje",
+  "answer": "Odgovor",
+  "answeredAt": "Datum odgovora",
+  "readAnswer": "Pročitaj odgovor",
+  "form": {
+    "intro": "Vaše pitanje stiže timu stručnjaka, a odgovori od općeg značaja objavljuju se bez otkrivanja identiteta osobe koja je pitala.",
+    "subject": "Naslov pitanja",
+    "body": "Tekst pitanja",
+    "categoryPlaceholder": "Bez kategorije",
+    "languageAuto": "Automatski",
+    "submitted": "Vaše pitanje je zaprimljeno. Odgovor ćete pronaći na stranici „Moja pitanja“.",
+    "languageHint": "Kod automatskog izbora koristi se jezik interfejsa ako je omogućen na platformi, a u suprotnom vaš željeni jezik ili zadani jezik."
+  },
+  "mine": {
+    "title": "Moja pitanja",
+    "subtitle": "Status vaših pitanja i odgovori koje ste dobili.",
+    "empty": "Još niste postavili nijedno pitanje",
+    "submittedAt": "Datum slanja",
+    "awaiting": "Odgovor još nije stigao.",
+    "rejectionReason": "Razlog odbijanja"
+  }
+}

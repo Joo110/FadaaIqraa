@@ -1,0 +1,30 @@
+{
+  "title": "Iqraa Yas’alunak",
+  "subtitle": "Një qendër botërore që merr pyetje dhe u përgjigjet atyre përmes specialistësh.",
+  "principle": "Specialistët u përgjigjen pyetjeve pasi shqyrtojnë argumentet; platforma s’jep fetva të automatizuara.",
+  "ask": "Bëni pyetjen tuaj",
+  "archiveLabel": "Arkivi i pyetjeve të publikuara",
+  "searchLabel": "Kërkoni te pyetjet",
+  "empty": "Ende s’janë publikuar pyetje",
+  "question": "Pyetje",
+  "answer": "Përgjigje",
+  "answeredAt": "Përgjigjur më",
+  "readAnswer": "Lexoni përgjigjen",
+  "form": {
+    "intro": "Pyetja juaj shkon te ekipi i specialistëve; përgjigjet me interes të përgjithshëm publikohen pa treguar kush e ka bërë pyetjen.",
+    "subject": "Titulli i pyetjes",
+    "body": "Teksti i pyetjes",
+    "categoryPlaceholder": "Pa kategori",
+    "languageAuto": "Automatike",
+    "submitted": "Pyetja juaj u mor. Përgjigjen do ta gjeni te faqja “Pyetjet e mia”.",
+    "languageHint": "Me zgjedhjen automatike përdoret gjuha e ndërfaqes, nëse është e aktivizuar në platformë, përndryshe gjuha juaj e parapëlqyer ose gjuha e parazgjedhur."
+  },
+  "mine": {
+    "title": "Pyetjet e mia",
+    "subtitle": "Gjendja e pyetjeve tuaja dhe përgjigjet që keni marrë.",
+    "empty": "S’keni bërë ende ndonjë pyetje",
+    "submittedAt": "Dërguar më",
+    "awaiting": "Ende s’ka mbërritur përgjigje.",
+    "rejectionReason": "Arsyeja e hedhjes poshtë"
+  }
+}

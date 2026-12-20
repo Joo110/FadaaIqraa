@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "La piattaforma mondiale di waqf benefico",
+    "subtitle": "Canali, accademie, una biblioteca digitale e trasmissioni in diretta in un’unica piattaforma che porta al mondo il messaggio dell’Islam.",
+    "primaryCta": "Guarda ora",
+    "secondaryCta": "Esplora i canali",
+    "stationsStat": "Canali",
+    "academiesStat": "Accademie",
+    "languagesStat": "Lingue dei contenuti"
+  },
+  "tiles": {
+    "label": "Sezioni della piattaforma"
+  },
+  "stations": {
+    "title": "Canali FADAA IQRAA",
+    "subtitle": "Canali specializzati per ogni ambito del sapere."
+  },
+  "live": {
+    "title": "In onda ora",
+    "none": "Al momento non ci sono trasmissioni in diretta.",
+    "browse": "Pagina della diretta"
+  },
+  "content": {
+    "title": "Dalla piattaforma",
+    "tabsLabel": "Sezioni dei contenuti",
+    "featured": "In evidenza",
+    "latest": "Più recenti",
+    "popular": "Più visti",
+    "videos": "Video",
+    "audio": "Contenuti audio",
+    "articles": "Articoli",
+    "lessons": "Lezioni",
+    "documentaries": "Documentari",
+    "empty": "In questa sezione non è ancora stato pubblicato alcun contenuto"
+  },
+  "academies": {
+    "title": "Accademie FADAA IQRAA",
+    "subtitle": "Apprendimento strutturato con lezioni in diretta, lezioni registrate e monitoraggio dei progressi.",
+    "featuredCourses": "Corsi in evidenza"
+  },
+  "portals": {
+    "title": "Porte del sapere",
+    "quran": "Recitazioni, letture coraniche, tafsir e riflessione.",
+    "sunnah": "Gli hadith, i loro commenti e la biografia del Profeta.",
+    "children": "Contenuti educativi sicuri per i più piccoli.",
+    "library": "Libri e articoli per la lettura e la ricerca.",
+    "documentaries": "Film e serie documentari verificati.",
+    "atlas": "I luoghi simbolo delle Due Sacre Moschee e la loro storia."
+  },
+  "events": {
+    "title": "Ultimi eventi",
+    "empty": "Al momento non ci sono eventi pubblicati."
+  },
+  "questions": {
+    "title": "Chiedi",
+    "subtitle": "Domande a cui rispondono gli specialisti.",
+    "empty": "Non è ancora stata pubblicata alcuna risposta. Poni tu la prima domanda."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "Tashoshin FADAA IQRAA",
+    "subtitle": "Tashoshi na musamman da aka tsara a rukunai bayyanannu, ana ƙaddamar da su ɗaya bayan ɗaya yayin da suka shirya.",
+    "searchLabel": "Nemi tasha",
+    "categoryLabel": "Rukunin tashoshi",
+    "statusLabel": "Yanayin ƙaddamarwa",
+    "allCategories": "Duk rukunai",
+    "liveNow": "Ana watsawa yanzu",
+    "stationCount": "Tashoshi: {{count}}",
+    "empty": "Babu tashoshin da suka dace"
+  },
+  "card": {
+    "view": "Duba tashar",
+    "number": "Tasha ta {{number}}"
+  },
+  "details": {
+    "about": "Game da tashar",
+    "liveTitle": "Watsa shiri kai tsaye",
+    "contentTitle": "Abun cikin tashar",
+    "contentCount": "Abubuwan da aka wallafa: {{count}}",
+    "relatedTitle": "Tashoshin rukuni ɗaya",
+    "noDescription": "Ba a ƙara bayani ga wannan tashar ba tukuna."
+  }
+}

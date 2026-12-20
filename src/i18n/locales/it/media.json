@@ -1,0 +1,60 @@
+{
+  "watch": {
+    "title": "Guarda",
+    "subtitle": "La videoteca: conferenze, lezioni e documentari da guardare quando vuoi."
+  },
+  "listen": {
+    "title": "Ascolta",
+    "subtitle": "Recitazioni, lezioni e programmi audio che ti accompagnano ovunque tu sia."
+  },
+  "live": {
+    "title": "In diretta",
+    "subtitle": "Canali in trasmissione ora e programmi in diretta.",
+    "badge": "In diretta",
+    "stationsTitle": "In trasmissione ora",
+    "broadcastsTitle": "Programmi in diretta",
+    "noStations": "Al momento nessun canale trasmette in diretta",
+    "noStationsHint": "Un canale compare qui dopo l’avvio e dopo che la sua sorgente di trasmissione è stata impostata dal pannello di controllo.",
+    "notConfiguredTitle": "La sorgente di trasmissione non è ancora configurata",
+    "notConfiguredBody": "Finora per questo canale non è stata impostata alcuna sorgente di trasmissione. La diretta comparirà qui non appena verrà aggiunta dal pannello di controllo.",
+    "plannedBody": "Questo canale è in preparazione e sarà avviato presto, se Dio vuole."
+  },
+  "events": {
+    "title": "Eventi",
+    "subtitle": "Conferenze, seminari ed eventi della piattaforma in tutto il mondo."
+  },
+  "player": {
+    "audioTitle": "Lettore audio",
+    "play": "Riproduci",
+    "pause": "Pausa",
+    "mute": "Disattiva l’audio",
+    "unmute": "Riattiva l’audio",
+    "seek": "Posizione di riproduzione",
+    "speed": "Velocità di riproduzione",
+    "unavailableTitle": "Contenuto multimediale non disponibile",
+    "unavailableBody": "Per questo contenuto non è ancora stata aggiunta una sorgente di riproduzione.",
+    "errorBody": "Impossibile riprodurre questa sorgente nel browser.",
+    "openSource": "Apri la sorgente"
+  },
+  "content": {
+    "searchLabel": "Cerca nei contenuti",
+    "typeLabel": "Tipo di contenuto",
+    "allTypes": "Tutti i tipi",
+    "sortLabel": "Ordina per",
+    "sort": {
+      "Latest": "Più recenti",
+      "Oldest": "Meno recenti",
+      "Popular": "Più visti",
+      "Title": "Titolo"
+    },
+    "empty": "In questa sezione non è ancora pubblicato alcun contenuto",
+    "emptyHint": "I contenuti compaiono qui non appena vengono pubblicati dal pannello di controllo.",
+    "related": "Contenuti correlati",
+    "about": "Informazioni su questo contenuto",
+    "eventDetails": "Dettagli dell’evento",
+    "openFile": "Apri il file",
+    "fileUnavailable": "Per questo elemento non è ancora stato aggiunto alcun file.",
+    "latestByType": "Ultimi contenuti",
+    "featured": "Contenuti in evidenza"
+  }
+}

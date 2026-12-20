@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "FADAA IQRAA kanallari",
+    "subtitle": "Aniq toifalarga ajratilgan, tayyor boʻlishiga qarab navbat bilan ishga tushadigan ixtisoslashgan kanallar.",
+    "searchLabel": "Kanal qidirish",
+    "categoryLabel": "Kanal toifasi",
+    "statusLabel": "Ishga tushish holati",
+    "allCategories": "Barcha toifalar",
+    "liveNow": "Hozir efirga uzatmoqda",
+    "stationCount": "Kanallar: {{count}}",
+    "empty": "Mos kanallar yoʻq"
+  },
+  "card": {
+    "view": "Kanalni koʻrish",
+    "number": "{{number}}-kanal"
+  },
+  "details": {
+    "about": "Kanal haqida",
+    "liveTitle": "Jonli efir",
+    "contentTitle": "Kanal kontenti",
+    "contentCount": "Nashr qilingan elementlar: {{count}}",
+    "relatedTitle": "Shu toifadagi kanallar",
+    "noDescription": "Bu kanal uchun hali tavsif qoʻshilmagan."
+  }
+}

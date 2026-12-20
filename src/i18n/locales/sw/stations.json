@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "Chaneli za FADAA IQRAA",
+    "subtitle": "Chaneli maalumu zilizopangwa katika kategoria zilizo wazi, zinazozinduliwa moja baada ya nyingine kadiri zinavyokuwa tayari.",
+    "searchLabel": "Tafuta chaneli",
+    "categoryLabel": "Kategoria ya chaneli",
+    "statusLabel": "Hali ya uzinduzi",
+    "allCategories": "Kategoria zote",
+    "liveNow": "Inarusha matangazo sasa",
+    "stationCount": "Chaneli: {{count}}",
+    "empty": "Hakuna chaneli zinazolingana"
+  },
+  "card": {
+    "view": "Tazama chaneli",
+    "number": "Chaneli {{number}}"
+  },
+  "details": {
+    "about": "Kuhusu chaneli",
+    "liveTitle": "Matangazo ya moja kwa moja",
+    "contentTitle": "Maudhui ya chaneli",
+    "contentCount": "Vipengee vilivyochapishwa: {{count}}",
+    "relatedTitle": "Chaneli za kategoria hiyohiyo",
+    "noDescription": "Bado hakuna maelezo yaliyoongezwa kwa chaneli hii."
+  }
+}

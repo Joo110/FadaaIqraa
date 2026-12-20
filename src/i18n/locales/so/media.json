@@ -1,0 +1,60 @@
+{
+  "watch": {
+    "title": "Daawo",
+    "subtitle": "Maktabadda fiidiyowga: muxaadarooyin, casharro iyo dokumentariyaal aad daawan karto mar kasta oo aad rabto."
+  },
+  "listen": {
+    "title": "Dhegeyso",
+    "subtitle": "Akhrisyo, casharro iyo barnaamijyo maqal ah oo ku wehliya meel kasta oo aad joogto."
+  },
+  "live": {
+    "title": "Toos",
+    "subtitle": "Kanaallada hadda baahinaya iyo barnaamijyada tooska ah.",
+    "badge": "Toos ah",
+    "stationsTitle": "Hadda baahinaya",
+    "broadcastsTitle": "Barnaamijyada tooska ah",
+    "noStations": "Hadda ma jiro kanaal si toos ah u baahinaya",
+    "noStationsHint": "Kanaalku halkan ayuu ka soo muuqdaa ka dib marka la daah-furo oo isha baahintiisa laga dejiyo guddiga xakamaynta.",
+    "notConfiguredTitle": "Isha baahinta weli lama dejin",
+    "notConfiguredBody": "Ilaa hadda kanaalkan looma dejin il baahineed. Baahintu halkan ayay ka soo muuqan doontaa isla marka laga daro guddiga xakamaynta.",
+    "plannedBody": "Kanaalkan waa la diyaarinayaa, dhawaanna waa la daah-furi doonaa, haddii Alle idmo."
+  },
+  "events": {
+    "title": "Munaasabado",
+    "subtitle": "Shirar, siminaarro iyo munaasabadaha madasha ee adduunka oo dhan."
+  },
+  "player": {
+    "audioTitle": "Ciyaaraha maqalka",
+    "play": "Ciyaar",
+    "pause": "Hakee",
+    "mute": "Aamusii",
+    "unmute": "Cod u celi",
+    "seek": "Booska ciyaarista",
+    "speed": "Xawaaraha ciyaarista",
+    "unavailableTitle": "Maqal-muuqaalka lama heli karo",
+    "unavailableBody": "Weli nuxurkan looguma darin il laga ciyaaro.",
+    "errorBody": "Ishan laguma ciyaari karin biraawsarka.",
+    "openSource": "Fur isha"
+  },
+  "content": {
+    "searchLabel": "Ka raadi nuxurka",
+    "typeLabel": "Nooca nuxurka",
+    "allTypes": "Dhammaan noocyada",
+    "sortLabel": "U kala sooc",
+    "sort": {
+      "Latest": "Kuwii ugu dambeeyay",
+      "Oldest": "Kuwii ugu horreeyay",
+      "Popular": "Kuwa ugu daawashada badan",
+      "Title": "Cinwaan"
+    },
+    "empty": "Weli nuxur la daabacay kuma jiro waaxdan",
+    "emptyHint": "Nuxurku halkan ayuu ka soo muuqdaa isla marka laga daabaco guddiga xakamaynta.",
+    "related": "Nuxur la xiriira",
+    "about": "Ku saabsan nuxurkan",
+    "eventDetails": "Faahfaahinta munaasabadda",
+    "openFile": "Fur faylka",
+    "fileUnavailable": "Weli fayl looguma darin shaygan.",
+    "latestByType": "Nuxurkii ugu dambeeyay",
+    "featured": "Nuxurka la xulay"
+  }
+}

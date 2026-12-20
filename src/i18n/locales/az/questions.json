@@ -1,0 +1,30 @@
+{
+  "title": "Iqraa Yas’alunak",
+  "subtitle": "Sualları qəbul edən və onlara mütəxəssislər vasitəsilə cavab verən qlobal mərkəz.",
+  "principle": "Mütəxəssislər dəlilləri araşdırdıqdan sonra suallara cavab verirlər; platforma avtomatik fətvalar vermir.",
+  "ask": "Sualınızı verin",
+  "archiveLabel": "Dərc edilmiş sualların arxivi",
+  "searchLabel": "Suallarda axtar",
+  "empty": "Hələ sual dərc edilməyib",
+  "question": "Sual",
+  "answer": "Cavab",
+  "answeredAt": "Cavab tarixi",
+  "readAnswer": "Cavabı oxu",
+  "form": {
+    "intro": "Sualınız mütəxəssislər komandasına çatır; ümumi əhəmiyyətli cavablar sual verənin kimliyi göstərilmədən dərc olunur.",
+    "subject": "Sualın başlığı",
+    "body": "Sualın mətni",
+    "categoryPlaceholder": "Kateqoriyasız",
+    "languageAuto": "Avtomatik",
+    "submitted": "Sualınız qəbul edildi. Cavabı “Suallarım” səhifəsində tapacaqsınız.",
+    "languageHint": "Avtomatik seçimdə interfeys dili platformada aktivdirsə, o istifadə olunur; əks halda üstünlük verdiyiniz dil və ya standart dil."
+  },
+  "mine": {
+    "title": "Suallarım",
+    "subtitle": "Suallarınızın vəziyyəti və aldığınız cavablar.",
+    "empty": "Hələ heç bir sual verməmisiniz",
+    "submittedAt": "Göndərilmə tarixi",
+    "awaiting": "Hələ cavab gəlməyib.",
+    "rejectionReason": "Rədd edilmə səbəbi"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "watch": {
+    "title": "Ver",
+    "subtitle": "La videoteca: conferencias, lecciones y documentales para ver cuando quieras."
+  },
+  "listen": {
+    "title": "Escuchar",
+    "subtitle": "Recitaciones, lecciones y programas de audio que te acompañan dondequiera que estés."
+  },
+  "live": {
+    "title": "En directo",
+    "subtitle": "Canales que emiten ahora y programas en directo.",
+    "badge": "En directo",
+    "stationsTitle": "Emitiendo ahora",
+    "broadcastsTitle": "Programas en directo",
+    "noStations": "Ningún canal emite en directo en este momento",
+    "noStationsHint": "Un canal aparece aquí después de su lanzamiento y de que se configure su fuente de emisión desde el panel de control.",
+    "notConfiguredTitle": "La fuente de emisión aún no está configurada",
+    "notConfiguredBody": "Hasta ahora no se ha definido ninguna fuente de emisión para este canal. La emisión aparecerá aquí en cuanto se añada desde el panel de control.",
+    "plannedBody": "Este canal se está preparando y se lanzará pronto, si Dios quiere."
+  },
+  "events": {
+    "title": "Eventos",
+    "subtitle": "Conferencias, seminarios y eventos de la plataforma en todo el mundo."
+  },
+  "player": {
+    "audioTitle": "Reproductor de audio",
+    "play": "Reproducir",
+    "pause": "Pausar",
+    "mute": "Silenciar",
+    "unmute": "Activar sonido",
+    "seek": "Posición de reproducción",
+    "speed": "Velocidad de reproducción",
+    "unavailableTitle": "Contenido multimedia no disponible",
+    "unavailableBody": "Todavía no se ha añadido una fuente de reproducción para este contenido.",
+    "errorBody": "Esta fuente no se pudo reproducir en el navegador.",
+    "openSource": "Abrir la fuente"
+  },
+  "content": {
+    "searchLabel": "Buscar en el contenido",
+    "typeLabel": "Tipo de contenido",
+    "allTypes": "Todos los tipos",
+    "sortLabel": "Ordenar por",
+    "sort": {
+      "Latest": "Lo más reciente",
+      "Oldest": "Lo más antiguo",
+      "Popular": "Lo más visto",
+      "Title": "Título"
+    },
+    "empty": "Todavía no hay contenido publicado en esta sección",
+    "emptyHint": "El contenido aparece aquí en cuanto se publica desde el panel de control.",
+    "related": "Contenido relacionado",
+    "about": "Acerca de este contenido",
+    "eventDetails": "Detalles del evento",
+    "openFile": "Abrir archivo",
+    "fileUnavailable": "Todavía no se ha añadido ningún archivo para este elemento.",
+    "latestByType": "Contenido más reciente",
+    "featured": "Contenido destacado"
+  }
+}

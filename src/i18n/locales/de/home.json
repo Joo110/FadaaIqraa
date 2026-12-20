@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "Die weltweite gemeinnützige Waqf-Plattform",
+    "subtitle": "Sender, Akademien, eine digitale Bibliothek und Liveübertragungen auf einer Plattform, die die Botschaft des Islam in die Welt trägt.",
+    "primaryCta": "Jetzt ansehen",
+    "secondaryCta": "Sender entdecken",
+    "stationsStat": "Sender",
+    "academiesStat": "Akademien",
+    "languagesStat": "Sprachen der Inhalte"
+  },
+  "tiles": {
+    "label": "Bereiche der Plattform"
+  },
+  "stations": {
+    "title": "Sender von FADAA IQRAA",
+    "subtitle": "Spezialisierte Kanäle für jedes Wissensgebiet."
+  },
+  "live": {
+    "title": "Jetzt auf Sendung",
+    "none": "Zurzeit gibt es keine Liveübertragung.",
+    "browse": "Live-Seite"
+  },
+  "content": {
+    "title": "Von der Plattform",
+    "tabsLabel": "Inhaltsrubriken",
+    "featured": "Hervorgehoben",
+    "latest": "Neueste",
+    "popular": "Meistgesehen",
+    "videos": "Videos",
+    "audio": "Audiobeiträge",
+    "articles": "Artikel",
+    "lessons": "Lektionen",
+    "documentaries": "Dokumentationen",
+    "empty": "In dieser Rubrik wurden noch keine Inhalte veröffentlicht"
+  },
+  "academies": {
+    "title": "Akademien von FADAA IQRAA",
+    "subtitle": "Strukturiertes Lernen mit Live-Unterricht, aufgezeichneten Lektionen und Fortschrittsverfolgung.",
+    "featuredCourses": "Hervorgehobene Kurse"
+  },
+  "portals": {
+    "title": "Tore zum Wissen",
+    "quran": "Rezitationen, Lesarten, Tafsir und Betrachtung.",
+    "sunnah": "Hadith, seine Erläuterungen und die Biografie des Propheten.",
+    "children": "Sichere Bildungsinhalte für kleine Kinder.",
+    "library": "Bücher und Artikel zum Lesen und Forschen.",
+    "documentaries": "Geprüfte Dokumentarfilme und -serien.",
+    "atlas": "Stätten der beiden Heiligen Moscheen und ihre Geschichte."
+  },
+  "events": {
+    "title": "Neueste Veranstaltungen",
+    "empty": "Zurzeit sind keine Veranstaltungen veröffentlicht."
+  },
+  "questions": {
+    "title": "Fragen",
+    "subtitle": "Fragen, die von Fachleuten beantwortet werden.",
+    "empty": "Es wurden noch keine Antworten veröffentlicht. Stellen Sie als Erste oder Erster eine Frage."
+  }
+}

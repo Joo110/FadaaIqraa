@@ -1,0 +1,60 @@
+{
+  "academies": {
+    "title": "Akademiyên FADAA IQRAA",
+    "subtitle": "Akademiyên pispor bi yek pergalê ji bo dersên zindî, dersên tomarkirî û şopandina pêşketinê.",
+    "number": "Akademî {{number}}",
+    "courseCount": "Qurs: {{count}}",
+    "view": "Akademiyê bibîne",
+    "about": "Derbarê akademiyê de",
+    "courses": "Qursên akademiyê",
+    "noCourses": "Di vê akademiyê de hê qurs nehatine weşandin",
+    "noDescription": "Ji bo vê akademiyê hê danasîn nehatiye zêdekirin."
+  },
+  "learn": {
+    "title": "Fêr bibe",
+    "subtitle": "Qurs û bernameyên fêrbûnê ji akademiyên platformê, bi leza te.",
+    "catalogueLabel": "Lîsteya qursan",
+    "searchLabel": "Li qursekê bigere",
+    "empty": "Hê qurs nehatine weşandin",
+    "emptyHint": "Qurs gava ku ji panela kontrolê tên weşandin li vir xuya dibin."
+  },
+  "course": {
+    "instructor": "Mamoste",
+    "lessonCount": "Ders: {{count}}",
+    "totalMinutes": "Dem bi deqîqeyan: {{count}}",
+    "enrollmentCount": "Xwendekarên qeydkirî: {{count}}",
+    "about": "Derbarê qursê de",
+    "outline": "Naveroka qursê",
+    "noOutline": "Hê ders li vê qursê nehatine zêdekirin.",
+    "enroll": "Xwe li qursê qeyd bike",
+    "loginToEnroll": "Ji bo qeydkirinê têkeve",
+    "enrolled": "Tu di vê qursê de qeydkirî yî",
+    "cancelEnrollment": "Qeydê betal bike",
+    "cancelConfirm": "Tu dixwazî qeyda xwe ya di vê qursê de betal bikî?",
+    "enrollSuccess": "Niha tu di qursê de qeydkirî yî",
+    "cancelSuccess": "Qeyd hat betalkirin",
+    "progress": "Pêşketin: {{percent}}%",
+    "freePreview": "Pêşdîtina belaş",
+    "enrolledOnly": "Tenê ji bo xwendekarên qeydkirî",
+    "completed": "Temamkirî",
+    "scheduledAt": "Dema rûniştinê"
+  },
+  "lesson": {
+    "materials": "Materyalên dersê",
+    "markComplete": "Dersê wek temamkirî nîşan bike",
+    "completedMessage": "Ders wek temamkirî hat nîşankirin",
+    "loginRequired": "Ji bo şopandina vê dersê têkeve",
+    "enrollRequired": "Ev ders ji bo xwendekarên ku di qursê de qeydkirî ne berdest e",
+    "backToCourse": "Vegere qursê",
+    "noContent": "Hê naverok li vê dersê nehatiye zêdekirin."
+  },
+  "myCourses": {
+    "title": "Qursên min",
+    "subtitle": "Qursên ku tu tê de qeydkirî yî û pêşketina te di her yekê de.",
+    "empty": "Tu hê di tu qursê de ne qeydkirî yî",
+    "browse": "Li qursan binêre",
+    "continue": "Fêrbûnê bidomîne",
+    "enrolledAt": "Dîroka qeydê",
+    "lessonsDone": "Dersên temamkirî: {{completed}} ji {{total}}"
+  }
+}

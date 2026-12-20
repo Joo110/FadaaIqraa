@@ -1,0 +1,60 @@
+{
+  "academies": {
+    "title": "Akademi FADAA IQRAA",
+    "subtitle": "Akademi khusus dengan satu sistem untuk kelas langsung, pelajaran rakaman dan penjejakan kemajuan.",
+    "number": "Akademi {{number}}",
+    "courseCount": "Bilangan kursus: {{count}}",
+    "view": "Lihat akademi",
+    "about": "Tentang akademi",
+    "courses": "Kursus akademi",
+    "noCourses": "Belum ada kursus diterbitkan dalam akademi ini",
+    "noDescription": "Belum ada keterangan ditambah untuk akademi ini."
+  },
+  "learn": {
+    "title": "Belajar",
+    "subtitle": "Kursus dan program pembelajaran daripada akademi platform, mengikut rentak anda sendiri.",
+    "catalogueLabel": "Senarai kursus",
+    "searchLabel": "Cari kursus",
+    "empty": "Belum ada kursus diterbitkan",
+    "emptyHint": "Kursus muncul di sini sebaik sahaja diterbitkan daripada panel kawalan."
+  },
+  "course": {
+    "instructor": "Pengajar",
+    "lessonCount": "Bilangan pelajaran: {{count}}",
+    "totalMinutes": "Tempoh dalam minit: {{count}}",
+    "enrollmentCount": "Pelajar berdaftar: {{count}}",
+    "about": "Tentang kursus",
+    "outline": "Kandungan kursus",
+    "noOutline": "Belum ada pelajaran ditambah ke kursus ini.",
+    "enroll": "Daftar dalam kursus",
+    "loginToEnroll": "Log masuk untuk mendaftar",
+    "enrolled": "Anda berdaftar dalam kursus ini",
+    "cancelEnrollment": "Batalkan pendaftaran",
+    "cancelConfirm": "Adakah anda mahu membatalkan pendaftaran dalam kursus ini?",
+    "enrollSuccess": "Anda kini berdaftar dalam kursus ini",
+    "cancelSuccess": "Pendaftaran dibatalkan",
+    "progress": "Kemajuan: {{percent}}%",
+    "freePreview": "Pratonton percuma",
+    "enrolledOnly": "Untuk pelajar berdaftar sahaja",
+    "completed": "Selesai",
+    "scheduledAt": "Masa sesi"
+  },
+  "lesson": {
+    "materials": "Bahan pelajaran",
+    "markComplete": "Tandakan pelajaran sebagai selesai",
+    "completedMessage": "Pelajaran ditandakan sebagai selesai",
+    "loginRequired": "Log masuk untuk mengikuti pelajaran ini",
+    "enrollRequired": "Pelajaran ini tersedia kepada pelajar yang berdaftar dalam kursus",
+    "backToCourse": "Kembali ke kursus",
+    "noContent": "Belum ada kandungan ditambah ke pelajaran ini."
+  },
+  "myCourses": {
+    "title": "Kursus saya",
+    "subtitle": "Kursus yang anda daftar dan kemajuan anda dalam setiap satu.",
+    "empty": "Anda belum berdaftar dalam mana-mana kursus",
+    "browse": "Layari kursus",
+    "continue": "Teruskan belajar",
+    "enrolledAt": "Berdaftar pada",
+    "lessonsDone": "Pelajaran selesai: {{completed}} daripada {{total}}"
+  }
+}

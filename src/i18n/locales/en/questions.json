@@ -1,0 +1,30 @@
+{
+  "title": "Iqraa Yas’alunak",
+  "subtitle": "A global centre for receiving questions and answering them through specialists.",
+  "principle": "Specialists answer the questions after reviewing the evidence, and the platform does not issue automated fatwas.",
+  "ask": "Ask your question",
+  "archiveLabel": "Archive of published questions",
+  "searchLabel": "Search the questions",
+  "empty": "No questions are published yet",
+  "question": "Question",
+  "answer": "Answer",
+  "answeredAt": "Answered on",
+  "readAnswer": "Read the answer",
+  "form": {
+    "intro": "Your question goes to the team of specialists, and general answers are published without identifying the person who asked.",
+    "subject": "Question title",
+    "body": "Question text",
+    "categoryPlaceholder": "No category",
+    "languageAuto": "Automatic",
+    "submitted": "Your question was received. You will find the answer on the My questions page.",
+    "languageHint": "With the automatic choice, the interface language is used if it is enabled on the platform, otherwise your preferred language or the default language."
+  },
+  "mine": {
+    "title": "My questions",
+    "subtitle": "The status of your questions and the answers you received.",
+    "empty": "You have not asked any question yet",
+    "submittedAt": "Sent on",
+    "awaiting": "No answer has arrived yet.",
+    "rejectionReason": "Reason for rejection"
+  }
+}

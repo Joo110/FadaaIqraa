@@ -1,0 +1,60 @@
+{
+  "watch": {
+    "title": "Gledaj",
+    "subtitle": "Videoteka: predavanja, lekcije i dokumentarni filmovi koje možete gledati kad god želite."
+  },
+  "listen": {
+    "title": "Slušaj",
+    "subtitle": "Učenja Kur’ana, lekcije i audio programi koji vas prate gdje god bili."
+  },
+  "live": {
+    "title": "Uživo",
+    "subtitle": "Kanali koji trenutno emituju i programi uživo.",
+    "badge": "Uživo",
+    "stationsTitle": "Trenutno emituje",
+    "broadcastsTitle": "Programi uživo",
+    "noStations": "Trenutno nijedan kanal ne emituje uživo",
+    "noStationsHint": "Kanal se pojavljuje ovdje nakon što se pokrene i nakon što mu se izvor prijenosa postavi s kontrolne ploče.",
+    "notConfiguredTitle": "Izvor prijenosa još nije podešen",
+    "notConfiguredBody": "Za ovaj kanal dosad nije postavljen izvor prijenosa. Prijenos će se pojaviti ovdje čim se doda s kontrolne ploče.",
+    "plannedBody": "Ovaj kanal je u pripremi i uskoro će, ako Bog da, biti pokrenut."
+  },
+  "events": {
+    "title": "Događaji",
+    "subtitle": "Konferencije, seminari i događaji platforme širom svijeta."
+  },
+  "player": {
+    "audioTitle": "Audio plejer",
+    "play": "Pusti",
+    "pause": "Pauziraj",
+    "mute": "Isključi zvuk",
+    "unmute": "Uključi zvuk",
+    "seek": "Pozicija reprodukcije",
+    "speed": "Brzina reprodukcije",
+    "unavailableTitle": "Medijski sadržaj nije dostupan",
+    "unavailableBody": "Za ovaj sadržaj još nije dodan izvor reprodukcije.",
+    "errorBody": "Ovaj izvor nije moguće reproducirati u pregledniku.",
+    "openSource": "Otvori izvor"
+  },
+  "content": {
+    "searchLabel": "Pretražite sadržaj",
+    "typeLabel": "Vrsta sadržaja",
+    "allTypes": "Sve vrste",
+    "sortLabel": "Poredaj po",
+    "sort": {
+      "Latest": "Najnovije",
+      "Oldest": "Najstarije",
+      "Popular": "Najgledanije",
+      "Title": "Naslov"
+    },
+    "empty": "U ovom odjeljku još nema objavljenog sadržaja",
+    "emptyHint": "Sadržaj se pojavljuje ovdje čim se objavi s kontrolne ploče.",
+    "related": "Srodan sadržaj",
+    "about": "O ovom sadržaju",
+    "eventDetails": "Detalji događaja",
+    "openFile": "Otvori datoteku",
+    "fileUnavailable": "Za ovaj element još nije dodana datoteka.",
+    "latestByType": "Najnoviji sadržaj",
+    "featured": "Istaknuti sadržaj"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "watch": {
+    "title": "Regarder",
+    "subtitle": "La vidéothèque : conférences, leçons et documentaires à regarder quand vous le souhaitez."
+  },
+  "listen": {
+    "title": "Écouter",
+    "subtitle": "Des récitations, des leçons et des programmes audio pour vous accompagner où que vous soyez."
+  },
+  "live": {
+    "title": "Direct",
+    "subtitle": "Les chaînes en cours de diffusion et les programmes en direct.",
+    "badge": "En direct",
+    "stationsTitle": "En cours de diffusion",
+    "broadcastsTitle": "Programmes en direct",
+    "noStations": "Aucune chaîne ne diffuse en direct pour le moment",
+    "noStationsHint": "Une chaîne apparaît ici après son lancement et la configuration de sa source de diffusion depuis le tableau de bord.",
+    "notConfiguredTitle": "La source de diffusion n’est pas encore configurée",
+    "notConfiguredBody": "Aucune source de diffusion n’a été définie pour cette chaîne jusqu’à présent. La diffusion apparaîtra ici dès qu’elle sera ajoutée depuis le tableau de bord.",
+    "plannedBody": "Cette chaîne est en cours de préparation et sera lancée prochainement, si Dieu le veut."
+  },
+  "events": {
+    "title": "Événements",
+    "subtitle": "Les conférences, les séminaires et les événements de la plateforme à travers le monde."
+  },
+  "player": {
+    "audioTitle": "Lecteur audio",
+    "play": "Lecture",
+    "pause": "Pause",
+    "mute": "Couper le son",
+    "unmute": "Rétablir le son",
+    "seek": "Position de lecture",
+    "speed": "Vitesse de lecture",
+    "unavailableTitle": "Média indisponible",
+    "unavailableBody": "Aucune source de lecture n’a encore été ajoutée pour ce contenu.",
+    "errorBody": "Cette source n’a pas pu être lue dans le navigateur.",
+    "openSource": "Ouvrir la source"
+  },
+  "content": {
+    "searchLabel": "Rechercher dans le contenu",
+    "typeLabel": "Type de contenu",
+    "allTypes": "Tous les types",
+    "sortLabel": "Trier par",
+    "sort": {
+      "Latest": "Les plus récents",
+      "Oldest": "Les plus anciens",
+      "Popular": "Les plus vus",
+      "Title": "Titre"
+    },
+    "empty": "Aucun contenu n’est encore publié dans cette rubrique",
+    "emptyHint": "Le contenu apparaît ici dès sa publication depuis le tableau de bord.",
+    "related": "Contenu associé",
+    "about": "À propos de ce contenu",
+    "eventDetails": "Détails de l’événement",
+    "openFile": "Ouvrir le fichier",
+    "fileUnavailable": "Aucun fichier n’a encore été ajouté pour cet élément.",
+    "latestByType": "Derniers contenus",
+    "featured": "Contenus à la une"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Iqraa Yas’alunak",
+  "subtitle": "Savollarni qabul qilib, ularga mutaxassislar orqali javob beradigan xalqaro markaz.",
+  "principle": "Mutaxassislar dalillarni oʻrganib chiqqach savollarga javob beradi; platforma avtomatik fatvolar chiqarmaydi.",
+  "ask": "Savolingizni bering",
+  "archiveLabel": "Nashr qilingan savollar arxivi",
+  "searchLabel": "Savollardan qidirish",
+  "empty": "Hali savollar nashr qilinmagan",
+  "question": "Savol",
+  "answer": "Javob",
+  "answeredAt": "Javob berilgan sana",
+  "readAnswer": "Javobni oʻqish",
+  "form": {
+    "intro": "Savolingiz mutaxassislar jamoasiga yetkaziladi; umumiy ahamiyatga ega javoblar savol beruvchining shaxsi oshkor qilinmasdan nashr etiladi.",
+    "subject": "Savol sarlavhasi",
+    "body": "Savol matni",
+    "categoryPlaceholder": "Toifasiz",
+    "languageAuto": "Avtomatik",
+    "submitted": "Savolingiz qabul qilindi. Javobni “Mening savollarim” sahifasidan topasiz.",
+    "languageHint": "Avtomatik tanlovda interfeys tili platformada yoqilgan boʻlsa, oʻsha til ishlatiladi; aks holda siz afzal koʻrgan til yoki standart til."
+  },
+  "mine": {
+    "title": "Mening savollarim",
+    "subtitle": "Savollaringiz holati va olgan javoblaringiz.",
+    "empty": "Siz hali savol bermagansiz",
+    "submittedAt": "Yuborilgan sana",
+    "awaiting": "Hali javob kelmagan.",
+    "rejectionReason": "Rad etish sababi"
+  }
+}

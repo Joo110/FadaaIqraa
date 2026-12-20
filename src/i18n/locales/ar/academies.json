@@ -1,0 +1,60 @@
+{
+  "academies": {
+    "title": "أكاديميات فضاء إقرأ",
+    "subtitle": "أكاديميات متخصصة بنظام موحد للفصول المباشرة والدروس المسجلة ومتابعة التقدم.",
+    "number": "الأكاديمية {{number}}",
+    "courseCount": "عدد الدورات: {{count}}",
+    "view": "عرض الأكاديمية",
+    "about": "عن الأكاديمية",
+    "courses": "دورات الأكاديمية",
+    "noCourses": "لا توجد دورات منشورة في هذه الأكاديمية بعد",
+    "noDescription": "لم يُضف وصف لهذه الأكاديمية بعد."
+  },
+  "learn": {
+    "title": "تعلّم",
+    "subtitle": "دورات وبرامج تعليمية من أكاديميات المنصة تتابعها بحسب وقتك.",
+    "catalogueLabel": "قائمة الدورات",
+    "searchLabel": "ابحث عن دورة",
+    "empty": "لا توجد دورات منشورة بعد",
+    "emptyHint": "تظهر الدورات هنا فور نشرها من لوحة التحكم."
+  },
+  "course": {
+    "instructor": "المحاضر",
+    "lessonCount": "عدد الدروس: {{count}}",
+    "totalMinutes": "المدة بالدقائق: {{count}}",
+    "enrollmentCount": "عدد المسجلين: {{count}}",
+    "about": "عن الدورة",
+    "outline": "محتوى الدورة",
+    "noOutline": "لم تُضف دروس لهذه الدورة بعد.",
+    "enroll": "سجّل في الدورة",
+    "loginToEnroll": "سجّل الدخول للتسجيل",
+    "enrolled": "أنت مسجّل في هذه الدورة",
+    "cancelEnrollment": "إلغاء التسجيل",
+    "cancelConfirm": "هل تريد إلغاء تسجيلك في هذه الدورة؟",
+    "enrollSuccess": "تم تسجيلك في الدورة",
+    "cancelSuccess": "تم إلغاء التسجيل",
+    "progress": "نسبة الإنجاز: {{percent}}%",
+    "freePreview": "معاينة مجانية",
+    "enrolledOnly": "للمسجلين",
+    "completed": "مكتمل",
+    "scheduledAt": "موعد الجلسة"
+  },
+  "lesson": {
+    "materials": "مواد الدرس",
+    "markComplete": "إتمام الدرس",
+    "completedMessage": "تم تسجيل إتمام الدرس",
+    "loginRequired": "سجّل الدخول لمتابعة هذا الدرس",
+    "enrollRequired": "هذا الدرس متاح للمسجلين في الدورة",
+    "backToCourse": "العودة إلى الدورة",
+    "noContent": "لم يُضف محتوى لهذا الدرس بعد."
+  },
+  "myCourses": {
+    "title": "دوراتي",
+    "subtitle": "الدورات التي سجّلت فيها وتقدمك في كل منها.",
+    "empty": "لم تسجّل في أي دورة بعد",
+    "browse": "تصفح الدورات",
+    "continue": "متابعة التعلّم",
+    "enrolledAt": "تاريخ التسجيل",
+    "lessonsDone": "الدروس المكتملة: {{completed}} من {{total}}"
+  }
+}

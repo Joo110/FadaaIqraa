@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "Platforma weqfî ya xêrxwaziyê ya cîhanî",
+    "subtitle": "Kanal, akademî, pirtûkxaneyeke dîjîtal û weşana zindî di yek platformê de ku peyama Îslamê digihîne cîhanê.",
+    "primaryCta": "Niha temaşe bike",
+    "secondaryCta": "Kanalan keşf bike",
+    "stationsStat": "Kanal",
+    "academiesStat": "Akademî",
+    "languagesStat": "Zimanên naverokê"
+  },
+  "tiles": {
+    "label": "Beşên platformê"
+  },
+  "stations": {
+    "title": "Kanalên FADAA IQRAA",
+    "subtitle": "Kanalên pispor ji bo her qadeke zanînê."
+  },
+  "live": {
+    "title": "Niha li ser weşanê ye",
+    "none": "Niha weşana zindî tune ye.",
+    "browse": "Rûpela weşana zindî"
+  },
+  "content": {
+    "title": "Ji platformê",
+    "tabsLabel": "Beşên naverokê",
+    "featured": "Bijarte",
+    "latest": "Yên herî nû",
+    "popular": "Yên herî zêde hatine temaşekirin",
+    "videos": "Vîdyo",
+    "audio": "Tomarên dengî",
+    "articles": "Gotar",
+    "lessons": "Ders",
+    "documentaries": "Belgefîlm",
+    "empty": "Di vê beşê de hê naverok nehatiye weşandin"
+  },
+  "academies": {
+    "title": "Akademiyên FADAA IQRAA",
+    "subtitle": "Fêrbûna birêkûpêk bi dersên zindî, dersên tomarkirî û şopandina pêşketinê.",
+    "featuredCourses": "Qursên bijarte"
+  },
+  "portals": {
+    "title": "Deriyên zanînê",
+    "quran": "Tilawet, qiraet, tefsîr û tedebbur.",
+    "sunnah": "Hedîs, şerhên wê û sîreta Pêxember.",
+    "children": "Naveroka perwerdehiyê ya ewle ji bo zarokên biçûk.",
+    "library": "Pirtûk û gotar ji bo xwendin û lêkolînê.",
+    "documentaries": "Belgefîlm û rêzefîlmên belgeyî yên piştrastkirî.",
+    "atlas": "Nîşangehên Her Du Mizgeftên Pîroz û dîroka wan."
+  },
+  "events": {
+    "title": "Bûyerên dawî",
+    "empty": "Niha bûyerên weşandî tune ne."
+  },
+  "questions": {
+    "title": "Bipirse",
+    "subtitle": "Pirsên ku pisporan bersiv dane.",
+    "empty": "Hê bersiv nehatine weşandin. Bibe yê pêşîn ku pirsekê dipirse."
+  }
+}

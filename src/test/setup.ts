@@ -1,0 +1,44 @@
+import '@testing-library/jest-dom/vitest';
+
+import { cleanup } from '@testing-library/react';
+import { afterEach, beforeEach, vi } from 'vitest';
+
+import { i18n } from '@/i18n/config';
+import { resetLanguageRegistry } from '@/i18n/languages';
+import { sessionStore } from '@/modules/authentication';
+import { configureAuthHandlers } from '@/shared/api';
+
+if (typeof HTMLDialogElement.prototype.showModal !== 'function') {
+  HTMLDialogElement.prototype.showModal = function showModal(this: HTMLDialogElement) {
+    this.setAttribute('open', '');
+  };
+}
+
+if (typeof HTMLDialogElement.prototype.close !== 'function') {
+  HTMLDialogElement.prototype.close = function close(this: HTMLDialogElement) {
+    this.removeAttribute('open');
+  };
+}
+
+window.scrollTo = vi.fn() as unknown as typeof window.scrollTo;
+HTMLMediaElement.prototype.load = vi.fn();
+HTMLMediaElement.prototype.pause = vi.fn();
+HTMLMediaElement.prototype.play = vi.fn(() => Promise.resolve());
+
+beforeEach(async () => {
+  window.localStorage.clear();
+  window.sessionStorage.clear();
+  sessionStore.reset();
+  configureAuthHandlers(null);
+  // Languages a previous test registered, as if the server had added them, do not leak into the next test.
+  resetLanguageRegistry();
+
+  if (i18n.language !== 'ar') {
+    await i18n.changeLanguage('ar');
+    window.localStorage.clear();
+  }
+});
+
+afterEach(() => {
+  cleanup();
+});

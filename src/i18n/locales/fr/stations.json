@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "Chaînes FADAA IQRAA",
+    "subtitle": "Des chaînes spécialisées classées en catégories claires, lancées progressivement dès qu’elles sont prêtes.",
+    "searchLabel": "Rechercher une chaîne",
+    "categoryLabel": "Catégorie de chaînes",
+    "statusLabel": "État du lancement",
+    "allCategories": "Toutes les catégories",
+    "liveNow": "En cours de diffusion",
+    "stationCount": "Chaînes : {{count}}",
+    "empty": "Aucune chaîne correspondante"
+  },
+  "card": {
+    "view": "Voir la chaîne",
+    "number": "Chaîne {{number}}"
+  },
+  "details": {
+    "about": "À propos de la chaîne",
+    "liveTitle": "Diffusion en direct",
+    "contentTitle": "Contenu de la chaîne",
+    "contentCount": "Éléments publiés : {{count}}",
+    "relatedTitle": "Chaînes de la même catégorie",
+    "noDescription": "Aucune description n’a encore été ajoutée pour cette chaîne."
+  }
+}

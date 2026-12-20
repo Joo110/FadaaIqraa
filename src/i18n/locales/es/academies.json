@@ -1,0 +1,60 @@
+{
+  "academies": {
+    "title": "Academias de FADAA IQRAA",
+    "subtitle": "Academias especializadas con un único sistema para clases en directo, lecciones grabadas y seguimiento del progreso.",
+    "number": "Academia {{number}}",
+    "courseCount": "Cursos: {{count}}",
+    "view": "Ver academia",
+    "about": "Acerca de la academia",
+    "courses": "Cursos de la academia",
+    "noCourses": "Todavía no hay cursos publicados en esta academia",
+    "noDescription": "Todavía no se ha añadido una descripción para esta academia."
+  },
+  "learn": {
+    "title": "Aprender",
+    "subtitle": "Cursos y programas de aprendizaje de las academias de la plataforma, a tu propio ritmo.",
+    "catalogueLabel": "Lista de cursos",
+    "searchLabel": "Buscar un curso",
+    "empty": "Todavía no hay cursos publicados",
+    "emptyHint": "Los cursos aparecen aquí en cuanto se publican desde el panel de control."
+  },
+  "course": {
+    "instructor": "Instructor",
+    "lessonCount": "Lecciones: {{count}}",
+    "totalMinutes": "Duración en minutos: {{count}}",
+    "enrollmentCount": "Alumnos inscritos: {{count}}",
+    "about": "Acerca del curso",
+    "outline": "Contenido del curso",
+    "noOutline": "Todavía no se han añadido lecciones a este curso.",
+    "enroll": "Inscribirse en el curso",
+    "loginToEnroll": "Inicia sesión para inscribirte",
+    "enrolled": "Estás inscrito en este curso",
+    "cancelEnrollment": "Cancelar inscripción",
+    "cancelConfirm": "¿Quieres cancelar tu inscripción en este curso?",
+    "enrollSuccess": "Ya estás inscrito en el curso",
+    "cancelSuccess": "Inscripción cancelada",
+    "progress": "Progreso: {{percent}} %",
+    "freePreview": "Vista previa gratuita",
+    "enrolledOnly": "Solo para alumnos inscritos",
+    "completed": "Completada",
+    "scheduledAt": "Hora de la sesión"
+  },
+  "lesson": {
+    "materials": "Materiales de la lección",
+    "markComplete": "Marcar la lección como completada",
+    "completedMessage": "Lección marcada como completada",
+    "loginRequired": "Inicia sesión para seguir esta lección",
+    "enrollRequired": "Esta lección está disponible para los alumnos inscritos en el curso",
+    "backToCourse": "Volver al curso",
+    "noContent": "Todavía no se ha añadido contenido a esta lección."
+  },
+  "myCourses": {
+    "title": "Mis cursos",
+    "subtitle": "Los cursos en los que estás inscrito y tu progreso en cada uno.",
+    "empty": "Todavía no estás inscrito en ningún curso",
+    "browse": "Explorar cursos",
+    "continue": "Seguir aprendiendo",
+    "enrolledAt": "Inscrito el",
+    "lessonsDone": "Lecciones completadas: {{completed}} de {{total}}"
+  }
+}

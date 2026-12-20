@@ -1,0 +1,60 @@
+{
+  "watch": {
+    "title": "İzlə",
+    "subtitle": "Video kitabxana: istədiyiniz vaxt izləmək üçün mühazirələr, dərslər və sənədli filmlər."
+  },
+  "listen": {
+    "title": "Dinlə",
+    "subtitle": "Harada olsanız da sizi müşayiət edən tilavətlər, dərslər və audio proqramlar."
+  },
+  "live": {
+    "title": "Canlı yayım",
+    "subtitle": "Hazırda yayımda olan kanallar və canlı proqramlar.",
+    "badge": "Canlı",
+    "stationsTitle": "Hazırda yayımdadır",
+    "broadcastsTitle": "Canlı proqramlar",
+    "noStations": "Hazırda heç bir kanal canlı yayımda deyil",
+    "noStationsHint": "Kanal fəaliyyətə başladıqdan və yayım mənbəyi idarəetmə panelindən təyin edildikdən sonra burada görünür.",
+    "notConfiguredTitle": "Yayım mənbəyi hələ sazlanmayıb",
+    "notConfiguredBody": "Bu kanal üçün hələlik yayım mənbəyi təyin edilməyib. Yayım idarəetmə panelindən əlavə edilən kimi burada görünəcək.",
+    "plannedBody": "Bu kanal hazırlanır və inşallah tezliklə fəaliyyətə başlayacaq."
+  },
+  "events": {
+    "title": "Tədbirlər",
+    "subtitle": "Bütün dünyada konfranslar, seminarlar və platforma tədbirləri."
+  },
+  "player": {
+    "audioTitle": "Audiopleyer",
+    "play": "Oxut",
+    "pause": "Fasilə",
+    "mute": "Səsi söndür",
+    "unmute": "Səsi aç",
+    "seek": "Oxutma mövqeyi",
+    "speed": "Oxutma sürəti",
+    "unavailableTitle": "Media əlçatan deyil",
+    "unavailableBody": "Bu məzmun üçün hələ oxutma mənbəyi əlavə edilməyib.",
+    "errorBody": "Bu mənbəni brauzerdə oxutmaq mümkün olmadı.",
+    "openSource": "Mənbəni aç"
+  },
+  "content": {
+    "searchLabel": "Məzmunda axtar",
+    "typeLabel": "Məzmun növü",
+    "allTypes": "Bütün növlər",
+    "sortLabel": "Sıralama",
+    "sort": {
+      "Latest": "Ən yenilər",
+      "Oldest": "Ən köhnələr",
+      "Popular": "Ən çox baxılanlar",
+      "Title": "Başlıq"
+    },
+    "empty": "Bu bölmədə hələ dərc edilmiş məzmun yoxdur",
+    "emptyHint": "Məzmun idarəetmə panelindən dərc edilən kimi burada görünür.",
+    "related": "Əlaqəli məzmun",
+    "about": "Bu məzmun haqqında",
+    "eventDetails": "Tədbirin təfərrüatları",
+    "openFile": "Faylı aç",
+    "fileUnavailable": "Bu element üçün hələ fayl əlavə edilməyib.",
+    "latestByType": "Ən son məzmun",
+    "featured": "Seçilmiş məzmun"
+  }
+}

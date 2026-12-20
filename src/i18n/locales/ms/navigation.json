@@ -1,0 +1,35 @@
+{
+  "main": {
+    "home": "Laman utama",
+    "quran": "Al-Quran",
+    "sunnah": "Sunnah",
+    "stations": "Saluran",
+    "academies": "Akademi",
+    "library": "Perpustakaan",
+    "watch": "Tonton",
+    "listen": "Dengar",
+    "learn": "Belajar",
+    "questions": "Bertanya",
+    "live": "Siaran langsung",
+    "children": "Kanak-kanak",
+    "events": "Acara",
+    "search": "Cari"
+  },
+  "account": {
+    "login": "Log masuk",
+    "profile": "Akaun saya",
+    "myCourses": "Kursus saya",
+    "myQuestions": "Soalan saya",
+    "admin": "Panel kawalan",
+    "logout": "Log keluar",
+    "viewSite": "Lihat laman"
+  },
+  "footer": {
+    "about": "Satu platform yang menghimpunkan siaran langsung, tontonan atas permintaan, saluran audio, akademi dan perpustakaan digital.",
+    "sections": "Bahagian platform",
+    "knowledge": "Pembelajaran dan ilmu",
+    "contact": "Hubungi kami",
+    "follow": "Ikuti kami",
+    "rights": "Hak cipta terpelihara"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "academies": {
+    "title": "Akademien von FADAA IQRAA",
+    "subtitle": "Spezialisierte Akademien mit einem einheitlichen System für Live-Unterricht, aufgezeichnete Lektionen und Fortschrittsverfolgung.",
+    "number": "Akademie {{number}}",
+    "courseCount": "Kurse: {{count}}",
+    "view": "Akademie ansehen",
+    "about": "Über die Akademie",
+    "courses": "Kurse der Akademie",
+    "noCourses": "In dieser Akademie sind noch keine Kurse veröffentlicht",
+    "noDescription": "Für diese Akademie wurde noch keine Beschreibung hinzugefügt."
+  },
+  "learn": {
+    "title": "Lernen",
+    "subtitle": "Kurse und Lernprogramme der Akademien der Plattform – in Ihrem eigenen Tempo.",
+    "catalogueLabel": "Kursliste",
+    "searchLabel": "Kurs suchen",
+    "empty": "Es sind noch keine Kurse veröffentlicht",
+    "emptyHint": "Kurse erscheinen hier, sobald sie im Verwaltungsbereich veröffentlicht werden."
+  },
+  "course": {
+    "instructor": "Lehrkraft",
+    "lessonCount": "Lektionen: {{count}}",
+    "totalMinutes": "Dauer in Minuten: {{count}}",
+    "enrollmentCount": "Eingeschriebene Lernende: {{count}}",
+    "about": "Über den Kurs",
+    "outline": "Kursinhalt",
+    "noOutline": "Zu diesem Kurs wurden noch keine Lektionen hinzugefügt.",
+    "enroll": "In den Kurs einschreiben",
+    "loginToEnroll": "Zum Einschreiben anmelden",
+    "enrolled": "Sie sind in diesen Kurs eingeschrieben",
+    "cancelEnrollment": "Einschreibung stornieren",
+    "cancelConfirm": "Möchten Sie Ihre Einschreibung in diesen Kurs stornieren?",
+    "enrollSuccess": "Sie sind jetzt in den Kurs eingeschrieben",
+    "cancelSuccess": "Einschreibung storniert",
+    "progress": "Fortschritt: {{percent}} %",
+    "freePreview": "Kostenlose Vorschau",
+    "enrolledOnly": "Nur für eingeschriebene Lernende",
+    "completed": "Abgeschlossen",
+    "scheduledAt": "Termin der Sitzung"
+  },
+  "lesson": {
+    "materials": "Materialien zur Lektion",
+    "markComplete": "Lektion als abgeschlossen markieren",
+    "completedMessage": "Lektion als abgeschlossen markiert",
+    "loginRequired": "Melden Sie sich an, um dieser Lektion zu folgen",
+    "enrollRequired": "Diese Lektion steht Lernenden zur Verfügung, die in den Kurs eingeschrieben sind",
+    "backToCourse": "Zurück zum Kurs",
+    "noContent": "Zu dieser Lektion wurden noch keine Inhalte hinzugefügt."
+  },
+  "myCourses": {
+    "title": "Meine Kurse",
+    "subtitle": "Die Kurse, in die Sie eingeschrieben sind, und Ihr Fortschritt in jedem davon.",
+    "empty": "Sie sind noch in keinen Kurs eingeschrieben",
+    "browse": "Kurse durchstöbern",
+    "continue": "Weiterlernen",
+    "enrolledAt": "Eingeschrieben am",
+    "lessonsDone": "Abgeschlossene Lektionen: {{completed}} von {{total}}"
+  }
+}

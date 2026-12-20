@@ -1,0 +1,182 @@
+import { useId } from 'react';
+import { useTranslation } from 'react-i18next';
+
+import { getLanguages } from '@/i18n/languages';
+import type { AppLanguage } from '@/i18n/languages';
+import { CheckboxField, FieldShell, TextField } from '@/shared/ui';
+import { isHttpUrl } from '@/shared/utils/url';
+import { FIELD_LIMITS } from '@/shared/utils/validation';
+
+import type { Setting, SettingValueType } from '../types/platform.types';
+
+const SETTING_LABEL_KEYS = [
+  'platform_name',
+  'platform_slogan',
+  'platform_website',
+  'branding_logoUrl',
+  'branding_logoDarkUrl',
+  'branding_faviconUrl',
+  'branding_primaryColor',
+  'branding_accentColor',
+  'branding_backgroundColor',
+  'branding_darkColor',
+  'contact_email',
+  'contact_phone',
+  'contact_address',
+  'social_youtube',
+  'social_x',
+  'social_facebook',
+  'social_instagram',
+  'social_telegram',
+  'social_whatsapp',
+  'social_tiktok',
+  'homepage_hero_title',
+  'homepage_hero_subtitle',
+  'homepage_stationsCount',
+  'homepage_featuredContentCount',
+  'homepage_latestContentCount',
+  'homepage_popularContentCount',
+  'homepage_showAcademies',
+] as const;
+
+type SettingLabelKey = (typeof SETTING_LABEL_KEYS)[number];
+
+const COLOR_PATTERN = /^#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{6})$/;
+const EMAIL_PATTERN = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+const LTR_TYPES: readonly SettingValueType[] = ['Url', 'Email', 'Number', 'Color'];
+
+function isLabelKey(key: string): key is SettingLabelKey {
+  return (SETTING_LABEL_KEYS as readonly string[]).includes(key);
+}
+
+function toSwatchValue(value: string): string {
+  if (!COLOR_PATTERN.test(value)) {
+    return '#000000';
+  }
+
+  return value.length === 4 ? `#${[...value.slice(1)].map((digit) => digit + digit).join('')}` : value;
+}
+
+export type SettingProblem = 'url' | 'email' | 'number' | 'color' | 'length' | 'server';
+
+export function validateSetting(setting: Setting, value: string): SettingProblem | null {
+  const trimmed = value.trim();
+
+  if (trimmed === '') {
+    return null;
+  }
+
+  if (trimmed.length > FIELD_LIMITS.description) {
+    return 'length';
+  }
+
+  switch (setting.valueType) {
+    case 'Url':
+      return isHttpUrl(trimmed) ? null : 'url';
+    case 'Email':
+      return EMAIL_PATTERN.test(trimmed) ? null : 'email';
+    case 'Number':
+      return /^\d+$/.test(trimmed) ? null : 'number';
+    case 'Color':
+      return COLOR_PATTERN.test(trimmed) ? null : 'color';
+    default:
+      return null;
+  }
+}
+
+/** The language of a per-language setting (`platform.name.fr`), or `null` for a setting that exists once. */
+export function settingLanguage(setting: Setting): AppLanguage | null {
+  const code = setting.languageCode?.toLowerCase();
+  return code ? (getLanguages().find((language) => language.backendCode === code) ?? null) : null;
+}
+
+export function useSettingLabel(): (setting: Setting) => string {
+  const { t } = useTranslation(['admin', 'common']);
+
+  return (setting) => {
+    const key = (setting.languageCode && setting.baseKey ? setting.baseKey : setting.key).replaceAll('.', '_');
+    const label = isLabelKey(key) ? t(`settings.labels.${key}`) : setting.description;
+
+    if (!setting.languageCode) {
+      return label;
+    }
+
+    return t('common:translations.fieldIn', { field: label, language: settingLanguage(setting)?.nativeName ?? setting.languageCode });
+  };
+}
+
+export interface SettingFieldProps {
+  setting: Setting;
+  value: string;
+  problem: SettingProblem | null;
+  disabled: boolean;
+  onChange: (value: string) => void;
+}
+
+export function SettingField({ setting, value, problem, disabled, onChange }: SettingFieldProps) {
+  const { t } = useTranslation(['admin', 'common']);
+  const label = useSettingLabel()(setting);
+  const language = settingLanguage(setting);
+  const colorId = useId();
+
+  const error =
+    problem === null
+      ? undefined
+      : problem === 'url'
+        ? t('common:validation.url')
+        : problem === 'email'
+          ? t('common:validation.email')
+          : problem === 'number'
+            ? t('common:validation.number')
+            : problem === 'color'
+              ? t('settings.colorError')
+              : problem === 'length'
+                ? t('common:validation.maxLength', { max: FIELD_LIMITS.description })
+                : t('common:validation.serverRejected');
+
+  if (setting.valueType === 'Boolean') {
+    return <CheckboxField label={label} checked={value === 'true'} disabled={disabled} onChange={(event) => onChange(event.target.checked ? 'true' : 'false')} />;
+  }
+
+  if (setting.valueType === 'Color') {
+    return (
+      <FieldShell id={colorId} label={label} error={error}>
+        <div className="flex items-center gap-3">
+          <input
+            type="color"
+            aria-label={label}
+            value={toSwatchValue(value)}
+            disabled={disabled}
+            onChange={(event) => onChange(event.target.value)}
+            className="size-12 shrink-0 cursor-pointer rounded-xl border border-line bg-white p-1 disabled:cursor-default"
+          />
+          <input
+            id={colorId}
+            dir="ltr"
+            value={value}
+            disabled={disabled}
+            maxLength={7}
+            aria-invalid={error ? true : undefined}
+            onChange={(event) => onChange(event.target.value)}
+            className="h-12 w-full rounded-xl border border-line bg-white px-4 text-base text-ink focus:border-primary focus:outline-none focus:ring-3 focus:ring-gold/35 disabled:bg-mist"
+          />
+        </div>
+      </FieldShell>
+    );
+  }
+
+  return (
+    <TextField
+      label={label}
+      type={setting.valueType === 'Url' ? 'url' : setting.valueType === 'Email' ? 'email' : setting.valueType === 'Number' ? 'number' : 'text'}
+      inputMode={setting.valueType === 'Number' ? 'numeric' : undefined}
+      min={setting.valueType === 'Number' ? 0 : undefined}
+      dir={LTR_TYPES.includes(setting.valueType) ? 'ltr' : language?.dir}
+      lang={language?.code}
+      value={value}
+      disabled={disabled}
+      error={error}
+      onChange={(event) => onChange(event.target.value)}
+    />
+  );
+}

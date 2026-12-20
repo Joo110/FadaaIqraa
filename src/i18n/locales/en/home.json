@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "The Global Charitable Endowment Platform",
+    "subtitle": "Stations, academies, a digital library and live broadcasting in one platform that carries the message of Islam to the world.",
+    "primaryCta": "Watch now",
+    "secondaryCta": "Explore the stations",
+    "stationsStat": "Stations",
+    "academiesStat": "Academies",
+    "languagesStat": "Content languages"
+  },
+  "tiles": {
+    "label": "Platform sections"
+  },
+  "stations": {
+    "title": "FADAA IQRAA stations",
+    "subtitle": "Specialized channels for every field of knowledge."
+  },
+  "live": {
+    "title": "On air now",
+    "none": "There is no live broadcast at the moment.",
+    "browse": "Live page"
+  },
+  "content": {
+    "title": "From the platform",
+    "tabsLabel": "Content sections",
+    "featured": "Featured",
+    "latest": "Latest",
+    "popular": "Most viewed",
+    "videos": "Videos",
+    "audio": "Audio",
+    "articles": "Articles",
+    "lessons": "Lessons",
+    "documentaries": "Documentaries",
+    "empty": "No content has been published in this section yet"
+  },
+  "academies": {
+    "title": "FADAA IQRAA academies",
+    "subtitle": "Structured learning with live classes, recorded lessons and progress tracking.",
+    "featuredCourses": "Featured courses"
+  },
+  "portals": {
+    "title": "Gateways to knowledge",
+    "quran": "Recitations, readings, tafsir and reflection.",
+    "sunnah": "Hadith, its explanations and the Prophetic biography.",
+    "children": "Safe educational content for young children.",
+    "library": "Books and articles for reading and research.",
+    "documentaries": "Verified documentary films and series.",
+    "atlas": "Landmarks of the Two Holy Mosques and their history."
+  },
+  "events": {
+    "title": "Latest events",
+    "empty": "No events are published at the moment."
+  },
+  "questions": {
+    "title": "Ask",
+    "subtitle": "Questions answered by specialists.",
+    "empty": "No answers have been published yet. Be the first to ask a question."
+  }
+}

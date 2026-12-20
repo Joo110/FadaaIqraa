@@ -1,0 +1,60 @@
+{
+  "academies": {
+    "title": "FADAA IQRAA 学院",
+    "subtitle": "专业学院，以统一的系统提供直播课堂、录播课程和学习进度跟踪。",
+    "number": "第 {{number}} 学院",
+    "courseCount": "课程数：{{count}}",
+    "view": "查看学院",
+    "about": "学院简介",
+    "courses": "学院课程",
+    "noCourses": "该学院尚未发布任何课程",
+    "noDescription": "尚未为该学院添加简介。"
+  },
+  "learn": {
+    "title": "学习",
+    "subtitle": "来自平台各学院的课程与学习计划，按您自己的节奏学习。",
+    "catalogueLabel": "课程列表",
+    "searchLabel": "搜索课程",
+    "empty": "尚未发布任何课程",
+    "emptyHint": "课程从管理后台发布后即显示在这里。"
+  },
+  "course": {
+    "instructor": "讲师",
+    "lessonCount": "课时数：{{count}}",
+    "totalMinutes": "时长（分钟）：{{count}}",
+    "enrollmentCount": "报名学员：{{count}}",
+    "about": "课程简介",
+    "outline": "课程内容",
+    "noOutline": "该课程尚未添加任何课时。",
+    "enroll": "报名课程",
+    "loginToEnroll": "登录后报名",
+    "enrolled": "您已报名此课程",
+    "cancelEnrollment": "取消报名",
+    "cancelConfirm": "确定要取消报名此课程吗？",
+    "enrollSuccess": "您已成功报名此课程",
+    "cancelSuccess": "已取消报名",
+    "progress": "进度：{{percent}}%",
+    "freePreview": "免费试看",
+    "enrolledOnly": "仅限已报名学员",
+    "completed": "已完成",
+    "scheduledAt": "课堂时间"
+  },
+  "lesson": {
+    "materials": "课时资料",
+    "markComplete": "将本课标记为已完成",
+    "completedMessage": "本课已标记为完成",
+    "loginRequired": "登录后学习本课",
+    "enrollRequired": "本课仅向已报名该课程的学员开放",
+    "backToCourse": "返回课程",
+    "noContent": "本课尚未添加任何内容。"
+  },
+  "myCourses": {
+    "title": "我的课程",
+    "subtitle": "您报名的课程以及各课程的学习进度。",
+    "empty": "您尚未报名任何课程",
+    "browse": "浏览课程",
+    "continue": "继续学习",
+    "enrolledAt": "报名时间",
+    "lessonsDone": "已完成课时：{{completed}} / {{total}}"
+  }
+}

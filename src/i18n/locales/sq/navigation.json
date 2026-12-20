@@ -1,0 +1,35 @@
+{
+  "main": {
+    "home": "Kreu",
+    "quran": "Kuran",
+    "sunnah": "Sunet",
+    "stations": "Kanale",
+    "academies": "Akademi",
+    "library": "Bibliotekë",
+    "watch": "Shiko",
+    "listen": "Dëgjo",
+    "learn": "Mëso",
+    "questions": "Pyet",
+    "live": "Drejtpërdrejt",
+    "children": "Fëmijë",
+    "events": "Ngjarje",
+    "search": "Kërko"
+  },
+  "account": {
+    "login": "Hyni",
+    "profile": "Llogaria ime",
+    "myCourses": "Kurset e mia",
+    "myQuestions": "Pyetjet e mia",
+    "admin": "Paneli i kontrollit",
+    "logout": "Dilni",
+    "viewSite": "Shihni sajtin"
+  },
+  "footer": {
+    "about": "Një platformë e vetme që bashkon transmetimin e drejtpërdrejtë, shikimin sipas kërkesës, kanalet audio, akademitë dhe bibliotekat dixhitale.",
+    "sections": "Seksionet e platformës",
+    "knowledge": "Mësim dhe dije",
+    "contact": "Lidhuni me ne",
+    "follow": "Na ndiqni",
+    "rights": "Të gjitha të drejtat të rezervuara"
+  }
+}

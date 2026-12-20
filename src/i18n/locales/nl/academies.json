@@ -1,0 +1,60 @@
+{
+  "academies": {
+    "title": "Academies van FADAA IQRAA",
+    "subtitle": "Gespecialiseerde academies met één systeem voor livelessen, opgenomen lessen en voortgangsregistratie.",
+    "number": "Academie {{number}}",
+    "courseCount": "Cursussen: {{count}}",
+    "view": "Academie bekijken",
+    "about": "Over de academie",
+    "courses": "Cursussen van de academie",
+    "noCourses": "In deze academie zijn nog geen cursussen gepubliceerd",
+    "noDescription": "Voor deze academie is nog geen beschrijving toegevoegd."
+  },
+  "learn": {
+    "title": "Leren",
+    "subtitle": "Cursussen en leerprogramma’s van de academies van het platform, in je eigen tempo.",
+    "catalogueLabel": "Cursusoverzicht",
+    "searchLabel": "Zoek een cursus",
+    "empty": "Er zijn nog geen cursussen gepubliceerd",
+    "emptyHint": "Cursussen verschijnen hier zodra ze vanuit het beheerpaneel zijn gepubliceerd."
+  },
+  "course": {
+    "instructor": "Docent",
+    "lessonCount": "Lessen: {{count}}",
+    "totalMinutes": "Duur in minuten: {{count}}",
+    "enrollmentCount": "Ingeschreven deelnemers: {{count}}",
+    "about": "Over de cursus",
+    "outline": "Cursusinhoud",
+    "noOutline": "Aan deze cursus zijn nog geen lessen toegevoegd.",
+    "enroll": "Inschrijven voor de cursus",
+    "loginToEnroll": "Meld je aan om je in te schrijven",
+    "enrolled": "Je bent ingeschreven voor deze cursus",
+    "cancelEnrollment": "Inschrijving annuleren",
+    "cancelConfirm": "Wil je je inschrijving voor deze cursus annuleren?",
+    "enrollSuccess": "Je bent nu ingeschreven voor de cursus",
+    "cancelSuccess": "Inschrijving geannuleerd",
+    "progress": "Voortgang: {{percent}}%",
+    "freePreview": "Gratis voorproefje",
+    "enrolledOnly": "Alleen voor ingeschreven deelnemers",
+    "completed": "Voltooid",
+    "scheduledAt": "Tijdstip van de sessie"
+  },
+  "lesson": {
+    "materials": "Lesmateriaal",
+    "markComplete": "Les als voltooid markeren",
+    "completedMessage": "Les gemarkeerd als voltooid",
+    "loginRequired": "Meld je aan om deze les te volgen",
+    "enrollRequired": "Deze les is beschikbaar voor deelnemers die voor de cursus zijn ingeschreven",
+    "backToCourse": "Terug naar de cursus",
+    "noContent": "Aan deze les is nog geen inhoud toegevoegd."
+  },
+  "myCourses": {
+    "title": "Mijn cursussen",
+    "subtitle": "De cursussen waarvoor je bent ingeschreven en je voortgang in elke cursus.",
+    "empty": "Je bent nog voor geen enkele cursus ingeschreven",
+    "browse": "Cursussen bekijken",
+    "continue": "Verder leren",
+    "enrolledAt": "Ingeschreven op",
+    "lessonsDone": "Voltooide lessen: {{completed}} van {{total}}"
+  }
+}

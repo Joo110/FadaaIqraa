@@ -1,0 +1,60 @@
+{
+  "academies": {
+    "title": "FADAA IQRAA akademileri",
+    "subtitle": "Canlı dersler, kayıtlı dersler ve ilerleme takibi için tek bir sisteme sahip uzmanlaşmış akademiler.",
+    "number": "Akademi {{number}}",
+    "courseCount": "Kurs sayısı: {{count}}",
+    "view": "Akademiyi görüntüle",
+    "about": "Akademi hakkında",
+    "courses": "Akademinin kursları",
+    "noCourses": "Bu akademide henüz yayımlanmış kurs yok",
+    "noDescription": "Bu akademi için henüz açıklama eklenmedi."
+  },
+  "learn": {
+    "title": "Öğren",
+    "subtitle": "Platform akademilerinden, kendi hızınızda ilerleyebileceğiniz kurslar ve öğrenim programları.",
+    "catalogueLabel": "Kurs listesi",
+    "searchLabel": "Kurs ara",
+    "empty": "Henüz yayımlanmış kurs yok",
+    "emptyHint": "Kurslar, yönetim panelinden yayımlanır yayımlanmaz burada görünür."
+  },
+  "course": {
+    "instructor": "Eğitmen",
+    "lessonCount": "Ders sayısı: {{count}}",
+    "totalMinutes": "Dakika cinsinden süre: {{count}}",
+    "enrollmentCount": "Kayıtlı öğrenci sayısı: {{count}}",
+    "about": "Kurs hakkında",
+    "outline": "Kurs içeriği",
+    "noOutline": "Bu kursa henüz ders eklenmedi.",
+    "enroll": "Kursa kaydol",
+    "loginToEnroll": "Kaydolmak için oturum açın",
+    "enrolled": "Bu kursa kayıtlısınız",
+    "cancelEnrollment": "Kaydı iptal et",
+    "cancelConfirm": "Bu kurstaki kaydınızı iptal etmek istiyor musunuz?",
+    "enrollSuccess": "Artık kursa kayıtlısınız",
+    "cancelSuccess": "Kayıt iptal edildi",
+    "progress": "İlerleme: %{{percent}}",
+    "freePreview": "Ücretsiz ön izleme",
+    "enrolledOnly": "Yalnızca kayıtlı öğrenciler için",
+    "completed": "Tamamlandı",
+    "scheduledAt": "Oturum zamanı"
+  },
+  "lesson": {
+    "materials": "Ders materyalleri",
+    "markComplete": "Dersi tamamlandı olarak işaretle",
+    "completedMessage": "Ders tamamlandı olarak işaretlendi",
+    "loginRequired": "Bu dersi takip etmek için oturum açın",
+    "enrollRequired": "Bu ders, kursa kayıtlı öğrencilere açıktır",
+    "backToCourse": "Kursa dön",
+    "noContent": "Bu derse henüz içerik eklenmedi."
+  },
+  "myCourses": {
+    "title": "Kurslarım",
+    "subtitle": "Kayıtlı olduğunuz kurslar ve her birindeki ilerlemeniz.",
+    "empty": "Henüz hiçbir kursa kayıtlı değilsiniz",
+    "browse": "Kurslara göz at",
+    "continue": "Öğrenmeye devam et",
+    "enrolledAt": "Kayıt tarihi",
+    "lessonsDone": "Tamamlanan dersler: {{completed}} / {{total}}"
+  }
+}

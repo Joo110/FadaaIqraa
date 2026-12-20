@@ -1,0 +1,60 @@
+{
+  "academies": {
+    "title": "FADAA IQRAA 學院",
+    "subtitle": "專業學院，以單一系統提供直播課堂、錄製課程和學習進度追蹤。",
+    "number": "第 {{number}} 學院",
+    "courseCount": "課程數：{{count}}",
+    "view": "檢視學院",
+    "about": "關於學院",
+    "courses": "學院課程",
+    "noCourses": "此學院尚未發布任何課程",
+    "noDescription": "尚未為此學院新增說明。"
+  },
+  "learn": {
+    "title": "學習",
+    "subtitle": "來自平台各學院的課程與學習計畫，依您自己的步調學習。",
+    "catalogueLabel": "課程清單",
+    "searchLabel": "搜尋課程",
+    "empty": "尚未發布任何課程",
+    "emptyHint": "課程從管理後台發布後，就會顯示在這裡。"
+  },
+  "course": {
+    "instructor": "講師",
+    "lessonCount": "單元數：{{count}}",
+    "totalMinutes": "長度（分鐘）：{{count}}",
+    "enrollmentCount": "報名學員：{{count}}",
+    "about": "關於課程",
+    "outline": "課程內容",
+    "noOutline": "此課程尚未新增任何單元。",
+    "enroll": "報名課程",
+    "loginToEnroll": "登入後報名",
+    "enrolled": "您已報名此課程",
+    "cancelEnrollment": "取消報名",
+    "cancelConfirm": "確定要取消報名此課程嗎？",
+    "enrollSuccess": "您已成功報名此課程",
+    "cancelSuccess": "已取消報名",
+    "progress": "進度：{{percent}}%",
+    "freePreview": "免費試看",
+    "enrolledOnly": "僅限已報名學員",
+    "completed": "已完成",
+    "scheduledAt": "上課時間"
+  },
+  "lesson": {
+    "materials": "單元教材",
+    "markComplete": "將本單元標示為已完成",
+    "completedMessage": "本單元已標示為完成",
+    "loginRequired": "登入後學習本單元",
+    "enrollRequired": "本單元僅開放給已報名此課程的學員",
+    "backToCourse": "返回課程",
+    "noContent": "本單元尚未新增任何內容。"
+  },
+  "myCourses": {
+    "title": "我的課程",
+    "subtitle": "您報名的課程，以及各課程的學習進度。",
+    "empty": "您尚未報名任何課程",
+    "browse": "瀏覽課程",
+    "continue": "繼續學習",
+    "enrolledAt": "報名時間",
+    "lessonsDone": "已完成單元：{{completed}} / {{total}}"
+  }
+}

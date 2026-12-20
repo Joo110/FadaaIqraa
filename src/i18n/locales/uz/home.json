@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "Xalqaro vaqf-xayriya platformasi",
+    "subtitle": "Kanallar, akademiyalar, raqamli kutubxona va jonli efir — Islom risolatini dunyoga yetkazuvchi yagona platformada.",
+    "primaryCta": "Hozir tomosha qilish",
+    "secondaryCta": "Kanallar bilan tanishing",
+    "stationsStat": "Kanallar",
+    "academiesStat": "Akademiyalar",
+    "languagesStat": "Kontent tillari"
+  },
+  "tiles": {
+    "label": "Platforma boʻlimlari"
+  },
+  "stations": {
+    "title": "FADAA IQRAA kanallari",
+    "subtitle": "Har bir bilim sohasi uchun ixtisoslashgan kanallar."
+  },
+  "live": {
+    "title": "Hozir efirda",
+    "none": "Hozircha jonli efir yoʻq.",
+    "browse": "Jonli efir sahifasi"
+  },
+  "content": {
+    "title": "Platformadan",
+    "tabsLabel": "Kontent boʻlimlari",
+    "featured": "Tanlangan",
+    "latest": "Eng yangilari",
+    "popular": "Eng koʻp koʻrilganlar",
+    "videos": "Videolar",
+    "audio": "Audioyozuvlar",
+    "articles": "Maqolalar",
+    "lessons": "Darslar",
+    "documentaries": "Hujjatli filmlar",
+    "empty": "Bu boʻlimda hali kontent nashr qilinmagan"
+  },
+  "academies": {
+    "title": "FADAA IQRAA akademiyalari",
+    "subtitle": "Jonli darslar, yozib olingan darslar va oʻzlashtirishni kuzatish bilan tizimli taʼlim.",
+    "featuredCourses": "Tanlangan kurslar"
+  },
+  "portals": {
+    "title": "Bilim darvozalari",
+    "quran": "Tilovatlar, qiroatlar, tafsir va tadabbur.",
+    "sunnah": "Hadis, uning sharhlari va Paygʻambar siyrati.",
+    "children": "Kichik yoshdagi bolalar uchun xavfsiz taʼlimiy kontent.",
+    "library": "Oʻqish va tadqiqot uchun kitoblar va maqolalar.",
+    "documentaries": "Tekshirilgan hujjatli filmlar va turkumlar.",
+    "atlas": "Ikki Muqaddas Masjidning diqqatga sazovor joylari va tarixi."
+  },
+  "events": {
+    "title": "Soʻnggi tadbirlar",
+    "empty": "Hozircha nashr qilingan tadbirlar yoʻq."
+  },
+  "questions": {
+    "title": "Savol berish",
+    "subtitle": "Mutaxassislar javob bergan savollar.",
+    "empty": "Hali javoblar nashr qilinmagan. Birinchi boʻlib savol bering."
+  }
+}

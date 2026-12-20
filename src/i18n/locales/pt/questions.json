@@ -1,0 +1,30 @@
+{
+  "title": "Iqraa Yas’alunak",
+  "subtitle": "Um centro global que recebe perguntas e as responde por meio de especialistas.",
+  "principle": "Os especialistas respondem às perguntas após analisar as evidências, e a plataforma não emite fátuas automáticas.",
+  "ask": "Faça sua pergunta",
+  "archiveLabel": "Arquivo de perguntas publicadas",
+  "searchLabel": "Buscar nas perguntas",
+  "empty": "Nenhuma pergunta foi publicada ainda",
+  "question": "Pergunta",
+  "answer": "Resposta",
+  "answeredAt": "Respondida em",
+  "readAnswer": "Ler a resposta",
+  "form": {
+    "intro": "Sua pergunta é encaminhada à equipe de especialistas, e as respostas de interesse geral são publicadas sem identificar quem perguntou.",
+    "subject": "Título da pergunta",
+    "body": "Texto da pergunta",
+    "categoryPlaceholder": "Sem categoria",
+    "languageAuto": "Automático",
+    "submitted": "Sua pergunta foi recebida. Você encontrará a resposta na página “Minhas perguntas”.",
+    "languageHint": "Na opção automática, o idioma da interface é usado se estiver habilitado na plataforma; caso contrário, seu idioma preferido ou o idioma padrão."
+  },
+  "mine": {
+    "title": "Minhas perguntas",
+    "subtitle": "O status das suas perguntas e as respostas recebidas.",
+    "empty": "Você ainda não fez nenhuma pergunta",
+    "submittedAt": "Enviada em",
+    "awaiting": "Nenhuma resposta chegou ainda.",
+    "rejectionReason": "Motivo da rejeição"
+  }
+}

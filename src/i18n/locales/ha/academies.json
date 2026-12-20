@@ -1,0 +1,60 @@
+{
+  "academies": {
+    "title": "Akademiyyoyin FADAA IQRAA",
+    "subtitle": "Akademiyyoyi na musamman masu tsari ɗaya na azuzuwa kai tsaye, darussan da aka naɗa da bibiyar ci gaba.",
+    "number": "Akademiyya ta {{number}}",
+    "courseCount": "Kwasa-kwasai: {{count}}",
+    "view": "Duba akademiyyar",
+    "about": "Game da akademiyyar",
+    "courses": "Kwasa-kwasan akademiyyar",
+    "noCourses": "Ba a wallafa wani kwas a wannan akademiyyar ba tukuna",
+    "noDescription": "Ba a ƙara bayani ga wannan akademiyyar ba tukuna."
+  },
+  "learn": {
+    "title": "Koya",
+    "subtitle": "Kwasa-kwasai da shirye-shiryen koyo daga akademiyyoyin dandalin, gwargwadon saurinku.",
+    "catalogueLabel": "Jerin kwasa-kwasai",
+    "searchLabel": "Nemi kwas",
+    "empty": "Ba a wallafa wani kwas ba tukuna",
+    "emptyHint": "Kwasa-kwasai suna bayyana a nan da zarar an wallafa su daga allon sarrafawa."
+  },
+  "course": {
+    "instructor": "Malami",
+    "lessonCount": "Darussa: {{count}}",
+    "totalMinutes": "Tsawon lokaci a mintuna: {{count}}",
+    "enrollmentCount": "Ɗaliban da suka yi rajista: {{count}}",
+    "about": "Game da kwas ɗin",
+    "outline": "Abun cikin kwas ɗin",
+    "noOutline": "Ba a ƙara wani darasi a wannan kwas ɗin ba tukuna.",
+    "enroll": "Yi rajista a kwas ɗin",
+    "loginToEnroll": "Ku shiga don yin rajista",
+    "enrolled": "Kun yi rajista a wannan kwas ɗin",
+    "cancelEnrollment": "Soke rajista",
+    "cancelConfirm": "Kuna so ku soke rajistarku a wannan kwas ɗin?",
+    "enrollSuccess": "Yanzu kun yi rajista a kwas ɗin",
+    "cancelSuccess": "An soke rajistar",
+    "progress": "Ci gaba: {{percent}}%",
+    "freePreview": "Samfoti kyauta",
+    "enrolledOnly": "Na ɗaliban da suka yi rajista kawai",
+    "completed": "An kammala",
+    "scheduledAt": "Lokacin zama"
+  },
+  "lesson": {
+    "materials": "Kayan darasi",
+    "markComplete": "Yi wa darasin alamar an kammala",
+    "completedMessage": "An yi wa darasin alamar an kammala",
+    "loginRequired": "Ku shiga don bin wannan darasin",
+    "enrollRequired": "Wannan darasin na ɗaliban da suka yi rajista a kwas ɗin ne",
+    "backToCourse": "Koma kwas ɗin",
+    "noContent": "Ba a ƙara wani abun ciki a wannan darasin ba tukuna."
+  },
+  "myCourses": {
+    "title": "Kwasa-kwasaina",
+    "subtitle": "Kwasa-kwasan da kuka yi rajista a cikinsu da ci gabanku a kowannensu.",
+    "empty": "Ba ku yi rajista a kowane kwas ba tukuna",
+    "browse": "Duba kwasa-kwasai",
+    "continue": "Ci gaba da koyo",
+    "enrolledAt": "Ranar rajista",
+    "lessonsDone": "Darussan da aka kammala: {{completed}} cikin {{total}}"
+  }
+}

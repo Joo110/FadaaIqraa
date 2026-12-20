@@ -1,0 +1,35 @@
+{
+  "main": {
+    "home": "Startseite",
+    "quran": "Koran",
+    "sunnah": "Sunna",
+    "stations": "Sender",
+    "academies": "Akademien",
+    "library": "Bibliothek",
+    "watch": "Ansehen",
+    "listen": "Anhören",
+    "learn": "Lernen",
+    "questions": "Fragen",
+    "live": "Live",
+    "children": "Kinder",
+    "events": "Veranstaltungen",
+    "search": "Suchen"
+  },
+  "account": {
+    "login": "Anmelden",
+    "profile": "Mein Konto",
+    "myCourses": "Meine Kurse",
+    "myQuestions": "Meine Fragen",
+    "admin": "Verwaltungsbereich",
+    "logout": "Abmelden",
+    "viewSite": "Website ansehen"
+  },
+  "footer": {
+    "about": "Eine Plattform, die Liveübertragungen, Abruf auf Wunsch, Audiosender, Akademien und digitale Bibliotheken vereint.",
+    "sections": "Bereiche der Plattform",
+    "knowledge": "Lernen und Wissen",
+    "contact": "Kontakt",
+    "follow": "Folgen Sie uns",
+    "rights": "Alle Rechte vorbehalten"
+  }
+}

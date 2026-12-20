@@ -1,0 +1,60 @@
+{
+  "watch": {
+    "title": "Watch",
+    "subtitle": "The video library: lectures, lessons and documentaries to watch whenever you like."
+  },
+  "listen": {
+    "title": "Listen",
+    "subtitle": "Recitations, lessons and audio programmes to keep you company wherever you are."
+  },
+  "live": {
+    "title": "Live",
+    "subtitle": "Stations broadcasting now and live programmes.",
+    "badge": "Live",
+    "stationsTitle": "Broadcasting now",
+    "broadcastsTitle": "Live programmes",
+    "noStations": "No stations are broadcasting live right now",
+    "noStationsHint": "A station appears here after it launches and its stream source is set from the dashboard.",
+    "notConfiguredTitle": "The stream source is not configured yet",
+    "notConfiguredBody": "No stream source has been set for this station so far. The broadcast appears here as soon as it is added from the dashboard.",
+    "plannedBody": "This station is being prepared and will launch soon, God willing."
+  },
+  "events": {
+    "title": "Events",
+    "subtitle": "Conferences, seminars and platform events around the world."
+  },
+  "player": {
+    "audioTitle": "Audio player",
+    "play": "Play",
+    "pause": "Pause",
+    "mute": "Mute",
+    "unmute": "Unmute",
+    "seek": "Playback position",
+    "speed": "Playback speed",
+    "unavailableTitle": "Media not available",
+    "unavailableBody": "No playback source has been added for this content yet.",
+    "errorBody": "This source could not be played in the browser.",
+    "openSource": "Open source"
+  },
+  "content": {
+    "searchLabel": "Search the content",
+    "typeLabel": "Content type",
+    "allTypes": "All types",
+    "sortLabel": "Sort by",
+    "sort": {
+      "Latest": "Latest",
+      "Oldest": "Oldest",
+      "Popular": "Most viewed",
+      "Title": "Title"
+    },
+    "empty": "No content is published in this section yet",
+    "emptyHint": "Content appears here as soon as it is published from the dashboard.",
+    "related": "Related content",
+    "about": "About this content",
+    "eventDetails": "Event details",
+    "openFile": "Open file",
+    "fileUnavailable": "No file has been added for this item yet.",
+    "latestByType": "Latest content",
+    "featured": "Featured content"
+  }
+}

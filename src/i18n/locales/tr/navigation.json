@@ -1,0 +1,35 @@
+{
+  "main": {
+    "home": "Ana sayfa",
+    "quran": "Kur’an",
+    "sunnah": "Sünnet",
+    "stations": "Kanallar",
+    "academies": "Akademiler",
+    "library": "Kütüphane",
+    "watch": "İzle",
+    "listen": "Dinle",
+    "learn": "Öğren",
+    "questions": "Sor",
+    "live": "Canlı yayın",
+    "children": "Çocuklar",
+    "events": "Etkinlikler",
+    "search": "Ara"
+  },
+  "account": {
+    "login": "Oturum aç",
+    "profile": "Hesabım",
+    "myCourses": "Kurslarım",
+    "myQuestions": "Sorularım",
+    "admin": "Yönetim paneli",
+    "logout": "Oturumu kapat",
+    "viewSite": "Siteyi görüntüle"
+  },
+  "footer": {
+    "about": "Canlı yayını, isteğe bağlı izlemeyi, sesli kanalları, akademileri ve dijital kütüphaneleri bir araya getiren tek bir platform.",
+    "sections": "Platform bölümleri",
+    "knowledge": "Öğrenme ve bilgi",
+    "contact": "Bize ulaşın",
+    "follow": "Bizi takip edin",
+    "rights": "Tüm hakları saklıdır"
+  }
+}

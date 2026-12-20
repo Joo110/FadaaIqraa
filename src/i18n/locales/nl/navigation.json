@@ -1,0 +1,35 @@
+{
+  "main": {
+    "home": "Start",
+    "quran": "Koran",
+    "sunnah": "Soenna",
+    "stations": "Kanalen",
+    "academies": "Academies",
+    "library": "Bibliotheek",
+    "watch": "Kijken",
+    "listen": "Luisteren",
+    "learn": "Leren",
+    "questions": "Vragen",
+    "live": "Live",
+    "children": "Kinderen",
+    "events": "Evenementen",
+    "search": "Zoeken"
+  },
+  "account": {
+    "login": "Aanmelden",
+    "profile": "Mijn account",
+    "myCourses": "Mijn cursussen",
+    "myQuestions": "Mijn vragen",
+    "admin": "Beheerpaneel",
+    "logout": "Afmelden",
+    "viewSite": "Site bekijken"
+  },
+  "footer": {
+    "about": "Eén platform dat live-uitzendingen, kijken op aanvraag, audiokanalen, academies en digitale bibliotheken samenbrengt.",
+    "sections": "Onderdelen van het platform",
+    "knowledge": "Leren en kennis",
+    "contact": "Contact",
+    "follow": "Volg ons",
+    "rights": "Alle rechten voorbehouden"
+  }
+}

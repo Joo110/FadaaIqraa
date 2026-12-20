@@ -1,0 +1,60 @@
+{
+  "academies": {
+    "title": "Akademitë FADAA IQRAA",
+    "subtitle": "Akademi të specializuara me një sistem të vetëm për orë të drejtpërdrejta, mësime të incizuara dhe ndjekje të përparimit.",
+    "number": "Akademia {{number}}",
+    "courseCount": "Kurse: {{count}}",
+    "view": "Shihni akademinë",
+    "about": "Rreth akademisë",
+    "courses": "Kurset e akademisë",
+    "noCourses": "Në këtë akademi s’janë publikuar ende kurse",
+    "noDescription": "Për këtë akademi s’është shtuar ende përshkrim."
+  },
+  "learn": {
+    "title": "Mëso",
+    "subtitle": "Kurse dhe programe mësimore nga akademitë e platformës, me ritmin tuaj.",
+    "catalogueLabel": "Lista e kurseve",
+    "searchLabel": "Kërkoni një kurs",
+    "empty": "Ende s’janë publikuar kurse",
+    "emptyHint": "Kurset shfaqen këtu sapo publikohen nga paneli i kontrollit."
+  },
+  "course": {
+    "instructor": "Mësimdhënës",
+    "lessonCount": "Mësime: {{count}}",
+    "totalMinutes": "Kohëzgjatja në minuta: {{count}}",
+    "enrollmentCount": "Nxënës të regjistruar: {{count}}",
+    "about": "Rreth kursit",
+    "outline": "Përmbajtja e kursit",
+    "noOutline": "Këtij kursi s’i janë shtuar ende mësime.",
+    "enroll": "Regjistrohuni në kurs",
+    "loginToEnroll": "Hyni që të regjistroheni",
+    "enrolled": "Jeni të regjistruar në këtë kurs",
+    "cancelEnrollment": "Anuloni regjistrimin",
+    "cancelConfirm": "Doni ta anuloni regjistrimin tuaj në këtë kurs?",
+    "enrollSuccess": "Tani jeni të regjistruar në kurs",
+    "cancelSuccess": "Regjistrimi u anulua",
+    "progress": "Përparimi: {{percent}}%",
+    "freePreview": "Paraparje falas",
+    "enrolledOnly": "Vetëm për nxënës të regjistruar",
+    "completed": "I përfunduar",
+    "scheduledAt": "Koha e seancës"
+  },
+  "lesson": {
+    "materials": "Materialet e mësimit",
+    "markComplete": "Shënoje mësimin si të përfunduar",
+    "completedMessage": "Mësimi u shënua si i përfunduar",
+    "loginRequired": "Hyni që të ndiqni këtë mësim",
+    "enrollRequired": "Ky mësim është i disponueshëm për nxënësit e regjistruar në kurs",
+    "backToCourse": "Kthehu te kursi",
+    "noContent": "Këtij mësimi s’i është shtuar ende përmbajtje."
+  },
+  "myCourses": {
+    "title": "Kurset e mia",
+    "subtitle": "Kurset ku jeni regjistruar dhe përparimi juaj në secilin.",
+    "empty": "S’jeni regjistruar ende në ndonjë kurs",
+    "browse": "Shfletoni kurset",
+    "continue": "Vazhdoni të mësoni",
+    "enrolledAt": "Regjistruar më",
+    "lessonsDone": "Mësime të përfunduara: {{completed}} nga {{total}}"
+  }
+}

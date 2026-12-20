@@ -1,0 +1,60 @@
+{
+  "academies": {
+    "title": "Akademije FADAA IQRAA",
+    "subtitle": "Specijalizirane akademije s jedinstvenim sistemom za nastavu uživo, snimljene lekcije i praćenje napretka.",
+    "number": "Akademija {{number}}",
+    "courseCount": "Kursevi: {{count}}",
+    "view": "Pogledaj akademiju",
+    "about": "O akademiji",
+    "courses": "Kursevi akademije",
+    "noCourses": "U ovoj akademiji još nije objavljen nijedan kurs",
+    "noDescription": "Za ovu akademiju još nije dodan opis."
+  },
+  "learn": {
+    "title": "Uči",
+    "subtitle": "Kursevi i programi učenja iz akademija platforme, vlastitim tempom.",
+    "catalogueLabel": "Lista kurseva",
+    "searchLabel": "Potraži kurs",
+    "empty": "Još nije objavljen nijedan kurs",
+    "emptyHint": "Kursevi se pojavljuju ovdje čim se objave s kontrolne ploče."
+  },
+  "course": {
+    "instructor": "Predavač",
+    "lessonCount": "Lekcije: {{count}}",
+    "totalMinutes": "Trajanje u minutama: {{count}}",
+    "enrollmentCount": "Upisani polaznici: {{count}}",
+    "about": "O kursu",
+    "outline": "Sadržaj kursa",
+    "noOutline": "Ovom kursu još nije dodana nijedna lekcija.",
+    "enroll": "Upiši se na kurs",
+    "loginToEnroll": "Prijavite se da biste se upisali",
+    "enrolled": "Upisani ste na ovaj kurs",
+    "cancelEnrollment": "Otkaži upis",
+    "cancelConfirm": "Želite li otkazati upis na ovaj kurs?",
+    "enrollSuccess": "Sada ste upisani na kurs",
+    "cancelSuccess": "Upis je otkazan",
+    "progress": "Napredak: {{percent}}%",
+    "freePreview": "Besplatan pregled",
+    "enrolledOnly": "Samo za upisane polaznike",
+    "completed": "Završeno",
+    "scheduledAt": "Vrijeme sesije"
+  },
+  "lesson": {
+    "materials": "Materijali lekcije",
+    "markComplete": "Označi lekciju kao završenu",
+    "completedMessage": "Lekcija je označena kao završena",
+    "loginRequired": "Prijavite se da biste pratili ovu lekciju",
+    "enrollRequired": "Ova lekcija je dostupna polaznicima upisanim na kurs",
+    "backToCourse": "Nazad na kurs",
+    "noContent": "Ovoj lekciji još nije dodan sadržaj."
+  },
+  "myCourses": {
+    "title": "Moji kursevi",
+    "subtitle": "Kursevi na koje ste upisani i vaš napredak u svakom od njih.",
+    "empty": "Još niste upisani ni na jedan kurs",
+    "browse": "Pregledajte kurseve",
+    "continue": "Nastavi učenje",
+    "enrolledAt": "Datum upisa",
+    "lessonsDone": "Završene lekcije: {{completed}} od {{total}}"
+  }
+}

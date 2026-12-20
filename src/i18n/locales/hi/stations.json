@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "FADAA IQRAA के चैनल",
+    "subtitle": "स्पष्ट श्रेणियों में रखे गए विशेष चैनल, जो तैयार होते ही बारी-बारी से शुरू होते हैं।",
+    "searchLabel": "चैनल खोजें",
+    "categoryLabel": "चैनल की श्रेणी",
+    "statusLabel": "आरंभ की स्थिति",
+    "allCategories": "सभी श्रेणियाँ",
+    "liveNow": "अभी प्रसारण कर रहे हैं",
+    "stationCount": "चैनलों की संख्या: {{count}}",
+    "empty": "कोई मेल खाता चैनल नहीं"
+  },
+  "card": {
+    "view": "चैनल देखें",
+    "number": "चैनल {{number}}"
+  },
+  "details": {
+    "about": "चैनल के बारे में",
+    "liveTitle": "सीधा प्रसारण",
+    "contentTitle": "चैनल की सामग्री",
+    "contentCount": "प्रकाशित आइटम: {{count}}",
+    "relatedTitle": "इसी श्रेणी के चैनल",
+    "noDescription": "इस चैनल के लिए अभी कोई विवरण नहीं जोड़ा गया है।"
+  }
+}

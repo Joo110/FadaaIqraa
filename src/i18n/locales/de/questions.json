@@ -1,0 +1,30 @@
+{
+  "title": "Iqraa Yas’alunak",
+  "subtitle": "Ein weltweites Zentrum, das Fragen entgegennimmt und durch Fachleute beantwortet.",
+  "principle": "Fachleute beantworten die Fragen nach Prüfung der Belege; die Plattform erteilt keine automatisierten Fatwas.",
+  "ask": "Stellen Sie Ihre Frage",
+  "archiveLabel": "Archiv der veröffentlichten Fragen",
+  "searchLabel": "Fragen durchsuchen",
+  "empty": "Es sind noch keine Fragen veröffentlicht",
+  "question": "Frage",
+  "answer": "Antwort",
+  "answeredAt": "Beantwortet am",
+  "readAnswer": "Antwort lesen",
+  "form": {
+    "intro": "Ihre Frage geht an das Team der Fachleute; allgemeine Antworten werden veröffentlicht, ohne die fragende Person kenntlich zu machen.",
+    "subject": "Titel der Frage",
+    "body": "Text der Frage",
+    "categoryPlaceholder": "Keine Kategorie",
+    "languageAuto": "Automatisch",
+    "submitted": "Ihre Frage ist eingegangen. Die Antwort finden Sie auf der Seite „Meine Fragen“.",
+    "languageHint": "Bei der automatischen Auswahl wird die Sprache der Oberfläche verwendet, sofern sie auf der Plattform aktiviert ist, andernfalls Ihre bevorzugte Sprache oder die Standardsprache."
+  },
+  "mine": {
+    "title": "Meine Fragen",
+    "subtitle": "Der Stand Ihrer Fragen und die Antworten, die Sie erhalten haben.",
+    "empty": "Sie haben noch keine Frage gestellt",
+    "submittedAt": "Gesendet am",
+    "awaiting": "Es ist noch keine Antwort eingegangen.",
+    "rejectionReason": "Grund der Ablehnung"
+  }
+}

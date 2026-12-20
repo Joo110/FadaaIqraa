@@ -1,0 +1,35 @@
+{
+  "main": {
+    "home": "Serûpel",
+    "quran": "Quran",
+    "sunnah": "Sunnet",
+    "stations": "Kanal",
+    "academies": "Akademî",
+    "library": "Pirtûkxane",
+    "watch": "Temaşe bike",
+    "listen": "Guhdarî bike",
+    "learn": "Fêr bibe",
+    "questions": "Bipirse",
+    "live": "Weşana zindî",
+    "children": "Zarok",
+    "events": "Bûyer",
+    "search": "Lêgerîn"
+  },
+  "account": {
+    "login": "Têkeve",
+    "profile": "Hesabê min",
+    "myCourses": "Qursên min",
+    "myQuestions": "Pirsên min",
+    "admin": "Panela kontrolê",
+    "logout": "Derkeve",
+    "viewSite": "Malperê bibîne"
+  },
+  "footer": {
+    "about": "Platformek ku weşana zindî, temaşekirina li gor daxwazê, kanalên dengî, akademî û pirtûkxaneyên dîjîtal tîne cem hev.",
+    "sections": "Beşên platformê",
+    "knowledge": "Fêrbûn û zanîn",
+    "contact": "Bi me re têkilî dayne",
+    "follow": "Me bişopîne",
+    "rights": "Hemû maf parastî ne"
+  }
+}

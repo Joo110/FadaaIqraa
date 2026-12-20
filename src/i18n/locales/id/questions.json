@@ -1,0 +1,30 @@
+{
+  "title": "Iqraa Yas’alunak",
+  "subtitle": "Pusat global untuk menerima pertanyaan dan menjawabnya melalui para ahli.",
+  "principle": "Para ahli menjawab pertanyaan setelah menelaah dalil-dalilnya, dan platform tidak mengeluarkan fatwa otomatis.",
+  "ask": "Ajukan pertanyaan Anda",
+  "archiveLabel": "Arsip pertanyaan yang diterbitkan",
+  "searchLabel": "Cari dalam pertanyaan",
+  "empty": "Belum ada pertanyaan yang diterbitkan",
+  "question": "Pertanyaan",
+  "answer": "Jawaban",
+  "answeredAt": "Dijawab pada",
+  "readAnswer": "Baca jawaban",
+  "form": {
+    "intro": "Pertanyaan Anda diteruskan ke tim ahli, dan jawaban yang bersifat umum diterbitkan tanpa menyebut identitas penanya.",
+    "subject": "Judul pertanyaan",
+    "body": "Teks pertanyaan",
+    "categoryPlaceholder": "Tanpa kategori",
+    "languageAuto": "Otomatis",
+    "submitted": "Pertanyaan Anda telah diterima. Jawabannya dapat Anda temukan di halaman “Pertanyaan saya”.",
+    "languageHint": "Dengan pilihan otomatis, bahasa antarmuka digunakan jika diaktifkan di platform; jika tidak, bahasa pilihan Anda atau bahasa bawaan."
+  },
+  "mine": {
+    "title": "Pertanyaan saya",
+    "subtitle": "Status pertanyaan Anda dan jawaban yang Anda terima.",
+    "empty": "Anda belum mengajukan pertanyaan",
+    "submittedAt": "Dikirim pada",
+    "awaiting": "Belum ada jawaban.",
+    "rejectionReason": "Alasan penolakan"
+  }
+}

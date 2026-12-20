@@ -1,0 +1,60 @@
+{
+  "watch": {
+    "title": "観る",
+    "subtitle": "動画ライブラリ：講演、講義、ドキュメンタリーをいつでも視聴できます。"
+  },
+  "listen": {
+    "title": "聴く",
+    "subtitle": "朗誦、講義、音声番組が、どこにいてもあなたのそばに。"
+  },
+  "live": {
+    "title": "ライブ配信",
+    "subtitle": "配信中のチャンネルとライブ番組。",
+    "badge": "ライブ",
+    "stationsTitle": "配信中",
+    "broadcastsTitle": "ライブ番組",
+    "noStations": "現在、ライブ配信中のチャンネルはありません",
+    "noStationsHint": "チャンネルは、開始後に管理画面で配信ソースが設定されるとここに表示されます。",
+    "notConfiguredTitle": "配信ソースがまだ設定されていません",
+    "notConfiguredBody": "このチャンネルには、まだ配信ソースが設定されていません。管理画面から追加されるとすぐに、配信がここに表示されます。",
+    "plannedBody": "このチャンネルは準備中で、インシャーアッラー、まもなく開始します。"
+  },
+  "events": {
+    "title": "イベント",
+    "subtitle": "世界各地の会議、セミナー、プラットフォームのイベント。"
+  },
+  "player": {
+    "audioTitle": "音声プレーヤー",
+    "play": "再生",
+    "pause": "一時停止",
+    "mute": "ミュート",
+    "unmute": "ミュート解除",
+    "seek": "再生位置",
+    "speed": "再生速度",
+    "unavailableTitle": "メディアを利用できません",
+    "unavailableBody": "このコンテンツには、まだ再生ソースが追加されていません。",
+    "errorBody": "このソースはブラウザーで再生できませんでした。",
+    "openSource": "ソースを開く"
+  },
+  "content": {
+    "searchLabel": "コンテンツ内を検索",
+    "typeLabel": "コンテンツの種類",
+    "allTypes": "すべての種類",
+    "sortLabel": "並べ替え",
+    "sort": {
+      "Latest": "新着",
+      "Oldest": "古い順",
+      "Popular": "人気",
+      "Title": "タイトル"
+    },
+    "empty": "このセクションにはまだコンテンツが公開されていません",
+    "emptyHint": "コンテンツは管理画面から公開されるとすぐにここに表示されます。",
+    "related": "関連コンテンツ",
+    "about": "このコンテンツについて",
+    "eventDetails": "イベントの詳細",
+    "openFile": "ファイルを開く",
+    "fileUnavailable": "この項目にはまだファイルが追加されていません。",
+    "latestByType": "最新のコンテンツ",
+    "featured": "注目のコンテンツ"
+  }
+}

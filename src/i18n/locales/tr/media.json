@@ -1,0 +1,60 @@
+{
+  "watch": {
+    "title": "İzle",
+    "subtitle": "Video kütüphanesi: dilediğiniz zaman izleyebileceğiniz konferanslar, dersler ve belgeseller."
+  },
+  "listen": {
+    "title": "Dinle",
+    "subtitle": "Nerede olursanız olun size eşlik eden tilavetler, dersler ve sesli programlar."
+  },
+  "live": {
+    "title": "Canlı yayın",
+    "subtitle": "Şu anda yayın yapan kanallar ve canlı programlar.",
+    "badge": "Canlı",
+    "stationsTitle": "Şu anda yayın yapıyor",
+    "broadcastsTitle": "Canlı programlar",
+    "noStations": "Şu anda canlı yayın yapan kanal yok",
+    "noStationsHint": "Bir kanal, yayına başladıktan ve yayın kaynağı yönetim panelinden ayarlandıktan sonra burada görünür.",
+    "notConfiguredTitle": "Yayın kaynağı henüz ayarlanmadı",
+    "notConfiguredBody": "Bu kanal için şimdiye kadar bir yayın kaynağı belirlenmedi. Yayın, yönetim panelinden eklenir eklenmez burada görünecek.",
+    "plannedBody": "Bu kanal hazırlanıyor ve inşallah yakında yayına başlayacak."
+  },
+  "events": {
+    "title": "Etkinlikler",
+    "subtitle": "Dünyanın dört bir yanındaki konferanslar, seminerler ve platform etkinlikleri."
+  },
+  "player": {
+    "audioTitle": "Ses oynatıcı",
+    "play": "Oynat",
+    "pause": "Duraklat",
+    "mute": "Sesi kapat",
+    "unmute": "Sesi aç",
+    "seek": "Oynatma konumu",
+    "speed": "Oynatma hızı",
+    "unavailableTitle": "Medya kullanılamıyor",
+    "unavailableBody": "Bu içerik için henüz bir oynatma kaynağı eklenmedi.",
+    "errorBody": "Bu kaynak tarayıcıda oynatılamadı.",
+    "openSource": "Kaynağı aç"
+  },
+  "content": {
+    "searchLabel": "İçerikte ara",
+    "typeLabel": "İçerik türü",
+    "allTypes": "Tüm türler",
+    "sortLabel": "Sıralama ölçütü",
+    "sort": {
+      "Latest": "En yeniler",
+      "Oldest": "En eskiler",
+      "Popular": "En çok izlenenler",
+      "Title": "Başlık"
+    },
+    "empty": "Bu bölümde henüz yayımlanmış içerik yok",
+    "emptyHint": "İçerik, yönetim panelinden yayımlanır yayımlanmaz burada görünür.",
+    "related": "İlgili içerikler",
+    "about": "Bu içerik hakkında",
+    "eventDetails": "Etkinlik ayrıntıları",
+    "openFile": "Dosyayı aç",
+    "fileUnavailable": "Bu öğe için henüz dosya eklenmedi.",
+    "latestByType": "En yeni içerikler",
+    "featured": "Öne çıkan içerikler"
+  }
+}

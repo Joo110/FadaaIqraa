@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "Küresel Hayrî Vakıf Platformu",
+    "subtitle": "İslam’ın mesajını dünyaya taşıyan tek bir platformda kanallar, akademiler, dijital kütüphane ve canlı yayın.",
+    "primaryCta": "Şimdi izle",
+    "secondaryCta": "Kanalları keşfet",
+    "stationsStat": "Kanallar",
+    "academiesStat": "Akademiler",
+    "languagesStat": "İçerik dilleri"
+  },
+  "tiles": {
+    "label": "Platform bölümleri"
+  },
+  "stations": {
+    "title": "FADAA IQRAA kanalları",
+    "subtitle": "Her bilgi alanı için uzmanlaşmış kanallar."
+  },
+  "live": {
+    "title": "Şu anda yayında",
+    "none": "Şu anda canlı yayın yok.",
+    "browse": "Canlı yayın sayfası"
+  },
+  "content": {
+    "title": "Platformdan",
+    "tabsLabel": "İçerik bölümleri",
+    "featured": "Öne çıkan",
+    "latest": "En yeniler",
+    "popular": "En çok izlenenler",
+    "videos": "Videolar",
+    "audio": "Ses kayıtları",
+    "articles": "Makaleler",
+    "lessons": "Dersler",
+    "documentaries": "Belgeseller",
+    "empty": "Bu bölümde henüz içerik yayımlanmadı"
+  },
+  "academies": {
+    "title": "FADAA IQRAA akademileri",
+    "subtitle": "Canlı dersler, kayıtlı dersler ve ilerleme takibiyle düzenli bir öğrenim.",
+    "featuredCourses": "Öne çıkan kurslar"
+  },
+  "portals": {
+    "title": "Bilgi kapıları",
+    "quran": "Tilavetler, kıraatler, tefsir ve tefekkür.",
+    "sunnah": "Hadis, şerhleri ve siyer-i nebi.",
+    "children": "Küçük çocuklar için güvenli eğitici içerikler.",
+    "library": "Okuma ve araştırma için kitaplar ve makaleler.",
+    "documentaries": "Doğrulanmış belgesel filmler ve diziler.",
+    "atlas": "Harameyn’in simge mekânları ve tarihi."
+  },
+  "events": {
+    "title": "Son etkinlikler",
+    "empty": "Şu anda yayımlanmış etkinlik yok."
+  },
+  "questions": {
+    "title": "Sor",
+    "subtitle": "Uzmanların yanıtladığı sorular.",
+    "empty": "Henüz yayımlanmış bir cevap yok. İlk soruyu siz sorun."
+  }
+}

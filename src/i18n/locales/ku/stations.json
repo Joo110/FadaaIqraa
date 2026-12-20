@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "Kanalên FADAA IQRAA",
+    "subtitle": "Kanalên pispor ên di kategoriyên zelal de hatine rêzkirin, ku her ku amade dibin yek bi yek dest pê dikin.",
+    "searchLabel": "Li kanalekê bigere",
+    "categoryLabel": "Kategoriya kanalê",
+    "statusLabel": "Rewşa destpêkirinê",
+    "allCategories": "Hemû kategorî",
+    "liveNow": "Niha weşanê dike",
+    "stationCount": "Kanal: {{count}}",
+    "empty": "Kanalên lihevhatî tune ne"
+  },
+  "card": {
+    "view": "Kanalê bibîne",
+    "number": "Kanal {{number}}"
+  },
+  "details": {
+    "about": "Derbarê kanalê de",
+    "liveTitle": "Weşana zindî",
+    "contentTitle": "Naveroka kanalê",
+    "contentCount": "Hêmanên weşandî: {{count}}",
+    "relatedTitle": "Kanalên heman kategoriyê",
+    "noDescription": "Ji bo vê kanalê hê danasîn nehatiye zêdekirin."
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "academies": {
+    "title": "FADAA IQRAA 아카데미",
+    "subtitle": "실시간 수업, 녹화 수업, 진도 관리를 하나의 시스템으로 제공하는 전문 아카데미.",
+    "number": "아카데미 {{number}}",
+    "courseCount": "강좌 수: {{count}}",
+    "view": "아카데미 보기",
+    "about": "아카데미 소개",
+    "courses": "아카데미 강좌",
+    "noCourses": "이 아카데미에는 아직 게시된 강좌가 없습니다",
+    "noDescription": "이 아카데미에는 아직 설명이 추가되지 않았습니다."
+  },
+  "learn": {
+    "title": "배우기",
+    "subtitle": "플랫폼 아카데미의 강좌와 학습 프로그램을 자신의 속도에 맞춰 수강하세요.",
+    "catalogueLabel": "강좌 목록",
+    "searchLabel": "강좌 검색",
+    "empty": "아직 게시된 강좌가 없습니다",
+    "emptyHint": "강좌는 관리 화면에서 게시되는 즉시 여기에 표시됩니다."
+  },
+  "course": {
+    "instructor": "강사",
+    "lessonCount": "수업 수: {{count}}",
+    "totalMinutes": "소요 시간(분): {{count}}",
+    "enrollmentCount": "수강생 수: {{count}}",
+    "about": "강좌 소개",
+    "outline": "강좌 내용",
+    "noOutline": "이 강좌에는 아직 수업이 추가되지 않았습니다.",
+    "enroll": "수강 신청",
+    "loginToEnroll": "수강 신청하려면 로그인",
+    "enrolled": "이 강좌를 수강 중입니다",
+    "cancelEnrollment": "수강 취소",
+    "cancelConfirm": "이 강좌의 수강을 취소하시겠습니까?",
+    "enrollSuccess": "강좌에 수강 신청되었습니다",
+    "cancelSuccess": "수강이 취소되었습니다",
+    "progress": "진도: {{percent}}%",
+    "freePreview": "무료 미리보기",
+    "enrolledOnly": "수강생 전용",
+    "completed": "수료",
+    "scheduledAt": "수업 시간"
+  },
+  "lesson": {
+    "materials": "수업 자료",
+    "markComplete": "수업을 완료로 표시",
+    "completedMessage": "수업이 완료로 표시되었습니다",
+    "loginRequired": "이 수업을 들으려면 로그인하세요",
+    "enrollRequired": "이 수업은 강좌에 수강 신청한 학습자가 이용할 수 있습니다",
+    "backToCourse": "강좌로 돌아가기",
+    "noContent": "이 수업에는 아직 콘텐츠가 추가되지 않았습니다."
+  },
+  "myCourses": {
+    "title": "내 강좌",
+    "subtitle": "수강 중인 강좌와 강좌별 진도.",
+    "empty": "아직 수강 중인 강좌가 없습니다",
+    "browse": "강좌 둘러보기",
+    "continue": "이어서 학습하기",
+    "enrolledAt": "수강 신청일",
+    "lessonsDone": "완료한 수업: {{completed}} / {{total}}"
+  }
+}

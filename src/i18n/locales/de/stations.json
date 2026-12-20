@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "Sender von FADAA IQRAA",
+    "subtitle": "Spezialisierte Sender in klaren Kategorien, die nacheinander starten, sobald sie bereit sind.",
+    "searchLabel": "Sender suchen",
+    "categoryLabel": "Senderkategorie",
+    "statusLabel": "Startstatus",
+    "allCategories": "Alle Kategorien",
+    "liveNow": "Sendet gerade",
+    "stationCount": "Sender: {{count}}",
+    "empty": "Keine passenden Sender"
+  },
+  "card": {
+    "view": "Sender ansehen",
+    "number": "Sender {{number}}"
+  },
+  "details": {
+    "about": "Über den Sender",
+    "liveTitle": "Liveübertragung",
+    "contentTitle": "Inhalte des Senders",
+    "contentCount": "Veröffentlichte Beiträge: {{count}}",
+    "relatedTitle": "Sender derselben Kategorie",
+    "noDescription": "Für diesen Sender wurde noch keine Beschreibung hinzugefügt."
+  }
+}

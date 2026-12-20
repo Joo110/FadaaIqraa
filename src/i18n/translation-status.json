@@ -1,0 +1,128 @@
+{
+  "totals": {
+    "public": 476,
+    "admin": 346
+  },
+  "languages": {
+    "ar": {
+      "public": 476,
+      "admin": 346
+    },
+    "en": {
+      "public": 476,
+      "admin": 346
+    },
+    "fr": {
+      "public": 476,
+      "admin": 346
+    },
+    "es": {
+      "public": 476,
+      "admin": 346
+    },
+    "de": {
+      "public": 476,
+      "admin": 346
+    },
+    "tr": {
+      "public": 476,
+      "admin": 346
+    },
+    "ur": {
+      "public": 476,
+      "admin": 346
+    },
+    "fa": {
+      "public": 476,
+      "admin": 346
+    },
+    "id": {
+      "public": 476,
+      "admin": 346
+    },
+    "ms": {
+      "public": 476,
+      "admin": 346
+    },
+    "bn": {
+      "public": 476,
+      "admin": 346
+    },
+    "hi": {
+      "public": 476,
+      "admin": 346
+    },
+    "zh-CN": {
+      "public": 476,
+      "admin": 346
+    },
+    "zh-TW": {
+      "public": 476,
+      "admin": 346
+    },
+    "ja": {
+      "public": 476,
+      "admin": 346
+    },
+    "ko": {
+      "public": 476,
+      "admin": 346
+    },
+    "ru": {
+      "public": 476,
+      "admin": 346
+    },
+    "pt": {
+      "public": 476,
+      "admin": 346
+    },
+    "it": {
+      "public": 476,
+      "admin": 346
+    },
+    "nl": {
+      "public": 476,
+      "admin": 346
+    },
+    "sw": {
+      "public": 476,
+      "admin": 346
+    },
+    "ha": {
+      "public": 476,
+      "admin": 346
+    },
+    "so": {
+      "public": 476,
+      "admin": 346
+    },
+    "ps": {
+      "public": 476,
+      "admin": 346
+    },
+    "ku": {
+      "public": 476,
+      "admin": 346
+    },
+    "az": {
+      "public": 476,
+      "admin": 346
+    },
+    "uz": {
+      "public": 476,
+      "admin": 346
+    },
+    "kk": {
+      "public": 476,
+      "admin": 346
+    },
+    "sq": {
+      "public": 476,
+      "admin": 346
+    },
+    "bs": {
+      "public": 476,
+      "admin": 346
+    }
+  }
+}

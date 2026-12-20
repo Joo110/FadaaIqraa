@@ -1,0 +1,60 @@
+{
+  "academies": {
+    "title": "FADAA IQRAA のアカデミー",
+    "subtitle": "ライブ授業、録画レッスン、進捗の記録をひとつの仕組みで提供する専門アカデミー。",
+    "number": "アカデミー {{number}}",
+    "courseCount": "コース数：{{count}}",
+    "view": "アカデミーを見る",
+    "about": "アカデミーについて",
+    "courses": "アカデミーのコース",
+    "noCourses": "このアカデミーにはまだコースが公開されていません",
+    "noDescription": "このアカデミーの説明はまだ追加されていません。"
+  },
+  "learn": {
+    "title": "学ぶ",
+    "subtitle": "プラットフォームの各アカデミーによるコースと学習プログラムを、自分のペースで。",
+    "catalogueLabel": "コース一覧",
+    "searchLabel": "コースを検索",
+    "empty": "コースはまだ公開されていません",
+    "emptyHint": "コースは管理画面から公開されるとすぐにここに表示されます。"
+  },
+  "course": {
+    "instructor": "講師",
+    "lessonCount": "レッスン数：{{count}}",
+    "totalMinutes": "所要時間（分）：{{count}}",
+    "enrollmentCount": "受講登録者数：{{count}}",
+    "about": "コースについて",
+    "outline": "コースの内容",
+    "noOutline": "このコースにはまだレッスンが追加されていません。",
+    "enroll": "コースに登録する",
+    "loginToEnroll": "登録するにはログイン",
+    "enrolled": "このコースに登録済みです",
+    "cancelEnrollment": "登録を取り消す",
+    "cancelConfirm": "このコースの登録を取り消しますか？",
+    "enrollSuccess": "コースに登録しました",
+    "cancelSuccess": "登録を取り消しました",
+    "progress": "進捗：{{percent}}%",
+    "freePreview": "無料プレビュー",
+    "enrolledOnly": "受講登録者のみ",
+    "completed": "修了",
+    "scheduledAt": "セッションの日時"
+  },
+  "lesson": {
+    "materials": "レッスンの資料",
+    "markComplete": "レッスンを完了にする",
+    "completedMessage": "レッスンを完了にしました",
+    "loginRequired": "このレッスンを受講するにはログインしてください",
+    "enrollRequired": "このレッスンは、コースに登録した受講者が利用できます",
+    "backToCourse": "コースに戻る",
+    "noContent": "このレッスンにはまだコンテンツが追加されていません。"
+  },
+  "myCourses": {
+    "title": "マイコース",
+    "subtitle": "登録しているコースと、それぞれの進捗。",
+    "empty": "まだどのコースにも登録していません",
+    "browse": "コースを探す",
+    "continue": "学習を続ける",
+    "enrolledAt": "登録日",
+    "lessonsDone": "完了したレッスン：{{completed}} / {{total}}"
+  }
+}

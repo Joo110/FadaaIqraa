@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "全球慈善瓦合甫平台",
+    "subtitle": "頻道、學院、數位圖書館和直播匯集於一個平台，將伊斯蘭的訊息帶給全世界。",
+    "primaryCta": "立即觀看",
+    "secondaryCta": "探索頻道",
+    "stationsStat": "頻道",
+    "academiesStat": "學院",
+    "languagesStat": "內容語言"
+  },
+  "tiles": {
+    "label": "平台專區"
+  },
+  "stations": {
+    "title": "FADAA IQRAA 頻道",
+    "subtitle": "為每個知識領域而設的專業頻道。"
+  },
+  "live": {
+    "title": "正在播出",
+    "none": "目前沒有直播。",
+    "browse": "直播頁面"
+  },
+  "content": {
+    "title": "平台精選",
+    "tabsLabel": "內容專區",
+    "featured": "精選",
+    "latest": "最新",
+    "popular": "最多人觀看",
+    "videos": "影片",
+    "audio": "音訊節目",
+    "articles": "文章",
+    "lessons": "講課",
+    "documentaries": "紀錄片",
+    "empty": "此專區尚未發布任何內容"
+  },
+  "academies": {
+    "title": "FADAA IQRAA 學院",
+    "subtitle": "有系統的學習：直播課堂、錄製課程與學習進度追蹤。",
+    "featuredCourses": "精選課程"
+  },
+  "portals": {
+    "title": "知識之門",
+    "quran": "誦讀、讀法、經注與參悟。",
+    "sunnah": "聖訓及其注解，以及先知生平。",
+    "children": "適合幼兒的安全教育內容。",
+    "library": "供閱讀與研究的書籍和文章。",
+    "documentaries": "經過查證的紀錄影片與影集。",
+    "atlas": "兩聖寺的勝地及其歷史。"
+  },
+  "events": {
+    "title": "最新活動",
+    "empty": "目前沒有已發布的活動。"
+  },
+  "questions": {
+    "title": "發問",
+    "subtitle": "由專業學者解答的問題。",
+    "empty": "尚未發布任何解答。成為第一位發問的人吧。"
+  }
+}

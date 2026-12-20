@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "Kanalen van FADAA IQRAA",
+    "subtitle": "Gespecialiseerde kanalen in duidelijke categorieën, die een voor een starten zodra ze gereed zijn.",
+    "searchLabel": "Zoek een kanaal",
+    "categoryLabel": "Kanaalcategorie",
+    "statusLabel": "Startstatus",
+    "allCategories": "Alle categorieën",
+    "liveNow": "Zendt nu uit",
+    "stationCount": "Kanalen: {{count}}",
+    "empty": "Geen overeenkomende kanalen"
+  },
+  "card": {
+    "view": "Kanaal bekijken",
+    "number": "Kanaal {{number}}"
+  },
+  "details": {
+    "about": "Over het kanaal",
+    "liveTitle": "Live-uitzending",
+    "contentTitle": "Inhoud van het kanaal",
+    "contentCount": "Gepubliceerde items: {{count}}",
+    "relatedTitle": "Kanalen in dezelfde categorie",
+    "noDescription": "Voor dit kanaal is nog geen beschrijving toegevoegd."
+  }
+}

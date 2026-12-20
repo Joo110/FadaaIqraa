@@ -1,0 +1,60 @@
+{
+  "watch": {
+    "title": "Tonton",
+    "subtitle": "Perpustakaan video: syarahan, pelajaran dan dokumentari untuk ditonton pada bila-bila masa."
+  },
+  "listen": {
+    "title": "Dengar",
+    "subtitle": "Tilawah, pelajaran dan program audio yang menemani anda di mana sahaja anda berada."
+  },
+  "live": {
+    "title": "Siaran langsung",
+    "subtitle": "Saluran yang sedang bersiaran dan program langsung.",
+    "badge": "Langsung",
+    "stationsTitle": "Sedang bersiaran",
+    "broadcastsTitle": "Program langsung",
+    "noStations": "Tiada saluran bersiaran langsung sekarang",
+    "noStationsHint": "Saluran muncul di sini selepas dilancarkan dan sumber siarannya ditetapkan daripada panel kawalan.",
+    "notConfiguredTitle": "Sumber siaran belum ditetapkan",
+    "notConfiguredBody": "Setakat ini belum ada sumber siaran ditetapkan untuk saluran ini. Siaran akan muncul di sini sebaik sahaja ditambah daripada panel kawalan.",
+    "plannedBody": "Saluran ini sedang disediakan dan akan dilancarkan tidak lama lagi, insya-Allah."
+  },
+  "events": {
+    "title": "Acara",
+    "subtitle": "Persidangan, seminar dan acara platform di seluruh dunia."
+  },
+  "player": {
+    "audioTitle": "Pemain audio",
+    "play": "Main",
+    "pause": "Jeda",
+    "mute": "Senyapkan",
+    "unmute": "Bunyikan",
+    "seek": "Kedudukan main balik",
+    "speed": "Kelajuan main balik",
+    "unavailableTitle": "Media tidak tersedia",
+    "unavailableBody": "Belum ada sumber main balik ditambah untuk kandungan ini.",
+    "errorBody": "Sumber ini tidak dapat dimainkan dalam pelayar.",
+    "openSource": "Buka sumber"
+  },
+  "content": {
+    "searchLabel": "Cari dalam kandungan",
+    "typeLabel": "Jenis kandungan",
+    "allTypes": "Semua jenis",
+    "sortLabel": "Isih mengikut",
+    "sort": {
+      "Latest": "Terkini",
+      "Oldest": "Paling lama",
+      "Popular": "Paling banyak ditonton",
+      "Title": "Tajuk"
+    },
+    "empty": "Belum ada kandungan diterbitkan dalam bahagian ini",
+    "emptyHint": "Kandungan muncul di sini sebaik sahaja diterbitkan daripada panel kawalan.",
+    "related": "Kandungan berkaitan",
+    "about": "Tentang kandungan ini",
+    "eventDetails": "Butiran acara",
+    "openFile": "Buka fail",
+    "fileUnavailable": "Belum ada fail ditambah untuk item ini.",
+    "latestByType": "Kandungan terkini",
+    "featured": "Kandungan pilihan utama"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "watch": {
+    "title": "Kijken",
+    "subtitle": "De videotheek: lezingen, lessen en documentaires om te bekijken wanneer je wilt."
+  },
+  "listen": {
+    "title": "Luisteren",
+    "subtitle": "Recitaties, lessen en audioprogramma’s die je vergezellen waar je ook bent."
+  },
+  "live": {
+    "title": "Live",
+    "subtitle": "Kanalen die nu uitzenden en liveprogramma’s.",
+    "badge": "Live",
+    "stationsTitle": "Zendt nu uit",
+    "broadcastsTitle": "Liveprogramma’s",
+    "noStations": "Op dit moment zendt geen enkel kanaal live uit",
+    "noStationsHint": "Een kanaal verschijnt hier nadat het is gestart en de streambron vanuit het beheerpaneel is ingesteld.",
+    "notConfiguredTitle": "De streambron is nog niet ingesteld",
+    "notConfiguredBody": "Voor dit kanaal is tot nu toe geen streambron ingesteld. De uitzending verschijnt hier zodra ze vanuit het beheerpaneel is toegevoegd.",
+    "plannedBody": "Dit kanaal wordt voorbereid en start binnenkort, als God het wil."
+  },
+  "events": {
+    "title": "Evenementen",
+    "subtitle": "Conferenties, seminars en evenementen van het platform over de hele wereld."
+  },
+  "player": {
+    "audioTitle": "Audiospeler",
+    "play": "Afspelen",
+    "pause": "Pauzeren",
+    "mute": "Dempen",
+    "unmute": "Dempen opheffen",
+    "seek": "Afspeelpositie",
+    "speed": "Afspeelsnelheid",
+    "unavailableTitle": "Media niet beschikbaar",
+    "unavailableBody": "Voor deze inhoud is nog geen afspeelbron toegevoegd.",
+    "errorBody": "Deze bron kon niet in de browser worden afgespeeld.",
+    "openSource": "Bron openen"
+  },
+  "content": {
+    "searchLabel": "Zoeken in de inhoud",
+    "typeLabel": "Type inhoud",
+    "allTypes": "Alle typen",
+    "sortLabel": "Sorteren op",
+    "sort": {
+      "Latest": "Nieuwste",
+      "Oldest": "Oudste",
+      "Popular": "Meest bekeken",
+      "Title": "Titel"
+    },
+    "empty": "In deze rubriek is nog geen inhoud gepubliceerd",
+    "emptyHint": "Inhoud verschijnt hier zodra ze vanuit het beheerpaneel is gepubliceerd.",
+    "related": "Verwante inhoud",
+    "about": "Over deze inhoud",
+    "eventDetails": "Details van het evenement",
+    "openFile": "Bestand openen",
+    "fileUnavailable": "Voor dit item is nog geen bestand toegevoegd.",
+    "latestByType": "Nieuwste inhoud",
+    "featured": "Uitgelichte inhoud"
+  }
+}

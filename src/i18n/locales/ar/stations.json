@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "محطات فضاء إقرأ",
+    "subtitle": "محطات متخصصة مرتبة في تصنيفات واضحة، تنطلق تباعاً وفق الجاهزية.",
+    "searchLabel": "ابحث عن محطة",
+    "categoryLabel": "تصنيف المحطات",
+    "statusLabel": "حالة الانطلاق",
+    "allCategories": "كل التصنيفات",
+    "liveNow": "محطات تبث الآن",
+    "stationCount": "عدد المحطات: {{count}}",
+    "empty": "لا توجد محطات مطابقة"
+  },
+  "card": {
+    "view": "عرض المحطة",
+    "number": "المحطة {{number}}"
+  },
+  "details": {
+    "about": "عن المحطة",
+    "liveTitle": "البث المباشر",
+    "contentTitle": "محتوى المحطة",
+    "contentCount": "عدد المواد المنشورة: {{count}}",
+    "relatedTitle": "محطات من التصنيف نفسه",
+    "noDescription": "لم يُضف وصف لهذه المحطة بعد."
+  }
+}

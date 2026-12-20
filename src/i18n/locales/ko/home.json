@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "세계적인 자선 와크프 플랫폼",
+    "subtitle": "채널, 아카데미, 디지털 도서관, 생방송을 하나의 플랫폼에 담아 이슬람의 메시지를 세계에 전합니다.",
+    "primaryCta": "지금 보기",
+    "secondaryCta": "채널 둘러보기",
+    "stationsStat": "채널",
+    "academiesStat": "아카데미",
+    "languagesStat": "콘텐츠 언어"
+  },
+  "tiles": {
+    "label": "플랫폼 섹션"
+  },
+  "stations": {
+    "title": "FADAA IQRAA 채널",
+    "subtitle": "모든 지식 분야를 위한 전문 채널."
+  },
+  "live": {
+    "title": "지금 방송 중",
+    "none": "지금은 생방송이 없습니다.",
+    "browse": "생방송 페이지"
+  },
+  "content": {
+    "title": "플랫폼 소식",
+    "tabsLabel": "콘텐츠 섹션",
+    "featured": "추천",
+    "latest": "최신",
+    "popular": "인기",
+    "videos": "동영상",
+    "audio": "오디오 콘텐츠",
+    "articles": "글",
+    "lessons": "강의",
+    "documentaries": "다큐멘터리",
+    "empty": "이 섹션에는 아직 게시된 콘텐츠가 없습니다"
+  },
+  "academies": {
+    "title": "FADAA IQRAA 아카데미",
+    "subtitle": "실시간 수업, 녹화 수업, 진도 관리를 갖춘 체계적인 학습.",
+    "featuredCourses": "추천 강좌"
+  },
+  "portals": {
+    "title": "지식의 문",
+    "quran": "낭송, 독경법, 타프시르와 묵상.",
+    "sunnah": "하디스와 그 해설, 그리고 예언자의 전기.",
+    "children": "어린아이들을 위한 안전한 교육 콘텐츠.",
+    "library": "읽기와 연구를 위한 도서와 글.",
+    "documentaries": "검증된 다큐멘터리 영화와 시리즈.",
+    "atlas": "두 성원의 명소와 그 역사."
+  },
+  "events": {
+    "title": "최근 행사",
+    "empty": "지금은 게시된 행사가 없습니다."
+  },
+  "questions": {
+    "title": "질문하기",
+    "subtitle": "전문가가 답변한 질문.",
+    "empty": "아직 게시된 답변이 없습니다. 첫 질문을 남겨 보세요."
+  }
+}

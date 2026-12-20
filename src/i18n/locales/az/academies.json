@@ -1,0 +1,60 @@
+{
+  "academies": {
+    "title": "FADAA IQRAA akademiyaları",
+    "subtitle": "Canlı dərslər, yazılmış dərslər və irəliləyişin izlənməsi üçün vahid sistemi olan ixtisaslaşmış akademiyalar.",
+    "number": "Akademiya {{number}}",
+    "courseCount": "Kurslar: {{count}}",
+    "view": "Akademiyaya bax",
+    "about": "Akademiya haqqında",
+    "courses": "Akademiyanın kursları",
+    "noCourses": "Bu akademiyada hələ kurs dərc edilməyib",
+    "noDescription": "Bu akademiya üçün hələ təsvir əlavə edilməyib."
+  },
+  "learn": {
+    "title": "Öyrən",
+    "subtitle": "Platforma akademiyalarının kursları və tədris proqramları, öz tempinizdə.",
+    "catalogueLabel": "Kursların siyahısı",
+    "searchLabel": "Kurs axtar",
+    "empty": "Hələ kurs dərc edilməyib",
+    "emptyHint": "Kurslar idarəetmə panelindən dərc edilən kimi burada görünür."
+  },
+  "course": {
+    "instructor": "Müəllim",
+    "lessonCount": "Dərslər: {{count}}",
+    "totalMinutes": "Müddət (dəqiqə): {{count}}",
+    "enrollmentCount": "Yazılmış tələbələr: {{count}}",
+    "about": "Kurs haqqında",
+    "outline": "Kursun məzmunu",
+    "noOutline": "Bu kursa hələ dərs əlavə edilməyib.",
+    "enroll": "Kursa yazıl",
+    "loginToEnroll": "Yazılmaq üçün daxil olun",
+    "enrolled": "Siz bu kursa yazılmısınız",
+    "cancelEnrollment": "Yazılışı ləğv et",
+    "cancelConfirm": "Bu kursa yazılışınızı ləğv etmək istəyirsiniz?",
+    "enrollSuccess": "İndi kursa yazıldınız",
+    "cancelSuccess": "Yazılış ləğv edildi",
+    "progress": "İrəliləyiş: {{percent}}%",
+    "freePreview": "Pulsuz önbaxış",
+    "enrolledOnly": "Yalnız yazılmış tələbələr üçün",
+    "completed": "Tamamlanıb",
+    "scheduledAt": "Sessiyanın vaxtı"
+  },
+  "lesson": {
+    "materials": "Dərs materialları",
+    "markComplete": "Dərsi tamamlanmış kimi işarələ",
+    "completedMessage": "Dərs tamamlanmış kimi işarələndi",
+    "loginRequired": "Bu dərsi izləmək üçün daxil olun",
+    "enrollRequired": "Bu dərs kursa yazılmış tələbələr üçün əlçatandır",
+    "backToCourse": "Kursa qayıt",
+    "noContent": "Bu dərsə hələ məzmun əlavə edilməyib."
+  },
+  "myCourses": {
+    "title": "Kurslarım",
+    "subtitle": "Yazıldığınız kurslar və hər birində irəliləyişiniz.",
+    "empty": "Hələ heç bir kursa yazılmamısınız",
+    "browse": "Kurslara baxın",
+    "continue": "Öyrənməyə davam et",
+    "enrolledAt": "Yazılma tarixi",
+    "lessonsDone": "Tamamlanmış dərslər: {{completed}} / {{total}}"
+  }
+}

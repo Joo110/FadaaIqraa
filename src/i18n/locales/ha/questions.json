@@ -1,0 +1,30 @@
+{
+  "title": "Iqraa Yas’alunak",
+  "subtitle": "Cibiyar duniya ta karɓar tambayoyi da amsa su ta hannun ƙwararru.",
+  "principle": "Ƙwararru ne ke amsa tambayoyin bayan nazarin hujjoji, kuma dandalin ba ya bayar da fatawar da na’ura ta samar.",
+  "ask": "Yi tambayarku",
+  "archiveLabel": "Taskar tambayoyin da aka wallafa",
+  "searchLabel": "Bincika a tambayoyin",
+  "empty": "Ba a wallafa wata tambaya ba tukuna",
+  "question": "Tambaya",
+  "answer": "Amsa",
+  "answeredAt": "Ranar amsa",
+  "readAnswer": "Karanta amsar",
+  "form": {
+    "intro": "Tambayarku tana zuwa ga tawagar ƙwararru, kuma ana wallafa amsoshin da suka shafi kowa ba tare da bayyana wanda ya yi tambayar ba.",
+    "subject": "Taken tambaya",
+    "body": "Rubutun tambaya",
+    "categoryPlaceholder": "Babu rukuni",
+    "languageAuto": "Ta atomatik",
+    "submitted": "An karɓi tambayarku. Za ku sami amsar a shafin “Tambayoyina”.",
+    "languageHint": "A zaɓin atomatik, ana amfani da harshen mu’amala idan an kunna shi a dandalin; in ba haka ba, harshen da kuka fi so ko tsohon harshen dandalin."
+  },
+  "mine": {
+    "title": "Tambayoyina",
+    "subtitle": "Yanayin tambayoyinku da amsoshin da kuka samu.",
+    "empty": "Ba ku yi wata tambaya ba tukuna",
+    "submittedAt": "Ranar aikawa",
+    "awaiting": "Babu amsar da ta iso tukuna.",
+    "rejectionReason": "Dalilin ƙi"
+  }
+}

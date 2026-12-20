@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "Kanalet FADAA IQRAA",
+    "subtitle": "Kanale të specializuara, të renditura në kategori të qarta, që nisin njëri pas tjetrit sapo bëhen gati.",
+    "searchLabel": "Kërkoni një kanal",
+    "categoryLabel": "Kategoria e kanalit",
+    "statusLabel": "Gjendja e nisjes",
+    "allCategories": "Krejt kategoritë",
+    "liveNow": "Po transmeton tani",
+    "stationCount": "Kanale: {{count}}",
+    "empty": "S’ka kanale që përputhen"
+  },
+  "card": {
+    "view": "Shihni kanalin",
+    "number": "Kanali {{number}}"
+  },
+  "details": {
+    "about": "Rreth kanalit",
+    "liveTitle": "Transmetim i drejtpërdrejtë",
+    "contentTitle": "Përmbajtja e kanalit",
+    "contentCount": "Elementë të publikuar: {{count}}",
+    "relatedTitle": "Kanale të së njëjtës kategori",
+    "noDescription": "Për këtë kanal s’është shtuar ende përshkrim."
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "Platform Wakaf Kebajikan Sedunia",
+    "subtitle": "Saluran, akademi, perpustakaan digital dan siaran langsung dalam satu platform yang membawa risalah Islam ke seluruh dunia.",
+    "primaryCta": "Tonton sekarang",
+    "secondaryCta": "Terokai saluran",
+    "stationsStat": "Saluran",
+    "academiesStat": "Akademi",
+    "languagesStat": "Bahasa kandungan"
+  },
+  "tiles": {
+    "label": "Bahagian platform"
+  },
+  "stations": {
+    "title": "Saluran FADAA IQRAA",
+    "subtitle": "Saluran khusus untuk setiap bidang ilmu."
+  },
+  "live": {
+    "title": "Sedang ke udara",
+    "none": "Tiada siaran langsung buat masa ini.",
+    "browse": "Halaman siaran langsung"
+  },
+  "content": {
+    "title": "Daripada platform",
+    "tabsLabel": "Bahagian kandungan",
+    "featured": "Pilihan utama",
+    "latest": "Terkini",
+    "popular": "Paling banyak ditonton",
+    "videos": "Video",
+    "audio": "Rakaman audio",
+    "articles": "Rencana",
+    "lessons": "Pelajaran",
+    "documentaries": "Dokumentari",
+    "empty": "Belum ada kandungan diterbitkan dalam bahagian ini"
+  },
+  "academies": {
+    "title": "Akademi FADAA IQRAA",
+    "subtitle": "Pembelajaran tersusun dengan kelas langsung, pelajaran rakaman dan penjejakan kemajuan.",
+    "featuredCourses": "Kursus pilihan utama"
+  },
+  "portals": {
+    "title": "Pintu-pintu ilmu",
+    "quran": "Tilawah, qiraat, tafsir dan tadabbur.",
+    "sunnah": "Hadis, syarahnya dan sirah Nabi.",
+    "children": "Kandungan pendidikan yang selamat untuk kanak-kanak kecil.",
+    "library": "Buku dan rencana untuk bacaan dan penyelidikan.",
+    "documentaries": "Filem dan siri dokumentari yang disahkan.",
+    "atlas": "Mercu tanda Dua Tanah Haram dan sejarahnya."
+  },
+  "events": {
+    "title": "Acara terkini",
+    "empty": "Tiada acara diterbitkan buat masa ini."
+  },
+  "questions": {
+    "title": "Bertanya",
+    "subtitle": "Soalan yang dijawab oleh pakar.",
+    "empty": "Belum ada jawapan diterbitkan. Jadilah yang pertama bertanya."
+  }
+}

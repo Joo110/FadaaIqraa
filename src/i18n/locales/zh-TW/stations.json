@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "FADAA IQRAA 頻道",
+    "subtitle": "依清楚分類編排的專業頻道，準備就緒後陸續開播。",
+    "searchLabel": "搜尋頻道",
+    "categoryLabel": "頻道分類",
+    "statusLabel": "開播狀態",
+    "allCategories": "所有分類",
+    "liveNow": "正在播出",
+    "stationCount": "頻道數：{{count}}",
+    "empty": "找不到符合的頻道"
+  },
+  "card": {
+    "view": "檢視頻道",
+    "number": "第 {{number}} 頻道"
+  },
+  "details": {
+    "about": "關於頻道",
+    "liveTitle": "直播",
+    "contentTitle": "頻道內容",
+    "contentCount": "已發布項目：{{count}}",
+    "relatedTitle": "同分類的頻道",
+    "noDescription": "尚未為此頻道新增說明。"
+  }
+}

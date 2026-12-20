@@ -1,0 +1,60 @@
+{
+  "watch": {
+    "title": "Tomosha qilish",
+    "subtitle": "Video kutubxona: istalgan vaqtda tomosha qilish uchun maʼruzalar, darslar va hujjatli filmlar."
+  },
+  "listen": {
+    "title": "Tinglash",
+    "subtitle": "Qayerda boʻlsangiz ham sizga hamroh boʻladigan tilovatlar, darslar va audio dasturlar."
+  },
+  "live": {
+    "title": "Jonli efir",
+    "subtitle": "Hozir efirga uzatayotgan kanallar va jonli dasturlar.",
+    "badge": "Jonli",
+    "stationsTitle": "Hozir efirga uzatmoqda",
+    "broadcastsTitle": "Jonli dasturlar",
+    "noStations": "Hozir hech bir kanal jonli efirga uzatmayapti",
+    "noStationsHint": "Kanal ishga tushgach va efir manbai boshqaruv panelidan belgilangach shu yerda paydo boʻladi.",
+    "notConfiguredTitle": "Efir manbai hali sozlanmagan",
+    "notConfiguredBody": "Bu kanal uchun hozircha efir manbai belgilanmagan. Efir boshqaruv panelidan qoʻshilishi bilan shu yerda paydo boʻladi.",
+    "plannedBody": "Bu kanal tayyorlanmoqda va inshaalloh tez orada ishga tushadi."
+  },
+  "events": {
+    "title": "Tadbirlar",
+    "subtitle": "Butun dunyo boʻylab konferensiyalar, seminarlar va platforma tadbirlari."
+  },
+  "player": {
+    "audioTitle": "Audiopleyer",
+    "play": "Ijro etish",
+    "pause": "Pauza",
+    "mute": "Ovozni oʻchirish",
+    "unmute": "Ovozni yoqish",
+    "seek": "Ijro oʻrni",
+    "speed": "Ijro tezligi",
+    "unavailableTitle": "Media mavjud emas",
+    "unavailableBody": "Bu kontent uchun hali ijro manbai qoʻshilmagan.",
+    "errorBody": "Bu manbani brauzerda ijro etib boʻlmadi.",
+    "openSource": "Manbani ochish"
+  },
+  "content": {
+    "searchLabel": "Kontentdan qidirish",
+    "typeLabel": "Kontent turi",
+    "allTypes": "Barcha turlar",
+    "sortLabel": "Saralash",
+    "sort": {
+      "Latest": "Eng yangilari",
+      "Oldest": "Eng eskilari",
+      "Popular": "Eng koʻp koʻrilganlar",
+      "Title": "Sarlavha"
+    },
+    "empty": "Bu boʻlimda hali nashr qilingan kontent yoʻq",
+    "emptyHint": "Kontent boshqaruv panelidan nashr qilinishi bilan shu yerda paydo boʻladi.",
+    "related": "Aloqador kontent",
+    "about": "Bu kontent haqida",
+    "eventDetails": "Tadbir tafsilotlari",
+    "openFile": "Faylni ochish",
+    "fileUnavailable": "Bu element uchun hali fayl qoʻshilmagan.",
+    "latestByType": "Eng soʻnggi kontent",
+    "featured": "Tanlangan kontent"
+  }
+}

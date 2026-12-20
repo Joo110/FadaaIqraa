@@ -1,0 +1,60 @@
+{
+  "watch": {
+    "title": "觀看",
+    "subtitle": "影片庫：講座、課程和紀錄片，隨時觀看。"
+  },
+  "listen": {
+    "title": "收聽",
+    "subtitle": "誦讀、課程和音訊節目，無論身在何處都陪伴著您。"
+  },
+  "live": {
+    "title": "直播",
+    "subtitle": "正在播出的頻道和直播節目。",
+    "badge": "直播中",
+    "stationsTitle": "正在播出",
+    "broadcastsTitle": "直播節目",
+    "noStations": "目前沒有頻道在直播",
+    "noStationsHint": "頻道開播，並在管理後台設定直播來源後，才會顯示在這裡。",
+    "notConfiguredTitle": "尚未設定直播來源",
+    "notConfiguredBody": "此頻道目前尚未設定直播來源。從管理後台新增後，直播就會顯示在這裡。",
+    "plannedBody": "此頻道正在籌備中，若真主意欲，即將開播。"
+  },
+  "events": {
+    "title": "活動",
+    "subtitle": "世界各地的會議、研討會和平台活動。"
+  },
+  "player": {
+    "audioTitle": "音訊播放器",
+    "play": "播放",
+    "pause": "暫停",
+    "mute": "靜音",
+    "unmute": "取消靜音",
+    "seek": "播放位置",
+    "speed": "播放速度",
+    "unavailableTitle": "媒體無法使用",
+    "unavailableBody": "尚未為此內容新增播放來源。",
+    "errorBody": "無法在瀏覽器中播放此來源。",
+    "openSource": "開啟來源"
+  },
+  "content": {
+    "searchLabel": "在內容中搜尋",
+    "typeLabel": "內容類型",
+    "allTypes": "所有類型",
+    "sortLabel": "排序方式",
+    "sort": {
+      "Latest": "最新",
+      "Oldest": "最舊",
+      "Popular": "最多人觀看",
+      "Title": "標題"
+    },
+    "empty": "此專區尚未發布任何內容",
+    "emptyHint": "內容從管理後台發布後，就會顯示在這裡。",
+    "related": "相關內容",
+    "about": "關於此內容",
+    "eventDetails": "活動詳情",
+    "openFile": "開啟檔案",
+    "fileUnavailable": "尚未為此項目新增檔案。",
+    "latestByType": "最新內容",
+    "featured": "精選內容"
+  }
+}

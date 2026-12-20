@@ -1,0 +1,60 @@
+{
+  "academies": {
+    "title": "FADAA IQRAA akademiyalari",
+    "subtitle": "Jonli darslar, yozib olingan darslar va oʻzlashtirishni kuzatish uchun yagona tizimga ega ixtisoslashgan akademiyalar.",
+    "number": "{{number}}-akademiya",
+    "courseCount": "Kurslar: {{count}}",
+    "view": "Akademiyani koʻrish",
+    "about": "Akademiya haqida",
+    "courses": "Akademiya kurslari",
+    "noCourses": "Bu akademiyada hali kurslar nashr qilinmagan",
+    "noDescription": "Bu akademiya uchun hali tavsif qoʻshilmagan."
+  },
+  "learn": {
+    "title": "Oʻrganish",
+    "subtitle": "Platforma akademiyalarining kurslari va oʻquv dasturlari — oʻzingizga qulay surʼatda.",
+    "catalogueLabel": "Kurslar roʻyxati",
+    "searchLabel": "Kurs qidirish",
+    "empty": "Hali kurslar nashr qilinmagan",
+    "emptyHint": "Kurslar boshqaruv panelidan nashr qilinishi bilan shu yerda paydo boʻladi."
+  },
+  "course": {
+    "instructor": "Oʻqituvchi",
+    "lessonCount": "Darslar: {{count}}",
+    "totalMinutes": "Davomiyligi (daqiqa): {{count}}",
+    "enrollmentCount": "Yozilgan tinglovchilar: {{count}}",
+    "about": "Kurs haqida",
+    "outline": "Kurs mazmuni",
+    "noOutline": "Bu kursga hali darslar qoʻshilmagan.",
+    "enroll": "Kursga yozilish",
+    "loginToEnroll": "Yozilish uchun tizimga kiring",
+    "enrolled": "Siz bu kursga yozilgansiz",
+    "cancelEnrollment": "Yozilishni bekor qilish",
+    "cancelConfirm": "Bu kursga yozilishingizni bekor qilmoqchimisiz?",
+    "enrollSuccess": "Endi siz kursga yozildingiz",
+    "cancelSuccess": "Yozilish bekor qilindi",
+    "progress": "Oʻzlashtirish: {{percent}}%",
+    "freePreview": "Bepul tanishuv",
+    "enrolledOnly": "Faqat yozilgan tinglovchilar uchun",
+    "completed": "Tugallangan",
+    "scheduledAt": "Mashgʻulot vaqti"
+  },
+  "lesson": {
+    "materials": "Dars materiallari",
+    "markComplete": "Darsni tugallangan deb belgilash",
+    "completedMessage": "Dars tugallangan deb belgilandi",
+    "loginRequired": "Bu darsni kuzatish uchun tizimga kiring",
+    "enrollRequired": "Bu dars kursga yozilgan tinglovchilar uchun ochiq",
+    "backToCourse": "Kursga qaytish",
+    "noContent": "Bu darsga hali kontent qoʻshilmagan."
+  },
+  "myCourses": {
+    "title": "Mening kurslarim",
+    "subtitle": "Siz yozilgan kurslar va har biridagi oʻzlashtirishingiz.",
+    "empty": "Siz hali hech bir kursga yozilmagansiz",
+    "browse": "Kurslarni koʻrib chiqish",
+    "continue": "Oʻrganishni davom ettirish",
+    "enrolledAt": "Yozilgan sana",
+    "lessonsDone": "Tugallangan darslar: {{completed}} / {{total}}"
+  }
+}

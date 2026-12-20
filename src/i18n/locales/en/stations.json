@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "FADAA IQRAA stations",
+    "subtitle": "Specialized stations arranged in clear categories, launching in turn as they become ready.",
+    "searchLabel": "Search for a station",
+    "categoryLabel": "Station category",
+    "statusLabel": "Launch status",
+    "allCategories": "All categories",
+    "liveNow": "Broadcasting now",
+    "stationCount": "Stations: {{count}}",
+    "empty": "No matching stations"
+  },
+  "card": {
+    "view": "View station",
+    "number": "Station {{number}}"
+  },
+  "details": {
+    "about": "About the station",
+    "liveTitle": "Live broadcast",
+    "contentTitle": "Station content",
+    "contentCount": "Published items: {{count}}",
+    "relatedTitle": "Stations in the same category",
+    "noDescription": "No description has been added for this station yet."
+  }
+}

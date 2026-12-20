@@ -1,0 +1,212 @@
+@import 'tailwindcss';
+@import './theme.css';
+@import './utilities.css';
+
+@layer base {
+  /*
+   * Typography per script.
+   *
+   * Arabic keeps the typography of the original design (Noto Sans Arabic). Latin, Cyrillic, Greek and Devanagari text
+   * is set in Noto Sans, Bengali in Noto Sans Bengali; all three are bundled. Chinese, Japanese and Korean use the
+   * fonts of the reader's system, listed per language: the four share code points but not glyph shapes, so the order
+   * of the families decides whether a character is drawn the Simplified, Traditional, Japanese or Korean way.
+   *
+   * Every stack ends with the other bundled fonts and the system fonts, so a word in another script inside a page,
+   * such as a station name that has not been translated yet, is still drawn with real glyphs.
+   */
+  :root {
+    --font-arabic: 'Noto Sans Arabic Variable';
+    --font-latin: 'Noto Sans Variable';
+    --font-bengali: 'Noto Sans Bengali Variable', 'Noto Sans Bengali', 'Nirmala UI', 'Kohinoor Bangla', 'Bangla Sangam MN';
+    --font-devanagari: 'Noto Sans Variable', 'Noto Sans Devanagari', 'Nirmala UI', 'Kohinoor Devanagari', 'Devanagari Sangam MN';
+    --font-hans: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'WenQuanYi Micro Hei';
+    --font-hant: 'PingFang TC', 'Hiragino Sans TC', 'Microsoft JhengHei', 'Noto Sans CJK TC', 'Noto Sans TC', 'Source Han Sans TC';
+    --font-japanese: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Meiryo', 'Noto Sans CJK JP', 'Noto Sans JP', 'Source Han Sans JP';
+    --font-korean: 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans CJK KR', 'Noto Sans KR', 'Source Han Sans KR', 'NanumGothic';
+    --font-hebrew: 'Noto Sans Hebrew', 'Arial Hebrew', 'Segoe UI', 'David';
+    --font-thai: 'Noto Sans Thai', 'Thonburi', 'Leelawadee UI', 'Tahoma';
+    --font-ethiopic: 'Noto Sans Ethiopic', 'Kefa', 'Nyala', 'Ebrima';
+    --font-system: ui-sans-serif, system-ui, 'Segoe UI', Roboto, Tahoma, sans-serif;
+
+    --font-stack-arabic: var(--font-arabic), var(--font-latin), var(--font-system);
+    --font-stack-latin: var(--font-latin), var(--font-arabic), var(--font-bengali), var(--font-system);
+    --font-stack: var(--font-stack-arabic);
+  }
+
+  html {
+    font-size: 106.25%;
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  html[dir='ltr'] {
+    font-size: 100%;
+    --font-stack: var(--font-stack-latin);
+  }
+
+  /* Right-to-left scripts other than Arabic, for languages an administrator adds. */
+  html[dir='rtl']:not([data-script='Arab']) {
+    --font-stack: var(--font-hebrew), var(--font-arabic), var(--font-latin), var(--font-system);
+  }
+
+  html[data-script='Beng'] {
+    --font-stack: var(--font-bengali), var(--font-latin), var(--font-arabic), var(--font-system);
+  }
+
+  html[data-script='Deva'] {
+    --font-stack: var(--font-devanagari), var(--font-arabic), var(--font-system);
+  }
+
+  html[data-script='Hans'] {
+    --font-stack: var(--font-latin), var(--font-hans), var(--font-arabic), var(--font-system);
+  }
+
+  html[data-script='Hant'] {
+    --font-stack: var(--font-latin), var(--font-hant), var(--font-arabic), var(--font-system);
+  }
+
+  html[data-script='Jpan'] {
+    --font-stack: var(--font-latin), var(--font-japanese), var(--font-arabic), var(--font-system);
+  }
+
+  html[data-script='Kore'] {
+    --font-stack: var(--font-latin), var(--font-korean), var(--font-arabic), var(--font-system);
+  }
+
+  html[data-script='Thai'] {
+    --font-stack: var(--font-latin), var(--font-thai), var(--font-arabic), var(--font-system);
+  }
+
+  html[data-script='Ethi'] {
+    --font-stack: var(--font-latin), var(--font-ethiopic), var(--font-arabic), var(--font-system);
+  }
+
+  /*
+   * Text marked with its own language inside a page in another language: the language selector, the translation
+   * editor of the dashboard and content shown in a fallback language. `:lang(zh)` also matches zh-TW, so the more
+   * specific Chinese rules come after it.
+   */
+  :lang(ar):not(html),
+  :lang(ur):not(html),
+  :lang(fa):not(html),
+  :lang(ps):not(html) {
+    font-family: var(--font-stack-arabic);
+  }
+
+  :lang(bn):not(html) {
+    font-family: var(--font-bengali), var(--font-latin), var(--font-system);
+  }
+
+  :lang(hi):not(html) {
+    font-family: var(--font-devanagari), var(--font-system);
+  }
+
+  :lang(zh):not(html) {
+    font-family: var(--font-latin), var(--font-hans), var(--font-system);
+  }
+
+  :lang(zh-TW):not(html),
+  :lang(zh-HK):not(html),
+  :lang(zh-Hant):not(html) {
+    font-family: var(--font-latin), var(--font-hant), var(--font-system);
+  }
+
+  :lang(ja):not(html) {
+    font-family: var(--font-latin), var(--font-japanese), var(--font-system);
+  }
+
+  :lang(ko):not(html) {
+    font-family: var(--font-latin), var(--font-korean), var(--font-system);
+  }
+
+  :lang(he):not(html) {
+    font-family: var(--font-hebrew), var(--font-latin), var(--font-system);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    font-family: var(--font-stack);
+    line-height: 1.8;
+    color: var(--color-ink);
+    background-color: var(--color-white);
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    line-height: 1.4;
+    text-wrap: balance;
+  }
+
+  a,
+  button,
+  input,
+  select,
+  textarea,
+  summary,
+  [tabindex] {
+    outline: none;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-gold);
+    outline-offset: 2px;
+    border-radius: 0.375rem;
+  }
+
+  ::selection {
+    background-color: var(--color-gold);
+    color: var(--color-deep);
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+  dialog {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    max-width: 100vw;
+    max-height: 100dvh;
+  }
+
+  dialog::backdrop {
+    background-color: rgb(8 45 38 / 0.62);
+    backdrop-filter: blur(2px);
+  }
+
+  img,
+  video {
+    max-width: 100%;
+  }
+
+  /*
+   * Fields for values that are written left to right in every language (email addresses, links, phone numbers,
+   * numbers, passwords, slugs) carry dir="ltr". In a right-to-left page the caret then starts at the left edge,
+   * where the first character will appear.
+   */
+  input[dir='ltr'],
+  textarea[dir='ltr'] {
+    text-align: left;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}

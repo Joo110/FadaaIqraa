@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "Qlobal vəqf-xeyriyyə platforması",
+    "subtitle": "Kanallar, akademiyalar, rəqəmsal kitabxana və canlı yayım İslamın mesajını dünyaya çatdıran bir platformada.",
+    "primaryCta": "İndi izlə",
+    "secondaryCta": "Kanalları kəşf et",
+    "stationsStat": "Kanallar",
+    "academiesStat": "Akademiyalar",
+    "languagesStat": "Məzmun dilləri"
+  },
+  "tiles": {
+    "label": "Platformanın bölmələri"
+  },
+  "stations": {
+    "title": "FADAA IQRAA kanalları",
+    "subtitle": "Hər bilik sahəsi üçün ixtisaslaşmış kanallar."
+  },
+  "live": {
+    "title": "İndi efirdə",
+    "none": "Hazırda canlı yayım yoxdur.",
+    "browse": "Canlı yayım səhifəsi"
+  },
+  "content": {
+    "title": "Platformadan",
+    "tabsLabel": "Məzmun bölmələri",
+    "featured": "Seçilmiş",
+    "latest": "Ən yenilər",
+    "popular": "Ən çox baxılanlar",
+    "videos": "Videolar",
+    "audio": "Audioyazılar",
+    "articles": "Məqalələr",
+    "lessons": "Dərslər",
+    "documentaries": "Sənədli filmlər",
+    "empty": "Bu bölmədə hələ heç bir məzmun dərc edilməyib"
+  },
+  "academies": {
+    "title": "FADAA IQRAA akademiyaları",
+    "subtitle": "Canlı dərslər, yazılmış dərslər və irəliləyişin izlənməsi ilə sistemli təhsil.",
+    "featuredCourses": "Seçilmiş kurslar"
+  },
+  "portals": {
+    "title": "Bilik qapıları",
+    "quran": "Tilavətlər, qiraətlər, təfsir və təfəkkür.",
+    "sunnah": "Hədis, onun şərhləri və Peyğəmbərin həyatı.",
+    "children": "Kiçik yaşlı uşaqlar üçün təhlükəsiz maarifləndirici məzmun.",
+    "library": "Mütaliə və araşdırma üçün kitablar və məqalələr.",
+    "documentaries": "Yoxlanılmış sənədli filmlər və seriallar.",
+    "atlas": "İki Müqəddəs Məscidin görməli yerləri və tarixi."
+  },
+  "events": {
+    "title": "Son tədbirlər",
+    "empty": "Hazırda dərc edilmiş tədbir yoxdur."
+  },
+  "questions": {
+    "title": "Soruş",
+    "subtitle": "Mütəxəssislərin cavablandırdığı suallar.",
+    "empty": "Hələ heç bir cavab dərc edilməyib. İlk sualı siz verin."
+  }
+}

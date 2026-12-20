@@ -1,0 +1,60 @@
+{
+  "watch": {
+    "title": "Tazama",
+    "subtitle": "Maktaba ya video: mihadhara, masomo na filamu za hali halisi za kutazama wakati wowote upendao."
+  },
+  "listen": {
+    "title": "Sikiliza",
+    "subtitle": "Visomo, masomo na vipindi vya sauti vya kukusindikiza popote ulipo."
+  },
+  "live": {
+    "title": "Moja kwa moja",
+    "subtitle": "Chaneli zinazorusha matangazo sasa na vipindi vya moja kwa moja.",
+    "badge": "Mubashara",
+    "stationsTitle": "Inarusha matangazo sasa",
+    "broadcastsTitle": "Vipindi vya moja kwa moja",
+    "noStations": "Hakuna chaneli inayorusha matangazo ya moja kwa moja kwa sasa",
+    "noStationsHint": "Chaneli huonekana hapa baada ya kuzinduliwa na chanzo chake cha matangazo kuwekwa kutoka kwenye paneli ya udhibiti.",
+    "notConfiguredTitle": "Chanzo cha matangazo bado hakijasanidiwa",
+    "notConfiguredBody": "Hadi sasa hakuna chanzo cha matangazo kilichowekwa kwa chaneli hii. Matangazo yataonekana hapa mara tu kitakapoongezwa kutoka kwenye paneli ya udhibiti.",
+    "plannedBody": "Chaneli hii inaandaliwa na itazinduliwa hivi karibuni, Mwenyezi Mungu akipenda."
+  },
+  "events": {
+    "title": "Matukio",
+    "subtitle": "Makongamano, semina na matukio ya jukwaa kote duniani."
+  },
+  "player": {
+    "audioTitle": "Kicheza sauti",
+    "play": "Cheza",
+    "pause": "Sitisha",
+    "mute": "Zima sauti",
+    "unmute": "Rejesha sauti",
+    "seek": "Nafasi ya uchezaji",
+    "speed": "Kasi ya uchezaji",
+    "unavailableTitle": "Midia haipatikani",
+    "unavailableBody": "Bado hakuna chanzo cha uchezaji kilichoongezwa kwa maudhui haya.",
+    "errorBody": "Chanzo hiki hakikuweza kuchezwa kwenye kivinjari.",
+    "openSource": "Fungua chanzo"
+  },
+  "content": {
+    "searchLabel": "Tafuta kwenye maudhui",
+    "typeLabel": "Aina ya maudhui",
+    "allTypes": "Aina zote",
+    "sortLabel": "Panga kwa",
+    "sort": {
+      "Latest": "Mpya zaidi",
+      "Oldest": "Za zamani zaidi",
+      "Popular": "Zilizotazamwa zaidi",
+      "Title": "Kichwa"
+    },
+    "empty": "Hakuna maudhui yaliyochapishwa katika sehemu hii kwa sasa",
+    "emptyHint": "Maudhui huonekana hapa mara tu yanapochapishwa kutoka kwenye paneli ya udhibiti.",
+    "related": "Maudhui yanayohusiana",
+    "about": "Kuhusu maudhui haya",
+    "eventDetails": "Maelezo ya tukio",
+    "openFile": "Fungua faili",
+    "fileUnavailable": "Bado hakuna faili iliyoongezwa kwa kipengee hiki.",
+    "latestByType": "Maudhui mapya zaidi",
+    "featured": "Maudhui yaliyoangaziwa"
+  }
+}

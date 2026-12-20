@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "Platforma botërore bamirëse vakëfnore",
+    "subtitle": "Kanale, akademi, një bibliotekë dixhitale dhe transmetim i drejtpërdrejtë në një platformë të vetme që ia çon botës mesazhin e Islamit.",
+    "primaryCta": "Shikoni tani",
+    "secondaryCta": "Eksploroni kanalet",
+    "stationsStat": "Kanale",
+    "academiesStat": "Akademi",
+    "languagesStat": "Gjuhët e përmbajtjes"
+  },
+  "tiles": {
+    "label": "Seksionet e platformës"
+  },
+  "stations": {
+    "title": "Kanalet FADAA IQRAA",
+    "subtitle": "Kanale të specializuara për çdo fushë të dijes."
+  },
+  "live": {
+    "title": "Tani në transmetim",
+    "none": "Për çastin s’ka transmetim të drejtpërdrejtë.",
+    "browse": "Faqja e transmetimit të drejtpërdrejtë"
+  },
+  "content": {
+    "title": "Nga platforma",
+    "tabsLabel": "Seksionet e përmbajtjes",
+    "featured": "I veçuar",
+    "latest": "Më të rejat",
+    "popular": "Më të shikuarat",
+    "videos": "Video",
+    "audio": "Incizime audio",
+    "articles": "Artikuj",
+    "lessons": "Mësime",
+    "documentaries": "Dokumentarë",
+    "empty": "Në këtë seksion s’është publikuar ende përmbajtje"
+  },
+  "academies": {
+    "title": "Akademitë FADAA IQRAA",
+    "subtitle": "Mësim i strukturuar me orë të drejtpërdrejta, mësime të incizuara dhe ndjekje të përparimit.",
+    "featuredCourses": "Kurse të veçuara"
+  },
+  "portals": {
+    "title": "Portat e dijes",
+    "quran": "Recitime, kiraete, tefsir dhe përsiatje.",
+    "sunnah": "Hadithi, shpjegimet e tij dhe jetëshkrimi i Profetit.",
+    "children": "Përmbajtje edukative e sigurt për fëmijët e vegjël.",
+    "library": "Libra dhe artikuj për lexim dhe kërkim.",
+    "documentaries": "Filma dhe seri dokumentare të verifikuara.",
+    "atlas": "Pikat e shquara të Dy Xhamive të Shenjta dhe historia e tyre."
+  },
+  "events": {
+    "title": "Ngjarjet më të reja",
+    "empty": "Për çastin s’ka ngjarje të publikuara."
+  },
+  "questions": {
+    "title": "Pyet",
+    "subtitle": "Pyetje të cilave u janë përgjigjur specialistët.",
+    "empty": "Ende s’është publikuar ndonjë përgjigje. Bëni ju pyetjen e parë."
+  }
+}

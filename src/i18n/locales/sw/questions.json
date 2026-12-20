@@ -1,0 +1,30 @@
+{
+  "title": "Iqraa Yas’alunak",
+  "subtitle": "Kituo cha kimataifa cha kupokea maswali na kuyajibu kupitia wataalamu.",
+  "principle": "Wataalamu hujibu maswali baada ya kupitia dalili, na jukwaa halitoi fatwa za kiotomatiki.",
+  "ask": "Uliza swali lako",
+  "archiveLabel": "Kumbukumbu ya maswali yaliyochapishwa",
+  "searchLabel": "Tafuta kwenye maswali",
+  "empty": "Bado hakuna maswali yaliyochapishwa",
+  "question": "Swali",
+  "answer": "Jibu",
+  "answeredAt": "Tarehe ya jibu",
+  "readAnswer": "Soma jibu",
+  "form": {
+    "intro": "Swali lako hufika kwa timu ya wataalamu, na majibu ya manufaa ya jumla huchapishwa bila kumtambulisha muulizaji.",
+    "subject": "Kichwa cha swali",
+    "body": "Maandishi ya swali",
+    "categoryPlaceholder": "Bila kategoria",
+    "languageAuto": "Kiotomatiki",
+    "submitted": "Swali lako limepokelewa. Utapata jibu kwenye ukurasa wa “Maswali yangu”.",
+    "languageHint": "Kwa chaguo la kiotomatiki, lugha ya kiolesura hutumika ikiwa imewezeshwa kwenye jukwaa, la sivyo lugha unayopendelea au lugha chaguo-msingi."
+  },
+  "mine": {
+    "title": "Maswali yangu",
+    "subtitle": "Hali ya maswali yako na majibu uliyopokea.",
+    "empty": "Bado hujauliza swali lolote",
+    "submittedAt": "Tarehe ya kutuma",
+    "awaiting": "Bado hakuna jibu lililofika.",
+    "rejectionReason": "Sababu ya kukataliwa"
+  }
+}

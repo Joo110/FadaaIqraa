@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "Saluran FADAA IQRAA",
+    "subtitle": "Saluran khusus yang disusun dalam kategori yang jelas, dilancarkan secara berperingkat apabila siap.",
+    "searchLabel": "Cari saluran",
+    "categoryLabel": "Kategori saluran",
+    "statusLabel": "Status pelancaran",
+    "allCategories": "Semua kategori",
+    "liveNow": "Sedang bersiaran",
+    "stationCount": "Bilangan saluran: {{count}}",
+    "empty": "Tiada saluran yang sepadan"
+  },
+  "card": {
+    "view": "Lihat saluran",
+    "number": "Saluran {{number}}"
+  },
+  "details": {
+    "about": "Tentang saluran",
+    "liveTitle": "Siaran langsung",
+    "contentTitle": "Kandungan saluran",
+    "contentCount": "Item diterbitkan: {{count}}",
+    "relatedTitle": "Saluran dalam kategori yang sama",
+    "noDescription": "Belum ada keterangan ditambah untuk saluran ini."
+  }
+}

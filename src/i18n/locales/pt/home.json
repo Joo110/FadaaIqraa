@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "eyebrow": "A plataforma global de waqf beneficente",
+    "subtitle": "Canais, academias, uma biblioteca digital e transmissão ao vivo em uma única plataforma que leva a mensagem do Islã ao mundo.",
+    "primaryCta": "Assistir agora",
+    "secondaryCta": "Explorar os canais",
+    "stationsStat": "Canais",
+    "academiesStat": "Academias",
+    "languagesStat": "Idiomas do conteúdo"
+  },
+  "tiles": {
+    "label": "Seções da plataforma"
+  },
+  "stations": {
+    "title": "Canais FADAA IQRAA",
+    "subtitle": "Canais especializados para cada área do conhecimento."
+  },
+  "live": {
+    "title": "No ar agora",
+    "none": "Não há transmissão ao vivo no momento.",
+    "browse": "Página do ao vivo"
+  },
+  "content": {
+    "title": "Da plataforma",
+    "tabsLabel": "Seções de conteúdo",
+    "featured": "Em destaque",
+    "latest": "Mais recentes",
+    "popular": "Mais vistos",
+    "videos": "Vídeos",
+    "audio": "Áudios",
+    "articles": "Artigos",
+    "lessons": "Aulas",
+    "documentaries": "Documentários",
+    "empty": "Nenhum conteúdo foi publicado nesta seção ainda"
+  },
+  "academies": {
+    "title": "Academias FADAA IQRAA",
+    "subtitle": "Aprendizado estruturado com aulas ao vivo, aulas gravadas e acompanhamento do progresso.",
+    "featuredCourses": "Cursos em destaque"
+  },
+  "portals": {
+    "title": "Portais do conhecimento",
+    "quran": "Recitações, leituras corânicas, tafsir e reflexão.",
+    "sunnah": "O hadith, suas explicações e a biografia do Profeta.",
+    "children": "Conteúdo educativo seguro para crianças pequenas.",
+    "library": "Livros e artigos para leitura e pesquisa.",
+    "documentaries": "Filmes e séries documentais verificados.",
+    "atlas": "Os marcos das Duas Mesquitas Sagradas e sua história."
+  },
+  "events": {
+    "title": "Eventos mais recentes",
+    "empty": "Nenhum evento publicado no momento."
+  },
+  "questions": {
+    "title": "Perguntar",
+    "subtitle": "Perguntas respondidas por especialistas.",
+    "empty": "Nenhuma resposta foi publicada ainda. Seja o primeiro a fazer uma pergunta."
+  }
+}

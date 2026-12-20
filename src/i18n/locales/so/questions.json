@@ -1,0 +1,30 @@
+{
+  "title": "Iqraa Yas’alunak",
+  "subtitle": "Xarun caalami ah oo su’aalaha lagu qaabilo, khabiirrana looga jawaabo.",
+  "principle": "Khabiirro ayaa su’aalaha ka jawaaba ka dib marka ay dib u eegaan daliilada, madashuna ma soo saarto fatwooyin otomaatig ah.",
+  "ask": "Weydii su’aashaada",
+  "archiveLabel": "Arshiifka su’aalaha la daabacay",
+  "searchLabel": "Ka raadi su’aalaha",
+  "empty": "Weli su’aalo lama daabicin",
+  "question": "Su’aal",
+  "answer": "Jawaab",
+  "answeredAt": "Taariikhda jawaabta",
+  "readAnswer": "Akhri jawaabta",
+  "form": {
+    "intro": "Su’aashaadu waxay gaartaa kooxda khabiirrada, jawaabaha guudna waxaa la daabacaa iyadoo aan la aqoonsan qofka su’aasha weydiiyay.",
+    "subject": "Cinwaanka su’aasha",
+    "body": "Qoraalka su’aasha",
+    "categoryPlaceholder": "Qayb la’aan",
+    "languageAuto": "Otomaatig",
+    "submitted": "Su’aashaada waa la helay. Jawaabta waxaad ka heli doontaa bogga “Su’aalahayga”.",
+    "languageHint": "Doorashada otomaatigga ah, luqadda is-dhexgalka ayaa la isticmaalaa haddii ay madasha ka daaran tahay, haddii kalena luqadda aad doorbidayso ama luqadda caadiga ah."
+  },
+  "mine": {
+    "title": "Su’aalahayga",
+    "subtitle": "Xaaladda su’aalahaaga iyo jawaabaha aad heshay.",
+    "empty": "Weli su’aal ma aadan weydiin",
+    "submittedAt": "Taariikhda la diray",
+    "awaiting": "Weli jawaab ma iman.",
+    "rejectionReason": "Sababta diidmada"
+  }
+}

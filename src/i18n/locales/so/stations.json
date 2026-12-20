@@ -1,0 +1,25 @@
+{
+  "list": {
+    "title": "Kanaallada FADAA IQRAA",
+    "subtitle": "Kanaallo takhasus leh oo loo habeeyay qaybo cadcad, kuwaas oo mid mid loo daah-furayo marka ay diyaar noqdaan.",
+    "searchLabel": "Raadi kanaal",
+    "categoryLabel": "Qaybta kanaalka",
+    "statusLabel": "Xaaladda daah-furka",
+    "allCategories": "Dhammaan qaybaha",
+    "liveNow": "Hadda baahinaya",
+    "stationCount": "Kanaallo: {{count}}",
+    "empty": "Ma jiraan kanaallo u dhigma"
+  },
+  "card": {
+    "view": "Eeg kanaalka",
+    "number": "Kanaalka {{number}}"
+  },
+  "details": {
+    "about": "Ku saabsan kanaalka",
+    "liveTitle": "Baahin toos ah",
+    "contentTitle": "Nuxurka kanaalka",
+    "contentCount": "Shayada la daabacay: {{count}}",
+    "relatedTitle": "Kanaallada isla qaybta ah",
+    "noDescription": "Weli sharraxaad looguma darin kanaalkan."
+  }
+}

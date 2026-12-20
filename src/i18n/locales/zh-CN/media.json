@@ -1,0 +1,60 @@
+{
+  "watch": {
+    "title": "观看",
+    "subtitle": "视频库：讲座、课程和纪录片，随时观看。"
+  },
+  "listen": {
+    "title": "收听",
+    "subtitle": "诵读、课程和音频节目，无论身在何处都伴您左右。"
+  },
+  "live": {
+    "title": "直播",
+    "subtitle": "正在播出的频道和直播节目。",
+    "badge": "直播中",
+    "stationsTitle": "正在播出",
+    "broadcastsTitle": "直播节目",
+    "noStations": "目前没有频道在直播",
+    "noStationsHint": "频道开播并在管理后台设置直播源后，才会显示在这里。",
+    "notConfiguredTitle": "尚未配置直播源",
+    "notConfiguredBody": "该频道目前尚未设置直播源。从管理后台添加后，直播即显示在这里。",
+    "plannedBody": "该频道正在筹备中，若真主意欲，即将开播。"
+  },
+  "events": {
+    "title": "活动",
+    "subtitle": "世界各地的会议、研讨会和平台活动。"
+  },
+  "player": {
+    "audioTitle": "音频播放器",
+    "play": "播放",
+    "pause": "暂停",
+    "mute": "静音",
+    "unmute": "取消静音",
+    "seek": "播放位置",
+    "speed": "播放速度",
+    "unavailableTitle": "媒体不可用",
+    "unavailableBody": "尚未为此内容添加播放源。",
+    "errorBody": "无法在浏览器中播放此播放源。",
+    "openSource": "打开播放源"
+  },
+  "content": {
+    "searchLabel": "在内容中搜索",
+    "typeLabel": "内容类型",
+    "allTypes": "全部类型",
+    "sortLabel": "排序方式",
+    "sort": {
+      "Latest": "最新",
+      "Oldest": "最早",
+      "Popular": "最多观看",
+      "Title": "标题"
+    },
+    "empty": "此栏目尚未发布任何内容",
+    "emptyHint": "内容从管理后台发布后即显示在这里。",
+    "related": "相关内容",
+    "about": "关于此内容",
+    "eventDetails": "活动详情",
+    "openFile": "打开文件",
+    "fileUnavailable": "尚未为此项添加文件。",
+    "latestByType": "最新内容",
+    "featured": "精选内容"
+  }
+}

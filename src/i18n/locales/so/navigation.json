@@ -1,0 +1,35 @@
+{
+  "main": {
+    "home": "Bogga hore",
+    "quran": "Qur’aan",
+    "sunnah": "Sunno",
+    "stations": "Kanaallo",
+    "academies": "Akadeemiyado",
+    "library": "Maktabad",
+    "watch": "Daawo",
+    "listen": "Dhegeyso",
+    "learn": "Baro",
+    "questions": "Weydii",
+    "live": "Toos",
+    "children": "Carruur",
+    "events": "Munaasabado",
+    "search": "Raadi"
+  },
+  "account": {
+    "login": "Soo gal",
+    "profile": "Akoonkayga",
+    "myCourses": "Koorsooyinkayga",
+    "myQuestions": "Su’aalahayga",
+    "admin": "Guddiga xakamaynta",
+    "logout": "Ka bax",
+    "viewSite": "Eeg degelka"
+  },
+  "footer": {
+    "about": "Hal madal oo isu keenta baahin toos ah, daawasho markaad rabto, kanaallo maqal ah, akadeemiyado iyo maktabado dijitaal ah.",
+    "sections": "Waaxyaha madasha",
+    "knowledge": "Waxbarasho iyo aqoon",
+    "contact": "Nala soo xiriir",
+    "follow": "Na raac",
+    "rights": "Xuquuqda oo dhan way dhawran tahay"
+  }
+}

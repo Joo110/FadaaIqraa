@@ -1,0 +1,60 @@
+{
+  "watch": {
+    "title": "Kalla",
+    "subtitle": "Ɗakin bidiyo: laccoci, darussa da fina-finan gaskiya don kallo a duk lokacin da kuke so."
+  },
+  "listen": {
+    "title": "Saurara",
+    "subtitle": "Karatun Alƙur’ani, darussa da shirye-shiryen sauti da za su raka ku a duk inda kuke."
+  },
+  "live": {
+    "title": "Kai tsaye",
+    "subtitle": "Tashoshin da ke watsawa yanzu da shirye-shiryen kai tsaye.",
+    "badge": "Kai tsaye",
+    "stationsTitle": "Ana watsawa yanzu",
+    "broadcastsTitle": "Shirye-shiryen kai tsaye",
+    "noStations": "Babu tashar da ke watsawa kai tsaye a yanzu",
+    "noStationsHint": "Tasha tana bayyana a nan bayan an ƙaddamar da ita kuma an saita tushen watsawarta daga allon sarrafawa.",
+    "notConfiguredTitle": "Ba a saita tushen watsawa ba tukuna",
+    "notConfiguredBody": "Har yanzu ba a saita tushen watsawa ga wannan tashar ba. Watsawar za ta bayyana a nan da zarar an ƙara ta daga allon sarrafawa.",
+    "plannedBody": "Ana shirya wannan tashar kuma za a ƙaddamar da ita nan ba da daɗewa ba, da yardar Allah."
+  },
+  "events": {
+    "title": "Taruka",
+    "subtitle": "Manyan taruka, tarukan ƙara wa juna sani da ayyukan dandalin a faɗin duniya."
+  },
+  "player": {
+    "audioTitle": "Mai kunna sauti",
+    "play": "Kunna",
+    "pause": "Dakatar",
+    "mute": "Kashe sauti",
+    "unmute": "Kunna sauti",
+    "seek": "Wurin kunnawa",
+    "speed": "Saurin kunnawa",
+    "unavailableTitle": "Midiya ba ta samuwa",
+    "unavailableBody": "Ba a ƙara tushen kunnawa ga wannan abun cikin ba tukuna.",
+    "errorBody": "Ba a iya kunna wannan tushen a burauza ba.",
+    "openSource": "Buɗe tushen"
+  },
+  "content": {
+    "searchLabel": "Bincika a abun ciki",
+    "typeLabel": "Nau’in abun ciki",
+    "allTypes": "Duk nau’o’i",
+    "sortLabel": "Jera bisa",
+    "sort": {
+      "Latest": "Na baya-bayan nan",
+      "Oldest": "Mafi daɗewa",
+      "Popular": "Waɗanda aka fi kallo",
+      "Title": "Take"
+    },
+    "empty": "Babu abun cikin da aka wallafa a wannan sashen tukuna",
+    "emptyHint": "Abun ciki yana bayyana a nan da zarar an wallafa shi daga allon sarrafawa.",
+    "related": "Abun ciki mai alaƙa",
+    "about": "Game da wannan abun cikin",
+    "eventDetails": "Bayanan taron",
+    "openFile": "Buɗe fayil",
+    "fileUnavailable": "Ba a ƙara fayil ga wannan abin ba tukuna.",
+    "latestByType": "Abun ciki na baya-bayan nan",
+    "featured": "Fitaccen abun ciki"
+  }
+}
