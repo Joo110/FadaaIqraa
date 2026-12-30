@@ -1,0 +1,450 @@
+# FADAA IQRAA — completed and remaining features
+
+Status on 30 December 2026 for the pair `FadaaIqraa-Backend` and `FadaaIqraa-Frontend`, after the round "Final stabilisation of the Podcast and Live Studio module". The other features of Phase 2 have not been started, as instructed.
+
+The first section below is this delivery. Section 2 is the delivery of 29 December (Phase 1 stabilisation, podcasts and live studio), requirement by requirement, brought up to date where this round changed something. Sections 3 and 4 are the earlier deliveries. Sections 5 to 7 are what is left.
+
+How to read the "Checked by" column:
+
+- **U** — unit tests (backend xUnit, frontend Vitest)
+- **I** — backend integration tests (the API in process). They ran on SQLite and on SQL Server 2022.
+- **A** — `verification/api-check.mjs` over HTTP against the running API on SQL Server 2022
+- **B** — scripted steps in a real browser (headless Chrome) on the built frontend against the running API on SQL Server 2022
+- **L** — load runs: simulated viewers of a running stream against the API on SQL Server 2022 (verification report, section 2)
+
+A requirement without a letter was implemented and not exercised by a check of its own; the text says so. "Tested" always means: tested with the means named in the verification report, which has the limits of a machine without camera, phone or screen.
+
+## This delivery (30 December 2026): final stabilisation of the Podcast and Live Studio
+
+The module of 29 December, made steadier, measured and checked harder. Nothing else was added: there is no new page, no new setting and no change to the database (no migration). The one new function is the one you asked for, podcasts in the site-wide search. The verification report has the figures behind every line of this section.
+
+| You asked for | What was done | Checked by |
+| --- | --- | --- |
+| Improve live streaming stability for larger audiences | The API does about half the work per request of a viewer and no longer slows down with the size of the audience: 6,000 simulated viewers of one stream play without a stall on the two-core test machine, where the build of 29 December left nearly all of them stalled. Recording no longer makes the stream wait. The stream is now answered alike for every viewer, so a cache or CDN in front of the API can serve one copy to all; a tested nginx configuration is in `docs/SETUP.md`, 8.1 | U, I, A, L |
+| Test concurrent viewers and longer broadcasts | Up to 9,000 simulated viewers; a real browser among 300 and among 2,000 simulated ones; a broadcast of one hour from a real browser, on air throughout, with a complete recording of 3,618 seconds and three renewals of the session on the way | L, B |
+| Verify recording integrity after connection interruptions | A broadcast now survives close to two minutes without a connection (107 seconds were tried), a connection that is too slow, a restart of the API and an outage of the database without losing a second of its recording. Verified with a camera picture that numbers its seconds | U, I, A, B |
+| Test real camera and microphone broadcasting where possible | No physical device exists in the workspace. With Chrome's synthetic devices: three cameras and microphones changed on air, a camera fed from a file with known content, and a camera that changes its picture size by itself. The last case broke the broadcast before and is handled now | U, B (synthetic devices) |
+| Verify YouTube and Vimeo playback | **Not possible**: the workspace cannot reach either provider. Everything up to the provider's frame was verified, and the rules for recognising addresses were made one for both sides | U, I, A, B (up to the frame) |
+| Improve mobile compatibility | A turned phone, a screen that stays awake, a player that retries, a player that fits a phone held sideways, notices for a slow connection and for sound older iPhones cannot play, fewer requests from watch pages | U, B (phone sizes in Chrome; no real phone) |
+| Add podcasts to the global search | Podcasts and episodes are found by the search of the header | U, I, A, B |
+| Preserve all existing functionality | All earlier tests and browser workflows pass on the final build | U, I, A, B |
+
+**What a person sees that is new**
+
+- In the studio: a notice when more than five seconds of the broadcast wait to be sent ("the connection is slow…"), and a notice on a computer that can only send Opus sound, which older iPhones cannot play. A turned phone gives viewers a break of two to three seconds instead of a broken picture.
+- On the search page: two more groups of results, podcasts and episodes.
+- On a phone held sideways: the player and the studio's preview fit the screen.
+- For viewers: a live stream that is interrupted is taken up again by the player on every browser, also on those that play HLS themselves.
+
+**What changed in the API, all of it additions**
+
+| Address | Change |
+| --- | --- |
+| `GET /search` | two more lists in the answer, `podcasts` and `episodes` |
+| `GET /live-broadcasts/{id}/state` | `pollSeconds`: how long a watch page should wait before it asks again (4 to 12, by the size of the audience) |
+| `POST /admin/live-broadcasts/{id}/start` | `ingestTimeoutSeconds`: how long the API waits for a silent broadcast before it ends it |
+| `POST /admin/live-broadcasts/{id}/segments` | one request may carry several parts of the recording, in order |
+| `GET /live/{id}/index.m3u8`, `…/p{part}/init.mp4`, `…/s{number}.m4s` | answered alike for every caller: `Access-Control-Allow-Origin: *`, no `Vary`, no `Content-Language`. Every other address keeps the origins of `Cors:AllowedOrigins` |
+
+**How the studio behaves on a bad connection now**
+
+- What cannot be sent waits in order: as much of the broadcast as the API will still take after a silence (120 seconds unless `Live:IngestTimeoutSeconds` says otherwise) and at most 96 MB. It is counted by the time it took to record, so the notice in the studio shows real seconds. When the connection is back they are sent several at a time (up to eight parts or 6 MB per request), so the broadcast has caught up within a second or two.
+- A request that got no answer is sent again unchanged until the API has it. Nothing arrives twice, nothing is skipped.
+- After a restart of the API the same recording goes on in a new session; nothing that waited is thrown away.
+- Beyond the limit, which only a connection that stays too slow can reach, the studio does not try to catch up: it continues from now, with a cut in the recording. After 120 seconds without anything arriving the API ends the broadcast and keeps the recording up to there.
+- Ending a broadcast waits for what has not been sent yet, for as long as the API keeps accepting it.
+
+**Interface texts**: two new texts in the dashboard, in all 30 languages (688 dashboard texts and 552 public ones per language). Arabic and English were written; the 28 others are machine drafts, as before.
+
+**Defects found and fixed in this round**: nine in what was delivered on 29 December and one in this round's own new code, listed in the verification report, section 10. The ones that matter most: the stream stalled for nearly every viewer at 6,000 viewers; behind a cache or CDN viewers could be refused parts of the stream; a database outage or a restart of the API on air cost part of the recording; a camera that changed its picture size broke the broadcast until its end.
+
+## 1. Summary
+
+| Area | State |
+| --- | --- |
+| Everything the platform had before this round | Kept. All earlier tests and browser workflows pass on the final build, now on SQL Server |
+| **SQL Server** | **Run for the first time**: migrations, integration tests, the whole API check, the browser workflows, and the upgrade of a database from the MVP with its data |
+| Phase 1 stabilisation | Done; two defects that only SQL Server could show were found and fixed (2.2) |
+| Mobile home page performance | Improved and measured: Lighthouse mobile 63–74 → 85–89 with picture banners, 89 → 95 without (2.1) |
+| Podcast section, public and dashboard | Done and tested end to end |
+| Live studio (camera and microphone of the browser) | Done. A real broadcast was sent from the studio page and played by separate browsers; the camera was Chrome's synthetic one (2.4, 2.9) |
+| **Stability of the live studio** (this delivery) | Measured with thousands of simulated viewers, a broadcast of one hour and recordings checked second by second after interruptions; nine defects of the earlier delivery found and fixed (first section) |
+| Podcasts in the site-wide search (this delivery) | Done |
+| External live streams | Done. HLS tested end to end with a real live stream; YouTube and Vimeo implemented, playback not testable here (2.5) |
+| Recording, and recording into podcast episode | Done and tested end to end |
+| Interface texts of the new sections in 30 languages | Done; 28 of them are machine drafts awaiting review |
+| Other Phase 2 features, Phases 3 to 5 | Not started |
+
+## 2. This delivery
+
+### 2.1 Phase 1 stabilisation (brief, section 1)
+
+| Requirement | State | Evidence |
+| --- | --- | --- |
+| Build the entire backend | Done | Debug and Release, 0 warnings, 0 errors; also from the delivered archive in an empty folder |
+| Generate and verify all EF Core migrations | Done | Eight migrations; no pending model changes; applied to SQL Server by the tool, by the application and by the SQL scripts, each ending in the same schema line for line |
+| Test the backend against SQL Server | Done | 104 integration tests on SQL Server 2022; 687 checks over all 209 endpoints against the API on SQL Server |
+| Connect the frontend to the real backend and SQL Server | Done | Every browser check of this round ran against `FadaaIqraa.API` (Release build, Production settings) on SQL Server |
+| Run all backend, frontend, integration and browser tests | Done | Backend 211 + 104 (+ 104 on SQL Server); frontend 400; browser 328 scripted steps and the page sweeps (verification report) |
+| Resolve all remaining Phase 1 issues | Done for defects; the open feature items are listed in section 5.2 with the reason for each | 2.2 |
+| Improve mobile home page performance | Done | Measured before and after on the same machine, alternating: `docs/PERFORMANCE.md`, first section |
+| Preserve all existing features and the current visual identity | Done | No page was redesigned; the earlier browser workflows (293 steps) pass unchanged |
+
+**The upgrade of existing data** was tried in earnest: a database created by the original MVP code, filled through the MVP's own API (40 stations, members, content, a question), was upgraded on SQL Server with `dotnet ef database update` and, separately, with the SQL scripts. Every column of every table the MVP had holds the same values afterwards; members sign in with their old passwords; the whole API check passes on the upgraded database.
+
+**Mobile home page.** What changed: the page no longer starts downloading pictures further down while the first banner picture is still on its way; cards in sideways rows ask for a picture of the size they are shown at instead of a larger one; and the sections under the first screen are drawn after the first paint instead of with it. Measured with picture banners: largest picture 4.9 s → 2.8 s and blocking time 590–865 ms → 318–424 ms on Lighthouse's simulated phone; on a throttled connection (slow 4G, processor four times slower) 2.9–3.4 s → 2.5 s and 321–448 ms → 61–92 ms. The target of 90 on the simulated phone is met without banners (95) and narrowly missed with two picture banners (85 and 89 in two series).
+
+### 2.2 Found and fixed in this round
+
+| Finding | How it was found | Fix |
+| --- | --- | --- |
+| The SQL scripts in `database/` failed when run with `sqlcmd -i` as the setup guide said: error 1934, nothing created. `sqlcmd` starts with `QUOTED_IDENTIFIER OFF`, and SQL Server refuses to create a filtered index in that state. `dotnet ef database update` was never affected. | Running the scripts on SQL Server for the first time | Each script now sets the session options it needs and runs with `XACT_ABORT ON`; the two scripts that hold native language names carry a byte order mark; the documented command has `-b -f 65001`. All four scripts were then run with `sqlcmd` from every state they are meant for. |
+| A request whose visitor had left (page closed, navigation) was logged as an unhandled error with a stack trace and answered with 500. SQL Server reports a cancelled command differently from SQLite. | The API log of the browser runs on SQL Server | Such requests are recognised, logged as one information line and answered with 499; EF Core's connection errors are logged as warnings. Three tests. |
+| Changing the quality or the camera while on air did not change the picture viewers received. Chrome's recorder keeps the format the camera was first opened with. | The browser workflow, which checks the size of the picture the viewer gets | The studio releases the camera before opening it again, or applies the new size to the running camera. Unit tests and the workflow. |
+| The studio reported "reconnecting" twice for one interruption | A new unit test | Reported once per change |
+| The dashboard's control buttons of the studio left the screen on a phone | Screenshots at phone width | Laid out as a grid on narrow screens |
+
+### 2.3 Podcast section (brief, section 2)
+
+| Requirement | State | Notes | Checked by |
+| --- | --- | --- | --- |
+| A dedicated podcast section on the public site and a management module in the dashboard | Done | Public: `/podcasts`, `/podcasts/{podcast}`, `/episodes/{episode}`. Dashboard: Podcasts, the episodes of a podcast, Podcast categories | U, I, A, B |
+| Create, edit, delete and publish podcasts | Done | A podcast is a draft until it is published; unpublishing hides its episodes | U, I, A, B |
+| Podcast series and individual episodes | Done | A podcast is the series; an episode belongs to one podcast and can carry a season and an episode number | I, A, B |
+| Upload audio files | Done | MP3, M4A, AAC, OGG, WAV, FLAC and WebM audio; recognised by content, not by name; 500 MB by default (`Media:MaxFileUploadBytes`); progress bar; the duration is read from the file | U, I, A, B |
+| Upload video files | Done | MP4, MOV, WebM and OGV; same rules. The file is stored and served as uploaded: there is no transcoding, so a visitor's browser must be able to play the format (MP4 with H.264 plays everywhere) | U, A, B |
+| External audio and video addresses | Done | A direct link to a media file, an HLS playlist, or a YouTube or Vimeo link | U, I, A, B (media file) |
+| Upload cover images | Done | For podcasts and for episodes, through the existing image field with crop and library | B |
+| Titles, descriptions, hosts, guests and categories | Done | Presenters on the podcast, guests on the episode, categories shared with live broadcasts | I, A, B |
+| Schedule episode publication | Done | The episode appears by itself at the chosen time | U, I, A, B |
+| Mark episodes as featured | Done | Podcasts as well | I, A, B |
+| Reorder episodes | Done | With the arrows of the dashboard list | I, A, B |
+| Multilingual content across all 30 languages | Done | Titles and descriptions of categories, podcasts, episodes and broadcasts can be entered in every content language, with the existing translation editor; visitors get their language with fallback to Arabic. The interface texts of the section exist in all 30 languages | U, I, A, B (Arabic and English) |
+| Play counts | Done (added) | Counted when playback starts; drives "Most played episodes" | I, A, B |
+
+### 2.4 Live studio (brief, section 3)
+
+Everything in this table was exercised in a browser with Chrome's synthetic camera and microphone. "B" therefore means: the software path works from the studio page to the viewer's screen. It does not mean that a physical device was involved; see 2.9.
+
+| Requirement | State | Notes | Checked by |
+| --- | --- | --- | --- |
+| Broadcast from the computer or phone, camera and microphone, without external software | Done | The studio page of the dashboard; nothing to install | B (computer) |
+| Select a camera and microphone | Done | Lists of the devices the browser reports; a change on air is applied without ending the broadcast | U, B (three synthetic cameras and three microphones, changed on air) |
+| Preview the camera before going live | Done | Nothing is sent before "Go live" | B |
+| Enable or disable the camera and microphone | Done | Also on air | U, B |
+| Broadcast title and description, thumbnail, category | Done | In the broadcast's form, with translations | I, A, B |
+| Start and stop live broadcasts | Done | | U, I, A, B |
+| Schedule upcoming broadcasts | Done | A broadcast with a start time is listed under "Upcoming broadcasts". A camera broadcast still needs its person to press "Go live"; an external one starts and ends by its times | I, A, B |
+| Monitor connection status | Done | "Connecting", "On air", "Reconnecting", "Broadcast stopped" in the studio; "Signal received" or "No signal" in the dashboard list | U, B |
+| Current number of viewers | Done | In the studio, in the dashboard and on the watch page; the highest number is kept | I, A, B |
+| Reconnect automatically after temporary interruptions | Done | Parts that could not be sent are sent when the connection returns; after a longer break the stream restarts by itself; viewers continue | U, I, B (31 and 107 seconds without a connection, a connection too slow for the picture, restarts of the API and of SQL Server on air: no second of the recording lost) |
+| Record broadcasts | Done | Switch per broadcast; the recording is a complete HLS recording in the media storage | I, A, B (checked with ffprobe) |
+| Convert recorded broadcasts into podcast episodes | Done | A draft episode with the texts, translations and thumbnail of the broadcast | I, A, B |
+| The broadcast must actually reach public viewers | Done | Played by a separate browser process on a computer-sized and a phone-sized screen, about six seconds behind the camera | B |
+| Choice of quality (360p, 720p, 1080p) | Done (added) | To fit the connection of the device that sends | U, B |
+| Take a broadcast over from another window or device | Done (added) | "Continue the broadcast here" | U, I, B |
+
+### 2.5 External live streaming (brief, section 4)
+
+| Requirement | State | Notes | Checked by |
+| --- | --- | --- | --- |
+| HLS (`.m3u8`) streams | Done | Played by the platform's player | U, I, A, B (a real live stream from another origin) |
+| YouTube Live | Done, **playback not tested** | The link is recognised and shown in YouTube's own frame (the privacy-enhanced address). YouTube cannot be reached from the workspace, so the frame was created with the right address and its content never loaded | U, I, A, B (recognition and address only) |
+| Other providers | Vimeo (videos and events) and direct links to media files. **Others are not supported** (Facebook, Twitch and so on): their address is refused when saving, rather than accepted and not played | U, I, A; B (media file) |
+| Add and edit live stream addresses | Done | | I, A, B |
+| Preview supported streams | Done | Inside the form, before saving | B (HLS) |
+| Set broadcast status | Done | Scheduled, on air, ended | I, A, B |
+| Schedule start and end times | Done | The server sets an external broadcast on air and ends it at its times | I, A |
+| Upload thumbnails | Done | | B |
+| Publish or unpublish broadcasts | Done | "Show" and "Hide" | I, A, B |
+| Switch between camera and external stream | Done | In both directions, also on air; viewers follow without reloading | I, A, B |
+
+### 2.6 Public podcast and live section (brief, section 5)
+
+| Requirement | State | Notes | Checked by |
+| --- | --- | --- | --- |
+| Live now, Upcoming broadcasts, Previous broadcasts | Done | On `/live` and on the podcast page; a section without content is not shown | U, I, A, B |
+| Latest episodes, Featured podcasts, Popular episodes, Podcast categories | Done | Also "Featured episodes" and "All podcasts" | U, I, A, B |
+| Audio and video players | Done | The existing players, extended: HLS, files, YouTube and Vimeo frames; one player at a time, nothing loaded before play | U, B |
+| Live indicators | Done | On cards, on the watch page, in the header of the home page section | U, B |
+| Podcast and episode details pages | Done | | U, B |
+| Search and filtering | Done | Episodes by text, category, audio or video, latest or most played. The site-wide search of the header does not include podcasts yet | U, I, A, B |
+| Responsive mobile and desktop layouts | Done | | B, page sweep at 390, 768 and 1440 px |
+| The home page shows active live broadcasts by itself | Done | A section directly under the opening of the home page while a broadcast is on air, whatever sections the page is set to show; gone when none is | U, I, B |
+| The watch page follows the broadcast | Done (added) | Scheduled → on air → recording, and a change of source, without reloading | U, B |
+
+### 2.7 Administration and permissions (brief, section 6)
+
+| Requirement | State | Notes | Checked by |
+| --- | --- | --- | --- |
+| Only authorised administrators start and manage broadcasts | Done | Six permissions: `podcasts.view`, `podcasts.manage`, `podcasts.publish`, `live.view`, `live.manage`, `live.broadcast`. Enforced by the API; the dashboard only follows | I, A, B (a member gets 403 on five calls and the "not permitted" page) |
+| Normal users watch published broadcasts | Done | No account needed | I, A, B |
+| Full podcast and broadcast management in the dashboard | Done | | B |
+| Validation and error handling | Done | In the forms and on the server; refusals carry a code and a translated message | U, I, A |
+| Activity logging | Done | Every change of a category, podcast, episode or broadcast, including starts, stops, source switches and schedule events | I, A, B (rows counted in SQL Server) |
+
+### 2.8 Technical requirements (brief, section 7)
+
+| Requirement | State |
+| --- | --- |
+| .NET backend, Clean Architecture | Done. Entities and rules in Domain, services in Application, storage and persistence in Infrastructure, controllers and the worker in API; no new dependency |
+| React and TypeScript frontend | Done. One new dependency was already there (hls.js); none was added |
+| SQL Server, EF Core migrations | Done. One additive migration, `AddPodcastsAndLive`; run on SQL Server |
+| All 30 supported languages, RTL and LTR | Done. 210 new interface texts in each language; pages checked in all 30 for missing texts, direction and overflow |
+| Light and dark modes | Done. Contrast and accessibility checks in both |
+| Responsive design; the existing platform design | Done. The new pages are built from the existing components |
+| Integrate with the existing media library | Done. Audio and video files are library items with their own tabs, usage and delete protection; covers and thumbnails use the existing image field |
+| No mock implementations | Done. Nothing in the delivery simulates a stream, a viewer or a recording |
+
+### 2.9 What the live studio does not do, and what was not tested
+
+**By design, in this version**
+
+- One quality per broadcast, chosen by the broadcaster; no adaptive bitrate and no transcoding.
+- A delay of six to ten seconds. No real-time conversation with viewers; no chat.
+- The stream is held in the memory of one API process: one instance, or the live addresses routed to one instance. The price of needing no media server.
+- Broadcasting needs a browser that records MP4 with H.264: Chrome and Edge 126 or later, Safari. Not Firefox, which can watch.
+- Screen sharing, several cameras at once, overlays and guests by link are not part of the studio.
+- A camera broadcast that has ended cannot go on air again; a new broadcast is created.
+- The recording keeps what was sent. Since 30 December an interruption of the studio's connection of close to two minutes, a slow connection, a restart of the API and an outage of the database leave no cut; a change of camera, microphone or quality, a turned phone and a reloaded studio page leave a cut of two to three seconds, and a longer interruption a longer one.
+- A recording in which the camera, the microphone or the quality was changed consists of several parts. Browsers play it through; tools built on `ffmpeg` read only its first part correctly (verification report, 4.4).
+
+**Not tested, because the workspace cannot**
+
+- A physical camera and microphone, on any computer.
+- Any phone, as camera or as viewer. "Phone" in the checks means Chrome at the size of a phone screen.
+- Safari, Firefox and Edge, as broadcaster or as viewer.
+- iPhone playback of a stream sent from Chrome on Linux (Opus sound).
+- YouTube and Vimeo playback.
+- More than one real viewer at a time (thousands were simulated); a broadcast longer than one hour.
+- A real network between broadcaster, server and viewers: everything ran on one machine. Interruptions were made by switching the browser's network off and slowing its upload.
+- A commercial CDN in front of the stream; nginx was used as the cache.
+
+How to try each of these is in `docs/SETUP.md`, section 6.
+
+## 3. Earlier deliveries
+
+### 3.1 Added on 29 December (second delivery)
+
+| Item | What it is | Checked by |
+| --- | --- | --- |
+| Session renewal | Two page loads in quick succession, or a duplicated tab, no longer end the session. The server accepts a refresh token that was exchanged a moment ago once more (`Auth:RefreshTokenReuseGraceSeconds`, 30 seconds by default, 0 switches it off); every reason to distrust the session closes that window at once. | U, I, A, B |
+| Early request for the home data | The first page asks the API for the home data while its scripts are still loading and tells the browser about the first banner picture. | U, B, measured |
+| A member's own profile picture | Uploaded, replaced and removed on the account page; shown in the header; personal, not part of the media library. | U, I, A, B |
+| Picture of a channel category | In the category form; shown on the channels page. | U, I, A, B |
+| Content rows on the home page | Rows composed by hand or filled automatically, with title, order, schedule and translations. | U, I, A, B |
+| S3 storage against an emulator | The whole API check with images in an S3-compatible emulator. Repeated in this round with the audio and video files of episodes and the recording of a live broadcast in the bucket (687 checks). | A |
+
+### 3.2 Restored on 28 December
+
+These were in the frontend delivered on 15 December and missing from `FadaaIqraa-Frontend-Multilingual-Final`. They were brought back on the multilingual contract and translated into all 30 languages.
+
+| Feature | Where | Checked by |
+| --- | --- | --- |
+| A list of all lessons: choose a course, see and manage its lessons, publish and unpublish | Dashboard → Lessons (`/admin/lessons`) | U (6), B (6) |
+| The digital library as its own dashboard section: content limited to books and articles, with its own "add" | Dashboard → Digital library (`/admin/library`) | U (8), page sweep |
+| The suggested structure of station categories: a preview of eleven categories for the forty stations, applied through the API with one confirmation; the public station page hides categories without stations | Dashboard → Station categories; public `/stations` | U (6), B (5) |
+
+## 4. Phase 1, item by item
+
+### 4.1 Performance (brief, section 2)
+
+**Frontend**
+
+| Requirement | State | Notes | Checked by |
+| --- | --- | --- | --- |
+| Lazy loading of pages and components; route-based code splitting | Done | Every route except the home page is loaded on demand; the dashboard, the form libraries, the crop dialog, the library picker and hls.js are separate files | measured (`docs/PERFORMANCE.md`) |
+| Load images only when necessary | Done | Images below the first screen load when they come near it | B |
+| WebP and AVIF | Partly | Every uploaded image is stored and served as WebP. AVIF is not produced: the image library the backend uses (SkiaSharp) has no AVIF encoder. | I, B |
+| Responsive image sizes | Done for uploaded images | Six widths are stored; the browser picks one through `srcset` and `sizes`. An image given by an external address is shown as it is. | U (5), B |
+| Image placeholders while loading | Partly | The place of an image is held at its final size on a neutral ground, so nothing moves when it arrives. There is no blurred preview. | measured (layout shift) |
+| Avoid unnecessary re-renders, dependencies and large libraries on the home page | Done | The home page needs 7 script files (185 kB with Brotli); no new runtime dependency was added to the frontend in Phase 1 | measured |
+| Cache frequently accessed data; prevent duplicate requests | Done | Server data is cached and deduplicated by TanStack Query; public settings are shown from the last visit while they are fetched again | U |
+| Pagination and infinite scrolling | Pagination done | Lists are paged everywhere, including the media library. There is no infinite scrolling. | U, B |
+| Cancel outdated search requests; debounced search | Done | As in the received version | U |
+| No video loaded before play; no autoplay on the home page; one player at a time | Done, with one qualification | The home page has no player. Players ask the browser for the file's metadata only (`preload="metadata"`) until play is pressed; hls.js is fetched only on a page that plays an HLS stream. | B |
+| Slow connections and low-end phones | Measured and improved in this round | Loads were measured with a slow 4G profile and a slowed processor before and after the change of this round (2.1); see the performance report | measured |
+
+**Backend**
+
+| Requirement | State | Notes | Checked by |
+| --- | --- | --- | --- |
+| Asynchronous code, DTO projections, `AsNoTracking`, pagination, cancellation tokens | Done | As in the received version; the new services follow the same rules | I |
+| Avoid N+1 queries | Done | New lists (media usage counts, subchannel counts, banner stations) are single queries | I |
+| Appropriate caching | Done | Server-side cache of the 28 anonymous read endpoints (21 before this round), dropped on any successful write; the playlist, segments and state of a live broadcast are never cached | I (10), A |
+| Avoid returning unnecessary data; optimise response times | Done | Responses are compressed with Brotli or gzip, except on the authentication endpoints | I, A, measured |
+| Database indexes where necessary | Done for what was added | New foreign keys and lookups are indexed: the parent of a station, the links of a station, images by address token, by date and by kind, banners by state and order, sections by key | schema comparison |
+| Optimise SQL Server queries | Run on SQL Server; not tuned beyond the indexes above | Every query of the tests, the API check and the browser workflows now runs on SQL Server 2022 without an error; the one warning EF Core writes is at the first start, when it looks for a database that does not exist yet. Timed on SQL Server on the test machine: without the cache, lists and lookups take 1.4 to 11.8 ms, the data of the podcast page 27 ms and the data of the home page 57 ms; from the cache, 0.2 to 0.5 ms (`docs/PERFORMANCE.md`). No query plan was studied and no load test was made. | I, A, B |
+| Background processing must not block requests | Done for what exists | One background worker (new in this round) looks every five seconds for scheduled external broadcasts to start or end and for camera broadcasts whose studio is gone; it runs beside the requests and a failure of one pass is logged and tried again. Image conversion still runs inside the upload request and occupies one processor core while it lasts: about 1.7 seconds for a 12-megapixel photo with its six copies on the two-core test machine. Audio and video files are copied to the storage as they are, without conversion. | I, measured |
+
+**Targets**
+
+| Target | State |
+| --- | --- |
+| Lighthouse performance 90 or more on desktop | Met on every page measured (98 to 100); figures and conditions in `docs/PERFORMANCE.md` |
+| Prevent layout shifts | Met on the pages measured (cumulative layout shift between 0.000 and 0.032). One shift that the early request introduced on slow connections was found by measuring and removed before delivery. |
+| Lighthouse performance on a phone (not a target of the brief, which names desktop; asked for in this round) | Home page without banners: 95. With two picture banners: 85 and 89 in two series, up from 63 and 74. Largest picture after 2.8 s instead of 4.9 s on Lighthouse's simulated phone. Figures, conditions and what limits the rest: `docs/PERFORMANCE.md`, first section |
+| Measure before and after | Done for the frontend (received build against this build) and for the backend's cached reads |
+
+### 4.2 Interface (brief, section 3)
+
+The brief asks to improve the existing design without replacing it. What was done is listed; no page was redesigned.
+
+| Item | State | Checked by |
+| --- | --- | --- |
+| Light and dark themes, chosen by the visitor or following the device, in the public site and the dashboard | Done | U, B, page sweep in both themes |
+| Text contrast at WCAG AA in both themes | Done on the pages audited; see the report for which | contrast audit |
+| Dashboard: collapsible sidebar, breadcrumbs on every page, theme switch in the phone drawer | Done | U, B |
+| No horizontal overflow, correct direction, no untranslated text, on every page in all 30 languages | Done at 1440 px in all 30 languages, and at phone and tablet width in a sample | page sweep |
+| Loading, empty and error states on the new pages | Done | U, B |
+| Consistent cards, spacing and typography across the new pages | Done by reusing the existing components; judged from screenshots, not by a designer | screenshots |
+| A full visual redesign in the manner of streaming platforms | Not done | Out of scope of "do not drastically change the current design"; needs a design decision first |
+
+### 4.3 Channels and subchannels (brief, section 4)
+
+| Requirement | State | Notes | Checked by |
+| --- | --- | --- | --- |
+| Main channels with subchannels, managed dynamically | Done | Two levels | U (15), I (12), A, B (12) |
+| Name, description, logo, cover image | Done | Logo and cover are uploaded or picked from the library | B |
+| Parent channel | Done | With the rules: no third level, not its own parent, a channel with subchannels cannot become one | I, A, U |
+| Live stream | Done | As before: a stream address and the launch status | B |
+| Videos, programmes, lectures | Done as one content list | The channel page lists the channel's content with filters by type and by the channel's programmes (its sections). There are no separate "programmes" and "lectures" rows. | B |
+| Categories | Done | A subchannel takes and follows the category of its main channel | I, A |
+| Available languages | Done | The languages of the channel's published content | I |
+| Views | Done | The sum of the views of the channel's content | I |
+| Display order, and reordering from the dashboard | Done | Arrows in the list of main channels or of one channel's subchannels | U, A, B |
+| Publication status; activate, deactivate, publish | Done | Visible or hidden, and planned or launched. Hiding a main channel hides its subchannels and their content. | I, A, B |
+| Social media links | Done | Website, YouTube, X, Facebook, Instagram, Telegram, WhatsApp, TikTok | U, I, A, B |
+| Create, edit, delete | Done | A channel that still has subchannels cannot be deleted | I, A, B |
+| A page for every main channel and subchannel: cover, logo, information, live broadcast, content, related subchannels | Done | A subchannel's page names its main channel and links back | U, B |
+| **Followers and the follow button** | **Not done** | Needs the following module of Phase 2. No button is shown. | — |
+| **Free or premium access** | **Not done** | Needs the subscription module of Phase 2. No mark is shown. | — |
+| Featured, latest and popular videos as separate rows on the channel page | Not done | The content list can be ordered by latest or most viewed instead | — |
+
+### 4.4 Image upload and media management (brief, section 5)
+
+**Where images can be uploaded**
+
+| Place | State | Notes |
+| --- | --- | --- |
+| Main channel and subchannel logos, channel covers | Done | |
+| Home page banners | Done | |
+| Video thumbnails, lecture thumbnails, programme covers | Done | The picture of a content item of any type, and of a course |
+| Academy logos (and covers) | Done | |
+| Profile pictures | Done | Staff upload a user's picture from the dashboard. Every signed-in person, members included, uploads their own on the account page; it is shown in the header. A member's picture is personal: it is not listed in the media library and is deleted when replaced or removed. |
+| Branding logos of the platform | Done | The favicon stays an address, because uploads are stored as WebP |
+| Promotional images | Done | Any image can be uploaded to the library as "general" or "banner" and used by address |
+| Category images | Done for channel categories; not for the other two kinds | A channel category has a picture, shown beside its heading on the channels page. Content sections and question topics have none: no page of the current design would show it, and a field without a place to appear would be decoration in the data only. |
+| Lecturer pictures, learning path covers, subscription package images, competition covers | Not applicable yet | These features belong to Phases 2 to 4. The upload field and the storage are ready for them. |
+
+**The upload experience**
+
+| Requirement | State | Notes | Checked by |
+| --- | --- | --- | --- |
+| Upload from the device | Done | | U, B |
+| Drag and drop | Done | On every image field and on the library page | U, B |
+| Preview before uploading | Done where the image is cropped | The crop dialog shows the picture before anything is sent. The two branding logos and uploads made directly in the library are sent as chosen, without a preview step. | U, B |
+| Progress indicator | Done | | U, B |
+| Replacement and removal | Done | | U, B |
+| Cropping | Done | Square for logos and profile pictures, 16:9 for covers and thumbnails, 21:9 for banners; drag and zoom | U, B |
+| Resizing | Done on the server | Longest side limited to 2560 px, plus the smaller copies | I, B |
+| File size and file type validation | Done | In the browser before sending, and on the server by the content of the file | U, I, A, B |
+| Clear success and failure messages | Done | In all 30 languages | U, B |
+| Dimension recommendations | Done | Shown under each field for its kind | U |
+| JPG, JPEG, PNG, WebP | Done | | I, B |
+| External addresses as an optional alternative | Done | | U, B |
+
+**Storage**
+
+| Requirement | State | Notes | Checked by |
+| --- | --- | --- | --- |
+| Local storage for development | Done | | I, A, B |
+| AWS S3 or compatible storage for production | Done; run against an emulator, **not against AWS itself** | The complete API check passed with images stored in an S3-compatible emulator (moto 5.2.7): upload, smaller copies, content type and cache header as served, replace, delete. The bucket has to allow public reads (setup guide, section 7). | U (3, `S3MediaStorageTests`), A |
+| Configurable providers; no code change to switch | Done | `Media:Provider`. For images that already exist, copy the files and call the address update once (backend README). | I, A |
+| Automatic optimisation, WebP conversion | Done | | U (13), I |
+| Thumbnails and multiple sizes | Done | 160, 320, 640, 960, 1280 and 1920 px | U, I, B |
+| Unique file names | Done | A random folder per image | I |
+| Image metadata | Done | Dimensions, sizes, format, description, kind, who uploaded it and when. Camera metadata is removed from the file. | I |
+| Cleanup of unused files | Done on demand; automatic for personal pictures | Files are removed when an image is deleted or replaced; the library lists the images nothing uses and deletes them when asked. A member's own picture is removed by itself when it is replaced or taken away. | I, A, B |
+| CDN compatibility | Done | A public base address, unchanging file names, a one-year cache header. Not run behind a real CDN. | I |
+| No image bytes in SQL Server | Done | The database holds one row of metadata per image | schema |
+
+**Media library**
+
+| Requirement | State | Checked by |
+| --- | --- | --- |
+| Browse, search, filter by type, preview | Done | U (16), I, A, B (28 in all for upload and library) |
+| Upload several images | Done | U, B |
+| Reuse an existing image | Done | U, B |
+| Replace an image everywhere | Done | U, I, A, B |
+| Delete unused images | Done | U, I, A, B |
+| Dimensions, file sizes, where an image is used | Done | U, I, A, B |
+| Lazy loading and pagination | Done | U, B |
+| Validation on the backend; only authorised users | Done | I, A, B |
+
+### 4.5 Home page (brief, section 6)
+
+| Requirement | State | Notes | Checked by |
+| --- | --- | --- | --- |
+| Hero banner: image, title, description, "Watch now", "Learn more" | Done | | U (18), I (18), A, B (12) |
+| Hero banner: live indicator | Done | Shown only while the linked channel is live and has a stream | I, U |
+| Hero banner: content category | Partly | The banner shows the linked channel, not a category | U |
+| Hero banner: premium indicator | Not done | Optional in the brief; needs Phase 2 | — |
+| Banners controlled by administrators, with scheduling and manual order | Done | | I, A, B |
+| No heavy video background | Done | Banners are pictures | — |
+| Sections: reorder, enable and disable, schedule | Done | For the six sections of the home page | U, I, A, B |
+| Sections: select featured content | Done, as before | Through the "featured" mark of a content item | B |
+| Sections: number of displayed items | Done, as before | In the settings, for stations and the three content rows | A |
+| Sections: automatic or manual selection | Done through content rows | A row is either composed by hand or filled automatically (latest or most viewed, optionally one content type and one channel), and can be changed from one to the other. The six built-in sections keep their fixed way of choosing: the featured row by hand through the "featured" mark, latest and most viewed automatically. | U (11), I (7), A, B (5) |
+| Rows: number of items, order, on and off, schedule | Done | Up to 12 rows of up to 50 items | U, I, A, B |
+| Empty sections are not shown | Done | | U |
+| Horizontal rows with swipe on phones, "view all", lazy loading | Done | The built-in rows become swipeable rails on phones, as before. The added rows are one line at every width: swiped on phones, moved with arrows or the keyboard on wider screens. Rows are drawn when they come near the screen. | measured, U, B |
+| Rows for: continue watching, featured subchannels, recommended, programmes and series, learning paths, audio library, featured lecturers | Not done | Each depends on a feature of Phases 2 to 4 (watch history, recommendations, learning paths, lecturers, audio library). The brief's own rule applies: no empty sections. | — |
+
+## 5. What is left
+
+### 5.1 In the podcast and live sections
+
+1. **The studio with real devices.** A physical camera and microphone, a phone as the camera and as a viewer, Safari and Edge. The procedure is in `docs/SETUP.md`, section 6. Until that is done, the accurate description of the studio is: it works from Chrome with a synthetic camera to separate viewers on the same machine, and it has been pushed hard there.
+2. **YouTube and Vimeo playback**, seen once on a network that reaches them.
+3. **Sound-only broadcasts on a real device.** A device without a camera goes on air with its microphone alone. This was tried once with a probe (the synthetic microphone, every camera request refused): the stream reached a viewer and the recording held sound only. It is not part of the repeated workflow and was not tried on a real device.
+4. **Review of the 210 new interface texts** in the 28 machine-drafted languages.
+5. ~~Podcasts in the site-wide search of the header.~~ Done on 30 December.
+6. **A run against the real S3 service and a CDN.** The emulator run of this round covered images, audio and video files and a live recording; AWS itself was not used.
+7. What the studio does not do by design (2.9), should it be wanted later: several qualities with transcoding and a shorter delay (both need a media server or a streaming service behind the API), more than one API instance (a shared store for the running stream), chat, screen sharing, guests.
+8. Not asked for and natural next steps: an RSS feed per podcast for podcast applications; reminders for upcoming broadcasts (part of Phase 3 of the plan).
+
+### 5.2 Inside Phase 1
+
+Running on SQL Server, the first item of this list in the previous delivery, is done. What remains are feature items, none of them a defect:
+
+1. Followers with the follow button, and the free/premium flag of a channel and of a banner: with the following and subscription modules of Phase 2.
+2. A run of the S3 provider against the real service you choose, and of the file addresses behind your CDN.
+3. Review of the machine-drafted interface translations by native speakers (190 texts of Phase 1 and the 210 of this round, in 28 languages).
+4. AVIF copies beside WebP. The image library of the backend (SkiaSharp) has no AVIF encoder; adding one means another native library. WebP is served to every browser the platform supports.
+5. Pictures for content sections and question topics. No page of the current design shows one; it needs a design decision first.
+6. Smaller items marked "partly" in section 4: a blurred preview while an image loads, infinite scrolling instead of pages, a content category on the banner, separate rows for featured, latest and popular videos on a channel page.
+7. A decision on the renewal window of 30 seconds (3.1). It is a setting; nothing has to be built.
+
+## 6. Not started: the other features of Phase 2, and Phases 3 to 5
+
+In the order of the enhancement brief.
+
+**Phase 2** — subscription packages; supporter programme; payment management and a payment provider; user profiles; favourites and following.
+
+**Phase 3** — learning paths; lecturer profiles; advanced search; audio library; the remaining live streaming improvements (a programme guide and reminders; scheduling is part of this delivery).
+
+**Phase 4** — AI assistant with references; search in video transcripts; multilingual subtitles; competitions; achievements; certificates.
+
+**Phase 5** — Kids Mode; interactive global map; partnerships and institutions; analytics and reporting; a final performance pass.
+
+## 7. Open items from before the enhancement plan
+
+Unchanged by this version, listed so they are not forgotten:
+
+- Password recovery and email verification (no email sender in the backend).
+- Sessions in HttpOnly cookies. The backend returns tokens in the response body, so the frontend keeps the refresh token in `sessionStorage`; the frontend README explains the risk and the change needed.
+- Per-user notifications.
+- Upload of the video, audio and documents of the *content* module (the items of stations and academies). Those are still addresses; podcast episodes are the first place where audio and video files are uploaded.
+- Full-text search.
+- Tests in browsers other than Chrome, on real phones, and with a screen reader.

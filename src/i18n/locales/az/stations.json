@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "Kanala bax",
-    "number": "Kanal {{number}}"
+    "number": "Kanal {{number}}",
+    "subchannels": "Alt kanallar: {{formatted}}"
   },
   "details": {
     "about": "Kanal haqqında",
@@ -20,6 +21,17 @@
     "contentTitle": "Kanalın məzmunu",
     "contentCount": "Dərc edilmiş elementlər: {{count}}",
     "relatedTitle": "Eyni kateqoriyadakı kanallar",
-    "noDescription": "Bu kanal üçün hələ təsvir əlavə edilməyib."
+    "noDescription": "Bu kanal üçün hələ təsvir əlavə edilməyib.",
+    "subchannelsTitle": "Alt kanallar",
+    "partOf": "{{name}} kanalının alt kanalı",
+    "linksTitle": "Kanal keçidləri",
+    "website": "Veb-sayt",
+    "statsTitle": "Kanal rəqəmlərlə",
+    "stats": {
+      "content": "Dərc olunmuş materiallar",
+      "views": "Baxışlar",
+      "languages": "Məzmun dilləri",
+      "subchannels": "Alt kanallar"
+    }
   }
 }

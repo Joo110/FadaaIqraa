@@ -55,5 +55,14 @@
     "title": "發問",
     "subtitle": "由專業學者解答的問題。",
     "empty": "尚未發布任何解答。成為第一位發問的人吧。"
+  },
+  "banners": {
+    "label": "精選推薦",
+    "slide": "{{current}} / {{total}}",
+    "previous": "上一個橫幅",
+    "next": "下一個橫幅",
+    "pause": "暫停自動切換",
+    "play": "繼續自動切換",
+    "more": "瞭解更多"
   }
 }

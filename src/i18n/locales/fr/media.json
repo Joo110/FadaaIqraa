@@ -17,7 +17,24 @@
     "noStationsHint": "Une chaîne apparaît ici après son lancement et la configuration de sa source de diffusion depuis le tableau de bord.",
     "notConfiguredTitle": "La source de diffusion n’est pas encore configurée",
     "notConfiguredBody": "Aucune source de diffusion n’a été définie pour cette chaîne jusqu’à présent. La diffusion apparaîtra ici dès qu’elle sera ajoutée depuis le tableau de bord.",
-    "plannedBody": "Cette chaîne est en cours de préparation et sera lancée prochainement, si Dieu le veut."
+    "plannedBody": "Cette chaîne est en cours de préparation et sera lancée prochainement, si Dieu le veut.",
+    "nowTitle": "En direct maintenant",
+    "upcomingTitle": "Diffusions à venir",
+    "previousTitle": "Diffusions précédentes",
+    "watching": "Spectateurs en ce moment : {{formatted}}",
+    "status": {
+      "Scheduled": "À venir",
+      "Ended": "Terminée"
+    },
+    "waitingTitle": "La diffusion commence dans un instant",
+    "waitingBody": "L’image apparaît ici d’elle-même dès que la diffusion est à l’antenne.",
+    "scheduledTitle": "Cette diffusion n’a pas encore commencé",
+    "scheduledBody": "Elle démarre d’elle-même sur cette page ; inutile de l’actualiser.",
+    "endedTitle": "Cette diffusion est terminée",
+    "endedBody": "Aucun enregistrement n’est disponible.",
+    "recordingTitle": "Enregistrement de la diffusion",
+    "openEpisode": "Ouvrir l’épisode du podcast",
+    "noBroadcasts": "Aucune diffusion n’est programmée pour l’instant"
   },
   "events": {
     "title": "Événements",
@@ -56,5 +73,35 @@
     "fileUnavailable": "Aucun fichier n’a encore été ajouté pour cet élément.",
     "latestByType": "Derniers contenus",
     "featured": "Contenus à la une"
+  },
+  "podcasts": {
+    "title": "Podcast",
+    "subtitle": "Émissions, entretiens et diffusions enregistrées à écouter et à regarder quand vous le souhaitez.",
+    "latestEpisodes": "Derniers épisodes",
+    "featured": "Podcasts à la une",
+    "popularEpisodes": "Épisodes les plus écoutés",
+    "categories": "Catégories de podcasts",
+    "searchLabel": "Rechercher dans les épisodes",
+    "sort": {
+      "Latest": "Les plus récents",
+      "Popular": "Les plus écoutés",
+      "Order": "Ordre des épisodes"
+    },
+    "episodeCount": "Épisodes : {{formatted}}",
+    "plays": "Lectures",
+    "hosts": "Présenté par",
+    "guests": "Invités",
+    "episodes": "Épisodes",
+    "empty": "Aucun podcast n’est encore publié",
+    "emptyHint": "Les podcasts et leurs épisodes apparaissent ici dès leur publication depuis le tableau de bord.",
+    "noEpisodes": "Aucun épisode n’est encore publié dans ce podcast",
+    "moreEpisodes": "Autres épisodes de ce podcast",
+    "aboutEpisode": "À propos de cet épisode",
+    "episodeNumber": "Épisode {{number}}",
+    "seasonNumber": "Saison {{number}}",
+    "fromBroadcast": "Diffusion enregistrée",
+    "results": "Épisodes trouvés",
+    "featuredEpisodes": "Épisodes à la une",
+    "all": "Tous les podcasts"
   }
 }

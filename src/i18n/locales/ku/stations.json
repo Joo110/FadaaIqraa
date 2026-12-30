@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "Kanalê bibîne",
-    "number": "Kanal {{number}}"
+    "number": "Kanal {{number}}",
+    "subchannels": "Binkanal: {{formatted}}"
   },
   "details": {
     "about": "Derbarê kanalê de",
@@ -20,6 +21,17 @@
     "contentTitle": "Naveroka kanalê",
     "contentCount": "Hêmanên weşandî: {{count}}",
     "relatedTitle": "Kanalên heman kategoriyê",
-    "noDescription": "Ji bo vê kanalê hê danasîn nehatiye zêdekirin."
+    "noDescription": "Ji bo vê kanalê hê danasîn nehatiye zêdekirin.",
+    "subchannelsTitle": "Binkanal",
+    "partOf": "Binkanala {{name}}",
+    "linksTitle": "Girêdanên kanalê",
+    "website": "Malper",
+    "statsTitle": "Kanal bi hejmaran",
+    "stats": {
+      "content": "Tiştên weşandî",
+      "views": "Dîtin",
+      "languages": "Zimanên naverokê",
+      "subchannels": "Binkanal"
+    }
   }
 }

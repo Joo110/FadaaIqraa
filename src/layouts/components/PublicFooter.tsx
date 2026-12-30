@@ -2,7 +2,8 @@ import { ArrowUpRight, Globe, Mail, MapPin, Phone } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 
-import logoFullUrl from '@/assets/images/logo-full.webp';
+import logoFull240 from '@/assets/images/logo-full-240.webp';
+import logoFull416 from '@/assets/images/logo-full-416.webp';
 import { usePlatformIdentity } from '@/modules/platform/hooks/usePlatform';
 
 function FooterLink({ to, label }: { to: string; label: string }) {
@@ -18,7 +19,7 @@ function FooterLink({ to, label }: { to: string; label: string }) {
 export function PublicFooter() {
   const { t } = useTranslation(['navigation', 'common']);
   const identity = usePlatformIdentity();
-  const slogan = identity.slogan || t('common:brand.slogan');
+  const slogan = t('common:brand.footerSlogan');
   const platformName = identity.name || t('common:brand.name');
 
   return (
@@ -28,11 +29,14 @@ export function PublicFooter() {
         <div className="flex flex-col gap-4">
           <span className="flex w-36 items-center justify-center rounded-3xl bg-[#fcf4e9] p-3 ring-1 ring-gold/60">
             <img
-              src={identity.logoUrl ?? logoFullUrl}
+              src={identity.logoUrl ?? logoFull240}
+              srcSet={identity.logoUrl ? undefined : `${logoFull240} 240w, ${logoFull416} 416w`}
+              sizes={identity.logoUrl ? undefined : '120px'}
               alt={`${t('common:brand.name')} ${t('common:brand.latinName')}`}
-              width={441}
-              height={520}
+              width={240}
+              height={283}
               loading="lazy"
+              decoding="async"
               className="h-auto w-full object-contain"
             />
           </span>

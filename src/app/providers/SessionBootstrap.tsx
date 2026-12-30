@@ -2,7 +2,7 @@ import { useQueryClient } from '@tanstack/react-query';
 import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { bootstrapSession, clearPrivateQueries, refreshSession, sessionStore, useSession } from '@/modules/authentication';
+import { bootstrapSession, clearPrivateQueries, refreshSession, sessionStore, useSession, watchSessionCopies } from '@/modules/authentication';
 import { configureAuthHandlers } from '@/shared/api';
 import { useToast } from '@/shared/ui/Toast';
 
@@ -14,9 +14,13 @@ export function SessionBootstrap() {
 
   useEffect(() => {
     configureAuthHandlers({ refresh: refreshSession, onSessionExpired: () => sessionStore.expire() });
+    const stopWatching = watchSessionCopies();
     void bootstrapSession();
 
-    return () => configureAuthHandlers(null);
+    return () => {
+      stopWatching();
+      configureAuthHandlers(null);
+    };
   }, []);
 
   useEffect(() => {

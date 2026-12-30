@@ -3,6 +3,7 @@ import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { PERMISSIONS, usePermissions } from '@/modules/authentication';
+import { thumbnailUrl } from '@/modules/mediaLibrary';
 import { useStationOptions } from '@/modules/stations/hooks/useAdminStations';
 import { AdminPage, AdminToolbar } from '@/shared/components/admin/AdminPage';
 import { RowActions } from '@/shared/components/admin/RowActions';
@@ -17,6 +18,7 @@ import { useAdminCategories, useDeleteCategory } from '../hooks/useAdminCategori
 import type { CategoryKind, CategoryRecord } from '../types/category.types';
 
 import { CategoryFormDialog } from './CategoryFormDialog';
+import { SuggestedStructureCard } from './SuggestedStructureCard';
 
 const FILTER_KEYS = ['station'] as const;
 
@@ -49,7 +51,12 @@ export function CategoryManager({ kind, title, description }: CategoryManagerPro
       key: 'name',
       header: t('common:fields.name'),
       primary: true,
-      cell: (row) => <LocalizedName name={row.name} original={row.nameAr} />,
+      cell: (row) => (
+        <span className="flex items-center gap-3">
+          {row.imageUrl ? <img src={thumbnailUrl(row.imageUrl, 160)} alt="" loading="lazy" decoding="async" className="size-10 shrink-0 rounded-lg object-cover" /> : null}
+          <LocalizedName name={row.name} original={row.nameAr} />
+        </span>
+      ),
     },
     { key: 'slug', header: t('common:fields.slug'), cell: (row) => <span dir="ltr">{row.slug}</span> },
     {
@@ -104,6 +111,8 @@ export function CategoryManager({ kind, title, description }: CategoryManagerPro
           />
         </AdminToolbar>
       ) : null}
+
+      {kind === 'station' && canManage && permissions.has(PERMISSIONS.stationsManage) ? <SuggestedStructureCard /> : null}
 
       {categories.isError ? (
         <ErrorState error={categories.error} onRetry={() => void categories.refetch()} />

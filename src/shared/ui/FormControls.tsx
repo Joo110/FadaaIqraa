@@ -4,7 +4,7 @@ import type { InputHTMLAttributes, ReactNode, Ref, SelectHTMLAttributes, Textare
 import { cn } from '@/shared/utils/cn';
 
 const controlClasses =
-  'w-full rounded-xl border bg-white px-4 text-base text-ink placeholder:text-ink-muted/70 transition-colors ' +
+  'w-full rounded-xl border bg-surface px-4 text-base text-ink placeholder:text-ink-muted/70 transition-colors ' +
   'focus:border-primary focus:outline-none focus:ring-3 focus:ring-gold/35 disabled:bg-mist disabled:text-ink-muted';
 
 function borderFor(invalid: boolean): string {
@@ -198,7 +198,7 @@ export function CheckboxField({ label, description, className, id, ref, ...rest 
   const fieldId = id ?? generatedId;
 
   return (
-    <label htmlFor={fieldId} className={cn('flex cursor-pointer items-start gap-3 rounded-xl border border-line bg-white p-3 hover:border-primary/40', className)}>
+    <label htmlFor={fieldId} className={cn('flex cursor-pointer items-start gap-3 rounded-xl border border-line bg-surface p-3 hover:border-primary/40', className)}>
       <input ref={ref} id={fieldId} type="checkbox" className="mt-1 size-5 shrink-0 accent-primary" {...rest} />
       <span className="flex flex-col">
         <span className="font-semibold text-ink">{label}</span>
@@ -213,7 +213,8 @@ export interface FilterSelectProps extends Omit<SelectHTMLAttributes<HTMLSelectE
   value: string;
   onValueChange: (value: string) => void;
   options: SelectOption[];
-  allLabel: string;
+  /** The label of the choice that removes the filter. Leave it out for a filter that always has a value. */
+  allLabel?: string;
   tone?: 'light' | 'dark';
 }
 
@@ -231,11 +232,11 @@ export function FilterSelect({ label, value, onValueChange, options, allLabel, t
         onChange={(event) => onValueChange(event.target.value)}
         className={cn(
           'h-11 rounded-full border px-4 pe-9 text-base focus:outline-none focus:ring-3 focus:ring-gold/35',
-          tone === 'dark' ? 'border-white/20 bg-deep-raised text-white' : 'border-line bg-white text-ink hover:border-primary/40',
+          tone === 'dark' ? 'border-white/20 bg-deep-raised text-white' : 'border-line bg-surface text-ink hover:border-primary/40',
         )}
         {...rest}
       >
-        <option value="">{allLabel}</option>
+        {allLabel === undefined ? null : <option value="">{allLabel}</option>}
         {options.map((option) => (
           <option key={option.value} value={option.value}>
             {option.label}

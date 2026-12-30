@@ -6,9 +6,16 @@ import {
   FolderTree,
   GraduationCap,
   History,
+  Images,
+  LayoutTemplate,
   Languages,
   LayoutDashboard,
+  LibraryBig,
+  ListMusic,
   ListTree,
+  ListVideo,
+  Podcast,
+  Radio,
   Settings,
   ShieldCheck,
   Tags,
@@ -26,9 +33,16 @@ export type AdminNavKey =
   | 'stations'
   | 'stationCategories'
   | 'content'
+  | 'library'
+  | 'media'
+  | 'podcasts'
+  | 'podcastCategories'
+  | 'live'
+  | 'home'
   | 'contentCategories'
   | 'academies'
   | 'courses'
+  | 'lessons'
   | 'enrollments'
   | 'questions'
   | 'questionCategories'
@@ -67,7 +81,12 @@ export const ADMIN_NAVIGATION: readonly AdminNavGroup[] = [
       { key: 'stations', to: '/admin/stations', icon: TvMinimal, anyOf: [PERMISSIONS.stationsView] },
       { key: 'stationCategories', to: '/admin/station-categories', icon: FolderTree, anyOf: [PERMISSIONS.categoriesView] },
       { key: 'content', to: '/admin/content', icon: Clapperboard, anyOf: [PERMISSIONS.contentView] },
+      { key: 'library', to: '/admin/library', icon: LibraryBig, anyOf: [PERMISSIONS.contentView] },
       { key: 'contentCategories', to: '/admin/content-categories', icon: Tags, anyOf: [PERMISSIONS.categoriesView] },
+      { key: 'media', to: '/admin/media', icon: Images, anyOf: [PERMISSIONS.mediaView] },
+      { key: 'podcasts', to: '/admin/podcasts', icon: Podcast, anyOf: [PERMISSIONS.podcastsView] },
+      { key: 'podcastCategories', to: '/admin/podcast-categories', icon: ListMusic, anyOf: [PERMISSIONS.podcastsView] },
+      { key: 'live', to: '/admin/live', icon: Radio, anyOf: [PERMISSIONS.liveView] },
     ],
   },
   {
@@ -75,6 +94,7 @@ export const ADMIN_NAVIGATION: readonly AdminNavGroup[] = [
     items: [
       { key: 'academies', to: '/admin/academies', icon: GraduationCap, anyOf: [PERMISSIONS.academiesView] },
       { key: 'courses', to: '/admin/courses', icon: BookOpenText, anyOf: [PERMISSIONS.coursesView] },
+      { key: 'lessons', to: '/admin/lessons', icon: ListVideo, anyOf: [PERMISSIONS.coursesView] },
       { key: 'enrollments', to: '/admin/enrollments', icon: ClipboardList, anyOf: [PERMISSIONS.enrollmentsView] },
     ],
   },
@@ -90,6 +110,7 @@ export const ADMIN_NAVIGATION: readonly AdminNavGroup[] = [
     items: [
       { key: 'users', to: '/admin/users', icon: Users, anyOf: [PERMISSIONS.usersView] },
       { key: 'roles', to: '/admin/roles', icon: ShieldCheck, anyOf: [PERMISSIONS.rolesView] },
+      { key: 'home', to: '/admin/home', icon: LayoutTemplate, anyOf: [PERMISSIONS.settingsView] },
       { key: 'settings', to: '/admin/settings', icon: Settings, anyOf: [PERMISSIONS.settingsView] },
       { key: 'languages', to: '/admin/languages', icon: Languages, anyOf: [PERMISSIONS.languagesManage] },
     ],

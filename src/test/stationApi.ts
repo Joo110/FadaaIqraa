@@ -24,7 +24,8 @@ export function mockPublicStations(mock: MockAdapter): void {
       (station) =>
         matchesSearch(station, params.search) &&
         (params.categorySlug === undefined || station.categorySlug === params.categorySlug) &&
-        (params.status === undefined || station.status === params.status),
+        (params.status === undefined || station.status === params.status) &&
+        (params.topLevelOnly !== true || station.parentStationId === null),
     );
 
     return [200, ok(paged(items, items.length, 1, 100))];
@@ -49,18 +50,33 @@ export function mockAdminStations(mock: MockAdapter): StationBackend {
   const apply = (target: AdminStation, request: SaveStationRequest): AdminStation => {
     const english = request.translations.find((translation) => translation.languageCode === 'en');
 
+    const parent = backend.rows.find((row) => row.id === request.parentStationId) ?? null;
+    // A subchannel belongs to the category of its main channel, whatever the request says.
+    const categoryId = parent?.categoryId ?? request.categoryId;
+
     return {
       ...target,
       ...request,
+      categoryId,
       name: request.nameAr,
       specialization: request.specializationAr,
       nameEn: english?.name ?? null,
       specializationEn: english?.specialization ?? null,
       descriptionEn: english?.description ?? null,
-      categoryName: categoryName(request.categoryId, 'ar'),
-      categoryNameAr: categoryName(request.categoryId, 'ar'),
+      categoryName: categoryName(categoryId, 'ar'),
+      categoryNameAr: categoryName(categoryId, 'ar'),
+      parentStationId: parent?.id ?? null,
+      parentName: parent?.name ?? null,
+      parentNameAr: parent?.nameAr ?? null,
       updatedAt: '2026-06-01T00:00:00Z',
     };
+  };
+
+  /** The counts and names the API works out from the other stations. */
+  const withFamily = (row: AdminStation): AdminStation => {
+    const parent = backend.rows.find((candidate) => candidate.id === row.parentStationId) ?? null;
+
+    return { ...row, parentName: parent?.name ?? null, parentNameAr: parent?.nameAr ?? null, subchannelCount: backend.rows.filter((candidate) => candidate.parentStationId === row.id).length };
   };
 
   const conflict = (request: SaveStationRequest, ownId: string | null): [number, unknown] | null => {
@@ -88,17 +104,21 @@ export function mockAdminStations(mock: MockAdapter): StationBackend {
   mock.onGet('/admin/stations').reply((config) => {
     const params = (config.params ?? {}) as Params;
     let items = backend.rows
-      .map((row) => localizeAdminStation(row, requestLanguage(config)))
+      .map((row) => localizeAdminStation(withFamily(row), requestLanguage(config)))
       .filter(
         (row) =>
           matchesSearch(row, params.search) &&
           (params.categoryId === undefined || row.categoryId === params.categoryId) &&
           (params.status === undefined || row.status === params.status) &&
-          (params.isVisible === undefined || row.isVisible === params.isVisible),
+          (params.isVisible === undefined || row.isVisible === params.isVisible) &&
+          (params.parentId === undefined || row.parentStationId === params.parentId) &&
+          (params.topLevelOnly !== true || row.parentStationId === null),
       );
 
     if (params.sortBy === 'number') {
       items = [...items].sort((a, b) => (params.sortDirection === 'Desc' ? b.number - a.number : a.number - b.number));
+    } else if (params.sortBy === undefined) {
+      items = [...items].sort((a, b) => a.displayOrder - b.displayOrder || a.number - b.number);
     }
 
     const pageSize = typeof params.pageSize === 'number' ? params.pageSize : 20;
@@ -122,6 +142,14 @@ export function mockAdminStations(mock: MockAdapter): StationBackend {
     backend.rows.push({ ...created, updatedAt: null });
 
     return [201, ok(created)];
+  });
+
+  mock.onPut('/admin/stations/order').reply((config) => {
+    const { items } = JSON.parse(config.data as string) as { items: Array<{ id: string; displayOrder: number }> };
+
+    backend.rows = backend.rows.map((row) => ({ ...row, displayOrder: items.find((item) => item.id === row.id)?.displayOrder ?? row.displayOrder }));
+
+    return [204];
   });
 
   mock.onPut(/\/admin\/stations\/[^/]+$/).reply((config) => {
@@ -179,6 +207,10 @@ export function mockAdminStations(mock: MockAdapter): StationBackend {
 
     if (backend.blockDeleteFor.has(target.id)) {
       return [409, fail('station_has_content', 'The station cannot be deleted because it has content.')];
+    }
+
+    if (backend.rows.some((row) => row.parentStationId === target.id)) {
+      return [409, fail('station_has_subchannels', 'The station still has subchannels.')];
     }
 
     backend.rows = backend.rows.filter((row) => row.id !== target.id);

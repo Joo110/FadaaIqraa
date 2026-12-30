@@ -55,5 +55,14 @@
     "title": "Chiedi",
     "subtitle": "Domande a cui rispondono gli specialisti.",
     "empty": "Non è ancora stata pubblicata alcuna risposta. Poni tu la prima domanda."
+  },
+  "banners": {
+    "label": "In evidenza",
+    "slide": "{{current}} di {{total}}",
+    "previous": "Banner precedente",
+    "next": "Banner successivo",
+    "pause": "Metti in pausa lo scorrimento automatico",
+    "play": "Riprendi lo scorrimento automatico",
+    "more": "Scopri di più"
   }
 }

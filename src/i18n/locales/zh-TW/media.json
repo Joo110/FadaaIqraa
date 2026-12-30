@@ -17,7 +17,24 @@
     "noStationsHint": "頻道開播，並在管理後台設定直播來源後，才會顯示在這裡。",
     "notConfiguredTitle": "尚未設定直播來源",
     "notConfiguredBody": "此頻道目前尚未設定直播來源。從管理後台新增後，直播就會顯示在這裡。",
-    "plannedBody": "此頻道正在籌備中，若真主意欲，即將開播。"
+    "plannedBody": "此頻道正在籌備中，若真主意欲，即將開播。",
+    "nowTitle": "正在直播",
+    "upcomingTitle": "即將開始的直播",
+    "previousTitle": "過往直播",
+    "watching": "正在觀看：{{formatted}}",
+    "status": {
+      "Scheduled": "即將開始",
+      "Ended": "已結束"
+    },
+    "waitingTitle": "直播即將開始",
+    "waitingBody": "直播開始後，畫面會自動顯示在這裡。",
+    "scheduledTitle": "這場直播尚未開始",
+    "scheduledBody": "直播會在本頁面自動開始，不需要重新整理。",
+    "endedTitle": "這場直播已結束",
+    "endedBody": "沒有可用的重播。",
+    "recordingTitle": "直播重播",
+    "openEpisode": "開啟節目單集",
+    "noBroadcasts": "目前沒有已排定的直播"
   },
   "events": {
     "title": "活動",
@@ -56,5 +73,35 @@
     "fileUnavailable": "尚未為此項目新增檔案。",
     "latestByType": "最新內容",
     "featured": "精選內容"
+  },
+  "podcasts": {
+    "title": "Podcast 節目",
+    "subtitle": "節目、訪談與直播重播，隨時收聽與觀看。",
+    "latestEpisodes": "最新單集",
+    "featured": "精選節目",
+    "popularEpisodes": "最多人收聽的單集",
+    "categories": "節目分類",
+    "searchLabel": "搜尋單集",
+    "sort": {
+      "Latest": "最新",
+      "Popular": "最多人收聽",
+      "Order": "單集順序"
+    },
+    "episodeCount": "單集：{{formatted}}",
+    "plays": "播放次數",
+    "hosts": "主持",
+    "guests": "來賓",
+    "episodes": "單集",
+    "empty": "尚未發布任何節目",
+    "emptyHint": "節目及其單集從管理後台發布後，便會顯示在這裡。",
+    "noEpisodes": "此節目尚未發布任何單集",
+    "moreEpisodes": "此節目的更多單集",
+    "aboutEpisode": "關於本集",
+    "episodeNumber": "第 {{number}} 集",
+    "seasonNumber": "第 {{number}} 季",
+    "fromBroadcast": "直播重播",
+    "results": "找到的單集",
+    "featuredEpisodes": "精選單集",
+    "all": "所有節目"
   }
 }

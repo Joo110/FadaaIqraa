@@ -13,7 +13,8 @@
     "live": "Live",
     "children": "Children",
     "events": "Events",
-    "search": "Search"
+    "search": "Search",
+    "podcasts": "Podcast"
   },
   "account": {
     "login": "Sign in",

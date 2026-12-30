@@ -46,6 +46,20 @@ export interface UpdateProfileRequest {
   preferredLanguageCode: string | null;
 }
 
+/** What the server accepts as a profile picture. */
+export interface AvatarLimits {
+  maxUploadBytes: number;
+  maxPixels: number;
+  acceptedContentTypes: string[];
+}
+
+export interface UploadAvatarInput {
+  file: Blob;
+  fileName: string;
+  /** Called with 0 to 1 while the picture is on its way. */
+  onProgress?: (fraction: number) => void;
+}
+
 export type SessionStatus = 'loading' | 'authenticated' | 'anonymous';
 
 export interface SessionState {

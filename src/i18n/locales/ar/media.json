@@ -17,7 +17,24 @@
     "noStationsHint": "تظهر المحطة هنا بعد انطلاقها وضبط مصدر بثها من لوحة التحكم.",
     "notConfiguredTitle": "لم يُضبط مصدر البث بعد",
     "notConfiguredBody": "لم يُحدَّد مصدر بث لهذه المحطة حتى الآن. يظهر البث هنا فور إضافته من لوحة التحكم.",
-    "plannedBody": "هذه المحطة قيد التجهيز وتنطلق قريباً بإذن الله."
+    "plannedBody": "هذه المحطة قيد التجهيز وتنطلق قريباً بإذن الله.",
+    "nowTitle": "مباشر الآن",
+    "upcomingTitle": "البثوث القادمة",
+    "previousTitle": "البثوث السابقة",
+    "watching": "يشاهدون الآن: {{formatted}}",
+    "status": {
+      "Scheduled": "قادم",
+      "Ended": "انتهى"
+    },
+    "waitingTitle": "يبدأ البث بعد لحظات",
+    "waitingBody": "تظهر الصورة هنا تلقائيًا فور بدء الإرسال.",
+    "scheduledTitle": "لم يبدأ هذا البث بعد",
+    "scheduledBody": "يبدأ البث في هذه الصفحة تلقائيًا دون حاجة إلى تحديثها.",
+    "endedTitle": "انتهى هذا البث",
+    "endedBody": "لا يتوفر تسجيل له.",
+    "recordingTitle": "تسجيل البث",
+    "openEpisode": "فتح حلقة البودكاست",
+    "noBroadcasts": "لا توجد بثوث مجدولة الآن"
   },
   "events": {
     "title": "الفعاليات",
@@ -56,5 +73,35 @@
     "fileUnavailable": "لم يُضف ملف لهذا العنصر بعد.",
     "latestByType": "أحدث المحتوى",
     "featured": "محتوى مميّز"
+  },
+  "podcasts": {
+    "title": "البودكاست",
+    "subtitle": "برامج وحوارات وبثوث مسجلة تستمع إليها وتشاهدها متى شئت.",
+    "latestEpisodes": "أحدث الحلقات",
+    "featured": "برامج مختارة",
+    "popularEpisodes": "الحلقات الأكثر استماعًا",
+    "categories": "تصنيفات البودكاست",
+    "searchLabel": "ابحث في الحلقات",
+    "sort": {
+      "Latest": "الأحدث",
+      "Popular": "الأكثر استماعًا",
+      "Order": "ترتيب الحلقات"
+    },
+    "episodeCount": "الحلقات: {{formatted}}",
+    "plays": "مرات التشغيل",
+    "hosts": "تقديم",
+    "guests": "الضيوف",
+    "episodes": "الحلقات",
+    "empty": "لم يُنشر أي بودكاست بعد",
+    "emptyHint": "تظهر البرامج وحلقاتها هنا فور نشرها من لوحة التحكم.",
+    "noEpisodes": "لم تُنشر حلقات في هذا البرنامج بعد",
+    "moreEpisodes": "حلقات أخرى من هذا البرنامج",
+    "aboutEpisode": "عن هذه الحلقة",
+    "episodeNumber": "الحلقة {{number}}",
+    "seasonNumber": "الموسم {{number}}",
+    "fromBroadcast": "بث مسجل",
+    "results": "الحلقات المطابقة",
+    "featuredEpisodes": "حلقات مختارة",
+    "all": "جميع البرامج"
   }
 }

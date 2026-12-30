@@ -9,6 +9,7 @@ import { Seo } from '@/shared/components/Seo';
 import { useListParams } from '@/shared/hooks/useListParams';
 import { CardGridSkeleton, EmptyState, FilterSelect, SearchInput, SectionHeading, Tabs } from '@/shared/ui';
 import type { TabItem } from '@/shared/ui';
+import { thumbnailUrl } from '@/shared/utils/storedImages';
 
 import { StationGrid } from '../components/StationCard';
 import { useStationCategories, useStations } from '../hooks/useStations';
@@ -21,6 +22,24 @@ function isStationStatus(value: string): value is StationStatus {
   return (STATION_STATUSES as readonly string[]).includes(value);
 }
 
+/** The small picture beside the name of a category. A picture that cannot be loaded leaves the name on its own. */
+function CategoryPicture({ url }: { url: string }) {
+  return (
+    <img
+      src={thumbnailUrl(url, 160)}
+      alt=""
+      width={56}
+      height={56}
+      loading="lazy"
+      decoding="async"
+      onError={(event) => {
+        event.currentTarget.hidden = true;
+      }}
+      className="size-14 rounded-2xl border border-gold/30 object-cover"
+    />
+  );
+}
+
 export function StationsPage() {
   const { t } = useTranslation(['stations', 'navigation', 'common']);
   const { filters, hasFilters, setFilter } = useListParams(FILTER_KEYS);
@@ -31,6 +50,8 @@ export function StationsPage() {
     search: filters.q || undefined,
     categorySlug: filters.category || undefined,
     status,
+    // Subchannels are reached from the page of their main channel; a search still finds them.
+    topLevelOnly: filters.q ? undefined : true,
     pageSize: MAX_PAGE_SIZE,
   });
 
@@ -42,9 +63,12 @@ export function StationsPage() {
   const categoryTabs = useMemo<TabItem[]>(
     () => [
       { id: '', label: t('list.allCategories') },
-      ...(categories.data ?? []).map((category) => ({ id: category.slug, label: category.name })),
+      // A category that holds no station offers nothing to filter by, so it gets no tab.
+      ...(categories.data ?? [])
+        .filter((category) => category.stationCount > 0 || category.slug === filters.category)
+        .map((category) => ({ id: category.slug, label: category.name })),
     ],
-    [categories.data, t],
+    [categories.data, filters.category, t],
   );
 
   const groups = useMemo(() => {
@@ -58,12 +82,12 @@ export function StationsPage() {
 
     const ordered = (categories.data ?? [])
       .filter((category) => byCategory.has(category.id))
-      .map((category) => ({ id: category.id, name: category.name, stations: byCategory.get(category.id) ?? [] }));
+      .map((category) => ({ id: category.id, name: category.name, imageUrl: category.imageUrl, stations: byCategory.get(category.id) ?? [] }));
 
     const known = new Set(ordered.map((group) => group.id));
     const ungrouped = [...byCategory.entries()].filter(([id]) => !known.has(id)).flatMap(([, list]) => list);
 
-    return ungrouped.length > 0 ? [...ordered, { id: 'other', name: t('navigation:main.stations'), stations: ungrouped }] : ordered;
+    return ungrouped.length > 0 ? [...ordered, { id: 'other', name: t('navigation:main.stations'), imageUrl: null, stations: ungrouped }] : ordered;
   }, [stations.data, categories.data, t]);
 
   const liveStations = useMemo(
@@ -91,7 +115,14 @@ export function StationsPage() {
               options={STATION_STATUSES.map((value) => ({ value, label: t(`common:enums.stationStatus.${value}`) }))}
             />
           </div>
-          <Tabs label={t('list.categoryLabel')} tone="dark" tabs={categoryTabs} value={filters.category} onChange={(id) => setFilter('category', id)} />
+          <Tabs
+            label={t('list.categoryLabel')}
+            tone="dark"
+            tabs={categoryTabs}
+            value={filters.category}
+            onChange={(id) => setFilter('category', id)}
+            className="md:flex-wrap md:overflow-visible"
+          />
         </div>
       </PageHero>
 
@@ -108,13 +139,19 @@ export function StationsPage() {
               {liveStations.length > 0 && !hasFilters ? (
                 <section className="flex flex-col gap-6">
                   <SectionHeading tone="dark" title={t('list.liveNow')} icon={<Radio aria-hidden="true" className="size-7 text-live" />} />
-                  <StationGrid stations={liveStations} categoryNames={categoryNames} />
+                  <StationGrid stations={liveStations} categoryNames={categoryNames} leading />
                 </section>
               ) : null}
-              {groups.map((group) => (
+              {groups.map((group, index) => (
                 <section key={group.id} className="flex flex-col gap-6">
-                  <SectionHeading tone="dark" title={group.name} subtitle={t('list.stationCount', { count: group.stations.length })} />
-                  <StationGrid stations={group.stations} />
+                  <SectionHeading
+                    tone="dark"
+                    title={group.name}
+                    subtitle={t('list.stationCount', { count: group.stations.length })}
+                    // The picture of the category, when its editors gave it one. It decorates the name beside it.
+                    icon={group.imageUrl ? <CategoryPicture url={group.imageUrl} /> : undefined}
+                  />
+                  <StationGrid stations={group.stations} leading={index === 0 && (liveStations.length === 0 || hasFilters)} />
                 </section>
               ))}
             </>

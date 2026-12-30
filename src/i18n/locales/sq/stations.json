@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "Shihni kanalin",
-    "number": "Kanali {{number}}"
+    "number": "Kanali {{number}}",
+    "subchannels": "Nënkanale: {{formatted}}"
   },
   "details": {
     "about": "Rreth kanalit",
@@ -20,6 +21,17 @@
     "contentTitle": "Përmbajtja e kanalit",
     "contentCount": "Elementë të publikuar: {{count}}",
     "relatedTitle": "Kanale të së njëjtës kategori",
-    "noDescription": "Për këtë kanal s’është shtuar ende përshkrim."
+    "noDescription": "Për këtë kanal s’është shtuar ende përshkrim.",
+    "subchannelsTitle": "Nënkanalet",
+    "partOf": "Nënkanal i {{name}}",
+    "linksTitle": "Lidhjet e kanalit",
+    "website": "Faqja e internetit",
+    "statsTitle": "Kanali në shifra",
+    "stats": {
+      "content": "Materiale të botuara",
+      "views": "Shikime",
+      "languages": "Gjuhët e përmbajtjes",
+      "subchannels": "Nënkanalet"
+    }
   }
 }

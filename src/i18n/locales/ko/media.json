@@ -17,7 +17,24 @@
     "noStationsHint": "채널은 시작된 뒤 관리 화면에서 방송 소스가 설정되면 여기에 표시됩니다.",
     "notConfiguredTitle": "방송 소스가 아직 설정되지 않았습니다",
     "notConfiguredBody": "이 채널에는 아직 방송 소스가 지정되지 않았습니다. 관리 화면에서 추가되는 즉시 방송이 여기에 표시됩니다.",
-    "plannedBody": "이 채널은 준비 중이며, 인샤알라, 곧 시작됩니다."
+    "plannedBody": "이 채널은 준비 중이며, 인샤알라, 곧 시작됩니다.",
+    "nowTitle": "지금 라이브",
+    "upcomingTitle": "예정된 방송",
+    "previousTitle": "지난 방송",
+    "watching": "현재 시청 중: {{formatted}}",
+    "status": {
+      "Scheduled": "예정",
+      "Ended": "종료됨"
+    },
+    "waitingTitle": "방송이 곧 시작됩니다",
+    "waitingBody": "방송이 시작되면 화면이 여기에 자동으로 나타납니다.",
+    "scheduledTitle": "이 방송은 아직 시작되지 않았습니다",
+    "scheduledBody": "이 페이지에서 자동으로 시작됩니다. 새로 고칠 필요가 없습니다.",
+    "endedTitle": "이 방송은 종료되었습니다",
+    "endedBody": "녹화본이 없습니다.",
+    "recordingTitle": "방송 녹화본",
+    "openEpisode": "팟캐스트 에피소드 열기",
+    "noBroadcasts": "현재 예정된 방송이 없습니다"
   },
   "events": {
     "title": "행사",
@@ -56,5 +73,35 @@
     "fileUnavailable": "이 항목에는 아직 파일이 추가되지 않았습니다.",
     "latestByType": "최신 콘텐츠",
     "featured": "추천 콘텐츠"
+  },
+  "podcasts": {
+    "title": "팟캐스트",
+    "subtitle": "프로그램, 대담, 녹화된 방송을 원할 때 언제든지 듣고 볼 수 있습니다.",
+    "latestEpisodes": "최신 에피소드",
+    "featured": "추천 팟캐스트",
+    "popularEpisodes": "가장 많이 들은 에피소드",
+    "categories": "팟캐스트 카테고리",
+    "searchLabel": "에피소드 검색",
+    "sort": {
+      "Latest": "최신",
+      "Popular": "많이 들은 순",
+      "Order": "에피소드 순서"
+    },
+    "episodeCount": "에피소드: {{formatted}}",
+    "plays": "재생 횟수",
+    "hosts": "진행",
+    "guests": "게스트",
+    "episodes": "에피소드",
+    "empty": "아직 게시된 팟캐스트가 없습니다",
+    "emptyHint": "팟캐스트와 에피소드는 관리 화면에서 게시되는 즉시 여기에 표시됩니다.",
+    "noEpisodes": "이 팟캐스트에는 아직 게시된 에피소드가 없습니다",
+    "moreEpisodes": "이 팟캐스트의 다른 에피소드",
+    "aboutEpisode": "이 에피소드 소개",
+    "episodeNumber": "{{number}}회",
+    "seasonNumber": "시즌 {{number}}",
+    "fromBroadcast": "녹화된 방송",
+    "results": "찾은 에피소드",
+    "featuredEpisodes": "추천 에피소드",
+    "all": "모든 팟캐스트"
   }
 }

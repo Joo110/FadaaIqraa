@@ -27,11 +27,12 @@ function EnrollmentCard({ enrollment }: { enrollment: Enrollment }) {
   const coursePath = `/courses/${encodeURIComponent(enrollment.courseSlug)}`;
 
   return (
-    <article className="flex flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-card sm:flex-row">
+    <article className="flex flex-col overflow-hidden rounded-2xl border border-line bg-surface shadow-card sm:flex-row">
       <SmartImage
         src={enrollment.courseThumbnailUrl}
         alt=""
         className="aspect-video w-full shrink-0 sm:aspect-auto sm:w-56"
+        sizes="(min-width: 640px) 224px, 100vw"
         fallback={<PatternArt icon={<GraduationCap className="size-12" />} />}
       />
       <div className="flex flex-1 flex-col gap-3 p-5">

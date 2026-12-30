@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "Lihat saluran",
-    "number": "Saluran {{number}}"
+    "number": "Saluran {{number}}",
+    "subchannels": "Subsaluran: {{formatted}}"
   },
   "details": {
     "about": "Tentang saluran",
@@ -20,6 +21,17 @@
     "contentTitle": "Kandungan saluran",
     "contentCount": "Item diterbitkan: {{count}}",
     "relatedTitle": "Saluran dalam kategori yang sama",
-    "noDescription": "Belum ada keterangan ditambah untuk saluran ini."
+    "noDescription": "Belum ada keterangan ditambah untuk saluran ini.",
+    "subchannelsTitle": "Subsaluran",
+    "partOf": "Subsaluran bagi {{name}}",
+    "linksTitle": "Pautan saluran",
+    "website": "Laman web",
+    "statsTitle": "Saluran dalam angka",
+    "stats": {
+      "content": "Bahan diterbitkan",
+      "views": "Tontonan",
+      "languages": "Bahasa kandungan",
+      "subchannels": "Subsaluran"
+    }
   }
 }

@@ -55,5 +55,14 @@
     "title": "提问",
     "subtitle": "由专业学者解答的问题。",
     "empty": "尚未发布任何解答。来做第一个提问的人吧。"
+  },
+  "banners": {
+    "label": "精选推荐",
+    "slide": "{{current}} / {{total}}",
+    "previous": "上一个横幅",
+    "next": "下一个横幅",
+    "pause": "暂停自动切换",
+    "play": "继续自动切换",
+    "more": "了解更多"
   }
 }

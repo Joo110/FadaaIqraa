@@ -17,7 +17,24 @@
     "noStationsHint": "Kanal piştî ku dest pê dike û çavkaniya weşana wê ji panela kontrolê tê diyarkirin li vir xuya dibe.",
     "notConfiguredTitle": "Çavkaniya weşanê hê nehatiye sazkirin",
     "notConfiguredBody": "Heta niha ji bo vê kanalê çavkaniya weşanê nehatiye diyarkirin. Weşan gava ku ji panela kontrolê bê zêdekirin li vir xuya dibe.",
-    "plannedBody": "Ev kanal tê amadekirin û bi destûra Xwedê di demeke nêzîk de dest pê dike."
+    "plannedBody": "Ev kanal tê amadekirin û bi destûra Xwedê di demeke nêzîk de dest pê dike.",
+    "nowTitle": "Niha zindî",
+    "upcomingTitle": "Weşanên pêş",
+    "previousTitle": "Weşanên berê",
+    "watching": "Niha temaşe dikin: {{formatted}}",
+    "status": {
+      "Scheduled": "Tê",
+      "Ended": "Qediya"
+    },
+    "waitingTitle": "Weşan dê di kêliyekê de dest pê bike",
+    "waitingBody": "Gava weşan dest pê bike, wêne dê bi xwe li vir xuya bibe.",
+    "scheduledTitle": "Ev weşan hê dest pê nekiriye",
+    "scheduledBody": "Ew li ser vê rûpelê bi xwe dest pê dike; ne hewce ye rûpel were nûkirin.",
+    "endedTitle": "Ev weşan qediyaye",
+    "endedBody": "Tomara wê tune ye.",
+    "recordingTitle": "Tomara weşanê",
+    "openEpisode": "Beşa podkastê veke",
+    "noBroadcasts": "Niha tu weşana plankirî tune ye"
   },
   "events": {
     "title": "Bûyer",
@@ -56,5 +73,35 @@
     "fileUnavailable": "Ji bo vê hêmanê hê pel nehatiye zêdekirin.",
     "latestByType": "Naveroka herî nû",
     "featured": "Naveroka bijarte"
+  },
+  "podcasts": {
+    "title": "Podkast",
+    "subtitle": "Bername, hevpeyvîn û weşanên tomarkirî ku tu dikarî kengî bixwazî guhdarî û temaşe bikî.",
+    "latestEpisodes": "Beşên herî nû",
+    "featured": "Podkastên bijartî",
+    "popularEpisodes": "Beşên herî zêde hatine guhdarîkirin",
+    "categories": "Kategoriyên podkastan",
+    "searchLabel": "Di beşan de bigere",
+    "sort": {
+      "Latest": "Yên herî nû",
+      "Popular": "Herî zêde hatine guhdarîkirin",
+      "Order": "Rêza beşan"
+    },
+    "episodeCount": "Beş: {{formatted}}",
+    "plays": "Hejmara lêdanan",
+    "hosts": "Pêşkêşkar",
+    "guests": "Mêvan",
+    "episodes": "Beş",
+    "empty": "Hê tu podkast nehatiye weşandin",
+    "emptyHint": "Podkast û beşên wan gava ji panela kontrolê tên weşandin li vir xuya dibin.",
+    "noEpisodes": "Di vê podkastê de hê tu beş nehatiye weşandin",
+    "moreEpisodes": "Beşên din ên vê podkastê",
+    "aboutEpisode": "Derbarê vê beşê de",
+    "episodeNumber": "Beşa {{number}}",
+    "seasonNumber": "Demsala {{number}}",
+    "fromBroadcast": "Weşana tomarkirî",
+    "results": "Beşên hatine dîtin",
+    "featuredEpisodes": "Beşên bijartî",
+    "all": "Hemû podkast"
   }
 }

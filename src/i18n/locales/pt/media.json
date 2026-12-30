@@ -17,7 +17,24 @@
     "noStationsHint": "Um canal aparece aqui depois de ser lançado e de sua fonte de transmissão ser definida no painel de controle.",
     "notConfiguredTitle": "A fonte de transmissão ainda não foi configurada",
     "notConfiguredBody": "Nenhuma fonte de transmissão foi definida para este canal até agora. A transmissão aparecerá aqui assim que for adicionada pelo painel de controle.",
-    "plannedBody": "Este canal está sendo preparado e será lançado em breve, se Deus quiser."
+    "plannedBody": "Este canal está sendo preparado e será lançado em breve, se Deus quiser.",
+    "nowTitle": "Ao vivo agora",
+    "upcomingTitle": "Próximas transmissões",
+    "previousTitle": "Transmissões anteriores",
+    "watching": "Assistindo agora: {{formatted}}",
+    "status": {
+      "Scheduled": "Em breve",
+      "Ended": "Encerrada"
+    },
+    "waitingTitle": "A transmissão começará em instantes",
+    "waitingBody": "A imagem aparece aqui sozinha assim que a transmissão entra no ar.",
+    "scheduledTitle": "Esta transmissão ainda não começou",
+    "scheduledBody": "Ela começa nesta página sozinha; não é preciso atualizar.",
+    "endedTitle": "Esta transmissão foi encerrada",
+    "endedBody": "Não há gravação disponível.",
+    "recordingTitle": "Gravação da transmissão",
+    "openEpisode": "Abrir o episódio do podcast",
+    "noBroadcasts": "Não há transmissões agendadas no momento"
   },
   "events": {
     "title": "Eventos",
@@ -56,5 +73,35 @@
     "fileUnavailable": "Nenhum arquivo foi adicionado para este item ainda.",
     "latestByType": "Conteúdo mais recente",
     "featured": "Conteúdo em destaque"
+  },
+  "podcasts": {
+    "title": "Podcast",
+    "subtitle": "Programas, conversas e transmissões gravadas para ouvir e assistir quando quiser.",
+    "latestEpisodes": "Episódios mais recentes",
+    "featured": "Podcasts em destaque",
+    "popularEpisodes": "Episódios mais ouvidos",
+    "categories": "Categorias de podcasts",
+    "searchLabel": "Pesquisar nos episódios",
+    "sort": {
+      "Latest": "Mais recentes",
+      "Popular": "Mais ouvidos",
+      "Order": "Ordem dos episódios"
+    },
+    "episodeCount": "Episódios: {{formatted}}",
+    "plays": "Reproduções",
+    "hosts": "Apresentado por",
+    "guests": "Convidados",
+    "episodes": "Episódios",
+    "empty": "Nenhum podcast foi publicado ainda",
+    "emptyHint": "Os podcasts e seus episódios aparecem aqui assim que são publicados pelo painel de controle.",
+    "noEpisodes": "Nenhum episódio foi publicado neste podcast ainda",
+    "moreEpisodes": "Mais episódios deste podcast",
+    "aboutEpisode": "Sobre este episódio",
+    "episodeNumber": "Episódio {{number}}",
+    "seasonNumber": "Temporada {{number}}",
+    "fromBroadcast": "Transmissão gravada",
+    "results": "Episódios encontrados",
+    "featuredEpisodes": "Episódios em destaque",
+    "all": "Todos os podcasts"
   }
 }

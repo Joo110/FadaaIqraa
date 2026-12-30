@@ -79,7 +79,7 @@ export function LearnPage() {
           >
             {(data) => (
               <div className="flex flex-col gap-8">
-                <CourseGrid courses={data.items} />
+                <CourseGrid courses={data.items} leading />
                 <Pagination page={data.page} totalPages={data.totalPages} totalCount={data.totalCount} onPageChange={setPage} />
               </div>
             )}

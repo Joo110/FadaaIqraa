@@ -1,9 +1,10 @@
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useMemo } from 'react';
-import { useForm, useWatch } from 'react-hook-form';
+import { Controller, useForm, useWatch } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 import { z } from 'zod';
 
+import { ImageUploadField } from '@/modules/mediaLibrary';
 import { FormSection } from '@/shared/components/admin/FormSection';
 import { TranslationsField } from '@/shared/components/admin/TranslationsEditor';
 import { useServerFieldErrors } from '@/shared/hooks/useApiMutation';
@@ -145,14 +146,35 @@ export function AcademyFormDialog({ academy, suggestedNumber, onClose }: Academy
             source={{ name: nameAr, specialization: specializationAr, description: descriptionAr }}
           />
           <FormSection title={t('academies.presentation')}>
-            <TextField label={t('common:fields.logoUrl')} type="url" dir="ltr" hint={t('common:fields.urlHint')} error={errors.logoUrl?.message} {...register('logoUrl')} />
-            <TextField
-              label={t('common:fields.coverImageUrl')}
-              type="url"
-              dir="ltr"
-              hint={t('common:fields.urlHint')}
-              error={errors.coverImageUrl?.message}
-              {...register('coverImageUrl')}
+            <Controller
+              control={control}
+              name="logoUrl"
+              render={({ field }) => (
+                <ImageUploadField
+                  label={t('common:fields.logo')}
+                  kind="Logo"
+                  value={field.value}
+                  onChange={field.onChange}
+                  onBlur={field.onBlur}
+                  error={errors.logoUrl?.message}
+                  className="sm:col-span-2"
+                />
+              )}
+            />
+            <Controller
+              control={control}
+              name="coverImageUrl"
+              render={({ field }) => (
+                <ImageUploadField
+                  label={t('common:fields.coverImage')}
+                  kind="Cover"
+                  value={field.value}
+                  onChange={field.onChange}
+                  onBlur={field.onBlur}
+                  error={errors.coverImageUrl?.message}
+                  className="sm:col-span-2"
+                />
+              )}
             />
             <TextField
               label={t('common:fields.displayOrder')}

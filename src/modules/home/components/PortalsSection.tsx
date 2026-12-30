@@ -3,7 +3,8 @@ import type { LucideIcon } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 
-import { useStationsByNumber } from '@/modules/stations/hooks/useStations';
+import { useAllStations, useStationCount } from '@/modules/stations/hooks/useStations';
+import type { StationSummary } from '@/modules/stations/types/station.types';
 import { SectionHeading } from '@/shared/ui';
 
 type PortalKey = 'quran' | 'sunnah' | 'children' | 'library' | 'documentaries' | 'atlas';
@@ -30,9 +31,34 @@ interface Portal {
   to: string;
 }
 
-export function PortalsSection() {
+/**
+ * The stations the portals point at. They are normally among the stations the home page has already received. The
+ * full list is requested only when one of them is missing and the home page was given fewer stations than exist;
+ * when it already has them all, a missing station is hidden or deleted, and asking again would not bring it back.
+ */
+function usePortalStations(homeStations: StationSummary[] | undefined, ready: boolean): Map<number, StationSummary> {
+  const known = new Map((homeStations ?? []).map((station) => [station.number, station]));
+  const incomplete = PORTALS.some(({ stationNumber }) => stationNumber !== undefined && !known.has(stationNumber));
+  const total = useStationCount().data;
+  const all = useAllStations(ready && incomplete && total !== undefined && known.size < total);
+
+  for (const station of all.data ?? []) {
+    known.set(station.number, station);
+  }
+
+  return known;
+}
+
+export interface PortalsSectionProps {
+  /** The stations of the home page, once they have arrived. */
+  stations: StationSummary[] | undefined;
+  /** False while the home page is still loading, so that the full list is not requested prematurely. */
+  ready: boolean;
+}
+
+export function PortalsSection({ stations, ready }: PortalsSectionProps) {
   const { t } = useTranslation(['home', 'navigation']);
-  const stationsByNumber = useStationsByNumber();
+  const stationsByNumber = usePortalStations(stations, ready);
 
   const portals = PORTALS.reduce<Portal[]>((list, definition) => {
     if (definition.stationNumber === undefined) {

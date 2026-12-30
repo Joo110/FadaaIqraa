@@ -17,7 +17,24 @@
     "noStationsHint": "Tasha tana bayyana a nan bayan an ƙaddamar da ita kuma an saita tushen watsawarta daga allon sarrafawa.",
     "notConfiguredTitle": "Ba a saita tushen watsawa ba tukuna",
     "notConfiguredBody": "Har yanzu ba a saita tushen watsawa ga wannan tashar ba. Watsawar za ta bayyana a nan da zarar an ƙara ta daga allon sarrafawa.",
-    "plannedBody": "Ana shirya wannan tashar kuma za a ƙaddamar da ita nan ba da daɗewa ba, da yardar Allah."
+    "plannedBody": "Ana shirya wannan tashar kuma za a ƙaddamar da ita nan ba da daɗewa ba, da yardar Allah.",
+    "nowTitle": "Kai tsaye yanzu",
+    "upcomingTitle": "Watsa shirye-shirye masu zuwa",
+    "previousTitle": "Watsa shirye-shiryen da suka gabata",
+    "watching": "Masu kallo yanzu: {{formatted}}",
+    "status": {
+      "Scheduled": "Mai zuwa",
+      "Ended": "Ya ƙare"
+    },
+    "waitingTitle": "Watsa shirin zai fara nan da ɗan lokaci",
+    "waitingBody": "Hoton zai bayyana a nan da kansa da zarar an fara watsa shirin.",
+    "scheduledTitle": "Wannan watsa shirin bai fara ba tukuna",
+    "scheduledBody": "Zai fara a wannan shafin da kansa; ba sai an sabunta shafin ba.",
+    "endedTitle": "Wannan watsa shirin ya ƙare",
+    "endedBody": "Babu naɗinsa da ake da shi.",
+    "recordingTitle": "Naɗin watsa shirin",
+    "openEpisode": "Buɗe kashin fodkas",
+    "noBroadcasts": "Babu watsa shirye-shiryen da aka tsara a yanzu"
   },
   "events": {
     "title": "Taruka",
@@ -56,5 +73,35 @@
     "fileUnavailable": "Ba a ƙara fayil ga wannan abin ba tukuna.",
     "latestByType": "Abun ciki na baya-bayan nan",
     "featured": "Fitaccen abun ciki"
+  },
+  "podcasts": {
+    "title": "Fodkas",
+    "subtitle": "Shirye-shirye, tattaunawa da watsa shirye-shiryen da aka naɗa domin saurare da kallo a duk lokacin da kake so.",
+    "latestEpisodes": "Sababbin kashi",
+    "featured": "Fodkas da aka zaɓa",
+    "popularEpisodes": "Kashin da aka fi saurare",
+    "categories": "Rukunan fodkas",
+    "searchLabel": "Bincika cikin kashi",
+    "sort": {
+      "Latest": "Na baya-bayan nan",
+      "Popular": "Mafi saurare",
+      "Order": "Jerin kashi"
+    },
+    "episodeCount": "Kashi: {{formatted}}",
+    "plays": "Adadin kunnawa",
+    "hosts": "Mai gabatarwa",
+    "guests": "Baƙi",
+    "episodes": "Kashi",
+    "empty": "Ba a wallafa wani fodkas ba tukuna",
+    "emptyHint": "Fodkas da kashinsu suna bayyana a nan da zarar an wallafa su daga dashbod.",
+    "noEpisodes": "Ba a wallafa wani kashi a wannan fodkas ba tukuna",
+    "moreEpisodes": "Ƙarin kashi na wannan fodkas",
+    "aboutEpisode": "Game da wannan kashi",
+    "episodeNumber": "Kashi na {{number}}",
+    "seasonNumber": "Zango na {{number}}",
+    "fromBroadcast": "Watsa shiri da aka naɗa",
+    "results": "Kashin da aka samu",
+    "featuredEpisodes": "Kashin da aka zaɓa",
+    "all": "Dukkan fodkas"
   }
 }

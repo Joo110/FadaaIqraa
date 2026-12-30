@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "チャンネルを見る",
-    "number": "チャンネル {{number}}"
+    "number": "チャンネル {{number}}",
+    "subchannels": "サブチャンネル：{{formatted}}"
   },
   "details": {
     "about": "チャンネルについて",
@@ -20,6 +21,17 @@
     "contentTitle": "チャンネルのコンテンツ",
     "contentCount": "公開済みコンテンツ：{{count}}",
     "relatedTitle": "同じカテゴリのチャンネル",
-    "noDescription": "このチャンネルの説明はまだ追加されていません。"
+    "noDescription": "このチャンネルの説明はまだ追加されていません。",
+    "subchannelsTitle": "サブチャンネル",
+    "partOf": "{{name}} のサブチャンネル",
+    "linksTitle": "チャンネルのリンク",
+    "website": "ウェブサイト",
+    "statsTitle": "数字で見るチャンネル",
+    "stats": {
+      "content": "公開済みの項目",
+      "views": "視聴回数",
+      "languages": "コンテンツの言語",
+      "subchannels": "サブチャンネル"
+    }
   }
 }

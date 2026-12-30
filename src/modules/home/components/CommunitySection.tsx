@@ -26,7 +26,7 @@ function EventsBlock() {
       ) : events.data.items.length > 0 ? (
         <ContentGrid items={events.data.items} rail />
       ) : (
-        <p className="rounded-2xl border border-dashed border-primary/25 bg-white/60 px-5 py-4 text-lg text-ink-muted">{t('events.empty')}</p>
+        <p className="rounded-2xl border border-dashed border-primary/25 bg-surface/60 px-5 py-4 text-lg text-ink-muted">{t('events.empty')}</p>
       )}
     </div>
   );
@@ -49,7 +49,7 @@ function QuestionsBlock() {
       ) : questions.isSuccess && questions.data.items.length > 0 ? (
         <QuestionGrid questions={questions.data.items} rail />
       ) : (
-        <p className="rounded-2xl border border-dashed border-primary/25 bg-white/60 px-5 py-4 text-lg text-ink-muted">{t('questions.empty')}</p>
+        <p className="rounded-2xl border border-dashed border-primary/25 bg-surface/60 px-5 py-4 text-lg text-ink-muted">{t('questions.empty')}</p>
       )}
       <div>
         <LinkButton to="/questions/ask" variant="primary" size="lg" icon={<MessageCirclePlus aria-hidden="true" className="size-5" />}>

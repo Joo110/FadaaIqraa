@@ -70,7 +70,9 @@ function ContentMedia({ content }: { content: ContentDetails }) {
         <SmartImage
           src={content.thumbnailUrl}
           alt={content.title}
+          priority="high"
           className="aspect-[3/4] w-full max-w-60 rounded-2xl border border-line shadow-card"
+          sizes="240px"
           fallback={<PatternArt icon={<TypeIcon className="size-14" />} />}
         />
         <FileAction url={content.mediaUrl} />

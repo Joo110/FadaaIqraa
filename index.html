@@ -4,6 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#082D26" />
+    <meta name="color-scheme" content="light dark" />
+    <!-- Where the API lives, for boot.js, which runs before the application and cannot read the build settings. -->
+    <meta name="fadaa-iqraa:api" content="%VITE_API_BASE_URL%" />
+    <script src="/boot.js"></script>
     <title>فضاء إقرأ | FADAA IQRAA</title>
     <meta name="description" content="فضاء إقرأ: المنصة العالمية الوقفية الخيرية. من مكة المكرمة إلى كل بيت في العالم." />
     <meta property="og:type" content="website" />
@@ -15,7 +19,12 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Shown as soon as the style sheet arrives and replaced when the application starts. Same markup as SplashScreen.tsx. -->
+      <div role="status" aria-busy="true" class="flex min-h-dvh items-center justify-center bg-deep text-gold">
+        <span aria-hidden="true" class="inline-block size-12 animate-spin rounded-full border-3 border-gold border-t-transparent"></span>
+      </div>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

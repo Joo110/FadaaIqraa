@@ -55,5 +55,14 @@
     "title": "Soruş",
     "subtitle": "Mütəxəssislərin cavablandırdığı suallar.",
     "empty": "Hələ heç bir cavab dərc edilməyib. İlk sualı siz verin."
+  },
+  "banners": {
+    "label": "Seçilmişlər",
+    "slide": "{{current}} / {{total}}",
+    "previous": "Əvvəlki banner",
+    "next": "Növbəti banner",
+    "pause": "Avtomatik dəyişməni dayandır",
+    "play": "Avtomatik dəyişməni davam etdir",
+    "more": "Ətraflı"
   }
 }

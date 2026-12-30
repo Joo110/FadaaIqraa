@@ -8,6 +8,7 @@ import { useFormatters } from '@/shared/hooks/useFormatters';
 import { Badge, Button, Dialog, DialogBody, DialogFooter, LinkButton } from '@/shared/ui';
 import { translatedLanguageCodes } from '@/shared/utils/translations';
 
+import { PLATFORM_NAMES } from '../constants/platforms';
 import type { AdminStation } from '../types/station.types';
 
 export function StationStreamBadge({ station }: { station: Pick<AdminStation, 'liveStreamUrl'> }) {
@@ -32,6 +33,8 @@ export function StationDetailsDialog({ station, onClose }: { station: AdminStati
             { label: t('common:fields.nameAr'), value: <bdi lang="ar">{station.nameAr}</bdi> },
             { label: t('common:fields.specializationAr'), value: <bdi lang="ar">{station.specializationAr}</bdi> },
             { label: t('common:fields.category'), value: station.categoryName },
+            { label: t('stations.parent'), value: station.parentName ? <bdi>{station.parentName}</bdi> : t('stations.parentNone') },
+            ...(station.parentStationId ? [] : [{ label: t('stations.subchannels'), value: format.number(station.subchannelCount) }]),
             { label: t('common:translations.column'), value: <TranslationBadges codes={translatedLanguageCodes(station.translations)} source="ar" /> },
             { label: t('common:fields.status'), value: t(`common:enums.stationStatus.${station.status}`) },
             { label: t('common:fields.visibility'), value: station.isVisible ? t('common:fields.visible') : t('common:fields.hidden') },
@@ -57,6 +60,18 @@ export function StationDetailsDialog({ station, onClose }: { station: AdminStati
             { label: t('common:fields.descriptionAr'), value: station.descriptionAr ? <bdi lang="ar">{station.descriptionAr}</bdi> : missing },
           ]}
         />
+        {station.links.length > 0 ? (
+          <DetailList
+            items={station.links.map((link) => ({
+              label: link.platform === 'Website' ? t('stations.website') : PLATFORM_NAMES[link.platform],
+              value: (
+                <a href={link.url} target="_blank" rel="noopener noreferrer" dir="ltr" className="break-all font-semibold text-primary hover:underline">
+                  {link.url}
+                </a>
+              ),
+            }))}
+          />
+        ) : null}
       </DialogBody>
       <DialogFooter>
         {station.isVisible ? (

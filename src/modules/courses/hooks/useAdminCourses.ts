@@ -86,6 +86,7 @@ export function useDeleteCourse() {
   return useApiMutation<void, string>({
     mutationFn: (id) => adminCourseService.remove(id),
     invalidate: COURSE_INVALIDATIONS,
+    deleted: (id) => [adminCourseKeys.detail(id)],
     successMessage: t('feedback.deleted'),
   });
 }

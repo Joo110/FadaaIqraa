@@ -55,5 +55,14 @@
     "title": "Yi tambaya",
     "subtitle": "Tambayoyin da ƙwararru suka amsa.",
     "empty": "Ba a wallafa wata amsa ba tukuna. Ku zama na farko da zai yi tambaya."
+  },
+  "banners": {
+    "label": "Fitattu",
+    "slide": "{{current}} cikin {{total}}",
+    "previous": "Tutar da ta gabata",
+    "next": "Tuta ta gaba",
+    "pause": "Dakatar da sauyawa ta atomatik",
+    "play": "Ci gaba da sauyawa ta atomatik",
+    "more": "Ƙara koyo"
   }
 }

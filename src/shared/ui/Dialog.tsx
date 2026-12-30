@@ -54,6 +54,12 @@ export function Dialog({ open, onClose, title, description, size = 'md', childre
       aria-describedby={description ? descriptionId : undefined}
       className={cn('m-auto w-[calc(100vw-1.5rem)]', sizeClasses[size])}
       onCancel={(event) => {
+        // React passes this event on to every dialog this one is opened over (the crop dialog over a form, for
+        // example). Escape closes the dialog on top only, so each dialog answers for itself alone.
+        if (event.target !== ref.current) {
+          return;
+        }
+
         event.preventDefault();
         onClose();
       }}
@@ -64,7 +70,7 @@ export function Dialog({ open, onClose, title, description, size = 'md', childre
       }}
     >
       {open ? (
-        <div className="flex max-h-[calc(100dvh-2rem)] flex-col overflow-hidden rounded-3xl bg-white text-ink shadow-raised animate-rise">
+        <div className="flex max-h-[calc(100dvh-2rem)] flex-col overflow-hidden rounded-3xl bg-surface text-ink shadow-raised animate-rise">
           <header className="flex items-start justify-between gap-4 border-b border-line px-5 py-4 sm:px-7">
             <div className="flex flex-col gap-1">
               <h2 id={titleId} className="text-xl font-bold text-primary sm:text-2xl">

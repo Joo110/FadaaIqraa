@@ -55,5 +55,14 @@
     "title": "Uliza",
     "subtitle": "Maswali yanayojibiwa na wataalamu.",
     "empty": "Bado hakuna majibu yaliyochapishwa. Kuwa wa kwanza kuuliza swali."
+  },
+  "banners": {
+    "label": "Yaliyoangaziwa",
+    "slide": "{{current}} kati ya {{total}}",
+    "previous": "Bango lililotangulia",
+    "next": "Bango linalofuata",
+    "pause": "Sitisha ubadilishaji wa kiotomatiki",
+    "play": "Endeleza ubadilishaji wa kiotomatiki",
+    "more": "Jifunze zaidi"
   }
 }

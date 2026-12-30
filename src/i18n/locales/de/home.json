@@ -55,5 +55,14 @@
     "title": "Fragen",
     "subtitle": "Fragen, die von Fachleuten beantwortet werden.",
     "empty": "Es wurden noch keine Antworten veröffentlicht. Stellen Sie als Erste oder Erster eine Frage."
+  },
+  "banners": {
+    "label": "Im Blickpunkt",
+    "slide": "{{current}} von {{total}}",
+    "previous": "Vorheriges Banner",
+    "next": "Nächstes Banner",
+    "pause": "Automatischen Wechsel anhalten",
+    "play": "Automatischen Wechsel fortsetzen",
+    "more": "Mehr erfahren"
   }
 }

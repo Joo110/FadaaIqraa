@@ -55,5 +55,14 @@
     "title": "Savol berish",
     "subtitle": "Mutaxassislar javob bergan savollar.",
     "empty": "Hali javoblar nashr qilinmagan. Birinchi boʻlib savol bering."
+  },
+  "banners": {
+    "label": "Tanlanganlar",
+    "slide": "{{current}} / {{total}}",
+    "previous": "Oldingi banner",
+    "next": "Keyingi banner",
+    "pause": "Avtomatik almashishni toʻxtatish",
+    "play": "Avtomatik almashishni davom ettirish",
+    "more": "Batafsil"
   }
 }

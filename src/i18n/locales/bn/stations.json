@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "চ্যানেল দেখুন",
-    "number": "চ্যানেল {{number}}"
+    "number": "চ্যানেল {{number}}",
+    "subchannels": "উপ-চ্যানেল: {{formatted}}"
   },
   "details": {
     "about": "চ্যানেল সম্পর্কে",
@@ -20,6 +21,17 @@
     "contentTitle": "চ্যানেলের কনটেন্ট",
     "contentCount": "প্রকাশিত কনটেন্ট: {{count}}",
     "relatedTitle": "একই বিভাগের চ্যানেল",
-    "noDescription": "এই চ্যানেলের জন্য এখনো কোনো বিবরণ যোগ করা হয়নি।"
+    "noDescription": "এই চ্যানেলের জন্য এখনো কোনো বিবরণ যোগ করা হয়নি।",
+    "subchannelsTitle": "উপ-চ্যানেল",
+    "partOf": "{{name}}-এর উপ-চ্যানেল",
+    "linksTitle": "চ্যানেলের লিংক",
+    "website": "ওয়েবসাইট",
+    "statsTitle": "সংখ্যায় চ্যানেল",
+    "stats": {
+      "content": "প্রকাশিত আইটেম",
+      "views": "ভিউ",
+      "languages": "কনটেন্টের ভাষা",
+      "subchannels": "উপ-চ্যানেল"
+    }
   }
 }

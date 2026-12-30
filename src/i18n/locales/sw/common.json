@@ -79,7 +79,17 @@
     "language_code_taken": "Msimbo huu wa lugha tayari unatumika.",
     "serverDetail": "Maelezo kutoka kwa seva",
     "reference": "Nambari ya marejeleo",
-    "question_not_answered": "Tafsiri zinaweza kuongezwa baada ya swali kupata jibu."
+    "question_not_answered": "Tafsiri zinaweza kuongezwa baada ya swali kupata jibu.",
+    "media_in_use": "Picha inatumika na haiwezi kufutwa.",
+    "station_has_subchannels": "Chaneli bado ina chaneli ndogo. Zihamishe au uzifute kwanza.",
+    "live_in_progress": "Tangazo hili tayari liko hewani kutoka dirisha au kifaa kingine.",
+    "live_ended": "Tangazo limeisha. Unda jipya ili kwenda hewani tena.",
+    "live_on_air": "Tangazo liko hewani. Limalize kwanza.",
+    "live_has_recording": "Tangazo lina rekodi na haliwezi kwenda hewani tena. Unda tangazo jipya.",
+    "recording_in_use": "Rekodi inatumiwa na kipindi cha podikasti. Futa kipindi kwanza.",
+    "live_already_episode": "Rekodi tayari ni kipindi cha podikasti.",
+    "podcast_category_in_use": "Kategoria inatumiwa na podikasti au matangazo. Izime badala ya kuifuta.",
+    "media_file_in_use": "Faili inatumika na haiwezi kufutwa. Kwanza iondoe kwenye vipindi vinavyoicheza."
   },
   "validation": {
     "required": "Sehemu hii ni ya lazima",
@@ -105,7 +115,10 @@
     "serverEmptyTranslation": "Weka maandishi yaliyotafsiriwa au ondoa tafsiri hii.",
     "serverTooLong": "Maandishi ni marefu kuliko inavyoruhusiwa.",
     "serverTooMany": "Vipengee ni vingi kuliko inavyoruhusiwa.",
-    "serverDuplicate": "Kipengee kilekile kinajitokeza zaidi ya mara moja."
+    "serverDuplicate": "Kipengee kilekile kinajitokeza zaidi ya mara moja.",
+    "link": "Weka njia inayoanza na / au kiungo kamili kinachoanza na http au https",
+    "streamUrl": "Tumia kiungo cha HLS (.m3u8), YouTube au Vimeo, au kiungo cha moja kwa moja cha faili ya midia.",
+    "mediaRequired": "Ongeza rekodi, au kiungo chake, kabla ya kuchapisha."
   },
   "fields": {
     "name": "Jina",
@@ -125,9 +138,6 @@
     "displayOrder": "Mpangilio wa kuonyesha",
     "specialization": "Utaalamu",
     "specializationAr": "Utaalamu kwa Kiarabu",
-    "logoUrl": "Kiungo cha nembo",
-    "coverImageUrl": "Kiungo cha picha ya jalada",
-    "thumbnailUrl": "Kiungo cha picha ndogo",
     "mediaUrl": "Kiungo cha midia",
     "liveStreamUrl": "Kiungo cha matangazo ya moja kwa moja",
     "author": "Mwandishi au mzungumzaji",
@@ -149,7 +159,6 @@
     "fullName": "Jina kamili",
     "phone": "Nambari ya simu",
     "country": "Nchi",
-    "avatarUrl": "Kiungo cha picha ya wasifu",
     "preferredLanguage": "Lugha unayopendelea",
     "roles": "Majukumu",
     "station": "Chaneli",
@@ -162,7 +171,11 @@
     "none": "Hakuna",
     "choose": "Chagua…",
     "slugHint": "Herufi ndogo za Kilatini, tarakimu na vistari pekee",
-    "urlHint": "Kiungo kamili kinachoanza na http au https"
+    "urlHint": "Kiungo kamili kinachoanza na http au https",
+    "logo": "Nembo",
+    "coverImage": "Picha ya jalada",
+    "thumbnail": "Picha ndogo",
+    "avatar": "Picha ya wasifu"
   },
   "enums": {
     "contentType": {
@@ -249,6 +262,12 @@
     "partial": "Imetafsiriwa kwa sehemu",
     "notTranslated": "Kiolesura bado hakijatafsiriwa kwa lugha hii",
     "contentLanguage": "Lugha ya maudhui"
+  },
+  "theme": {
+    "label": "Mwonekano",
+    "light": "Mwanga",
+    "dark": "Giza",
+    "system": "Fuata mfumo"
   },
   "meta": {
     "siteTitle": "FADAA IQRAA",

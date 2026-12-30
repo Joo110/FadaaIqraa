@@ -17,7 +17,24 @@
     "noStationsHint": "Kanali shfaqet këtu pasi të nisë dhe pasi burimi i tij i transmetimit të jetë caktuar nga paneli i kontrollit.",
     "notConfiguredTitle": "Burimi i transmetimit s’është konfiguruar ende",
     "notConfiguredBody": "Deri tani për këtë kanal s’është caktuar burim transmetimi. Transmetimi do të shfaqet këtu sapo të shtohet nga paneli i kontrollit.",
-    "plannedBody": "Ky kanal po përgatitet dhe do të nisë së shpejti, në dashtë Zoti."
+    "plannedBody": "Ky kanal po përgatitet dhe do të nisë së shpejti, në dashtë Zoti.",
+    "nowTitle": "Drejtpërdrejt tani",
+    "upcomingTitle": "Transmetimet e ardhshme",
+    "previousTitle": "Transmetimet e mëparshme",
+    "watching": "Po e shikojnë tani: {{formatted}}",
+    "status": {
+      "Scheduled": "Së shpejti",
+      "Ended": "Përfunduar"
+    },
+    "waitingTitle": "Transmetimi do të fillojë pas pak",
+    "waitingBody": "Pamja shfaqet këtu vetvetiu sapo transmetimi del në eter.",
+    "scheduledTitle": "Ky transmetim nuk ka filluar ende",
+    "scheduledBody": "Ai fillon vetvetiu në këtë faqe; nuk ka nevojë të rifreskohet.",
+    "endedTitle": "Ky transmetim ka përfunduar",
+    "endedBody": "Nuk ka regjistrim të tij.",
+    "recordingTitle": "Regjistrimi i transmetimit",
+    "openEpisode": "Hap episodin e podkastit",
+    "noBroadcasts": "Për momentin nuk ka transmetime të planifikuara"
   },
   "events": {
     "title": "Ngjarje",
@@ -56,5 +73,35 @@
     "fileUnavailable": "Për këtë element s’është shtuar ende skedar.",
     "latestByType": "Përmbajtja më e re",
     "featured": "Përmbajtje e veçuar"
+  },
+  "podcasts": {
+    "title": "Podkast",
+    "subtitle": "Programe, biseda dhe transmetime të regjistruara për t’i dëgjuar dhe parë kur të dëshironi.",
+    "latestEpisodes": "Episodet më të reja",
+    "featured": "Podkaste të veçuara",
+    "popularEpisodes": "Episodet më të dëgjuara",
+    "categories": "Kategoritë e podkasteve",
+    "searchLabel": "Kërko në episode",
+    "sort": {
+      "Latest": "Më të rejat",
+      "Popular": "Më të dëgjuarat",
+      "Order": "Renditja e episodeve"
+    },
+    "episodeCount": "Episode: {{formatted}}",
+    "plays": "Luajtje",
+    "hosts": "Prezantuar nga",
+    "guests": "Të ftuar",
+    "episodes": "Episode",
+    "empty": "Ende nuk është publikuar asnjë podkast",
+    "emptyHint": "Podkastet dhe episodet e tyre shfaqen këtu sapo publikohen nga paneli i kontrollit.",
+    "noEpisodes": "Ende nuk është publikuar asnjë episod në këtë podkast",
+    "moreEpisodes": "Episode të tjera të këtij podkasti",
+    "aboutEpisode": "Rreth këtij episodi",
+    "episodeNumber": "Episodi {{number}}",
+    "seasonNumber": "Sezoni {{number}}",
+    "fromBroadcast": "Transmetim i regjistruar",
+    "results": "Episodet e gjetura",
+    "featuredEpisodes": "Episode të veçuara",
+    "all": "Të gjitha podkastet"
   }
 }

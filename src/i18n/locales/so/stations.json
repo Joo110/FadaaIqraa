@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "Eeg kanaalka",
-    "number": "Kanaalka {{number}}"
+    "number": "Kanaalka {{number}}",
+    "subchannels": "Kanaallo-hoosaad: {{formatted}}"
   },
   "details": {
     "about": "Ku saabsan kanaalka",
@@ -20,6 +21,17 @@
     "contentTitle": "Nuxurka kanaalka",
     "contentCount": "Shayada la daabacay: {{count}}",
     "relatedTitle": "Kanaallada isla qaybta ah",
-    "noDescription": "Weli sharraxaad looguma darin kanaalkan."
+    "noDescription": "Weli sharraxaad looguma darin kanaalkan.",
+    "subchannelsTitle": "Kanaallo-hoosaad",
+    "partOf": "Kanaal-hoosaadka {{name}}",
+    "linksTitle": "Xiriiriyeyaasha kanaalka",
+    "website": "Bogga internetka",
+    "statsTitle": "Kanaalka oo tirooyin ah",
+    "stats": {
+      "content": "Waxyaabaha la daabacay",
+      "views": "Daawashooyin",
+      "languages": "Luqadaha nuxurka",
+      "subchannels": "Kanaallo-hoosaad"
+    }
   }
 }

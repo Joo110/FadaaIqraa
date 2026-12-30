@@ -1,6 +1,6 @@
 import { ChevronRight } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
-import { useNavigate, useParams } from 'react-router-dom';
+import { useNavigate, useParams, useSearchParams } from 'react-router-dom';
 
 import { PERMISSIONS, usePermissions } from '@/modules/authentication';
 import { AdminPage } from '@/shared/components/admin/AdminPage';
@@ -9,6 +9,7 @@ import { ErrorState, LinkButton, PageLoader } from '@/shared/ui';
 import { ContentForm } from '../components/ContentForm';
 import { ContentWorkflowPanel } from '../components/ContentWorkflowPanel';
 import { useAdminContent } from '../hooks/useAdminContent';
+import { isContentType } from '../types/content.types';
 
 function BackLink() {
   const { t } = useTranslation(['admin', 'common']);
@@ -24,11 +25,14 @@ export function AdminContentCreatePage() {
   const { t } = useTranslation('admin');
   const navigate = useNavigate();
   const permissions = usePermissions();
+  const [searchParams] = useSearchParams();
+  const requestedType = searchParams.get('type');
 
   return (
     <AdminPage title={t('content.add')} description={t('content.addSubtitle')} actions={<BackLink />}>
       <ContentForm
         content={null}
+        initialType={isContentType(requestedType) ? requestedType : undefined}
         canManage={permissions.has(PERMISSIONS.contentManage)}
         onSaved={(saved) => void navigate(`/admin/content/${saved.id}`, { replace: true })}
       />

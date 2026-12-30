@@ -79,7 +79,17 @@
     "language_code_taken": "This language code is already in use.",
     "serverDetail": "Details from the server",
     "reference": "Reference number",
-    "question_not_answered": "Translations can be added once the question has an answer."
+    "question_not_answered": "Translations can be added once the question has an answer.",
+    "media_in_use": "The image is in use and cannot be deleted.",
+    "station_has_subchannels": "The station still has subchannels. Move or delete them first.",
+    "live_in_progress": "This broadcast is already on air from another window or device.",
+    "live_ended": "The broadcast has ended. Create a new one to go on air again.",
+    "live_on_air": "The broadcast is on air. End it first.",
+    "live_has_recording": "The broadcast has a recording and cannot go on air again. Create a new broadcast.",
+    "recording_in_use": "The recording is used by a podcast episode. Delete the episode first.",
+    "live_already_episode": "The recording is already a podcast episode.",
+    "podcast_category_in_use": "The category is used by podcasts or broadcasts. Deactivate it instead of deleting it.",
+    "media_file_in_use": "The file is in use and cannot be deleted. Remove it from the episodes that play it first."
   },
   "validation": {
     "required": "This field is required",
@@ -105,7 +115,10 @@
     "serverEmptyTranslation": "Enter the translated text or remove this translation.",
     "serverTooLong": "The text is longer than allowed.",
     "serverTooMany": "There are more items than allowed.",
-    "serverDuplicate": "The same item appears more than once."
+    "serverDuplicate": "The same item appears more than once.",
+    "link": "Enter a path that starts with / or a full link that starts with http or https",
+    "streamUrl": "Use an HLS (.m3u8), YouTube or Vimeo link, or a direct link to a media file.",
+    "mediaRequired": "Add a recording, or a link to one, before publishing."
   },
   "fields": {
     "name": "Name",
@@ -125,9 +138,6 @@
     "displayOrder": "Display order",
     "specialization": "Specialization",
     "specializationAr": "Specialization in Arabic",
-    "logoUrl": "Logo link",
-    "coverImageUrl": "Cover image link",
-    "thumbnailUrl": "Thumbnail link",
     "mediaUrl": "Media link",
     "liveStreamUrl": "Live stream link",
     "author": "Author or speaker",
@@ -149,7 +159,6 @@
     "fullName": "Full name",
     "phone": "Phone number",
     "country": "Country",
-    "avatarUrl": "Profile picture link",
     "preferredLanguage": "Preferred language",
     "roles": "Roles",
     "station": "Station",
@@ -162,7 +171,11 @@
     "none": "None",
     "choose": "Choose…",
     "slugHint": "Lowercase Latin letters, digits and hyphens only",
-    "urlHint": "A full link that starts with http or https"
+    "urlHint": "A full link that starts with http or https",
+    "logo": "Logo",
+    "coverImage": "Cover image",
+    "thumbnail": "Thumbnail",
+    "avatar": "Profile picture"
   },
   "enums": {
     "contentType": {
@@ -249,6 +262,12 @@
     "partial": "Partly translated",
     "notTranslated": "The interface is not translated into this language yet",
     "contentLanguage": "Content language"
+  },
+  "theme": {
+    "label": "Appearance",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
   },
   "meta": {
     "siteTitle": "FADAA IQRAA",

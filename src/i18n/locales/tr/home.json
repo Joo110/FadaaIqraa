@@ -55,5 +55,14 @@
     "title": "Sor",
     "subtitle": "Uzmanların yanıtladığı sorular.",
     "empty": "Henüz yayımlanmış bir cevap yok. İlk soruyu siz sorun."
+  },
+  "banners": {
+    "label": "Öne çıkanlar",
+    "slide": "{{current}} / {{total}}",
+    "previous": "Önceki afiş",
+    "next": "Sonraki afiş",
+    "pause": "Otomatik geçişi duraklat",
+    "play": "Otomatik geçişi sürdür",
+    "more": "Daha fazla bilgi"
   }
 }

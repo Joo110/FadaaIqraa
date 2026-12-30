@@ -17,7 +17,24 @@
     "noStationsHint": "A station appears here after it launches and its stream source is set from the dashboard.",
     "notConfiguredTitle": "The stream source is not configured yet",
     "notConfiguredBody": "No stream source has been set for this station so far. The broadcast appears here as soon as it is added from the dashboard.",
-    "plannedBody": "This station is being prepared and will launch soon, God willing."
+    "plannedBody": "This station is being prepared and will launch soon, God willing.",
+    "nowTitle": "Live now",
+    "upcomingTitle": "Upcoming broadcasts",
+    "previousTitle": "Previous broadcasts",
+    "watching": "Watching now: {{formatted}}",
+    "status": {
+      "Scheduled": "Upcoming",
+      "Ended": "Ended"
+    },
+    "waitingTitle": "The broadcast will start in a moment",
+    "waitingBody": "The picture appears here by itself as soon as the broadcaster is on air.",
+    "scheduledTitle": "This broadcast has not started yet",
+    "scheduledBody": "It starts on this page by itself; there is no need to refresh.",
+    "endedTitle": "This broadcast has ended",
+    "endedBody": "No recording of it is available.",
+    "recordingTitle": "Recording of the broadcast",
+    "openEpisode": "Open the podcast episode",
+    "noBroadcasts": "No broadcasts are scheduled right now"
   },
   "events": {
     "title": "Events",
@@ -56,5 +73,35 @@
     "fileUnavailable": "No file has been added for this item yet.",
     "latestByType": "Latest content",
     "featured": "Featured content"
+  },
+  "podcasts": {
+    "title": "Podcast",
+    "subtitle": "Programmes, talks and recorded broadcasts to listen to and watch whenever you like.",
+    "latestEpisodes": "Latest episodes",
+    "featured": "Featured podcasts",
+    "popularEpisodes": "Most played episodes",
+    "categories": "Podcast categories",
+    "searchLabel": "Search the episodes",
+    "sort": {
+      "Latest": "Latest",
+      "Popular": "Most played",
+      "Order": "Episode order"
+    },
+    "episodeCount": "Episodes: {{formatted}}",
+    "plays": "Plays",
+    "hosts": "Presented by",
+    "guests": "Guests",
+    "episodes": "Episodes",
+    "empty": "No podcasts are published yet",
+    "emptyHint": "Podcasts and their episodes appear here as soon as they are published from the dashboard.",
+    "noEpisodes": "No episodes are published in this podcast yet",
+    "moreEpisodes": "More episodes of this podcast",
+    "aboutEpisode": "About this episode",
+    "episodeNumber": "Episode {{number}}",
+    "seasonNumber": "Season {{number}}",
+    "fromBroadcast": "Recorded broadcast",
+    "results": "Episodes found",
+    "featuredEpisodes": "Featured episodes",
+    "all": "All podcasts"
   }
 }

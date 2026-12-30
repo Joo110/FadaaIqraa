@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "View station",
-    "number": "Station {{number}}"
+    "number": "Station {{number}}",
+    "subchannels": "Subchannels: {{formatted}}"
   },
   "details": {
     "about": "About the station",
@@ -20,6 +21,17 @@
     "contentTitle": "Station content",
     "contentCount": "Published items: {{count}}",
     "relatedTitle": "Stations in the same category",
-    "noDescription": "No description has been added for this station yet."
+    "noDescription": "No description has been added for this station yet.",
+    "subchannelsTitle": "Subchannels",
+    "partOf": "Subchannel of {{name}}",
+    "linksTitle": "Channel links",
+    "website": "Website",
+    "statsTitle": "The channel in numbers",
+    "stats": {
+      "content": "Published items",
+      "views": "Views",
+      "languages": "Content languages",
+      "subchannels": "Subchannels"
+    }
   }
 }

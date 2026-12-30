@@ -17,7 +17,24 @@
     "noStationsHint": "Kanal fəaliyyətə başladıqdan və yayım mənbəyi idarəetmə panelindən təyin edildikdən sonra burada görünür.",
     "notConfiguredTitle": "Yayım mənbəyi hələ sazlanmayıb",
     "notConfiguredBody": "Bu kanal üçün hələlik yayım mənbəyi təyin edilməyib. Yayım idarəetmə panelindən əlavə edilən kimi burada görünəcək.",
-    "plannedBody": "Bu kanal hazırlanır və inşallah tezliklə fəaliyyətə başlayacaq."
+    "plannedBody": "Bu kanal hazırlanır və inşallah tezliklə fəaliyyətə başlayacaq.",
+    "nowTitle": "İndi canlı",
+    "upcomingTitle": "Qarşıdakı yayımlar",
+    "previousTitle": "Əvvəlki yayımlar",
+    "watching": "İndi izləyənlər: {{formatted}}",
+    "status": {
+      "Scheduled": "Qarşıda",
+      "Ended": "Bitib"
+    },
+    "waitingTitle": "Yayım bir azdan başlayacaq",
+    "waitingBody": "Yayım efirə çıxan kimi görüntü burada özü görünəcək.",
+    "scheduledTitle": "Bu yayım hələ başlamayıb",
+    "scheduledBody": "O, bu səhifədə özü başlayır; səhifəni yeniləməyə ehtiyac yoxdur.",
+    "endedTitle": "Bu yayım bitib",
+    "endedBody": "Onun yazısı mövcud deyil.",
+    "recordingTitle": "Yayımın yazısı",
+    "openEpisode": "Podkast buraxılışını aç",
+    "noBroadcasts": "Hazırda planlaşdırılmış yayım yoxdur"
   },
   "events": {
     "title": "Tədbirlər",
@@ -56,5 +73,35 @@
     "fileUnavailable": "Bu element üçün hələ fayl əlavə edilməyib.",
     "latestByType": "Ən son məzmun",
     "featured": "Seçilmiş məzmun"
+  },
+  "podcasts": {
+    "title": "Podkast",
+    "subtitle": "İstədiyiniz vaxt dinləyib izləyə biləcəyiniz verilişlər, söhbətlər və yazılmış yayımlar.",
+    "latestEpisodes": "Son buraxılışlar",
+    "featured": "Seçilmiş podkastlar",
+    "popularEpisodes": "Ən çox dinlənilən buraxılışlar",
+    "categories": "Podkast kateqoriyaları",
+    "searchLabel": "Buraxılışlarda axtar",
+    "sort": {
+      "Latest": "Ən yenilər",
+      "Popular": "Ən çox dinlənilən",
+      "Order": "Buraxılışların sırası"
+    },
+    "episodeCount": "Buraxılışlar: {{formatted}}",
+    "plays": "Səsləndirmə sayı",
+    "hosts": "Aparıcı",
+    "guests": "Qonaqlar",
+    "episodes": "Buraxılışlar",
+    "empty": "Hələ heç bir podkast dərc olunmayıb",
+    "emptyHint": "Podkastlar və onların buraxılışları idarə panelindən dərc olunan kimi burada görünür.",
+    "noEpisodes": "Bu podkastda hələ buraxılış dərc olunmayıb",
+    "moreEpisodes": "Bu podkastın digər buraxılışları",
+    "aboutEpisode": "Bu buraxılış haqqında",
+    "episodeNumber": "{{number}}-ci buraxılış",
+    "seasonNumber": "{{number}}-ci mövsüm",
+    "fromBroadcast": "Yazılmış yayım",
+    "results": "Tapılan buraxılışlar",
+    "featuredEpisodes": "Seçilmiş buraxılışlar",
+    "all": "Bütün podkastlar"
   }
 }

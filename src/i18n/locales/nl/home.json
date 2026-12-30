@@ -55,5 +55,14 @@
     "title": "Vragen",
     "subtitle": "Vragen die door specialisten zijn beantwoord.",
     "empty": "Er zijn nog geen antwoorden gepubliceerd. Stel als eerste een vraag."
+  },
+  "banners": {
+    "label": "Uitgelicht",
+    "slide": "{{current}} van {{total}}",
+    "previous": "Vorige banner",
+    "next": "Volgende banner",
+    "pause": "Automatisch wisselen pauzeren",
+    "play": "Automatisch wisselen hervatten",
+    "more": "Meer informatie"
   }
 }

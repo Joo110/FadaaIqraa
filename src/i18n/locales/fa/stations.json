@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "مشاهده شبکه",
-    "number": "شبکه {{number}}"
+    "number": "شبکه {{number}}",
+    "subchannels": "زیرشبکه‌ها: {{formatted}}"
   },
   "details": {
     "about": "درباره شبکه",
@@ -20,6 +21,17 @@
     "contentTitle": "محتوای شبکه",
     "contentCount": "موارد منتشرشده: {{count}}",
     "relatedTitle": "شبکه‌های همین دسته",
-    "noDescription": "هنوز توضیحی برای این شبکه افزوده نشده است."
+    "noDescription": "هنوز توضیحی برای این شبکه افزوده نشده است.",
+    "subchannelsTitle": "زیرشبکه‌ها",
+    "partOf": "زیرشبکهٔ {{name}}",
+    "linksTitle": "پیوندهای شبکه",
+    "website": "وب‌سایت",
+    "statsTitle": "شبکه در یک نگاه",
+    "stats": {
+      "content": "موارد منتشرشده",
+      "views": "بازدیدها",
+      "languages": "زبان‌های محتوا",
+      "subchannels": "زیرشبکه‌ها"
+    }
   }
 }

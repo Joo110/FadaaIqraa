@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "檢視頻道",
-    "number": "第 {{number}} 頻道"
+    "number": "第 {{number}} 頻道",
+    "subchannels": "子頻道：{{formatted}}"
   },
   "details": {
     "about": "關於頻道",
@@ -20,6 +21,17 @@
     "contentTitle": "頻道內容",
     "contentCount": "已發布項目：{{count}}",
     "relatedTitle": "同分類的頻道",
-    "noDescription": "尚未為此頻道新增說明。"
+    "noDescription": "尚未為此頻道新增說明。",
+    "subchannelsTitle": "子頻道",
+    "partOf": "{{name}} 的子頻道",
+    "linksTitle": "頻道連結",
+    "website": "網站",
+    "statsTitle": "頻道數據",
+    "stats": {
+      "content": "已發布內容",
+      "views": "觀看次數",
+      "languages": "內容語言",
+      "subchannels": "子頻道"
+    }
   }
 }

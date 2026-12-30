@@ -1,6 +1,6 @@
+import { lazy, Suspense } from 'react';
 import type { RouteObject } from 'react-router-dom';
 
-import { AdminLayout } from '@/layouts/AdminLayout';
 import { PERMISSIONS, RequirePermission } from '@/modules/authentication';
 import type { PermissionCode } from '@/modules/authentication';
 import { RouteErrorScreen } from '@/shared/components/ErrorBoundary';
@@ -11,6 +11,9 @@ import { AdminIndex } from './AdminIndex';
 import { page } from './lazyRoute';
 import type { LazyRoute } from './lazyRoute';
 
+// The shell of the dashboard is downloaded when someone who may use it opens it, not by every visitor of the site.
+const AdminLayout = lazy(() => import('@/layouts/AdminLayout').then((module) => ({ default: module.AdminLayout })));
+
 function guarded(anyOf: readonly PermissionCode[], children: Array<{ path: string; lazy: LazyRoute }>): RouteObject {
   return { element: <RequirePermission anyOf={anyOf} />, children };
 }
@@ -18,13 +21,16 @@ function guarded(anyOf: readonly PermissionCode[], children: Array<{ path: strin
 const categoryPages = () => import('@/modules/categories/pages/CategoryPages');
 const contentEditor = () => import('@/modules/content/pages/AdminContentEditorPage');
 const courseEditor = () => import('@/modules/courses/pages/AdminCourseEditorPage');
+const podcastPages = () => import('@/modules/podcasts/pages/AdminPodcastPages');
 
 export const adminRoutes: RouteObject[] = [
   {
     path: '/admin',
     element: (
       <RequirePermission>
-        <AdminLayout />
+        <Suspense fallback={<SplashScreen />}>
+          <AdminLayout />
+        </Suspense>
       </RequirePermission>
     ),
     errorElement: <RouteErrorScreen />,
@@ -45,16 +51,30 @@ export const adminRoutes: RouteObject[] = [
         [PERMISSIONS.contentView],
         [
           { path: 'content', lazy: page(() => import('@/modules/content/pages/AdminContentPage'), (m) => m.AdminContentPage) },
+          { path: 'library', lazy: page(() => import('@/modules/content/pages/AdminContentPage'), (m) => m.AdminLibraryPage) },
           { path: 'content/:id', lazy: page(contentEditor, (m) => m.AdminContentEditPage) },
         ],
       ),
       guarded([PERMISSIONS.contentManage], [{ path: 'content/new', lazy: page(contentEditor, (m) => m.AdminContentCreatePage) }]),
+      guarded([PERMISSIONS.mediaView], [{ path: 'media', lazy: page(() => import('@/modules/mediaLibrary/pages/AdminMediaPage'), (m) => m.AdminMediaPage) }]),
+      guarded(
+        [PERMISSIONS.podcastsView],
+        [
+          { path: 'podcasts', lazy: page(podcastPages, (m) => m.AdminPodcastsPage) },
+          { path: 'podcasts/:id', lazy: page(podcastPages, (m) => m.AdminPodcastPage) },
+          { path: 'podcast-categories', lazy: page(podcastPages, (m) => m.AdminPodcastCategoriesPage) },
+        ],
+      ),
+      guarded([PERMISSIONS.liveView], [{ path: 'live', lazy: page(() => import('@/modules/live/pages/AdminLivePage'), (m) => m.AdminLivePage) }]),
+      // The studio sends the camera of this device, so it takes the permission to go on air, not only to look.
+      guarded([PERMISSIONS.liveBroadcast], [{ path: 'live/:id/studio', lazy: page(() => import('@/modules/live/pages/LiveStudioPage'), (m) => m.LiveStudioPage) }]),
       guarded([PERMISSIONS.academiesView], [{ path: 'academies', lazy: page(() => import('@/modules/academies/pages/AdminAcademiesPage'), (m) => m.AdminAcademiesPage) }]),
       guarded(
         [PERMISSIONS.coursesView],
         [
           { path: 'courses', lazy: page(() => import('@/modules/courses/pages/AdminCoursesPage'), (m) => m.AdminCoursesPage) },
           { path: 'courses/:id', lazy: page(courseEditor, (m) => m.AdminCourseEditPage) },
+          { path: 'lessons', lazy: page(() => import('@/modules/courses/pages/AdminLessonsPage'), (m) => m.AdminLessonsPage) },
         ],
       ),
       guarded([PERMISSIONS.coursesManage], [{ path: 'courses/new', lazy: page(courseEditor, (m) => m.AdminCourseCreatePage) }]),
@@ -68,6 +88,7 @@ export const adminRoutes: RouteObject[] = [
       ),
       guarded([PERMISSIONS.usersView], [{ path: 'users', lazy: page(() => import('@/modules/users/pages/AdminUsersPage'), (m) => m.AdminUsersPage) }]),
       guarded([PERMISSIONS.rolesView], [{ path: 'roles', lazy: page(() => import('@/modules/users/pages/AdminRolesPage'), (m) => m.AdminRolesPage) }]),
+      guarded([PERMISSIONS.settingsView], [{ path: 'home', lazy: page(() => import('@/modules/home/pages/AdminHomePage'), (m) => m.AdminHomePage) }]),
       guarded([PERMISSIONS.settingsView], [{ path: 'settings', lazy: page(() => import('@/modules/platform/pages/AdminSettingsPage'), (m) => m.AdminSettingsPage) }]),
       guarded([PERMISSIONS.languagesManage], [{ path: 'languages', lazy: page(() => import('@/modules/platform/pages/AdminLanguagesPage'), (m) => m.AdminLanguagesPage) }]),
       { path: '*', element: <NotFoundScreen /> },

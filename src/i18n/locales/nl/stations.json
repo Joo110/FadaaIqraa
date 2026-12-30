@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "Kanaal bekijken",
-    "number": "Kanaal {{number}}"
+    "number": "Kanaal {{number}}",
+    "subchannels": "Subkanalen: {{formatted}}"
   },
   "details": {
     "about": "Over het kanaal",
@@ -20,6 +21,17 @@
     "contentTitle": "Inhoud van het kanaal",
     "contentCount": "Gepubliceerde items: {{count}}",
     "relatedTitle": "Kanalen in dezelfde categorie",
-    "noDescription": "Voor dit kanaal is nog geen beschrijving toegevoegd."
+    "noDescription": "Voor dit kanaal is nog geen beschrijving toegevoegd.",
+    "subchannelsTitle": "Subkanalen",
+    "partOf": "Subkanaal van {{name}}",
+    "linksTitle": "Links van het kanaal",
+    "website": "Website",
+    "statsTitle": "Het kanaal in cijfers",
+    "stats": {
+      "content": "Gepubliceerde items",
+      "views": "Weergaven",
+      "languages": "Talen van de inhoud",
+      "subchannels": "Subkanalen"
+    }
   }
 }

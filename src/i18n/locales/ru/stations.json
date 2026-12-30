@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "Открыть канал",
-    "number": "Канал {{number}}"
+    "number": "Канал {{number}}",
+    "subchannels": "Подканалов: {{formatted}}"
   },
   "details": {
     "about": "О канале",
@@ -20,6 +21,17 @@
     "contentTitle": "Материалы канала",
     "contentCount": "Опубликовано материалов: {{count}}",
     "relatedTitle": "Каналы той же категории",
-    "noDescription": "Описание этого канала пока не добавлено."
+    "noDescription": "Описание этого канала пока не добавлено.",
+    "subchannelsTitle": "Подканалы",
+    "partOf": "Подканал канала {{name}}",
+    "linksTitle": "Ссылки канала",
+    "website": "Сайт",
+    "statsTitle": "Канал в цифрах",
+    "stats": {
+      "content": "Опубликовано материалов",
+      "views": "Просмотры",
+      "languages": "Языки материалов",
+      "subchannels": "Подканалы"
+    }
   }
 }

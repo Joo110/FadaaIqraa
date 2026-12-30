@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "Sender ansehen",
-    "number": "Sender {{number}}"
+    "number": "Sender {{number}}",
+    "subchannels": "Untersender: {{formatted}}"
   },
   "details": {
     "about": "Über den Sender",
@@ -20,6 +21,17 @@
     "contentTitle": "Inhalte des Senders",
     "contentCount": "Veröffentlichte Beiträge: {{count}}",
     "relatedTitle": "Sender derselben Kategorie",
-    "noDescription": "Für diesen Sender wurde noch keine Beschreibung hinzugefügt."
+    "noDescription": "Für diesen Sender wurde noch keine Beschreibung hinzugefügt.",
+    "subchannelsTitle": "Untersender",
+    "partOf": "Untersender von {{name}}",
+    "linksTitle": "Links des Senders",
+    "website": "Website",
+    "statsTitle": "Der Sender in Zahlen",
+    "stats": {
+      "content": "Veröffentlichte Beiträge",
+      "views": "Aufrufe",
+      "languages": "Sprachen der Inhalte",
+      "subchannels": "Untersender"
+    }
   }
 }

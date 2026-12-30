@@ -7,7 +7,7 @@ export type BadgeTone = 'neutral' | 'green' | 'gold' | 'red' | 'amber' | 'onDeep
 const toneClasses: Record<BadgeTone, string> = {
   neutral: 'bg-mist text-ink',
   green: 'bg-primary text-white',
-  gold: 'bg-gold-soft text-deep border border-gold/50',
+  gold: 'bg-gold-soft text-ink border border-gold/50',
   red: 'bg-danger-soft text-danger',
   amber: 'bg-warning-soft text-warning',
   onDeep: 'border border-gold/50 text-gold',

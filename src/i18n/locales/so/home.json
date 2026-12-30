@@ -55,5 +55,14 @@
     "title": "Weydii",
     "subtitle": "Su’aalo ay khabiirro ka jawaabeen.",
     "empty": "Weli jawaabo lama daabicin. Noqo qofka ugu horreeya ee su’aal weydiiya."
+  },
+  "banners": {
+    "label": "Waxyaabaha la iftiimiyey",
+    "slide": "{{current}} ka mid ah {{total}}",
+    "previous": "Boodhkii hore",
+    "next": "Boodhka xiga",
+    "pause": "Jooji is-beddelka tooska ah",
+    "play": "Sii wad is-beddelka tooska ah",
+    "more": "Wax badan ka ogow"
   }
 }

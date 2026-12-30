@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "Kanalı görüntüle",
-    "number": "Kanal {{number}}"
+    "number": "Kanal {{number}}",
+    "subchannels": "Alt kanallar: {{formatted}}"
   },
   "details": {
     "about": "Kanal hakkında",
@@ -20,6 +21,17 @@
     "contentTitle": "Kanalın içerikleri",
     "contentCount": "Yayımlanan öğeler: {{count}}",
     "relatedTitle": "Aynı kategorideki kanallar",
-    "noDescription": "Bu kanal için henüz açıklama eklenmedi."
+    "noDescription": "Bu kanal için henüz açıklama eklenmedi.",
+    "subchannelsTitle": "Alt kanallar",
+    "partOf": "{{name}} kanalının alt kanalı",
+    "linksTitle": "Kanal bağlantıları",
+    "website": "Web sitesi",
+    "statsTitle": "Rakamlarla kanal",
+    "stats": {
+      "content": "Yayımlanan öğeler",
+      "views": "Görüntülenme",
+      "languages": "İçerik dilleri",
+      "subchannels": "Alt kanallar"
+    }
   }
 }

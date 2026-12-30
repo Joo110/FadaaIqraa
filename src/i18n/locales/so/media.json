@@ -17,7 +17,24 @@
     "noStationsHint": "Kanaalku halkan ayuu ka soo muuqdaa ka dib marka la daah-furo oo isha baahintiisa laga dejiyo guddiga xakamaynta.",
     "notConfiguredTitle": "Isha baahinta weli lama dejin",
     "notConfiguredBody": "Ilaa hadda kanaalkan looma dejin il baahineed. Baahintu halkan ayay ka soo muuqan doontaa isla marka laga daro guddiga xakamaynta.",
-    "plannedBody": "Kanaalkan waa la diyaarinayaa, dhawaanna waa la daah-furi doonaa, haddii Alle idmo."
+    "plannedBody": "Kanaalkan waa la diyaarinayaa, dhawaanna waa la daah-furi doonaa, haddii Alle idmo.",
+    "nowTitle": "Hadda toos ah",
+    "upcomingTitle": "Baahinnada soo socda",
+    "previousTitle": "Baahinnadii hore",
+    "watching": "Hadda daawanaya: {{formatted}}",
+    "status": {
+      "Scheduled": "Soo socda",
+      "Ended": "Wuu dhammaaday"
+    },
+    "waitingTitle": "Baahintu waxay bilaaban doontaa daqiiqad gudaheed",
+    "waitingBody": "Sawirku halkan ayuu iskiis uga soo muuqan doonaa isla marka baahintu hawada gasho.",
+    "scheduledTitle": "Baahintani weli ma bilaaban",
+    "scheduledBody": "Iskeed ayay boggan uga bilaaban doontaa; looma baahna in bogga la cusboonaysiiyo.",
+    "endedTitle": "Baahintani way dhammaatay",
+    "endedBody": "Duubis laga hayo ma jirto.",
+    "recordingTitle": "Duubista baahinta",
+    "openEpisode": "Fur qaybta podkaastka",
+    "noBroadcasts": "Hadda ma jiraan baahinno la qorsheeyey"
   },
   "events": {
     "title": "Munaasabado",
@@ -56,5 +73,35 @@
     "fileUnavailable": "Weli fayl looguma darin shaygan.",
     "latestByType": "Nuxurkii ugu dambeeyay",
     "featured": "Nuxurka la xulay"
+  },
+  "podcasts": {
+    "title": "Podkaast",
+    "subtitle": "Barnaamijyo, wada-hadallo iyo baahinno la duubay oo aad dhegaysan karto oo daawan karto goor kasta oo aad doonto.",
+    "latestEpisodes": "Qaybihii ugu dambeeyey",
+    "featured": "Podkaastyo la xushay",
+    "popularEpisodes": "Qaybaha loogu dhegaysiga badan yahay",
+    "categories": "Qaybaha podkaastka",
+    "searchLabel": "Ka raadi qaybaha",
+    "sort": {
+      "Latest": "Kuwii ugu dambeeyay",
+      "Popular": "Kuwa loogu dhegaysiga badan yahay",
+      "Order": "Kala horraynta qaybaha"
+    },
+    "episodeCount": "Qaybo: {{formatted}}",
+    "plays": "Tirada la ciyaaray",
+    "hosts": "Waxaa soo bandhigay",
+    "guests": "Martida",
+    "episodes": "Qaybaha",
+    "empty": "Weli podkaast lama daabicin",
+    "emptyHint": "Podkaastyada iyo qaybahoodu halkan ayay ka soo muuqdaan isla marka laga daabaco guddiga maamulka.",
+    "noEpisodes": "Weli qayb lagama daabicin podkaastkan",
+    "moreEpisodes": "Qaybo kale oo podkaastkan ah",
+    "aboutEpisode": "Ku saabsan qaybtan",
+    "episodeNumber": "Qaybta {{number}}",
+    "seasonNumber": "Xilliga {{number}}",
+    "fromBroadcast": "Baahin la duubay",
+    "results": "Qaybaha la helay",
+    "featuredEpisodes": "Qaybo la xushay",
+    "all": "Dhammaan podkaastyada"
   }
 }

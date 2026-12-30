@@ -112,6 +112,8 @@ describe('channel management', () => {
       status: 'Planned',
       isVisible: true,
       displayOrder: 32,
+      parentStationId: null,
+      links: [],
     });
 
     const row = await waitFor(() => stationRow('إقرأ للسيرة النبوية'));

@@ -81,7 +81,7 @@ export function AskQuestionPage() {
         ]}
       />
       <div className="container-page max-w-3xl py-10 sm:py-14">
-        <form noValidate onSubmit={(event) => void onSubmit(event)} className="flex flex-col gap-5 rounded-3xl border border-line bg-white p-6 shadow-card sm:p-8">
+        <form noValidate onSubmit={(event) => void onSubmit(event)} className="flex flex-col gap-5 rounded-3xl border border-line bg-surface p-6 shadow-card sm:p-8">
           <TextField label={t('form.subject')} required maxLength={FIELD_LIMITS.title} error={errors.subject?.message} {...register('subject')} />
           <TextAreaField label={t('form.body')} required rows={8} maxLength={FIELD_LIMITS.description} error={errors.body?.message} {...register('body')} />
           <div className="grid gap-5 sm:grid-cols-2">

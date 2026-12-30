@@ -54,7 +54,7 @@ export function DataTable<T>({ caption, columns, rows, rowKey, actions, loading 
         ref={frameRef}
         aria-hidden={showCards || undefined}
         inert={showCards}
-        className={cn('rounded-2xl border border-line bg-white shadow-card', showCards ? 'invisible absolute inset-x-0 top-0 h-0 overflow-hidden' : 'overflow-x-auto')}
+        className={cn('rounded-2xl border border-line bg-surface shadow-card', showCards ? 'invisible absolute inset-x-0 top-0 h-0 overflow-hidden' : 'overflow-x-auto')}
       >
         <table ref={tableRef} className="w-full border-collapse text-start">
           <caption className="sr-only">{caption}</caption>
@@ -74,7 +74,7 @@ export function DataTable<T>({ caption, columns, rows, rowKey, actions, loading 
           </thead>
           <tbody>
             {rows.map((row) => (
-              <tr key={rowKey(row)} className="border-t border-line align-middle odd:bg-white even:bg-mist/45 hover:bg-gold-soft/40">
+              <tr key={rowKey(row)} className="border-t border-line align-middle odd:bg-surface even:bg-mist/45 hover:bg-gold-soft/40">
                 {columns.map((column) => (
                   <td key={column.key} className={cn('px-3 py-3 text-base first:ps-5', column.className)}>
                     {column.cell(row)}
@@ -94,7 +94,7 @@ export function DataTable<T>({ caption, columns, rows, rowKey, actions, loading 
       {showCards ? (
         <ul aria-label={caption} className="grid gap-4 @3xl:grid-cols-2">
           {rows.map((row) => (
-            <li key={rowKey(row)} className="rounded-2xl border border-line bg-white p-4 shadow-card">
+            <li key={rowKey(row)} className="rounded-2xl border border-line bg-surface p-4 shadow-card">
               {primaryColumn ? <div className="text-lg font-bold text-primary">{primaryColumn.cell(row)}</div> : null}
               <dl className="mt-3 flex flex-col gap-2">
                 {secondaryColumns.map((column) => (

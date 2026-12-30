@@ -62,7 +62,7 @@ export function EmptyState({ title, description, icon, action, tone = 'light', c
         className,
       )}
     >
-      <span className={cn('flex size-14 items-center justify-center rounded-full', tone === 'dark' ? 'bg-white/10 text-gold' : 'bg-white text-primary shadow-card')}>
+      <span className={cn('flex size-14 items-center justify-center rounded-full', tone === 'dark' ? 'bg-white/10 text-gold' : 'bg-surface text-primary shadow-card')}>
         {icon ?? <Inbox aria-hidden="true" className="size-7" />}
       </span>
       <p className="text-xl font-bold">{title}</p>
@@ -93,7 +93,7 @@ export function ErrorState({ error, onRetry, tone = 'light', className }: ErrorS
         className,
       )}
     >
-      <span className={cn('flex size-14 items-center justify-center rounded-full', tone === 'dark' ? 'bg-white/10 text-gold' : 'bg-white text-danger shadow-card')}>
+      <span className={cn('flex size-14 items-center justify-center rounded-full', tone === 'dark' ? 'bg-white/10 text-gold' : 'bg-surface text-danger shadow-card')}>
         <TriangleAlert aria-hidden="true" className="size-7" />
       </span>
       <p className="text-xl font-bold">{t('errors.title')}</p>

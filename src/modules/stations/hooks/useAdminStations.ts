@@ -6,7 +6,7 @@ import { MAX_PAGE_SIZE } from '@/shared/api';
 import { useApiMutation } from '@/shared/hooks/useApiMutation';
 
 import { adminStationCategoryService, adminStationService, stationService } from '../services/stationService';
-import type { AdminStation, AdminStationListQuery, SaveStationRequest, StationStatus } from '../types/station.types';
+import type { AdminStation, AdminStationListQuery, SaveStationRequest, StationOrderItem, StationStatus } from '../types/station.types';
 
 export const adminStationKeys = {
   root: ['admin', 'stations'] as const,
@@ -69,6 +69,26 @@ export function useStationStatus() {
     mutationFn: ({ id, status }) => adminStationService.setStatus(id, status),
     invalidate: STATION_INVALIDATIONS,
     successMessage: t('feedback.done'),
+  });
+}
+
+export function useReorderStations() {
+  const { t } = useTranslation('admin');
+
+  return useApiMutation<void, StationOrderItem[]>({
+    mutationFn: (items) => adminStationService.reorder(items),
+    invalidate: STATION_INVALIDATIONS,
+    successMessage: t('stations.reordered'),
+  });
+}
+
+/** The main channels, for choosing the parent of a subchannel and for filtering the list by parent. */
+export function useMainStations(enabled = true) {
+  return useQuery({
+    queryKey: ['admin', 'stations', 'main'] as const,
+    queryFn: async ({ signal }) => (await adminStationService.list({ topLevelOnly: true, pageSize: MAX_PAGE_SIZE }, signal)).items,
+    enabled,
+    staleTime: 30_000,
   });
 }
 

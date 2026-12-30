@@ -12,6 +12,7 @@ export function useValidationMessages(): ValidationMessages {
       required: t('validation.required'),
       email: t('validation.email'),
       url: t('validation.url'),
+      link: t('validation.link'),
       slug: t('validation.slug'),
       password: t('validation.password'),
       number: t('validation.number'),

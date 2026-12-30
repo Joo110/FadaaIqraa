@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "Арнаны қарау",
-    "number": "{{number}}-арна"
+    "number": "{{number}}-арна",
+    "subchannels": "Қосалқы арналар: {{formatted}}"
   },
   "details": {
     "about": "Арна туралы",
@@ -20,6 +21,17 @@
     "contentTitle": "Арна контенті",
     "contentCount": "Жарияланған элементтер: {{count}}",
     "relatedTitle": "Осы санаттағы арналар",
-    "noDescription": "Бұл арнаға әлі сипаттама қосылмаған."
+    "noDescription": "Бұл арнаға әлі сипаттама қосылмаған.",
+    "subchannelsTitle": "Қосалқы арналар",
+    "partOf": "{{name}} арнасының қосалқы арнасы",
+    "linksTitle": "Арна сілтемелері",
+    "website": "Веб-сайт",
+    "statsTitle": "Арна сандармен",
+    "stats": {
+      "content": "Жарияланған материалдар",
+      "views": "Қаралымдар",
+      "languages": "Контент тілдері",
+      "subchannels": "Қосалқы арналар"
+    }
   }
 }

@@ -4,7 +4,8 @@ import { Link } from 'react-router-dom';
 
 import { contentTextAttributes } from '@/shared/components/ContentLanguage';
 import { PatternArt } from '@/shared/components/PatternArt';
-import { SmartImage } from '@/shared/components/SmartImage';
+import { leadingImagePriority, RailImages, SmartImage } from '@/shared/components/SmartImage';
+import type { ImagePriority } from '@/shared/components/SmartImage';
 import { Badge } from '@/shared/ui/Badge';
 import { cardItemClasses, cardListClasses } from '@/shared/ui/cardList';
 import { cn } from '@/shared/utils/cn';
@@ -24,7 +25,7 @@ export function ProgressBar({ percent, label }: { percent: number; label: string
   );
 }
 
-export function CourseCard({ course, tone = 'light' }: { course: CourseSummary; tone?: 'light' | 'dark' }) {
+export function CourseCard({ course, tone = 'light', imagePriority }: { course: CourseSummary; tone?: 'light' | 'dark'; imagePriority?: ImagePriority }) {
   const { t } = useTranslation(['academies', 'common']);
   const dark = tone === 'dark';
   const text = contentTextAttributes(course.displayLanguageCode || course.languageCode);
@@ -33,12 +34,13 @@ export function CourseCard({ course, tone = 'light' }: { course: CourseSummary; 
     <article
       className={cn(
         'group relative flex h-full flex-col overflow-hidden rounded-2xl border transition-shadow',
-        dark ? 'border-gold/25 bg-deep-raised hover:border-gold/70' : 'border-line bg-white shadow-card hover:shadow-raised',
+        dark ? 'border-gold/25 bg-deep-raised hover:border-gold/70' : 'border-line bg-surface shadow-card hover:shadow-raised',
       )}
     >
       <SmartImage
         src={course.thumbnailUrl}
         alt=""
+        priority={imagePriority}
         className="aspect-video"
         fallback={<PatternArt tone={dark ? 'primary' : 'deep'} icon={<GraduationCap className="size-12" />} />}
       />
@@ -76,14 +78,24 @@ export function CourseCard({ course, tone = 'light' }: { course: CourseSummary; 
   );
 }
 
-export function CourseGrid({ courses, tone = 'light', rail = false }: { courses: CourseSummary[]; tone?: 'light' | 'dark'; rail?: boolean }) {
+export interface CourseGridProps {
+  courses: CourseSummary[];
+  tone?: 'light' | 'dark';
+  rail?: boolean;
+  /** True for the list that opens a page: its first images are on the first screen and load with the page. */
+  leading?: boolean;
+}
+
+export function CourseGrid({ courses, tone = 'light', rail = false, leading = false }: CourseGridProps) {
   return (
-    <ul className={cardListClasses({ rail })}>
-      {courses.map((course) => (
-        <li key={course.id} className={cardItemClasses({ rail })}>
-          <CourseCard course={course} tone={tone} />
-        </li>
-      ))}
-    </ul>
+    <RailImages rail={rail}>
+      <ul className={cardListClasses({ rail })}>
+        {courses.map((course, index) => (
+          <li key={course.id} className={cardItemClasses({ rail })}>
+            <CourseCard course={course} tone={tone} imagePriority={leadingImagePriority(index, leading)} />
+          </li>
+        ))}
+      </ul>
+    </RailImages>
   );
 }

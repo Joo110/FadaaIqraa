@@ -17,7 +17,24 @@
     "noStationsHint": "Un canale compare qui dopo l’avvio e dopo che la sua sorgente di trasmissione è stata impostata dal pannello di controllo.",
     "notConfiguredTitle": "La sorgente di trasmissione non è ancora configurata",
     "notConfiguredBody": "Finora per questo canale non è stata impostata alcuna sorgente di trasmissione. La diretta comparirà qui non appena verrà aggiunta dal pannello di controllo.",
-    "plannedBody": "Questo canale è in preparazione e sarà avviato presto, se Dio vuole."
+    "plannedBody": "Questo canale è in preparazione e sarà avviato presto, se Dio vuole.",
+    "nowTitle": "In diretta ora",
+    "upcomingTitle": "Prossime dirette",
+    "previousTitle": "Dirette precedenti",
+    "watching": "Stanno guardando: {{formatted}}",
+    "status": {
+      "Scheduled": "In arrivo",
+      "Ended": "Terminata"
+    },
+    "waitingTitle": "La diretta inizierà tra un attimo",
+    "waitingBody": "L’immagine compare qui da sola non appena la diretta va in onda.",
+    "scheduledTitle": "Questa diretta non è ancora iniziata",
+    "scheduledBody": "Inizia su questa pagina da sola; non serve aggiornarla.",
+    "endedTitle": "Questa diretta è terminata",
+    "endedBody": "Non è disponibile alcuna registrazione.",
+    "recordingTitle": "Registrazione della diretta",
+    "openEpisode": "Apri l’episodio del podcast",
+    "noBroadcasts": "Al momento non ci sono dirette in programma"
   },
   "events": {
     "title": "Eventi",
@@ -56,5 +73,35 @@
     "fileUnavailable": "Per questo elemento non è ancora stato aggiunto alcun file.",
     "latestByType": "Ultimi contenuti",
     "featured": "Contenuti in evidenza"
+  },
+  "podcasts": {
+    "title": "Podcast",
+    "subtitle": "Programmi, conversazioni e dirette registrate da ascoltare e guardare quando vuoi.",
+    "latestEpisodes": "Ultimi episodi",
+    "featured": "Podcast in evidenza",
+    "popularEpisodes": "Episodi più ascoltati",
+    "categories": "Categorie dei podcast",
+    "searchLabel": "Cerca tra gli episodi",
+    "sort": {
+      "Latest": "Più recenti",
+      "Popular": "Più ascoltati",
+      "Order": "Ordine degli episodi"
+    },
+    "episodeCount": "Episodi: {{formatted}}",
+    "plays": "Riproduzioni",
+    "hosts": "Conduce",
+    "guests": "Ospiti",
+    "episodes": "Episodi",
+    "empty": "Non è ancora stato pubblicato alcun podcast",
+    "emptyHint": "I podcast e i loro episodi compaiono qui non appena vengono pubblicati dal pannello di controllo.",
+    "noEpisodes": "In questo podcast non è ancora stato pubblicato alcun episodio",
+    "moreEpisodes": "Altri episodi di questo podcast",
+    "aboutEpisode": "Informazioni su questo episodio",
+    "episodeNumber": "Episodio {{number}}",
+    "seasonNumber": "Stagione {{number}}",
+    "fromBroadcast": "Diretta registrata",
+    "results": "Episodi trovati",
+    "featuredEpisodes": "Episodi in evidenza",
+    "all": "Tutti i podcast"
   }
 }

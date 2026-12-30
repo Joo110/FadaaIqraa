@@ -6,6 +6,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { usePlatformIdentity } from '@/modules/platform/hooks/usePlatform';
 import { BrandLogo } from '@/shared/components/BrandLogo';
 import { LanguageSelector } from '@/shared/components/LanguageSelector';
+import { ThemeSelector } from '@/shared/components/ThemeSelector';
 import { IconButton } from '@/shared/ui/Button';
 import { cn } from '@/shared/utils/cn';
 
@@ -81,7 +82,8 @@ function MobileMenu({ open, onClose, items }: { open: boolean; onClose: () => vo
               {t('main.search')}
             </Link>
           </nav>
-          <div className="mt-auto p-4">
+          <div className="mt-auto flex flex-col gap-3 p-4">
+            <ThemeSelector variant="inline" />
             <LanguageSelector variant="inline" onChanged={onClose} />
           </div>
         </div>
@@ -124,6 +126,7 @@ export function PublicHeader() {
           >
             <Search aria-hidden="true" className="size-5" />
           </Link>
+          <ThemeSelector className="max-sm:hidden" />
           <LanguageSelector />
           <UserMenu />
           <IconButton label={t('common:a11y.openMenu')} tone="dark" className="xl:hidden" aria-expanded={menuOpen} onClick={() => setMenuOpen(true)}>
@@ -142,7 +145,7 @@ export function PublicHeader() {
                   aria-current={item.active ? 'page' : undefined}
                   className={cn(
                     'relative block rounded-full px-4 py-1.5 text-base font-semibold transition-colors',
-                    item.active ? 'bg-gold/15 text-gold' : 'text-white hover:bg-white/10 hover:text-gold',
+                    item.active ? 'bg-gold/8 text-gold' : 'text-white hover:bg-white/10 hover:text-gold',
                   )}
                 >
                   {item.label}

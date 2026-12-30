@@ -17,7 +17,24 @@
     "noStationsHint": "频道开播并在管理后台设置直播源后，才会显示在这里。",
     "notConfiguredTitle": "尚未配置直播源",
     "notConfiguredBody": "该频道目前尚未设置直播源。从管理后台添加后，直播即显示在这里。",
-    "plannedBody": "该频道正在筹备中，若真主意欲，即将开播。"
+    "plannedBody": "该频道正在筹备中，若真主意欲，即将开播。",
+    "nowTitle": "正在直播",
+    "upcomingTitle": "即将开始的直播",
+    "previousTitle": "往期直播",
+    "watching": "正在观看：{{formatted}}",
+    "status": {
+      "Scheduled": "即将开始",
+      "Ended": "已结束"
+    },
+    "waitingTitle": "直播即将开始",
+    "waitingBody": "直播开始后，画面会自动显示在这里。",
+    "scheduledTitle": "本场直播尚未开始",
+    "scheduledBody": "直播将在本页面自动开始，无需刷新。",
+    "endedTitle": "本场直播已结束",
+    "endedBody": "没有可用的回放。",
+    "recordingTitle": "直播回放",
+    "openEpisode": "打开播客单集",
+    "noBroadcasts": "目前没有已安排的直播"
   },
   "events": {
     "title": "活动",
@@ -56,5 +73,35 @@
     "fileUnavailable": "尚未为此项添加文件。",
     "latestByType": "最新内容",
     "featured": "精选内容"
+  },
+  "podcasts": {
+    "title": "播客",
+    "subtitle": "节目、访谈和直播回放，随时收听和观看。",
+    "latestEpisodes": "最新单集",
+    "featured": "精选播客",
+    "popularEpisodes": "收听最多的单集",
+    "categories": "播客分类",
+    "searchLabel": "搜索单集",
+    "sort": {
+      "Latest": "最新",
+      "Popular": "收听最多",
+      "Order": "单集顺序"
+    },
+    "episodeCount": "单集：{{formatted}}",
+    "plays": "播放次数",
+    "hosts": "主持",
+    "guests": "嘉宾",
+    "episodes": "单集",
+    "empty": "尚未发布任何播客",
+    "emptyHint": "播客及其单集从管理后台发布后即显示在这里。",
+    "noEpisodes": "该播客尚未发布任何单集",
+    "moreEpisodes": "该播客的更多单集",
+    "aboutEpisode": "关于本集",
+    "episodeNumber": "第 {{number}} 集",
+    "seasonNumber": "第 {{number}} 季",
+    "fromBroadcast": "直播回放",
+    "results": "找到的单集",
+    "featuredEpisodes": "精选单集",
+    "all": "全部播客"
   }
 }

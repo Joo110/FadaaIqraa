@@ -17,7 +17,24 @@
     "noStationsHint": "Een kanaal verschijnt hier nadat het is gestart en de streambron vanuit het beheerpaneel is ingesteld.",
     "notConfiguredTitle": "De streambron is nog niet ingesteld",
     "notConfiguredBody": "Voor dit kanaal is tot nu toe geen streambron ingesteld. De uitzending verschijnt hier zodra ze vanuit het beheerpaneel is toegevoegd.",
-    "plannedBody": "Dit kanaal wordt voorbereid en start binnenkort, als God het wil."
+    "plannedBody": "Dit kanaal wordt voorbereid en start binnenkort, als God het wil.",
+    "nowTitle": "Nu live",
+    "upcomingTitle": "Komende uitzendingen",
+    "previousTitle": "Eerdere uitzendingen",
+    "watching": "Kijken nu: {{formatted}}",
+    "status": {
+      "Scheduled": "Binnenkort",
+      "Ended": "Afgelopen"
+    },
+    "waitingTitle": "De uitzending begint zo meteen",
+    "waitingBody": "Het beeld verschijnt hier vanzelf zodra de uitzending in de lucht is.",
+    "scheduledTitle": "Deze uitzending is nog niet begonnen",
+    "scheduledBody": "Ze begint vanzelf op deze pagina; vernieuwen is niet nodig.",
+    "endedTitle": "Deze uitzending is afgelopen",
+    "endedBody": "Er is geen opname beschikbaar.",
+    "recordingTitle": "Opname van de uitzending",
+    "openEpisode": "De podcastaflevering openen",
+    "noBroadcasts": "Er zijn op dit moment geen uitzendingen gepland"
   },
   "events": {
     "title": "Evenementen",
@@ -56,5 +73,35 @@
     "fileUnavailable": "Voor dit item is nog geen bestand toegevoegd.",
     "latestByType": "Nieuwste inhoud",
     "featured": "Uitgelichte inhoud"
+  },
+  "podcasts": {
+    "title": "Podcast",
+    "subtitle": "Programma’s, gesprekken en opgenomen uitzendingen om te beluisteren en te bekijken wanneer u maar wilt.",
+    "latestEpisodes": "Nieuwste afleveringen",
+    "featured": "Uitgelichte podcasts",
+    "popularEpisodes": "Meest beluisterde afleveringen",
+    "categories": "Podcastcategorieën",
+    "searchLabel": "Afleveringen doorzoeken",
+    "sort": {
+      "Latest": "Nieuwste",
+      "Popular": "Meest beluisterd",
+      "Order": "Volgorde van afleveringen"
+    },
+    "episodeCount": "Afleveringen: {{formatted}}",
+    "plays": "Keer afgespeeld",
+    "hosts": "Gepresenteerd door",
+    "guests": "Gasten",
+    "episodes": "Afleveringen",
+    "empty": "Er zijn nog geen podcasts gepubliceerd",
+    "emptyHint": "Podcasts en hun afleveringen verschijnen hier zodra ze vanuit het dashboard zijn gepubliceerd.",
+    "noEpisodes": "In deze podcast zijn nog geen afleveringen gepubliceerd",
+    "moreEpisodes": "Meer afleveringen van deze podcast",
+    "aboutEpisode": "Over deze aflevering",
+    "episodeNumber": "Aflevering {{number}}",
+    "seasonNumber": "Seizoen {{number}}",
+    "fromBroadcast": "Opgenomen uitzending",
+    "results": "Gevonden afleveringen",
+    "featuredEpisodes": "Uitgelichte afleveringen",
+    "all": "Alle podcasts"
   }
 }

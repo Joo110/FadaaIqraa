@@ -28,9 +28,9 @@ const ToastContext = createContext<ToastApi | null>(null);
 const DISMISS_AFTER_MS = 6000;
 
 const toneStyles: Record<ToastTone, string> = {
-  success: 'border-primary/30 bg-white text-ink',
-  info: 'border-gold/60 bg-white text-ink',
-  error: 'border-danger/40 bg-white text-ink',
+  success: 'border-primary/30 bg-surface text-ink',
+  info: 'border-gold/60 bg-surface text-ink',
+  error: 'border-danger/40 bg-surface text-ink',
 };
 
 function ToastIcon({ tone }: { tone: ToastTone }) {

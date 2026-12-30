@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 
 import { getLanguages } from '@/i18n/languages';
 import type { AppLanguage } from '@/i18n/languages';
+import { ImageUploadField } from '@/modules/mediaLibrary';
 import { CheckboxField, FieldShell, TextField } from '@/shared/ui';
 import { isHttpUrl } from '@/shared/utils/url';
 import { FIELD_LIMITS } from '@/shared/utils/validation';
@@ -40,6 +41,12 @@ const SETTING_LABEL_KEYS = [
 ] as const;
 
 type SettingLabelKey = (typeof SETTING_LABEL_KEYS)[number];
+
+/**
+ * Settings that hold a picture of the platform. They take an upload, a picture from the library, or an address.
+ * The site icon stays an address: uploads are stored as WebP, which not every browser accepts for a tab icon.
+ */
+const IMAGE_SETTINGS: readonly string[] = ['branding.logoUrl', 'branding.logoDarkUrl'];
 
 const COLOR_PATTERN = /^#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{6})$/;
 const EMAIL_PATTERN = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
@@ -148,7 +155,7 @@ export function SettingField({ setting, value, problem, disabled, onChange }: Se
             value={toSwatchValue(value)}
             disabled={disabled}
             onChange={(event) => onChange(event.target.value)}
-            className="size-12 shrink-0 cursor-pointer rounded-xl border border-line bg-white p-1 disabled:cursor-default"
+            className="size-12 shrink-0 cursor-pointer rounded-xl border border-line bg-surface p-1 disabled:cursor-default"
           />
           <input
             id={colorId}
@@ -158,11 +165,16 @@ export function SettingField({ setting, value, problem, disabled, onChange }: Se
             maxLength={7}
             aria-invalid={error ? true : undefined}
             onChange={(event) => onChange(event.target.value)}
-            className="h-12 w-full rounded-xl border border-line bg-white px-4 text-base text-ink focus:border-primary focus:outline-none focus:ring-3 focus:ring-gold/35 disabled:bg-mist"
+            className="h-12 w-full rounded-xl border border-line bg-surface px-4 text-base text-ink focus:border-primary focus:outline-none focus:ring-3 focus:ring-gold/35 disabled:bg-mist"
           />
         </div>
       </FieldShell>
     );
+  }
+
+  if (IMAGE_SETTINGS.includes(setting.key)) {
+    // A wordmark is rarely square, so the picture is uploaded in its own shape.
+    return <ImageUploadField label={label} kind="Logo" aspect={null} value={value} disabled={disabled} error={error} onChange={onChange} className="sm:col-span-2" />;
   }
 
   return (

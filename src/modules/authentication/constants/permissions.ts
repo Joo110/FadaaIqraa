@@ -25,6 +25,14 @@ export const PERMISSIONS = {
   languagesManage: 'languages.manage',
   settingsView: 'settings.view',
   settingsManage: 'settings.manage',
+  mediaView: 'media.view',
+  mediaManage: 'media.manage',
+  podcastsView: 'podcasts.view',
+  podcastsManage: 'podcasts.manage',
+  podcastsPublish: 'podcasts.publish',
+  liveView: 'live.view',
+  liveManage: 'live.manage',
+  liveBroadcast: 'live.broadcast',
 } as const;
 
 export type PermissionCode = (typeof PERMISSIONS)[keyof typeof PERMISSIONS];

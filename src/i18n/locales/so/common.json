@@ -79,7 +79,17 @@
     "language_code_taken": "Koodhkan luqadda hore ayaa loo isticmaalay.",
     "serverDetail": "Faahfaahin ka timid server-ka",
     "reference": "Lambarka tixraaca",
-    "question_not_answered": "Turjumaadaha waxaa lagu dari karaa marka su’aashu jawaab hesho."
+    "question_not_answered": "Turjumaadaha waxaa lagu dari karaa marka su’aashu jawaab hesho.",
+    "media_in_use": "Sawirka waa la isticmaalayaa, lamana tirtiri karo.",
+    "station_has_subchannels": "Kanaalku weli wuxuu leeyahay kanaallo-hoosaad. Marka hore wareeji ama tirtir.",
+    "live_in_progress": "Baahintani horeba waxay hawada uga jirtaa daaqad ama qalab kale.",
+    "live_ended": "Baahintu way dhammaatay. Samee mid cusub si aad mar kale hawada u gasho.",
+    "live_on_air": "Baahintu hawada ayay ku jirtaa. Marka hore dhammee.",
+    "live_has_recording": "Baahintu duubis ayay leedahay, mar kalena hawada ma geli karto. Samee baahin cusub.",
+    "recording_in_use": "Duubista waxaa isticmaalaya qayb podkaast ah. Marka hore tirtir qaybta.",
+    "live_already_episode": "Duubistu horeba waa qayb podkaast ah.",
+    "podcast_category_in_use": "Nooca waxaa isticmaalaya podkaastyo ama baahinno. Jooji halkii aad ka tirtiri lahayd.",
+    "media_file_in_use": "Faylka waa la isticmaalayaa, lamana tirtiri karo. Marka hore ka saar qaybaha ciyaaraya."
   },
   "validation": {
     "required": "Meeshan waa qasab",
@@ -105,7 +115,10 @@
     "serverEmptyTranslation": "Geli qoraalka la turjumay ama ka saar turjumaaddan.",
     "serverTooLong": "Qoraalku wuu ka dheer yahay inta la oggol yahay.",
     "serverTooMany": "Shayadu way ka badan yihiin inta la oggol yahay.",
-    "serverDuplicate": "Isla shaygii ayaa in ka badan hal mar soo muuqda."
+    "serverDuplicate": "Isla shaygii ayaa in ka badan hal mar soo muuqda.",
+    "link": "Geli waddo ku bilaabata / ama xiriiriye buuxa oo ku bilaabma http ama https",
+    "streamUrl": "Isticmaal xidhiidhiye HLS (.m3u8), YouTube ama Vimeo, ama xidhiidhiye toos ah oo fayl warbaahineed.",
+    "mediaRequired": "Ku dar duubis, ama xidhiidhiyeheeda, ka hor intaadan daabicin."
   },
   "fields": {
     "name": "Magac",
@@ -125,9 +138,6 @@
     "displayOrder": "Habka kala horreynta",
     "specialization": "Takhasus",
     "specializationAr": "Takhasuska oo Carabi ah",
-    "logoUrl": "Xiriiriyaha astaanta",
-    "coverImageUrl": "Xiriiriyaha sawirka jaldiga",
-    "thumbnailUrl": "Xiriiriyaha sawirka yar",
     "mediaUrl": "Xiriiriyaha maqal-muuqaalka",
     "liveStreamUrl": "Xiriiriyaha baahinta tooska ah",
     "author": "Qoraa ama hadlaa",
@@ -149,7 +159,6 @@
     "fullName": "Magaca oo buuxa",
     "phone": "Lambarka taleefanka",
     "country": "Waddan",
-    "avatarUrl": "Xiriiriyaha sawirka boroofaylka",
     "preferredLanguage": "Luqadda aad doorbidayso",
     "roles": "Doorar",
     "station": "Kanaal",
@@ -162,7 +171,11 @@
     "none": "Midna",
     "choose": "Dooro…",
     "slugHint": "Oo keliya xarfaha Laatiinka ee yaryar, tirooyin iyo jiitimo",
-    "urlHint": "Xiriiriye buuxa oo ka bilaabma http ama https"
+    "urlHint": "Xiriiriye buuxa oo ka bilaabma http ama https",
+    "logo": "Astaan",
+    "coverImage": "Sawirka daboolka",
+    "thumbnail": "Sawir yar",
+    "avatar": "Sawirka astaanta shakhsiga"
   },
   "enums": {
     "contentType": {
@@ -249,6 +262,12 @@
     "partial": "Qayb ahaan la turjumay",
     "notTranslated": "Is-dhexgalka weli looma turjumin luqaddan",
     "contentLanguage": "Luqadda nuxurka"
+  },
+  "theme": {
+    "label": "Muuqaalka",
+    "light": "Iftiin",
+    "dark": "Mugdi",
+    "system": "Sida nidaamka"
   },
   "meta": {
     "siteTitle": "FADAA IQRAA",

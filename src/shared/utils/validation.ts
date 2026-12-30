@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-import { isHttpUrl } from './url';
+import { isHttpUrl, isLink } from './url';
 
 export const LATIN_SLUG_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 export const ROLE_NAME_PATTERN = /^[A-Za-z][A-Za-z0-9 _-]*$/;
@@ -30,6 +30,7 @@ export interface ValidationMessages {
   required: string;
   email: string;
   url: string;
+  link: string;
   slug: string;
   password: string;
   number: string;
@@ -64,8 +65,17 @@ export function createRules(messages: ValidationMessages) {
     optionalText: text,
     requiredRaw: (max: number) => z.string().min(1, messages.required).max(max, messages.maxLength(max)),
     optionalUrl: () => text(FIELD_LIMITS.url).refine((value) => value === '' || isHttpUrl(value), messages.url),
+    /** A page of this site (`/stations/…`) or a web address. */
+    optionalLink: () => text(FIELD_LIMITS.url).refine((value) => value === '' || isLink(value), messages.link),
     requiredUrl: () => text(FIELD_LIMITS.url).min(1, messages.required).refine(isHttpUrl, messages.url),
     slug: () => text(FIELD_LIMITS.slug).min(1, messages.required).regex(LATIN_SLUG_PATTERN, messages.slug),
+    /**
+     * The optional address of content and courses. The API builds it from the title when it is left empty and
+     * normalises whatever is typed: letters and digits of any script are kept, everything else becomes a hyphen. An
+     * Arabic title therefore gives an Arabic address, so this must not be limited to Latin letters the way the fixed
+     * addresses of stations, academies and categories are.
+     */
+    optionalSlug: () => text(FIELD_LIMITS.slug),
     email: () => text(FIELD_LIMITS.email).min(1, messages.required).email(messages.email),
     password: () => z.string().min(1, messages.required).refine(isStrongPassword, messages.password),
     requiredId: () => z.string().min(1, messages.required),

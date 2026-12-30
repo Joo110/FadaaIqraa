@@ -224,7 +224,7 @@ function SettingsForm({ settings: stored }: { settings: Setting[] }) {
       ))}
       {canManage ? <AddLocalizedSetting bases={localizedBases} onAdd={addLocalized} /> : null}
       {canManage ? (
-        <div className="sticky bottom-0 z-10 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-white/95 p-4 shadow-raised backdrop-blur">
+        <div className="sticky bottom-0 z-10 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-surface/95 p-4 shadow-raised backdrop-blur">
           <p className="text-base font-medium text-ink-muted">{t('settings.changedCount', { count: changed.length })}</p>
           <div className="flex gap-3">
             <Button

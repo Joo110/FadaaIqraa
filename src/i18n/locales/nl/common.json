@@ -79,7 +79,17 @@
     "language_code_taken": "Deze taalcode is al in gebruik.",
     "serverDetail": "Details van de server",
     "reference": "Referentienummer",
-    "question_not_answered": "Vertalingen kunnen worden toegevoegd zodra de vraag is beantwoord."
+    "question_not_answered": "Vertalingen kunnen worden toegevoegd zodra de vraag is beantwoord.",
+    "media_in_use": "De afbeelding is in gebruik en kan niet worden verwijderd.",
+    "station_has_subchannels": "Het kanaal heeft nog subkanalen. Verplaats of verwijder die eerst.",
+    "live_in_progress": "Deze uitzending is al in de lucht vanuit een ander venster of apparaat.",
+    "live_ended": "De uitzending is afgelopen. Maak een nieuwe om weer de lucht in te gaan.",
+    "live_on_air": "De uitzending is in de lucht. Beëindig ze eerst.",
+    "live_has_recording": "De uitzending heeft een opname en kan niet opnieuw de lucht in. Maak een nieuwe uitzending.",
+    "recording_in_use": "De opname wordt gebruikt door een podcastaflevering. Verwijder eerst de aflevering.",
+    "live_already_episode": "De opname is al een podcastaflevering.",
+    "podcast_category_in_use": "De categorie wordt gebruikt door podcasts of uitzendingen. Deactiveer ze in plaats van ze te verwijderen.",
+    "media_file_in_use": "Het bestand is in gebruik en kan niet worden verwijderd. Haal het eerst weg uit de afleveringen die het afspelen."
   },
   "validation": {
     "required": "Dit veld is verplicht",
@@ -105,7 +115,10 @@
     "serverEmptyTranslation": "Voer de vertaalde tekst in of verwijder deze vertaling.",
     "serverTooLong": "De tekst is langer dan toegestaan.",
     "serverTooMany": "Er zijn meer items dan toegestaan.",
-    "serverDuplicate": "Hetzelfde item komt meer dan één keer voor."
+    "serverDuplicate": "Hetzelfde item komt meer dan één keer voor.",
+    "link": "Voer een pad in dat begint met / of een volledige link die begint met http of https",
+    "streamUrl": "Gebruik een HLS-link (.m3u8), een YouTube- of Vimeo-link, of een directe link naar een mediabestand.",
+    "mediaRequired": "Voeg vóór het publiceren een opname of een link ernaar toe."
   },
   "fields": {
     "name": "Naam",
@@ -125,9 +138,6 @@
     "displayOrder": "Weergavevolgorde",
     "specialization": "Specialisatie",
     "specializationAr": "Specialisatie in het Arabisch",
-    "logoUrl": "Link naar het logo",
-    "coverImageUrl": "Link naar de omslagafbeelding",
-    "thumbnailUrl": "Link naar de miniatuur",
     "mediaUrl": "Link naar de media",
     "liveStreamUrl": "Link naar de livestream",
     "author": "Auteur of spreker",
@@ -149,7 +159,6 @@
     "fullName": "Volledige naam",
     "phone": "Telefoonnummer",
     "country": "Land",
-    "avatarUrl": "Link naar de profielfoto",
     "preferredLanguage": "Voorkeurstaal",
     "roles": "Rollen",
     "station": "Kanaal",
@@ -162,7 +171,11 @@
     "none": "Geen",
     "choose": "Kies…",
     "slugHint": "Alleen kleine Latijnse letters, cijfers en koppeltekens",
-    "urlHint": "Een volledige link die begint met http of https"
+    "urlHint": "Een volledige link die begint met http of https",
+    "logo": "Logo",
+    "coverImage": "Omslagafbeelding",
+    "thumbnail": "Miniatuur",
+    "avatar": "Profielfoto"
   },
   "enums": {
     "contentType": {
@@ -249,6 +262,12 @@
     "partial": "Gedeeltelijk vertaald",
     "notTranslated": "De interface is nog niet in deze taal vertaald",
     "contentLanguage": "Taal van de inhoud"
+  },
+  "theme": {
+    "label": "Weergave",
+    "light": "Licht",
+    "dark": "Donker",
+    "system": "Systeem"
   },
   "meta": {
     "siteTitle": "FADAA IQRAA",

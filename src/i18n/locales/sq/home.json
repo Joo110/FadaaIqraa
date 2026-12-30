@@ -55,5 +55,14 @@
     "title": "Pyet",
     "subtitle": "Pyetje të cilave u janë përgjigjur specialistët.",
     "empty": "Ende s’është publikuar ndonjë përgjigje. Bëni ju pyetjen e parë."
+  },
+  "banners": {
+    "label": "Në fokus",
+    "slide": "{{current}} nga {{total}}",
+    "previous": "Baneri i mëparshëm",
+    "next": "Baneri tjetër",
+    "pause": "Ndalo ndërrimin automatik",
+    "play": "Vazhdo ndërrimin automatik",
+    "more": "Mësoni më shumë"
   }
 }

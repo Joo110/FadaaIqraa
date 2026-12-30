@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "Voir la chaîne",
-    "number": "Chaîne {{number}}"
+    "number": "Chaîne {{number}}",
+    "subchannels": "Sous-chaînes : {{formatted}}"
   },
   "details": {
     "about": "À propos de la chaîne",
@@ -20,6 +21,17 @@
     "contentTitle": "Contenu de la chaîne",
     "contentCount": "Éléments publiés : {{count}}",
     "relatedTitle": "Chaînes de la même catégorie",
-    "noDescription": "Aucune description n’a encore été ajoutée pour cette chaîne."
+    "noDescription": "Aucune description n’a encore été ajoutée pour cette chaîne.",
+    "subchannelsTitle": "Sous-chaînes",
+    "partOf": "Sous-chaîne de {{name}}",
+    "linksTitle": "Liens de la chaîne",
+    "website": "Site web",
+    "statsTitle": "La chaîne en chiffres",
+    "stats": {
+      "content": "Éléments publiés",
+      "views": "Vues",
+      "languages": "Langues du contenu",
+      "subchannels": "Sous-chaînes"
+    }
   }
 }

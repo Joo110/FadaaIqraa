@@ -55,5 +55,14 @@
     "title": "Bipirse",
     "subtitle": "Pirsên ku pisporan bersiv dane.",
     "empty": "Hê bersiv nehatine weşandin. Bibe yê pêşîn ku pirsekê dipirse."
+  },
+  "banners": {
+    "label": "Yên berbiçav",
+    "slide": "{{current}} ji {{total}}",
+    "previous": "Bannera berê",
+    "next": "Bannera paşê",
+    "pause": "Guherîna otomatîk rawestîne",
+    "play": "Guherîna otomatîk bidomîne",
+    "more": "Zêdetir bizane"
   }
 }

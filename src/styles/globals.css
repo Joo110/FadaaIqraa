@@ -2,6 +2,31 @@
 @import './theme.css';
 @import './utilities.css';
 
+/*
+ * Stand-ins shown until the bundled fonts have arrived: fonts of the reader's own system, given the vertical measures
+ * of the bundled font they stand in for. A line of text then occupies the same box before and after the real font
+ * replaces the stand-in, so nothing on the page moves at that moment.
+ */
+@font-face {
+  font-family: 'Noto Sans Arabic Fallback';
+  src:
+    local('Noto Sans Arabic'), local('NotoSansArabic-Regular'), local('Noto Naskh Arabic UI'), local('Noto Naskh Arabic'), local('Segoe UI'),
+    local('Geeza Pro'), local('GeezaPro'), local('Tahoma'), local('Arial'), local('DejaVu Sans');
+  ascent-override: 137.4%;
+  descent-override: 73.8%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Noto Sans Fallback';
+  src:
+    local('Noto Sans'), local('NotoSans-Regular'), local('Segoe UI'), local('Roboto'), local('Helvetica Neue'), local('Arial'),
+    local('DejaVu Sans');
+  ascent-override: 106.9%;
+  descent-override: 29.3%;
+  line-gap-override: 0%;
+}
+
 @layer base {
   /*
    * Typography per script.
@@ -15,8 +40,8 @@
    * such as a station name that has not been translated yet, is still drawn with real glyphs.
    */
   :root {
-    --font-arabic: 'Noto Sans Arabic Variable';
-    --font-latin: 'Noto Sans Variable';
+    --font-arabic: 'Noto Sans Arabic Variable', 'Noto Sans Arabic Fallback';
+    --font-latin: 'Noto Sans Variable', 'Noto Sans Fallback';
     --font-bengali: 'Noto Sans Bengali Variable', 'Noto Sans Bengali', 'Nirmala UI', 'Kohinoor Bangla', 'Bangla Sangam MN';
     --font-devanagari: 'Noto Sans Variable', 'Noto Sans Devanagari', 'Nirmala UI', 'Kohinoor Devanagari', 'Devanagari Sangam MN';
     --font-hans: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'WenQuanYi Micro Hei';
@@ -37,6 +62,8 @@
     font-size: 106.25%;
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
+    /* The scrollbar is there from the first paint, so the page does not jump sideways when its content arrives. */
+    overflow-y: scroll;
   }
 
   html[dir='ltr'] {
@@ -129,7 +156,7 @@
     font-family: var(--font-stack);
     line-height: 1.8;
     color: var(--color-ink);
-    background-color: var(--color-white);
+    background-color: var(--color-canvas);
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
     overflow-x: hidden;

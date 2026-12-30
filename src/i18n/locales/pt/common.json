@@ -79,7 +79,17 @@
     "language_code_taken": "Este código de idioma já está em uso.",
     "serverDetail": "Detalhes do servidor",
     "reference": "Número de referência",
-    "question_not_answered": "As traduções podem ser adicionadas depois que a pergunta tiver uma resposta."
+    "question_not_answered": "As traduções podem ser adicionadas depois que a pergunta tiver uma resposta.",
+    "media_in_use": "A imagem está em uso e não pode ser excluída.",
+    "station_has_subchannels": "O canal ainda tem subcanais. Mova-os ou exclua-os primeiro.",
+    "live_in_progress": "Esta transmissão já está no ar em outra janela ou em outro dispositivo.",
+    "live_ended": "A transmissão foi encerrada. Crie uma nova para entrar no ar novamente.",
+    "live_on_air": "A transmissão está no ar. Encerre-a primeiro.",
+    "live_has_recording": "A transmissão tem uma gravação e não pode entrar no ar novamente. Crie uma nova transmissão.",
+    "recording_in_use": "A gravação é usada por um episódio de podcast. Exclua o episódio primeiro.",
+    "live_already_episode": "A gravação já é um episódio de podcast.",
+    "podcast_category_in_use": "A categoria é usada por podcasts ou transmissões. Desative-a em vez de excluí-la.",
+    "media_file_in_use": "O arquivo está em uso e não pode ser excluído. Remova-o primeiro dos episódios que o reproduzem."
   },
   "validation": {
     "required": "Este campo é obrigatório",
@@ -105,7 +115,10 @@
     "serverEmptyTranslation": "Informe o texto traduzido ou remova esta tradução.",
     "serverTooLong": "O texto é mais longo que o permitido.",
     "serverTooMany": "Há mais itens do que o permitido.",
-    "serverDuplicate": "O mesmo item aparece mais de uma vez."
+    "serverDuplicate": "O mesmo item aparece mais de uma vez.",
+    "link": "Informe um caminho que comece com / ou um link completo que comece com http ou https",
+    "streamUrl": "Use um link HLS (.m3u8), do YouTube ou do Vimeo, ou um link direto para um arquivo de mídia.",
+    "mediaRequired": "Adicione uma gravação, ou um link para ela, antes de publicar."
   },
   "fields": {
     "name": "Nome",
@@ -125,9 +138,6 @@
     "displayOrder": "Ordem de exibição",
     "specialization": "Especialidade",
     "specializationAr": "Especialidade em árabe",
-    "logoUrl": "Link do logotipo",
-    "coverImageUrl": "Link da imagem de capa",
-    "thumbnailUrl": "Link da miniatura",
     "mediaUrl": "Link da mídia",
     "liveStreamUrl": "Link da transmissão ao vivo",
     "author": "Autor ou palestrante",
@@ -149,7 +159,6 @@
     "fullName": "Nome completo",
     "phone": "Número de telefone",
     "country": "País",
-    "avatarUrl": "Link da foto de perfil",
     "preferredLanguage": "Idioma preferido",
     "roles": "Funções",
     "station": "Canal",
@@ -162,7 +171,11 @@
     "none": "Nenhum",
     "choose": "Escolher…",
     "slugHint": "Apenas letras latinas minúsculas, dígitos e hifens",
-    "urlHint": "Um link completo que comece com http ou https"
+    "urlHint": "Um link completo que comece com http ou https",
+    "logo": "Logotipo",
+    "coverImage": "Imagem de capa",
+    "thumbnail": "Miniatura",
+    "avatar": "Foto de perfil"
   },
   "enums": {
     "contentType": {
@@ -249,6 +262,12 @@
     "partial": "Tradução parcial",
     "notTranslated": "A interface ainda não foi traduzida para este idioma",
     "contentLanguage": "Idioma do conteúdo"
+  },
+  "theme": {
+    "label": "Aparência",
+    "light": "Claro",
+    "dark": "Escuro",
+    "system": "Sistema"
   },
   "meta": {
     "siteTitle": "FADAA IQRAA",

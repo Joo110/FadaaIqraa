@@ -79,7 +79,17 @@
     "language_code_taken": "Ev koda zimên jixwe tê bikaranîn.",
     "serverDetail": "Hûrgiliyên ji rajekarê",
     "reference": "Hejmara referansê",
-    "question_not_answered": "Werger dema ku bersiva pirsê hebe dikarin bên zêdekirin."
+    "question_not_answered": "Werger dema ku bersiva pirsê hebe dikarin bên zêdekirin.",
+    "media_in_use": "Wêne tê bikaranîn û nayê jêbirin.",
+    "station_has_subchannels": "Hêj binkanalên kanalê hene. Pêşî wan biguhezîne an jê bibe.",
+    "live_in_progress": "Ev weşan jixwe ji pencere an amûreke din di weşanê de ye.",
+    "live_ended": "Weşan qediyaye. Ji bo weşaneke din yeke nû çêbike.",
+    "live_on_air": "Weşan di weşanê de ye. Pêşî wê biqedîne.",
+    "live_has_recording": "Tomara weşanê heye û ew nikare dîsa were weşandin. Weşaneke nû çêbike.",
+    "recording_in_use": "Tomar ji aliyê beşeke podkastê ve tê bikaranîn. Pêşî beşê jê bibe.",
+    "live_already_episode": "Tomar jixwe beşeke podkastê ye.",
+    "podcast_category_in_use": "Kategorî ji aliyê podkast an weşanan ve tê bikaranîn. Li şûna jêbirinê wê neçalak bike.",
+    "media_file_in_use": "Pel tê bikaranîn û nayê jêbirin. Pêşî wê ji beşên ku wê lê didin derxe."
   },
   "validation": {
     "required": "Ev qad pêwîst e",
@@ -105,7 +115,10 @@
     "serverEmptyTranslation": "Nivîsa wergerandî binivîse an vê wergerê rake.",
     "serverTooLong": "Nivîs ji ya destûrdayî dirêjtir e.",
     "serverTooMany": "Hêman ji hejmara destûrdayî zêdetir in.",
-    "serverDuplicate": "Heman hêman ji carekê zêdetir xuya dike."
+    "serverDuplicate": "Heman hêman ji carekê zêdetir xuya dike.",
+    "link": "Rêyeke ku bi / dest pê dike an girêdaneke tam a ku bi http an https dest pê dike binivîse",
+    "streamUrl": "Girêdaneke HLS (.m3u8), YouTube an Vimeo, an girêdaneke rasterast bo pelekî medyayê bi kar bîne.",
+    "mediaRequired": "Berî weşandinê tomarekê an girêdana wê zêde bike."
   },
   "fields": {
     "name": "Nav",
@@ -125,9 +138,6 @@
     "displayOrder": "Rêza nîşandanê",
     "specialization": "Pisporî",
     "specializationAr": "Pisporiya bi erebî",
-    "logoUrl": "Girêdana logoyê",
-    "coverImageUrl": "Girêdana wêneyê bergê",
-    "thumbnailUrl": "Girêdana wêneyê biçûk",
     "mediaUrl": "Girêdana medyayê",
     "liveStreamUrl": "Girêdana weşana zindî",
     "author": "Nivîskar an axaftvan",
@@ -149,7 +159,6 @@
     "fullName": "Navê temam",
     "phone": "Hejmara telefonê",
     "country": "Welat",
-    "avatarUrl": "Girêdana wêneyê profîlê",
     "preferredLanguage": "Zimanê tercîhkirî",
     "roles": "Rol",
     "station": "Kanal",
@@ -162,7 +171,11 @@
     "none": "Tune",
     "choose": "Hilbijêre…",
     "slugHint": "Tenê tîpên latînî yên biçûk, reqem û xêzik",
-    "urlHint": "Girêdaneke temam ku bi http an https dest pê dike"
+    "urlHint": "Girêdaneke temam ku bi http an https dest pê dike",
+    "logo": "Logo",
+    "coverImage": "Wêneyê bergê",
+    "thumbnail": "Wêneyê biçûk",
+    "avatar": "Wêneyê profîlê"
   },
   "enums": {
     "contentType": {
@@ -249,6 +262,12 @@
     "partial": "Qismî hatiye wergerandin",
     "notTranslated": "Navrû hê nehatiye wergerandin bo vî zimanî",
     "contentLanguage": "Zimanê naverokê"
+  },
+  "theme": {
+    "label": "Xuyang",
+    "light": "Ronî",
+    "dark": "Tarî",
+    "system": "Li gorî pergalê"
   },
   "meta": {
     "siteTitle": "FADAA IQRAA",

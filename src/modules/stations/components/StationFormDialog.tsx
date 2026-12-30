@@ -1,9 +1,10 @@
 import { zodResolver } from '@hookform/resolvers/zod';
-import { useMemo } from 'react';
-import { useForm, useWatch } from 'react-hook-form';
+import { useEffect, useMemo } from 'react';
+import { Controller, useForm, useWatch } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 import { z } from 'zod';
 
+import { ImageUploadField } from '@/modules/mediaLibrary';
 import { FormNotice, FormSection } from '@/shared/components/admin/FormSection';
 import { TranslationsField } from '@/shared/components/admin/TranslationsEditor';
 import { useServerFieldErrors } from '@/shared/hooks/useApiMutation';
@@ -14,9 +15,20 @@ import { emptyToNull } from '@/shared/utils/format';
 import { toTranslationFormValues, toTranslationPayload, translationsSchema } from '@/shared/utils/translations';
 import { FIELD_LIMITS } from '@/shared/utils/validation';
 
-import { useSaveStation } from '../hooks/useAdminStations';
-import { STATION_STATUSES } from '../types/station.types';
-import type { AdminStation, StationCategory } from '../types/station.types';
+import { PLATFORM_NAMES } from '../constants/platforms';
+import { useMainStations, useSaveStation } from '../hooks/useAdminStations';
+import { SOCIAL_PLATFORMS, STATION_STATUSES } from '../types/station.types';
+import type { AdminStation, SocialPlatform, StationCategory, StationLink } from '../types/station.types';
+
+function linkValues(links: StationLink[] | undefined): Record<SocialPlatform, string> {
+  const values = Object.fromEntries(SOCIAL_PLATFORMS.map((platform) => [platform, ''])) as Record<SocialPlatform, string>;
+
+  for (const link of links ?? []) {
+    values[link.platform] = link.url;
+  }
+
+  return values;
+}
 
 export interface StationFormDialogProps {
   station: AdminStation | null;
@@ -32,6 +44,7 @@ export function StationFormDialog({ station, categories, suggestedNumber, onClos
   const translationFields = useTranslationFields().profile;
   const applyFieldErrors = useServerFieldErrors();
   const save = useSaveStation();
+  const mainStations = useMainStations();
 
   const schema = useMemo(
     () =>
@@ -49,6 +62,8 @@ export function StationFormDialog({ station, categories, suggestedNumber, onClos
         status: z.enum(['Planned', 'Live']),
         isVisible: z.boolean(),
         displayOrder: rules.nonNegativeInt(),
+        parentStationId: rules.optionalId(),
+        links: z.object(Object.fromEntries(SOCIAL_PLATFORMS.map((platform) => [platform, rules.optionalUrl()])) as Record<SocialPlatform, ReturnType<typeof rules.optionalUrl>>),
       }),
     [rules, messages, translationFields],
   );
@@ -59,6 +74,7 @@ export function StationFormDialog({ station, categories, suggestedNumber, onClos
     register,
     handleSubmit,
     setError,
+    setValue,
     control,
     formState: { errors },
   } = useForm<FormValues>({
@@ -77,6 +93,8 @@ export function StationFormDialog({ station, categories, suggestedNumber, onClos
       status: station?.status ?? 'Planned',
       isVisible: station?.isVisible ?? true,
       displayOrder: station?.displayOrder ?? suggestedNumber,
+      parentStationId: station?.parentStationId ?? '',
+      links: linkValues(station?.links),
     },
   });
 
@@ -85,6 +103,17 @@ export function StationFormDialog({ station, categories, suggestedNumber, onClos
     name: ['status', 'liveStreamUrl', 'nameAr', 'specializationAr', 'descriptionAr'],
   });
   const liveWithoutStream = status === 'Live' && !liveStreamUrl.trim();
+  const [parentStationId, isVisible] = useWatch({ control, name: ['parentStationId', 'isVisible'] });
+  const hasSubchannels = (station?.subchannelCount ?? 0) > 0;
+  const parentOptions = (mainStations.data ?? []).filter((candidate) => candidate.id !== station?.id).map((candidate) => ({ value: candidate.id, label: candidate.name }));
+  const parent = (mainStations.data ?? []).find((candidate) => candidate.id === parentStationId);
+
+  // A subchannel belongs to the category of its main channel; the API applies the same rule.
+  useEffect(() => {
+    if (parent) {
+      setValue('categoryId', parent.categoryId, { shouldValidate: true });
+    }
+  }, [parent, setValue]);
 
   const onSubmit = handleSubmit((values) => {
     save.mutate(
@@ -104,6 +133,8 @@ export function StationFormDialog({ station, categories, suggestedNumber, onClos
           status: values.status,
           isVisible: values.isVisible,
           displayOrder: values.displayOrder,
+          parentStationId: emptyToNull(values.parentStationId),
+          links: SOCIAL_PLATFORMS.filter((platform) => values.links[platform].trim() !== '').map((platform) => ({ platform, url: values.links[platform].trim() })),
         },
       },
       { onSuccess: onClose, onError: (error) => applyFieldErrors(error, setError) },
@@ -142,10 +173,21 @@ export function StationFormDialog({ station, categories, suggestedNumber, onClos
               {...register('slug')}
             />
             <SelectField
+              label={t('stations.parent')}
+              placeholder={t('stations.parentNone')}
+              options={parentOptions}
+              disabled={hasSubchannels}
+              hint={hasSubchannels ? t('stations.parentLocked') : t('stations.parentHint')}
+              error={errors.parentStationId?.message}
+              {...register('parentStationId')}
+            />
+            <SelectField
               label={t('common:fields.category')}
               required
               placeholder={t('common:fields.choose')}
               options={categories.map((category) => ({ value: category.id, label: category.name }))}
+              disabled={Boolean(parent)}
+              hint={parent ? t('stations.categoryFromParent') : undefined}
               error={errors.categoryId?.message}
               {...register('categoryId')}
             />
@@ -180,14 +222,35 @@ export function StationFormDialog({ station, categories, suggestedNumber, onClos
           />
 
           <FormSection title={t('stations.sections.media')}>
-            <TextField label={t('common:fields.logoUrl')} type="url" dir="ltr" hint={t('common:fields.urlHint')} error={errors.logoUrl?.message} {...register('logoUrl')} />
-            <TextField
-              label={t('common:fields.coverImageUrl')}
-              type="url"
-              dir="ltr"
-              hint={t('common:fields.urlHint')}
-              error={errors.coverImageUrl?.message}
-              {...register('coverImageUrl')}
+            <Controller
+              control={control}
+              name="logoUrl"
+              render={({ field }) => (
+                <ImageUploadField
+                  label={t('common:fields.logo')}
+                  kind="Logo"
+                  value={field.value}
+                  onChange={field.onChange}
+                  onBlur={field.onBlur}
+                  error={errors.logoUrl?.message}
+                  className="sm:col-span-2"
+                />
+              )}
+            />
+            <Controller
+              control={control}
+              name="coverImageUrl"
+              render={({ field }) => (
+                <ImageUploadField
+                  label={t('common:fields.coverImage')}
+                  kind="Cover"
+                  value={field.value}
+                  onChange={field.onChange}
+                  onBlur={field.onBlur}
+                  error={errors.coverImageUrl?.message}
+                  className="sm:col-span-2"
+                />
+              )}
             />
             <TextField
               label={t('common:fields.liveStreamUrl')}
@@ -209,6 +272,22 @@ export function StationFormDialog({ station, categories, suggestedNumber, onClos
             />
             <CheckboxField label={t('common:fields.visible')} description={t('stations.visibleHint')} className="self-end" {...register('isVisible')} />
             {liveWithoutStream ? <FormNotice className="sm:col-span-2">{t('stations.liveWithoutStream')}</FormNotice> : null}
+            {hasSubchannels && !isVisible ? <FormNotice className="sm:col-span-2">{t('stations.hidesSubchannels')}</FormNotice> : null}
+          </FormSection>
+
+          <FormSection title={t('stations.sections.links')}>
+            <p className="text-base text-ink-muted sm:col-span-2">{t('stations.linksHint')}</p>
+            {SOCIAL_PLATFORMS.map((platform) => (
+              <TextField
+                key={platform}
+                label={platform === 'Website' ? t('stations.website') : PLATFORM_NAMES[platform]}
+                type="url"
+                dir="ltr"
+                placeholder="https://"
+                error={errors.links?.[platform]?.message}
+                {...register(`links.${platform}`)}
+              />
+            ))}
           </FormSection>
         </DialogBody>
         <DialogFooter>

@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "Kanalni koʻrish",
-    "number": "{{number}}-kanal"
+    "number": "{{number}}-kanal",
+    "subchannels": "Quyi kanallar: {{formatted}}"
   },
   "details": {
     "about": "Kanal haqida",
@@ -20,6 +21,17 @@
     "contentTitle": "Kanal kontenti",
     "contentCount": "Nashr qilingan elementlar: {{count}}",
     "relatedTitle": "Shu toifadagi kanallar",
-    "noDescription": "Bu kanal uchun hali tavsif qoʻshilmagan."
+    "noDescription": "Bu kanal uchun hali tavsif qoʻshilmagan.",
+    "subchannelsTitle": "Quyi kanallar",
+    "partOf": "{{name}} kanalining quyi kanali",
+    "linksTitle": "Kanal havolalari",
+    "website": "Veb-sayt",
+    "statsTitle": "Kanal raqamlarda",
+    "stats": {
+      "content": "Chop etilgan materiallar",
+      "views": "Koʻrishlar",
+      "languages": "Kontent tillari",
+      "subchannels": "Quyi kanallar"
+    }
   }
 }

@@ -17,7 +17,24 @@
     "noStationsHint": "Kanal se pojavljuje ovdje nakon što se pokrene i nakon što mu se izvor prijenosa postavi s kontrolne ploče.",
     "notConfiguredTitle": "Izvor prijenosa još nije podešen",
     "notConfiguredBody": "Za ovaj kanal dosad nije postavljen izvor prijenosa. Prijenos će se pojaviti ovdje čim se doda s kontrolne ploče.",
-    "plannedBody": "Ovaj kanal je u pripremi i uskoro će, ako Bog da, biti pokrenut."
+    "plannedBody": "Ovaj kanal je u pripremi i uskoro će, ako Bog da, biti pokrenut.",
+    "nowTitle": "Uživo sada",
+    "upcomingTitle": "Predstojeći prijenosi",
+    "previousTitle": "Prethodni prijenosi",
+    "watching": "Trenutno gleda: {{formatted}}",
+    "status": {
+      "Scheduled": "Uskoro",
+      "Ended": "Završeno"
+    },
+    "waitingTitle": "Prijenos počinje za koji trenutak",
+    "waitingBody": "Slika se ovdje pojavljuje sama čim prijenos krene u eter.",
+    "scheduledTitle": "Ovaj prijenos još nije počeo",
+    "scheduledBody": "Počinje sam na ovoj stranici; nije je potrebno osvježavati.",
+    "endedTitle": "Ovaj prijenos je završen",
+    "endedBody": "Snimak nije dostupan.",
+    "recordingTitle": "Snimak prijenosa",
+    "openEpisode": "Otvori epizodu podcasta",
+    "noBroadcasts": "Trenutno nema zakazanih prijenosa"
   },
   "events": {
     "title": "Događaji",
@@ -56,5 +73,35 @@
     "fileUnavailable": "Za ovaj element još nije dodana datoteka.",
     "latestByType": "Najnoviji sadržaj",
     "featured": "Istaknuti sadržaj"
+  },
+  "podcasts": {
+    "title": "Podcast",
+    "subtitle": "Emisije, razgovori i snimljeni prijenosi koje možete slušati i gledati kad god želite.",
+    "latestEpisodes": "Najnovije epizode",
+    "featured": "Izdvojeni podcasti",
+    "popularEpisodes": "Najslušanije epizode",
+    "categories": "Kategorije podcasta",
+    "searchLabel": "Pretraži epizode",
+    "sort": {
+      "Latest": "Najnovije",
+      "Popular": "Najslušanije",
+      "Order": "Redoslijed epizoda"
+    },
+    "episodeCount": "Epizode: {{formatted}}",
+    "plays": "Broj reprodukcija",
+    "hosts": "Vodi",
+    "guests": "Gosti",
+    "episodes": "Epizode",
+    "empty": "Još nije objavljen nijedan podcast",
+    "emptyHint": "Podcasti i njihove epizode pojavljuju se ovdje čim se objave iz kontrolne ploče.",
+    "noEpisodes": "U ovom podcastu još nije objavljena nijedna epizoda",
+    "moreEpisodes": "Ostale epizode ovog podcasta",
+    "aboutEpisode": "O ovoj epizodi",
+    "episodeNumber": "Epizoda {{number}}",
+    "seasonNumber": "Sezona {{number}}",
+    "fromBroadcast": "Snimljeni prijenos",
+    "results": "Pronađene epizode",
+    "featuredEpisodes": "Izdvojene epizode",
+    "all": "Svi podcasti"
   }
 }

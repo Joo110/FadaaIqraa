@@ -1,9 +1,11 @@
-import { Eye, EyeOff, Pencil, Plus, Radio, RadioTower, ScanEye, Trash2 } from 'lucide-react';
+import { ArrowDown, ArrowUp, Eye, EyeOff, Pencil, Plus, Radio, RadioTower, ScanEye, Trash2 } from 'lucide-react';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { PERMISSIONS, usePermissions } from '@/modules/authentication';
+import { MAX_PAGE_SIZE } from '@/shared/api';
 import { AdminPage, AdminToolbar } from '@/shared/components/admin/AdminPage';
+import { FormNotice } from '@/shared/components/admin/FormSection';
 import { RowActions } from '@/shared/components/admin/RowActions';
 import { LocalizedName, TranslationBadges } from '@/shared/components/admin/TranslationBadges';
 import { useFormatters } from '@/shared/hooks/useFormatters';
@@ -14,12 +16,23 @@ import { translatedLanguageCodes } from '@/shared/utils/translations';
 
 import { StationDetailsDialog, StationStreamBadge } from '../components/StationDetailsDialog';
 import { StationFormDialog } from '../components/StationFormDialog';
-import { useAdminStationCategories, useAdminStations, useDeleteStation, useStationStatus, useStationVisibility } from '../hooks/useAdminStations';
+import {
+  useAdminStationCategories,
+  useAdminStations,
+  useDeleteStation,
+  useMainStations,
+  useReorderStations,
+  useStationStatus,
+  useStationVisibility,
+} from '../hooks/useAdminStations';
 import { useStationCategories } from '../hooks/useStations';
 import { STATION_STATUSES } from '../types/station.types';
 import type { AdminStation, AdminStationListQuery, StationStatus } from '../types/station.types';
 
-const FILTER_KEYS = ['q', 'category', 'status', 'visible', 'sort'] as const;
+const FILTER_KEYS = ['q', 'category', 'status', 'visible', 'sort', 'level'] as const;
+
+/** The value of the level filter that shows the main channels; any other value is the id of a main channel. */
+const MAIN_LEVEL = 'main';
 
 type SortKey = 'number' | 'name' | 'newest';
 
@@ -48,15 +61,22 @@ export function AdminStationsPage() {
   const [dialog, setDialog] = useState<DialogState>(null);
 
   const sort = isSortKey(filters.sort) ? SORTS[filters.sort] : {};
+  // Channels are reordered among their siblings, so the whole group has to be on the screen in its stored order:
+  // the main channels, or the subchannels of one channel, with nothing else narrowing or re-sorting the list.
+  const groupOnly = filters.level !== '' && !filters.q && !filters.category && !filters.status && !filters.visible && !filters.sort;
   const stations = useAdminStations({
     search: filters.q || undefined,
     categoryId: filters.category || undefined,
     status: isStationStatus(filters.status) ? filters.status : undefined,
     isVisible: filters.visible === 'true' ? true : filters.visible === 'false' ? false : undefined,
+    topLevelOnly: filters.level === MAIN_LEVEL ? true : undefined,
+    parentId: filters.level && filters.level !== MAIN_LEVEL ? filters.level : undefined,
     ...sort,
-    page,
-    pageSize: 20,
+    page: groupOnly ? 1 : page,
+    pageSize: groupOnly ? MAX_PAGE_SIZE : 20,
   });
+  const mainStations = useMainStations();
+  const reorder = useReorderStations();
   const highestNumber = useAdminStations({ sortBy: 'number', sortDirection: 'Desc', pageSize: 1 });
   const adminCategories = useAdminStationCategories(permissions.has(PERMISSIONS.categoriesView));
   const publicCategories = useStationCategories();
@@ -65,6 +85,26 @@ export function AdminStationsPage() {
   const visibility = useStationVisibility();
   const status = useStationStatus();
   const suggestedNumber = (highestNumber.data?.items[0]?.number ?? 0) + 1;
+  const rows = stations.data?.items ?? [];
+  const canReorder = canManage && groupOnly && stations.data !== undefined && stations.data.totalCount === rows.length && rows.length > 1;
+  const parentsWithSubchannels = (mainStations.data ?? []).filter((station) => station.subchannelCount > 0 || station.id === filters.level);
+
+  /** Moves a channel one place among its siblings and stores the new order of the whole group. */
+  const move = (index: number, offset: -1 | 1) => {
+    const target = index + offset;
+
+    if (target < 0 || target >= rows.length) {
+      return;
+    }
+
+    const ordered = [...rows];
+    const [moved] = ordered.splice(index, 1);
+
+    if (moved) {
+      ordered.splice(target, 0, moved);
+      reorder.mutate(ordered.map((station, position) => ({ id: station.id, displayOrder: position + 1 })));
+    }
+  };
 
   const columns: Column<AdminStation>[] = [
     {
@@ -76,8 +116,16 @@ export function AdminStationsPage() {
           <span className="mt-0.5 flex h-8 min-w-8 shrink-0 items-center justify-center rounded-full bg-mist px-2 text-sm font-bold text-primary" title={t('common:fields.number')}>
             {format.number(row.number)}
           </span>
-          <span className="min-w-0">
+          <span className="flex min-w-0 flex-col gap-1">
             <LocalizedName name={row.name} original={row.nameAr} />
+            {row.parentName ? (
+              <span className="text-sm text-ink-muted">
+                {t('stations.subchannelOf', { name: row.parentName })}
+              </span>
+            ) : null}
+            {row.subchannelCount > 0 ? (
+              <span className="text-sm text-ink-muted">{t('stations.subchannelCount', { formatted: format.number(row.subchannelCount) })}</span>
+            ) : null}
           </span>
         </span>
       ),
@@ -141,6 +189,16 @@ export function AdminStationsPage() {
           ]}
         />
         <FilterSelect
+          label={t('stations.level')}
+          value={filters.level}
+          onValueChange={(value) => setFilter('level', value)}
+          allLabel={t('common:fields.all')}
+          options={[
+            { value: MAIN_LEVEL, label: t('stations.levelMain') },
+            ...parentsWithSubchannels.map((station) => ({ value: station.id, label: t('stations.levelChildrenOf', { name: station.name }) })),
+          ]}
+        />
+        <FilterSelect
           label={t('stations.sortLabel')}
           value={filters.sort}
           onValueChange={(value) => setFilter('sort', value)}
@@ -152,6 +210,8 @@ export function AdminStationsPage() {
           ]}
         />
       </AdminToolbar>
+
+      {canManage ? <FormNotice tone="info">{canReorder ? t('stations.reorderReady') : t('stations.reorderHint')}</FormNotice> : null}
 
       {stations.isError ? (
         <ErrorState error={stations.error} onRetry={() => void stations.refetch()} />
@@ -167,6 +227,22 @@ export function AdminStationsPage() {
             actions={(row) => (
               <RowActions
                 actions={[
+                  {
+                    key: 'up',
+                    label: t('stations.moveUp'),
+                    icon: <ArrowUp aria-hidden="true" className="size-5" />,
+                    hidden: !canReorder,
+                    disabled: reorder.isPending || rows[0]?.id === row.id,
+                    onClick: () => move(rows.findIndex((station) => station.id === row.id), -1),
+                  },
+                  {
+                    key: 'down',
+                    label: t('stations.moveDown'),
+                    icon: <ArrowDown aria-hidden="true" className="size-5" />,
+                    hidden: !canReorder,
+                    disabled: reorder.isPending || rows.at(-1)?.id === row.id,
+                    onClick: () => move(rows.findIndex((station) => station.id === row.id), 1),
+                  },
                   { key: 'view', label: t('common:actions.view'), icon: <ScanEye aria-hidden="true" className="size-5" />, onClick: () => setDialog({ kind: 'view', station: row }) },
                   {
                     key: 'edit',

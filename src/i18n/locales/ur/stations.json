@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "چینل دیکھیں",
-    "number": "چینل {{number}}"
+    "number": "چینل {{number}}",
+    "subchannels": "ذیلی چینل: {{formatted}}"
   },
   "details": {
     "about": "چینل کے بارے میں",
@@ -20,6 +21,17 @@
     "contentTitle": "چینل کا مواد",
     "contentCount": "شائع شدہ مواد: {{count}}",
     "relatedTitle": "اسی زمرے کے چینل",
-    "noDescription": "اس چینل کی ابھی کوئی تفصیل شامل نہیں کی گئی۔"
+    "noDescription": "اس چینل کی ابھی کوئی تفصیل شامل نہیں کی گئی۔",
+    "subchannelsTitle": "ذیلی چینل",
+    "partOf": "{{name}} کا ذیلی چینل",
+    "linksTitle": "چینل کے روابط",
+    "website": "ویب سائٹ",
+    "statsTitle": "چینل اعداد میں",
+    "stats": {
+      "content": "شائع شدہ مواد",
+      "views": "مشاہدات",
+      "languages": "مواد کی زبانیں",
+      "subchannels": "ذیلی چینل"
+    }
   }
 }

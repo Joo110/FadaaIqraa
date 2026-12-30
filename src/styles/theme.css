@@ -1,3 +1,18 @@
+/*
+ * Light and dark themes.
+ *
+ * The theme is the `data-theme` attribute of <html>; `public/boot.js` sets it before the first paint and
+ * `src/shared/theme/theme.ts` changes it. Components are written once: they use the tokens below, and the dark theme
+ * at the end of this file gives the tokens other values. `dark:` is there for the few places where a token is not
+ * enough.
+ *
+ * - `canvas` is the page behind everything, `surface` what sits on it: cards, panels, fields, menus.
+ * - `white` stays white in both themes. It is for text and overlays on the brand's dark green, never for surfaces.
+ * - `primary`, `danger` and `warning` have a second value for text and borders (`--text-color-*`,
+ *   `--border-color-*`): on a dark surface a readable green is lighter than the green a button is filled with.
+ */
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
 @theme {
   --color-primary: #094b39;
   --color-deep: #082d26;
@@ -5,6 +20,8 @@
   --color-mist: #e4efe3;
   --color-ivory: #f4efe3;
   --color-white: #ffffff;
+  --color-canvas: #ffffff;
+  --color-surface: #ffffff;
 
   --color-primary-soft: color-mix(in srgb, var(--color-primary) 84%, #ffffff);
   --color-primary-strong: color-mix(in srgb, var(--color-primary) 55%, var(--color-deep));
@@ -12,7 +29,7 @@
   --color-gold-soft: color-mix(in srgb, var(--color-gold) 28%, #ffffff);
   --color-gold-strong: color-mix(in srgb, var(--color-gold) 80%, var(--color-deep));
   --color-ink: var(--color-deep);
-  --color-ink-muted: color-mix(in srgb, var(--color-deep) 66%, #ffffff);
+  --color-ink-muted: color-mix(in srgb, var(--color-deep) 72%, #ffffff);
   --color-line: color-mix(in srgb, var(--color-primary) 16%, #ffffff);
   --color-on-deep-muted: color-mix(in srgb, var(--color-mist) 78%, var(--color-deep));
 
@@ -21,6 +38,15 @@
   --color-live: #d92d20;
   --color-warning: #8a5a00;
   --color-warning-soft: #fbf1dc;
+
+  --text-color-primary: var(--color-primary);
+  --border-color-primary: var(--color-primary);
+  /* Gold darkened until small text in it is readable on white and ivory. */
+  --text-color-gold-strong: color-mix(in srgb, var(--color-gold) 55%, var(--color-deep));
+  --text-color-danger: var(--color-danger);
+  --border-color-danger: var(--color-danger);
+  --text-color-warning: var(--color-warning);
+  --text-color-live: var(--color-live);
 
   --font-sans: var(--font-stack);
 
@@ -48,5 +74,47 @@
       opacity: 1;
       transform: translateY(0);
     }
+  }
+}
+
+/*
+ * The dark theme. Surfaces are derived from the brand's dark green, so a platform that changes its colours in the
+ * settings gets a matching dark theme. Sections that are dark green in the light theme (header, hero, footer) keep
+ * their colours; what was white or ivory becomes dark.
+ */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --color-canvas: color-mix(in srgb, var(--color-deep) 66%, #000000);
+  --color-surface: color-mix(in srgb, var(--color-deep) 95.5%, #ffffff);
+  --color-mist: color-mix(in srgb, var(--color-deep) 90%, #ffffff);
+  /* The settings can set the light background colour on <html> itself; in the dark theme it must not win. */
+  --color-ivory: color-mix(in srgb, var(--color-deep) 82%, #000000) !important;
+  --color-line: color-mix(in srgb, var(--color-deep) 80%, #ffffff);
+  --color-ink: #f1ece0;
+  --color-ink-muted: color-mix(in srgb, #f1ece0 70%, var(--color-deep));
+  --color-gold-soft: color-mix(in srgb, var(--color-gold) 22%, var(--color-surface));
+  --color-danger-soft: #3f1a16;
+  --color-warning-soft: #3d2f0f;
+  /* Derived from the light mist in the light theme; pinned here because mist itself is dark now. */
+  --color-on-deep-muted: color-mix(in srgb, #e4efe3 78%, var(--color-deep));
+
+  --text-color-primary: #9fdcc6;
+  --border-color-primary: #4f9b84;
+  --text-color-gold-strong: color-mix(in srgb, var(--color-gold) 72%, #ffffff);
+  --text-color-danger: #ff9a8f;
+  --border-color-danger: #d4675c;
+  --text-color-warning: #f2c35e;
+  --text-color-live: #ff8a7d;
+
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.35), 0 8px 24px rgb(0 0 0 / 0.28);
+  --shadow-raised: 0 12px 40px rgb(0 0 0 / 0.55);
+}
+
+/* Where the browser can derive a colour from another, the readable green follows the brand colour of the settings. */
+@supports (color: oklch(from red l c h)) {
+  :root[data-theme='dark'] {
+    --text-color-primary: oklch(from var(--color-primary) 0.85 0.075 h);
+    --border-color-primary: oklch(from var(--color-primary) 0.63 0.085 h);
   }
 }

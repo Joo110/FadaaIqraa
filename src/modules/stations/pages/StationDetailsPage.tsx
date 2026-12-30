@@ -1,7 +1,9 @@
+import { ArrowUpRight } from 'lucide-react';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, Navigate, useParams } from 'react-router-dom';
 
+import { getLanguages } from '@/i18n/languages';
 import { ContentBrowser, CONTENT_TYPES } from '@/modules/content';
 import { MediaUnavailable, VideoPlayer } from '@/shared/components/media/VideoPlayer';
 import { PageHero } from '@/shared/components/PageHero';
@@ -10,14 +12,18 @@ import { QueryState } from '@/shared/components/QueryState';
 import { Seo } from '@/shared/components/Seo';
 import { SmartImage } from '@/shared/components/SmartImage';
 import { NotFoundScreen } from '@/shared/components/StatusScreen';
+import { useFormatters } from '@/shared/hooks/useFormatters';
 import { Badge, ErrorState, PageLoader, SectionHeading } from '@/shared/ui';
+import { isHttpUrl } from '@/shared/utils/url';
 
 import { StationGrid, stationIcon, StationStatusBadge } from '../components/StationCard';
+import { PLATFORM_NAMES } from '../constants/platforms';
 import { useAllStations, useStation } from '../hooks/useStations';
 import type { StationDetails } from '../types/station.types';
 
 function StationView({ station }: { station: StationDetails }) {
   const { t } = useTranslation(['stations', 'media', 'navigation', 'common']);
+  const format = useFormatters();
   const allStations = useAllStations();
   const Icon = stationIcon(station.number);
   const name = station.name;
@@ -25,10 +31,20 @@ function StationView({ station }: { station: StationDetails }) {
   const description = station.description ?? '';
   const hasStream = Boolean(station.liveStreamUrl);
 
+  // Other main channels of the category; the channel's own subchannels have their section above.
   const related = useMemo(
-    () => (allStations.data ?? []).filter((item) => item.categoryId === station.categoryId && item.id !== station.id).slice(0, 8),
+    () => (allStations.data ?? []).filter((item) => item.categoryId === station.categoryId && item.id !== station.id && item.parentStationId === null).slice(0, 8),
     [allStations.data, station.categoryId, station.id],
   );
+
+  const links = station.links.filter((link) => isHttpUrl(link.url));
+  const languageNames = station.languages.map((code) => getLanguages().find((language) => language.backendCode === code.toLowerCase())?.nativeName ?? code);
+  const stats = [
+    { label: t('details.stats.content'), value: station.publishedContentCount > 0 ? format.number(station.publishedContentCount) : null },
+    { label: t('details.stats.views'), value: station.totalViews > 0 ? format.number(station.totalViews) : null },
+    { label: t('details.stats.subchannels'), value: station.subchannels.length > 0 ? format.number(station.subchannels.length) : null },
+    { label: t('details.stats.languages'), value: languageNames.length > 0 ? languageNames.join(' · ') : null },
+  ].filter((entry): entry is { label: string; value: string } => entry.value !== null);
 
   const sections = useMemo(
     () => station.sections.filter((section) => section.isActive).map((section) => ({ value: section.id, label: section.name })),
@@ -44,8 +60,14 @@ function StationView({ station }: { station: StationDetails }) {
         breadcrumbs={[
           { label: t('navigation:main.home'), to: '/' },
           { label: t('navigation:main.stations'), to: '/stations' },
+          ...(station.parent ? [{ label: station.parent.name, to: `/stations/${station.parent.slug}` }] : []),
           { label: name },
         ]}
+        banner={
+          station.coverImageUrl ? (
+            <SmartImage src={station.coverImageUrl} alt="" priority="high" sizes="100vw" className="h-40 w-full sm:h-56 lg:h-72" fallback={null} />
+          ) : undefined
+        }
         eyebrow={
           <>
             <Badge tone="onDeep">{t('card.number', { number: station.number })}</Badge>
@@ -53,6 +75,11 @@ function StationView({ station }: { station: StationDetails }) {
               <Badge tone="onDeep">{(station.categoryName ?? '')}</Badge>
             </Link>
             <StationStatusBadge status={station.status} hasLiveStream={hasStream} onDeep />
+            {station.parent ? (
+              <Link to={`/stations/${station.parent.slug}`} className="rounded-full">
+                <Badge tone="onDeep">{t('details.partOf', { name: station.parent.name })}</Badge>
+              </Link>
+            ) : null}
           </>
         }
         aside={
@@ -60,18 +87,17 @@ function StationView({ station }: { station: StationDetails }) {
             src={station.logoUrl ?? station.coverImageUrl}
             alt={name}
             fit={station.logoUrl ? 'contain' : 'cover'}
+            priority={station.coverImageUrl ? 'lazy' : 'high'}
             className="size-40 rounded-3xl border border-gold/40 bg-[#fcf4e9] sm:size-48"
+            sizes="192px"
             fallback={<PatternArt icon={<Icon className="size-16" />} />}
           />
         }
       />
 
-      <section aria-labelledby="station-live" className="bg-deep pb-14">
+      <section aria-label={t('details.liveTitle')} className="bg-deep pb-14">
         <div className="container-page flex flex-col gap-6">
           <SectionHeading tone="dark" title={t('details.liveTitle')} />
-          <h2 id="station-live" className="sr-only">
-            {t('details.liveTitle')}
-          </h2>
           <div className="mx-auto w-full max-w-5xl">
             {hasStream ? (
               <VideoPlayer url={station.liveStreamUrl} title={name} poster={station.coverImageUrl} live={station.status === 'Live'} />
@@ -91,7 +117,47 @@ function StationView({ station }: { station: StationDetails }) {
           <p dir="auto" className="prose-reading max-w-4xl">
             {description || t('details.noDescription')}
           </p>
+          {stats.length > 0 ? (
+            <dl aria-label={t('details.statsTitle')} className="flex flex-wrap gap-x-10 gap-y-4 rounded-2xl border border-line bg-surface p-5 shadow-card">
+              {stats.map((entry) => (
+                <div key={entry.label} className="flex flex-col gap-0.5">
+                  <dt className="text-sm font-semibold text-ink-muted">{entry.label}</dt>
+                  <dd className="text-xl font-bold text-primary">
+                    <bdi>{entry.value}</bdi>
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          ) : null}
+          {links.length > 0 ? (
+            <div className="flex flex-col gap-3">
+              <h3 className="text-lg font-bold text-primary">{t('details.linksTitle')}</h3>
+              <ul className="flex flex-wrap gap-2">
+                {links.map((link) => (
+                  <li key={link.platform}>
+                    <a
+                      href={link.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 rounded-full border border-primary/30 px-4 py-2 text-base font-semibold text-primary transition-colors hover:bg-primary hover:text-white"
+                    >
+                      {link.platform === 'Website' ? t('details.website') : <span dir="ltr">{PLATFORM_NAMES[link.platform]}</span>}
+                      <ArrowUpRight aria-hidden="true" className="size-4" />
+                      <span className="sr-only">{t('common:a11y.externalLink')}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ) : null}
         </section>
+
+        {station.subchannels.length > 0 ? (
+          <section className="flex flex-col gap-6">
+            <SectionHeading title={t('details.subchannelsTitle')} />
+            <StationGrid stations={station.subchannels} tone="light" />
+          </section>
+        ) : null}
 
         <section className="flex flex-col gap-6">
           <SectionHeading title={t('details.contentTitle')} subtitle={t('details.contentCount', { count: station.publishedContentCount })} />

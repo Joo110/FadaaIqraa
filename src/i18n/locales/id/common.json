@@ -79,7 +79,17 @@
     "language_code_taken": "Kode bahasa ini sudah digunakan.",
     "serverDetail": "Rincian dari server",
     "reference": "Nomor referensi",
-    "question_not_answered": "Terjemahan dapat ditambahkan setelah pertanyaan dijawab."
+    "question_not_answered": "Terjemahan dapat ditambahkan setelah pertanyaan dijawab.",
+    "media_in_use": "Gambar sedang dipakai dan tidak dapat dihapus.",
+    "station_has_subchannels": "Saluran masih memiliki subsaluran. Pindahkan atau hapus dulu.",
+    "live_in_progress": "Siaran ini sudah mengudara dari jendela atau perangkat lain.",
+    "live_ended": "Siaran telah berakhir. Buat siaran baru untuk mengudara lagi.",
+    "live_on_air": "Siaran sedang mengudara. Akhiri terlebih dahulu.",
+    "live_has_recording": "Siaran memiliki rekaman dan tidak dapat mengudara lagi. Buat siaran baru.",
+    "recording_in_use": "Rekaman digunakan oleh sebuah episode podcast. Hapus episode itu terlebih dahulu.",
+    "live_already_episode": "Rekaman sudah menjadi episode podcast.",
+    "podcast_category_in_use": "Kategori digunakan oleh podcast atau siaran. Nonaktifkan saja, jangan dihapus.",
+    "media_file_in_use": "Berkas sedang digunakan dan tidak dapat dihapus. Lepaskan dulu dari episode yang memutarnya."
   },
   "validation": {
     "required": "Kolom ini wajib diisi",
@@ -105,7 +115,10 @@
     "serverEmptyTranslation": "Masukkan teks terjemahan atau hapus terjemahan ini.",
     "serverTooLong": "Teks melebihi panjang yang diizinkan.",
     "serverTooMany": "Jumlah item melebihi batas yang diizinkan.",
-    "serverDuplicate": "Item yang sama muncul lebih dari sekali."
+    "serverDuplicate": "Item yang sama muncul lebih dari sekali.",
+    "link": "Masukkan jalur yang diawali / atau tautan lengkap yang diawali http atau https",
+    "streamUrl": "Gunakan tautan HLS (.m3u8), YouTube atau Vimeo, atau tautan langsung ke berkas media.",
+    "mediaRequired": "Tambahkan rekaman, atau tautannya, sebelum menerbitkan."
   },
   "fields": {
     "name": "Nama",
@@ -125,9 +138,6 @@
     "displayOrder": "Urutan tampil",
     "specialization": "Spesialisasi",
     "specializationAr": "Spesialisasi dalam bahasa Arab",
-    "logoUrl": "Tautan logo",
-    "coverImageUrl": "Tautan gambar sampul",
-    "thumbnailUrl": "Tautan gambar mini",
     "mediaUrl": "Tautan media",
     "liveStreamUrl": "Tautan siaran langsung",
     "author": "Penulis atau pembicara",
@@ -149,7 +159,6 @@
     "fullName": "Nama lengkap",
     "phone": "Nomor telepon",
     "country": "Negara",
-    "avatarUrl": "Tautan foto profil",
     "preferredLanguage": "Bahasa pilihan",
     "roles": "Peran",
     "station": "Saluran",
@@ -162,7 +171,11 @@
     "none": "Tidak ada",
     "choose": "Pilih…",
     "slugHint": "Hanya huruf Latin kecil, angka, dan tanda hubung",
-    "urlHint": "Tautan lengkap yang diawali http atau https"
+    "urlHint": "Tautan lengkap yang diawali http atau https",
+    "logo": "Logo",
+    "coverImage": "Gambar sampul",
+    "thumbnail": "Gambar mini",
+    "avatar": "Foto profil"
   },
   "enums": {
     "contentType": {
@@ -249,6 +262,12 @@
     "partial": "Diterjemahkan sebagian",
     "notTranslated": "Antarmuka belum diterjemahkan ke bahasa ini",
     "contentLanguage": "Bahasa konten"
+  },
+  "theme": {
+    "label": "Tampilan",
+    "light": "Terang",
+    "dark": "Gelap",
+    "system": "Ikuti sistem"
   },
   "meta": {
     "siteTitle": "FADAA IQRAA",

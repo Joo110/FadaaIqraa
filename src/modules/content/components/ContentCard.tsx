@@ -6,7 +6,8 @@ import { Link } from 'react-router-dom';
 import { useCurrentLanguage } from '@/i18n/useLanguages';
 import { contentTextAttributes } from '@/shared/components/ContentLanguage';
 import { PatternArt } from '@/shared/components/PatternArt';
-import { SmartImage } from '@/shared/components/SmartImage';
+import { leadingImagePriority, RailImages, SmartImage } from '@/shared/components/SmartImage';
+import type { ImagePriority } from '@/shared/components/SmartImage';
 import { useFormatters } from '@/shared/hooks/useFormatters';
 import { Badge } from '@/shared/ui/Badge';
 import { cardItemClasses, cardListClasses } from '@/shared/ui/cardList';
@@ -33,9 +34,10 @@ export function contentTypeIcon(type: ContentType): LucideIcon {
 export interface ContentCardProps {
   item: ContentSummary;
   tone?: 'light' | 'dark';
+  imagePriority?: ImagePriority;
 }
 
-export function ContentCard({ item, tone = 'light' }: ContentCardProps) {
+export function ContentCard({ item, tone = 'light', imagePriority }: ContentCardProps) {
   const { t } = useTranslation(['media', 'common']);
   const { backendCode } = useCurrentLanguage();
   const format = useFormatters();
@@ -53,13 +55,14 @@ export function ContentCard({ item, tone = 'light' }: ContentCardProps) {
     <article
       className={cn(
         'group relative flex h-full flex-col overflow-hidden rounded-2xl border transition-shadow',
-        dark ? 'border-gold/25 bg-deep-raised hover:border-gold/70' : 'border-line bg-white shadow-card hover:shadow-raised',
+        dark ? 'border-gold/25 bg-deep-raised hover:border-gold/70' : 'border-line bg-surface shadow-card hover:shadow-raised',
       )}
     >
       <SmartImage
         src={item.thumbnailUrl}
         alt=""
         className="aspect-video"
+        priority={imagePriority}
         fit={item.type === 'Book' ? 'contain' : 'cover'}
         fallback={<PatternArt tone={dark ? 'primary' : 'deep'} icon={<Icon className="size-12" />} />}
       />
@@ -69,7 +72,7 @@ export function ContentCard({ item, tone = 'light' }: ContentCardProps) {
         </Badge>
       </div>
       {duration ? (
-        <span className="absolute end-3 top-3 rounded-full bg-deep/85 px-2.5 py-1 text-sm font-semibold text-white">
+        <span className="absolute end-3 top-3 rounded-full bg-deep/95 px-2.5 py-1 text-sm font-semibold text-white">
           <span dir="ltr">{duration}</span>
         </span>
       ) : null}
@@ -117,16 +120,20 @@ export interface ContentGridProps {
   tone?: 'light' | 'dark';
   rail?: boolean;
   className?: string;
+  /** True for the list that opens a page: its first images are on the first screen and load with the page. */
+  leading?: boolean;
 }
 
-export function ContentGrid({ items, tone = 'light', rail = false, className }: ContentGridProps) {
+export function ContentGrid({ items, tone = 'light', rail = false, className, leading = false }: ContentGridProps) {
   return (
-    <ul className={cardListClasses({ rail, className })}>
-      {items.map((item) => (
-        <li key={item.id} className={cardItemClasses({ rail })}>
-          <ContentCard item={item} tone={tone} />
-        </li>
-      ))}
-    </ul>
+    <RailImages rail={rail}>
+      <ul className={cardListClasses({ rail, className })}>
+        {items.map((item, index) => (
+          <li key={item.id} className={cardItemClasses({ rail })}>
+            <ContentCard item={item} tone={tone} imagePriority={leadingImagePriority(index, leading)} />
+          </li>
+        ))}
+      </ul>
+    </RailImages>
   );
 }

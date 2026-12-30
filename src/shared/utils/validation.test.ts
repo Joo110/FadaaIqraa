@@ -8,6 +8,7 @@ const messages = {
   required: 'required',
   email: 'email',
   url: 'url',
+  link: 'link',
   slug: 'slug',
   password: 'password',
   number: 'number',
@@ -36,6 +37,16 @@ describe('form validation rules', () => {
     expect(firstIssue(rules.optionalUrl(), 'javascript:alert(1)')).toBe('url');
     expect(firstIssue(rules.requiredUrl(), '')).toBe('required');
     expect(isHttpUrl('/relative/path')).toBe(false);
+  });
+
+  it('leaves the optional address of content and courses to the API, which keeps letters of any script', () => {
+    expect(firstIssue(rules.optionalSlug(), '')).toBeNull();
+    expect(firstIssue(rules.optionalSlug(), 'tajweed-rules')).toBeNull();
+    expect(firstIssue(rules.optionalSlug(), 'دورة-التحقق-2026')).toBeNull();
+    expect(firstIssue(rules.optionalSlug(), 'Tajweed Rules')).toBeNull();
+    expect(rules.optionalSlug().parse('  مقالة-عن-التجويد  ')).toBe('مقالة-عن-التجويد');
+    expect(firstIssue(rules.optionalSlug(), 'a'.repeat(FIELD_LIMITS.slug + 1))).toBe(`max:${FIELD_LIMITS.slug}`);
+    expect(firstIssue(rules.slug(), 'دورة-التحقق')).toBe('slug');
   });
 
   it('matches the backend slug, role name and language code patterns', () => {

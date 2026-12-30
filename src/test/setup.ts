@@ -1,7 +1,7 @@
 import '@testing-library/jest-dom/vitest';
 
 import { cleanup } from '@testing-library/react';
-import { afterEach, beforeEach, vi } from 'vitest';
+import { afterEach, beforeAll, beforeEach, vi } from 'vitest';
 
 import { i18n } from '@/i18n/config';
 import { resetLanguageRegistry } from '@/i18n/languages';
@@ -24,6 +24,12 @@ window.scrollTo = vi.fn() as unknown as typeof window.scrollTo;
 HTMLMediaElement.prototype.load = vi.fn();
 HTMLMediaElement.prototype.pause = vi.fn();
 HTMLMediaElement.prototype.play = vi.fn(() => Promise.resolve());
+
+// The dictionary of the dashboard is loaded on demand; the tests have it from the start so that they stay
+// independent of the order in which pages are opened.
+beforeAll(async () => {
+  await i18n.loadNamespaces('admin');
+});
 
 beforeEach(async () => {
   window.localStorage.clear();

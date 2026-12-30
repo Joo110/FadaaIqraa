@@ -79,7 +79,17 @@
     "language_code_taken": "此語言代碼已有人使用。",
     "serverDetail": "伺服器傳回的詳細資料",
     "reference": "參考編號",
-    "question_not_answered": "問題獲得回答後才能新增翻譯。"
+    "question_not_answered": "問題獲得回答後才能新增翻譯。",
+    "media_in_use": "圖片正在使用中，無法刪除。",
+    "station_has_subchannels": "此頻道仍有子頻道。請先移動或刪除它們。",
+    "live_in_progress": "這場直播已在另一個視窗或裝置上進行。",
+    "live_ended": "直播已結束。請新增一場直播後再開播。",
+    "live_on_air": "直播正在進行。請先結束直播。",
+    "live_has_recording": "這場直播已有錄影，無法再次開播。請新增一場直播。",
+    "recording_in_use": "此錄影正由某個節目單集使用。請先刪除該單集。",
+    "live_already_episode": "此錄影已經是節目單集。",
+    "podcast_category_in_use": "此分類正由節目或直播使用。請將它停用，而不是刪除。",
+    "media_file_in_use": "檔案正在使用中，無法刪除。請先將它從播放它的單集中移除。"
   },
   "validation": {
     "required": "此欄位為必填",
@@ -105,7 +115,10 @@
     "serverEmptyTranslation": "請輸入譯文，或移除此翻譯。",
     "serverTooLong": "文字超過允許的長度。",
     "serverTooMany": "項目數量超過允許的上限。",
-    "serverDuplicate": "同一個項目出現了多次。"
+    "serverDuplicate": "同一個項目出現了多次。",
+    "link": "請輸入以 / 開頭的路徑，或以 http 或 https 開頭的完整連結",
+    "streamUrl": "請使用 HLS（.m3u8）、YouTube 或 Vimeo 連結，或媒體檔案的直接連結。",
+    "mediaRequired": "發布前請新增錄音或錄影，或其連結。"
   },
   "fields": {
     "name": "名稱",
@@ -125,9 +138,6 @@
     "displayOrder": "顯示順序",
     "specialization": "專長領域",
     "specializationAr": "阿拉伯文專長領域",
-    "logoUrl": "標誌連結",
-    "coverImageUrl": "封面圖片連結",
-    "thumbnailUrl": "縮圖連結",
     "mediaUrl": "媒體連結",
     "liveStreamUrl": "直播連結",
     "author": "作者或主講人",
@@ -149,7 +159,6 @@
     "fullName": "全名",
     "phone": "電話號碼",
     "country": "國家",
-    "avatarUrl": "大頭貼連結",
     "preferredLanguage": "偏好語言",
     "roles": "角色",
     "station": "頻道",
@@ -162,7 +171,11 @@
     "none": "無",
     "choose": "請選擇…",
     "slugHint": "僅限小寫拉丁字母、數字和連字號",
-    "urlHint": "以 http 或 https 開頭的完整連結"
+    "urlHint": "以 http 或 https 開頭的完整連結",
+    "logo": "標誌",
+    "coverImage": "封面圖片",
+    "thumbnail": "縮圖",
+    "avatar": "大頭貼"
   },
   "enums": {
     "contentType": {
@@ -249,6 +262,12 @@
     "partial": "部分翻譯",
     "notTranslated": "介面尚未翻譯成此語言",
     "contentLanguage": "內容語言"
+  },
+  "theme": {
+    "label": "外觀",
+    "light": "淺色",
+    "dark": "深色",
+    "system": "跟隨系統"
   },
   "meta": {
     "siteTitle": "FADAA IQRAA",

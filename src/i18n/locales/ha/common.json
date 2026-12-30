@@ -79,7 +79,17 @@
     "language_code_taken": "An riga an yi amfani da wannan lambar harshen.",
     "serverDetail": "Bayani daga sabar",
     "reference": "Lambar shaida",
-    "question_not_answered": "Ana iya ƙara fassarori bayan tambayar ta sami amsa."
+    "question_not_answered": "Ana iya ƙara fassarori bayan tambayar ta sami amsa.",
+    "media_in_use": "Ana amfani da hoton, ba za a iya share shi ba.",
+    "station_has_subchannels": "Har yanzu tashar tana da ƙananan tashoshi. Fara matsar da su ko share su.",
+    "live_in_progress": "An riga an fara watsa wannan shirin daga wata taga ko na'ura.",
+    "live_ended": "Watsa shirin ya ƙare. Ƙirƙiri sabo domin sake watsawa.",
+    "live_on_air": "Ana watsa shirin yanzu. Da farko ka ƙare shi.",
+    "live_has_recording": "Watsa shirin yana da naɗi kuma ba za a iya sake watsa shi ba. Ƙirƙiri sabon watsa shiri.",
+    "recording_in_use": "Wani kashin fodkas na amfani da naɗin. Da farko ka goge kashin.",
+    "live_already_episode": "Naɗin ya riga ya zama kashin fodkas.",
+    "podcast_category_in_use": "Fodkas ko watsa shirye-shirye na amfani da rukunin. Kashe shi maimakon gogewa.",
+    "media_file_in_use": "Ana amfani da fayil ɗin kuma ba za a iya goge shi ba. Da farko ka cire shi daga kashin da ke kunna shi."
   },
   "validation": {
     "required": "Wannan filin wajibi ne",
@@ -105,7 +115,10 @@
     "serverEmptyTranslation": "Ku shigar da rubutun da aka fassara ko ku cire wannan fassarar.",
     "serverTooLong": "Rubutun ya fi tsawon da aka yarda.",
     "serverTooMany": "Abubuwan sun fi adadin da aka yarda.",
-    "serverDuplicate": "Abu ɗaya ya bayyana fiye da sau ɗaya."
+    "serverDuplicate": "Abu ɗaya ya bayyana fiye da sau ɗaya.",
+    "link": "Shigar da hanya mai farawa da / ko cikakken hanyar haɗi mai farawa da http ko https",
+    "streamUrl": "Yi amfani da hanyar HLS (.m3u8), YouTube ko Vimeo, ko hanyar kai tsaye zuwa fayil ɗin midiya.",
+    "mediaRequired": "Ƙara naɗi, ko hanyarsa, kafin wallafawa."
   },
   "fields": {
     "name": "Suna",
@@ -125,9 +138,6 @@
     "displayOrder": "Tsarin jeri",
     "specialization": "Fannin ƙwarewa",
     "specializationAr": "Fannin ƙwarewa da Larabci",
-    "logoUrl": "Mahaɗin tambari",
-    "coverImageUrl": "Mahaɗin hoton murfi",
-    "thumbnailUrl": "Mahaɗin ƙaramin hoto",
     "mediaUrl": "Mahaɗin midiya",
     "liveStreamUrl": "Mahaɗin watsa shiri kai tsaye",
     "author": "Marubuci ko mai jawabi",
@@ -149,7 +159,6 @@
     "fullName": "Cikakken suna",
     "phone": "Lambar waya",
     "country": "Ƙasa",
-    "avatarUrl": "Mahaɗin hoton furofayil",
     "preferredLanguage": "Harshen da aka fi so",
     "roles": "Muƙamai",
     "station": "Tasha",
@@ -162,7 +171,11 @@
     "none": "Babu",
     "choose": "Zaɓi…",
     "slugHint": "Ƙananan haruffan Latin, lambobi da karan ɗori kawai",
-    "urlHint": "Cikakken mahaɗi da ya fara da http ko https"
+    "urlHint": "Cikakken mahaɗi da ya fara da http ko https",
+    "logo": "Tambari",
+    "coverImage": "Hoton bango",
+    "thumbnail": "Ƙaramin hoto",
+    "avatar": "Hoton bayanin martaba"
   },
   "enums": {
     "contentType": {
@@ -249,6 +262,12 @@
     "partial": "An fassara wani ɓangare",
     "notTranslated": "Ba a fassara mu’amalar zuwa wannan harshen ba tukuna",
     "contentLanguage": "Harshen abun ciki"
+  },
+  "theme": {
+    "label": "Bayyanar shafi",
+    "light": "Haske",
+    "dark": "Duhu",
+    "system": "Bi tsarin na'ura"
   },
   "meta": {
     "siteTitle": "FADAA IQRAA",

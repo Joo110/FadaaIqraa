@@ -47,7 +47,7 @@ export function AdminNotifications() {
     <DropdownMenu
       label={`${t('common:a11y.notifications')}: ${format.number(total)}`}
       items={items}
-      triggerClassName="relative inline-flex size-10 items-center justify-center rounded-full border border-line bg-white text-primary transition-colors hover:border-primary"
+      triggerClassName="relative inline-flex size-10 items-center justify-center rounded-full border border-line bg-surface text-primary transition-colors hover:border-primary"
       trigger={
         <>
           <Bell aria-hidden="true" className="size-5" />

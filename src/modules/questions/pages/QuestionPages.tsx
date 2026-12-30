@@ -112,7 +112,7 @@ function QuestionView({ question }: { question: PublishedQuestion }) {
             {question.body}
           </p>
         </section>
-        <section className="rounded-3xl border border-gold/50 bg-white p-6 shadow-card sm:p-8">
+        <section className="rounded-3xl border border-gold/50 bg-surface p-6 shadow-card sm:p-8">
           <h2 className="mb-3 flex items-center gap-2 text-xl font-bold text-primary">
             <BookOpenCheck aria-hidden="true" className="size-6 text-gold-strong" />
             {t('answer')}

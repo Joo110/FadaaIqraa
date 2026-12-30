@@ -1,9 +1,10 @@
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useMemo } from 'react';
-import { useForm, useWatch } from 'react-hook-form';
+import { Controller, useForm, useWatch } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 import { z } from 'zod';
 
+import { ImageUploadField } from '@/modules/mediaLibrary';
 import type { StationOption } from '@/modules/stations/hooks/useAdminStations';
 import { TranslationsField } from '@/shared/components/admin/TranslationsEditor';
 import { useServerFieldErrors } from '@/shared/hooks/useApiMutation';
@@ -46,6 +47,7 @@ export function CategoryFormDialog({ kind, category, stations, defaultStationId,
         translations: translationsSchema(translationFields, messages),
         slug: rules.slug(),
         description: rules.optionalText(FIELD_LIMITS.summary),
+        imageUrl: rules.optionalUrl(),
         stationId: rules.optionalId(),
         displayOrder: rules.nonNegativeInt(),
         isActive: z.boolean(),
@@ -68,6 +70,7 @@ export function CategoryFormDialog({ kind, category, stations, defaultStationId,
       translations: toTranslationFormValues(category?.translations, translationKeys, 'ar'),
       slug: category?.slug ?? '',
       description: category?.description ?? '',
+      imageUrl: category?.imageUrl ?? '',
       stationId: category ? (category.stationId ?? '') : defaultStationId,
       displayOrder: category?.displayOrder ?? nextDisplayOrder,
       isActive: category?.isActive ?? true,
@@ -85,6 +88,7 @@ export function CategoryFormDialog({ kind, category, stations, defaultStationId,
           translations: toTranslationPayload(values.translations, translationKeys),
           slug: values.slug,
           description: emptyToNull(values.description),
+          imageUrl: emptyToNull(values.imageUrl),
           stationId: emptyToNull(values.stationId),
           displayOrder: values.displayOrder,
           isActive: values.isActive,
@@ -138,6 +142,25 @@ export function CategoryFormDialog({ kind, category, stations, defaultStationId,
               {...register('description')}
             />
           )}
+          {kind === 'station' ? (
+            <Controller
+              control={control}
+              name="imageUrl"
+              render={({ field }) => (
+                <ImageUploadField
+                  label={t('categories.image')}
+                  // Shown small and square beside the name of the category on the channels page.
+                  kind="General"
+                  aspect={1}
+                  value={field.value}
+                  onChange={field.onChange}
+                  onBlur={field.onBlur}
+                  error={errors.imageUrl?.message}
+                  className="sm:col-span-2"
+                />
+              )}
+            />
+          ) : null}
           <CheckboxField label={t('common:fields.active')} description={t('categories.activeHint')} className="sm:col-span-2" {...register('isActive')} />
           <TranslationsField
             control={control}

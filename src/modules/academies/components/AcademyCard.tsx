@@ -3,21 +3,23 @@ import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 
 import { PatternArt } from '@/shared/components/PatternArt';
-import { SmartImage } from '@/shared/components/SmartImage';
+import { leadingImagePriority, RailImages, SmartImage } from '@/shared/components/SmartImage';
+import type { ImagePriority } from '@/shared/components/SmartImage';
 import { Badge } from '@/shared/ui/Badge';
 import { cardItemClasses, cardListClasses } from '@/shared/ui/cardList';
 
 import type { AcademySummary } from '../types/academy.types';
 
-export function AcademyCard({ academy }: { academy: AcademySummary }) {
+export function AcademyCard({ academy, imagePriority }: { academy: AcademySummary; imagePriority?: ImagePriority }) {
   const { t } = useTranslation('academies');
 
   return (
-    <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-card transition-shadow hover:shadow-raised">
+    <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-surface shadow-card transition-shadow hover:shadow-raised">
       <SmartImage
         src={academy.coverImageUrl ?? academy.logoUrl}
         alt=""
         fit={academy.coverImageUrl ? 'cover' : 'contain'}
+        priority={imagePriority}
         className="aspect-[16/9]"
         fallback={<PatternArt icon={<GraduationCap className="size-12" />} caption={String(academy.number).padStart(2, '0')} />}
       />
@@ -40,14 +42,23 @@ export function AcademyCard({ academy }: { academy: AcademySummary }) {
   );
 }
 
-export function AcademyGrid({ academies, rail = false }: { academies: AcademySummary[]; rail?: boolean }) {
+export interface AcademyGridProps {
+  academies: AcademySummary[];
+  rail?: boolean;
+  /** True for the list that opens a page: its first images are on the first screen and load with the page. */
+  leading?: boolean;
+}
+
+export function AcademyGrid({ academies, rail = false, leading = false }: AcademyGridProps) {
   return (
-    <ul className={cardListClasses({ rail })}>
-      {academies.map((academy) => (
-        <li key={academy.id} className={cardItemClasses({ rail })}>
-          <AcademyCard academy={academy} />
-        </li>
-      ))}
-    </ul>
+    <RailImages rail={rail}>
+      <ul className={cardListClasses({ rail })}>
+        {academies.map((academy, index) => (
+          <li key={academy.id} className={cardItemClasses({ rail })}>
+            <AcademyCard academy={academy} imagePriority={leadingImagePriority(index, leading)} />
+          </li>
+        ))}
+      </ul>
+    </RailImages>
   );
 }

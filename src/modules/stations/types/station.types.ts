@@ -23,6 +23,20 @@ export interface StationSummary {
   categoryId: string;
   categorySlug: string;
   displayOrder: number;
+  /** The main channel this one belongs to; `null` for a main channel. */
+  parentStationId: string | null;
+  parentSlug: string | null;
+  /** How many visible subchannels a main channel has. */
+  subchannelCount: number;
+}
+
+export type SocialPlatform = 'Website' | 'YouTube' | 'X' | 'Facebook' | 'Instagram' | 'Telegram' | 'WhatsApp' | 'TikTok';
+
+export const SOCIAL_PLATFORMS: readonly SocialPlatform[] = ['Website', 'YouTube', 'X', 'Facebook', 'Instagram', 'Telegram', 'WhatsApp', 'TikTok'];
+
+export interface StationLink {
+  platform: SocialPlatform;
+  url: string;
 }
 
 export interface StationSection {
@@ -63,6 +77,15 @@ export interface StationDetails {
   displayOrder: number;
   publishedContentCount: number;
   sections: StationSection[];
+  parentStationId: string | null;
+  /** The main channel of a subchannel, when visitors may see it. */
+  parent: StationSummary | null;
+  subchannels: StationSummary[];
+  links: StationLink[];
+  /** Views of everything the channel has published. */
+  totalViews: number;
+  /** Codes of the languages the published content is in. */
+  languages: string[];
 }
 
 export interface StationCategory {
@@ -72,6 +95,8 @@ export interface StationCategory {
   nameEn: string | null;
   slug: string;
   description: string | null;
+  /** The picture shown beside the name of the category, when it has one. */
+  imageUrl: string | null;
   displayOrder: number;
   isActive: boolean;
   stationCount: number;
@@ -84,6 +109,10 @@ export interface StationListQuery extends PagedQuery {
   categorySlug?: string;
   status?: StationStatus | '';
   search?: string;
+  parentId?: string;
+  parentSlug?: string;
+  /** Leaves subchannels out: they are reached from the page of their main channel. */
+  topLevelOnly?: boolean;
 }
 
 export interface AdminStation {
@@ -108,6 +137,12 @@ export interface AdminStation {
   categoryNameAr: string;
   displayOrder: number;
   contentCount: number;
+  parentStationId: string | null;
+  /** The name of the main channel in the language of the request. */
+  parentName: string | null;
+  parentNameAr: string | null;
+  subchannelCount: number;
+  links: StationLink[];
   createdAt: string;
   updatedAt: string | null;
   /** Every language other than Arabic, English included. */
@@ -119,6 +154,8 @@ export interface AdminStationListQuery extends PagedQuery {
   status?: StationStatus | '';
   isVisible?: boolean;
   search?: string;
+  parentId?: string;
+  topLevelOnly?: boolean;
   sortBy?: 'number' | 'name' | 'nameAr' | 'createdAt' | 'displayOrder';
   sortDirection?: SortDirection;
 }
@@ -138,12 +175,22 @@ export interface SaveStationRequest {
   status: StationStatus;
   isVisible: boolean;
   displayOrder: number;
+  /** `null` makes the station a main channel. */
+  parentStationId: string | null;
+  /** The complete set of links: a platform that is left out is removed. */
+  links: StationLink[];
+}
+
+export interface StationOrderItem {
+  id: string;
+  displayOrder: number;
 }
 
 export interface SaveStationCategoryRequest {
   nameAr: string;
   slug: string;
   description: string | null;
+  imageUrl: string | null;
   displayOrder: number;
   isActive: boolean;
   translations: CategoryTranslation[];

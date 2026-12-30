@@ -17,7 +17,24 @@
     "noStationsHint": "Ein Sender erscheint hier, nachdem er gestartet ist und seine Streamquelle im Verwaltungsbereich eingerichtet wurde.",
     "notConfiguredTitle": "Die Streamquelle ist noch nicht eingerichtet",
     "notConfiguredBody": "Für diesen Sender wurde bisher keine Streamquelle festgelegt. Die Übertragung erscheint hier, sobald sie im Verwaltungsbereich hinzugefügt wird.",
-    "plannedBody": "Dieser Sender wird vorbereitet und startet in Kürze, so Gott will."
+    "plannedBody": "Dieser Sender wird vorbereitet und startet in Kürze, so Gott will.",
+    "nowTitle": "Jetzt live",
+    "upcomingTitle": "Kommende Übertragungen",
+    "previousTitle": "Frühere Übertragungen",
+    "watching": "Schauen gerade zu: {{formatted}}",
+    "status": {
+      "Scheduled": "Demnächst",
+      "Ended": "Beendet"
+    },
+    "waitingTitle": "Die Übertragung beginnt gleich",
+    "waitingBody": "Das Bild erscheint hier von selbst, sobald die Übertragung auf Sendung ist.",
+    "scheduledTitle": "Diese Übertragung hat noch nicht begonnen",
+    "scheduledBody": "Sie startet auf dieser Seite von selbst; ein Neuladen ist nicht nötig.",
+    "endedTitle": "Diese Übertragung ist beendet",
+    "endedBody": "Es ist keine Aufzeichnung verfügbar.",
+    "recordingTitle": "Aufzeichnung der Übertragung",
+    "openEpisode": "Podcast-Folge öffnen",
+    "noBroadcasts": "Derzeit sind keine Übertragungen geplant"
   },
   "events": {
     "title": "Veranstaltungen",
@@ -56,5 +73,35 @@
     "fileUnavailable": "Für diesen Beitrag wurde noch keine Datei hinzugefügt.",
     "latestByType": "Neueste Inhalte",
     "featured": "Hervorgehobene Inhalte"
+  },
+  "podcasts": {
+    "title": "Podcast",
+    "subtitle": "Sendungen, Gespräche und aufgezeichnete Übertragungen zum Anhören und Ansehen, wann immer Sie möchten.",
+    "latestEpisodes": "Neueste Folgen",
+    "featured": "Empfohlene Podcasts",
+    "popularEpisodes": "Meistgehörte Folgen",
+    "categories": "Podcast-Kategorien",
+    "searchLabel": "Folgen durchsuchen",
+    "sort": {
+      "Latest": "Neueste",
+      "Popular": "Meistgehört",
+      "Order": "Reihenfolge der Folgen"
+    },
+    "episodeCount": "Folgen: {{formatted}}",
+    "plays": "Wiedergaben",
+    "hosts": "Moderation",
+    "guests": "Gäste",
+    "episodes": "Folgen",
+    "empty": "Es wurden noch keine Podcasts veröffentlicht",
+    "emptyHint": "Podcasts und ihre Folgen erscheinen hier, sobald sie über das Dashboard veröffentlicht werden.",
+    "noEpisodes": "In diesem Podcast wurden noch keine Folgen veröffentlicht",
+    "moreEpisodes": "Weitere Folgen dieses Podcasts",
+    "aboutEpisode": "Über diese Folge",
+    "episodeNumber": "Folge {{number}}",
+    "seasonNumber": "Staffel {{number}}",
+    "fromBroadcast": "Aufgezeichnete Übertragung",
+    "results": "Gefundene Folgen",
+    "featuredEpisodes": "Empfohlene Folgen",
+    "all": "Alle Podcasts"
   }
 }

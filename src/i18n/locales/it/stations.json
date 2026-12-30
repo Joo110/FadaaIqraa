@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "Vedi il canale",
-    "number": "Canale {{number}}"
+    "number": "Canale {{number}}",
+    "subchannels": "Sottocanali: {{formatted}}"
   },
   "details": {
     "about": "Informazioni sul canale",
@@ -20,6 +21,17 @@
     "contentTitle": "Contenuti del canale",
     "contentCount": "Elementi pubblicati: {{count}}",
     "relatedTitle": "Canali della stessa categoria",
-    "noDescription": "Per questo canale non è ancora stata aggiunta una descrizione."
+    "noDescription": "Per questo canale non è ancora stata aggiunta una descrizione.",
+    "subchannelsTitle": "Sottocanali",
+    "partOf": "Sottocanale di {{name}}",
+    "linksTitle": "Link del canale",
+    "website": "Sito web",
+    "statsTitle": "Il canale in numeri",
+    "stats": {
+      "content": "Elementi pubblicati",
+      "views": "Visualizzazioni",
+      "languages": "Lingue dei contenuti",
+      "subchannels": "Sottocanali"
+    }
   }
 }

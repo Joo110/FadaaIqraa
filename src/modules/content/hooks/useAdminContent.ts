@@ -66,6 +66,7 @@ export function useDeleteContent() {
   return useApiMutation<void, string>({
     mutationFn: (id) => adminContentService.remove(id),
     invalidate: CONTENT_INVALIDATIONS,
+    deleted: (id) => [adminContentKeys.detail(id)],
     successMessage: t('feedback.deleted'),
   });
 }

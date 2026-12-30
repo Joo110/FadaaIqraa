@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "चैनल देखें",
-    "number": "चैनल {{number}}"
+    "number": "चैनल {{number}}",
+    "subchannels": "उप-चैनल: {{formatted}}"
   },
   "details": {
     "about": "चैनल के बारे में",
@@ -20,6 +21,17 @@
     "contentTitle": "चैनल की सामग्री",
     "contentCount": "प्रकाशित आइटम: {{count}}",
     "relatedTitle": "इसी श्रेणी के चैनल",
-    "noDescription": "इस चैनल के लिए अभी कोई विवरण नहीं जोड़ा गया है।"
+    "noDescription": "इस चैनल के लिए अभी कोई विवरण नहीं जोड़ा गया है।",
+    "subchannelsTitle": "उप-चैनल",
+    "partOf": "{{name}} का उप-चैनल",
+    "linksTitle": "चैनल के लिंक",
+    "website": "वेबसाइट",
+    "statsTitle": "आँकड़ों में चैनल",
+    "stats": {
+      "content": "प्रकाशित सामग्री",
+      "views": "दृश्य",
+      "languages": "सामग्री की भाषाएँ",
+      "subchannels": "उप-चैनल"
+    }
   }
 }

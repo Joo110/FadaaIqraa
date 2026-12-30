@@ -1,4 +1,4 @@
-import { useMutation, useQueryClient } from '@tanstack/react-query';
+import { matchQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import type { QueryKey, UseMutationResult } from '@tanstack/react-query';
 import { useCallback } from 'react';
 import type { FieldValues, Path, UseFormSetError } from 'react-hook-form';
@@ -11,6 +11,11 @@ import { useToast } from '@/shared/ui/Toast';
 export interface ApiMutationOptions<TData, TVariables> {
   mutationFn: (variables: TVariables) => Promise<TData>;
   invalidate?: readonly QueryKey[];
+  /**
+   * The queries of a record this mutation deleted. They are left out of the refresh: a page that still shows the
+   * record while the interface moves away from it would otherwise ask the API for it again and get a 404.
+   */
+  deleted?: (variables: TVariables) => readonly QueryKey[];
   successMessage?: string;
   onSuccess?: (data: TData, variables: TVariables) => void;
   notifyError?: boolean;
@@ -31,8 +36,13 @@ export function useApiMutation<TData = void, TVariables = void>(
       }
     },
     onSuccess: (data, variables) => {
+      const deleted = options.deleted?.(variables) ?? [];
+
       options.invalidate?.forEach((queryKey) => {
-        void queryClient.invalidateQueries({ queryKey });
+        void queryClient.invalidateQueries({
+          queryKey,
+          predicate: (query) => !deleted.some((deletedKey) => matchQuery({ queryKey: deletedKey }, query)),
+        });
       });
 
       if (options.successMessage) {
@@ -62,6 +72,7 @@ type FieldErrorKind =
   | 'serverDuplicate'
   | 'required'
   | 'url'
+  | 'link'
   | 'slug'
   | 'email'
   | 'number'
@@ -70,7 +81,9 @@ type FieldErrorKind =
   | 'endBeforeStart'
   | 'roleName'
   | 'languageCode'
-  | 'selectOne';
+  | 'selectOne'
+  | 'streamUrl'
+  | 'mediaRequired';
 
 /**
  * The codes the API attaches to field errors, and the interface message for each. The API also sends a sentence, but
@@ -100,6 +113,7 @@ const FIELD_ERROR_CODES: Readonly<Record<string, FieldErrorKind>> = {
   maximum_length: 'serverTooLong',
   length: 'serverTooLong',
   url_invalid: 'url',
+  link_invalid: 'link',
   slug_invalid: 'slug',
   email: 'email',
   password_uppercase: 'password',
@@ -111,6 +125,8 @@ const FIELD_ERROR_CODES: Readonly<Record<string, FieldErrorKind>> = {
   end_before_start: 'endBeforeStart',
   role_name_invalid: 'roleName',
   language_tag_invalid: 'languageCode',
+  stream_url_unsupported: 'streamUrl',
+  media_required: 'mediaRequired',
 };
 
 /**

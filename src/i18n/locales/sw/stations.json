@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "Tazama chaneli",
-    "number": "Chaneli {{number}}"
+    "number": "Chaneli {{number}}",
+    "subchannels": "Chaneli ndogo: {{formatted}}"
   },
   "details": {
     "about": "Kuhusu chaneli",
@@ -20,6 +21,17 @@
     "contentTitle": "Maudhui ya chaneli",
     "contentCount": "Vipengee vilivyochapishwa: {{count}}",
     "relatedTitle": "Chaneli za kategoria hiyohiyo",
-    "noDescription": "Bado hakuna maelezo yaliyoongezwa kwa chaneli hii."
+    "noDescription": "Bado hakuna maelezo yaliyoongezwa kwa chaneli hii.",
+    "subchannelsTitle": "Chaneli ndogo",
+    "partOf": "Chaneli ndogo ya {{name}}",
+    "linksTitle": "Viungo vya chaneli",
+    "website": "Tovuti",
+    "statsTitle": "Chaneli kwa takwimu",
+    "stats": {
+      "content": "Vipengee vilivyochapishwa",
+      "views": "Mitazamo",
+      "languages": "Lugha za maudhui",
+      "subchannels": "Chaneli ndogo"
+    }
   }
 }

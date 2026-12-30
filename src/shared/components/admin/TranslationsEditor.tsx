@@ -227,7 +227,7 @@ export function TranslationsEditor<TField extends string>({
                 onClick={() => setSelected(tab.code)}
                 className={cn(
                   'inline-flex h-10 items-center gap-2 rounded-full border px-3 text-sm font-semibold transition-colors',
-                  isActive ? 'border-primary bg-primary text-white' : 'border-line bg-white text-ink hover:border-primary/50',
+                  isActive ? 'border-primary bg-primary text-white' : 'border-line bg-surface text-ink hover:border-primary/50',
                   invalid && !isActive && 'border-danger text-danger',
                 )}
               >
@@ -254,7 +254,7 @@ export function TranslationsEditor<TField extends string>({
             <select
               value=""
               onChange={(event) => add(event.target.value)}
-              className="h-10 max-w-56 rounded-full border border-dashed border-primary/50 bg-white px-3 pe-8 text-sm font-semibold text-primary hover:border-primary focus:border-primary focus:outline-none focus:ring-3 focus:ring-gold/35"
+              className="h-10 max-w-56 rounded-full border border-dashed border-primary/50 bg-surface px-3 pe-8 text-sm font-semibold text-primary hover:border-primary focus:border-primary focus:outline-none focus:ring-3 focus:ring-gold/35"
             >
               <option value="">{t('translations.addPlaceholder')}</option>
               {remaining.map((option) => (

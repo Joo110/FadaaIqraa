@@ -1,10 +1,11 @@
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useMemo, useState } from 'react';
-import { useForm } from 'react-hook-form';
+import { Controller, useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 import { z } from 'zod';
 
 import { PasswordField } from '@/modules/authentication/components/PasswordField';
+import { ImageUploadField } from '@/modules/mediaLibrary';
 import { useContentLanguages } from '@/modules/platform/hooks/usePlatform';
 import { FormNotice } from '@/shared/components/admin/FormSection';
 import { useServerFieldErrors } from '@/shared/hooks/useApiMutation';
@@ -202,6 +203,7 @@ export function EditUserDialog({ user, onClose }: { user: AdminUser; onClose: ()
     register,
     handleSubmit,
     setError,
+    control,
     formState: { errors },
   } = useForm<FormValues>({
     resolver: zodResolver(schema),
@@ -244,7 +246,21 @@ export function EditUserDialog({ user, onClose }: { user: AdminUser; onClose: ()
           />
           <TextField label={t('common:fields.phone')} type="tel" dir="ltr" maxLength={FIELD_LIMITS.phone} error={errors.phoneNumber?.message} {...register('phoneNumber')} />
           <TextField label={t('common:fields.country')} maxLength={FIELD_LIMITS.short} error={errors.country?.message} {...register('country')} />
-          <TextField label={t('common:fields.avatarUrl')} type="url" dir="ltr" hint={t('common:fields.urlHint')} error={errors.avatarUrl?.message} {...register('avatarUrl')} />
+          <Controller
+            control={control}
+            name="avatarUrl"
+            render={({ field }) => (
+              <ImageUploadField
+                label={t('common:fields.avatar')}
+                kind="Avatar"
+                value={field.value}
+                onChange={field.onChange}
+                onBlur={field.onBlur}
+                error={errors.avatarUrl?.message}
+                className="sm:col-span-2"
+              />
+            )}
+          />
           <SelectField
             label={t('common:fields.preferredLanguage')}
             placeholder={t('auth:fields.languageDefault')}

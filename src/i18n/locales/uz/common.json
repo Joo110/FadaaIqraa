@@ -79,7 +79,17 @@
     "language_code_taken": "Bu til kodi allaqachon ishlatilmoqda.",
     "serverDetail": "Serverdan kelgan tafsilotlar",
     "reference": "Murojaat raqami",
-    "question_not_answered": "Tarjimalarni savolga javob berilgandan keyin qoʻshish mumkin."
+    "question_not_answered": "Tarjimalarni savolga javob berilgandan keyin qoʻshish mumkin.",
+    "media_in_use": "Rasm ishlatilmoqda, uni oʻchirib boʻlmaydi.",
+    "station_has_subchannels": "Kanalning hali quyi kanallari bor. Avval ularni koʻchiring yoki oʻchiring.",
+    "live_in_progress": "Bu efir allaqachon boshqa oyna yoki qurilmadan efirda.",
+    "live_ended": "Efir tugagan. Qayta efirga chiqish uchun yangisini yarating.",
+    "live_on_air": "Efir hozir efirda. Avval uni tugating.",
+    "live_has_recording": "Efirning yozuvi bor va u qayta efirga chiqa olmaydi. Yangi efir yarating.",
+    "recording_in_use": "Yozuvdan podkast epizodi foydalanmoqda. Avval epizodni oʻchiring.",
+    "live_already_episode": "Yozuv allaqachon podkast epizodi.",
+    "podcast_category_in_use": "Toifadan podkastlar yoki efirlar foydalanmoqda. Oʻchirish oʻrniga uni faolsizlantiring.",
+    "media_file_in_use": "Fayldan foydalanilmoqda va uni oʻchirib boʻlmaydi. Avval uni ijro etadigan epizodlardan olib tashlang."
   },
   "validation": {
     "required": "Bu maydon majburiy",
@@ -105,7 +115,10 @@
     "serverEmptyTranslation": "Tarjima qilingan matnni kiriting yoki bu tarjimani olib tashlang.",
     "serverTooLong": "Matn ruxsat etilganidan uzun.",
     "serverTooMany": "Elementlar soni ruxsat etilganidan koʻp.",
-    "serverDuplicate": "Bir xil element bir martadan koʻp uchraydi."
+    "serverDuplicate": "Bir xil element bir martadan koʻp uchraydi.",
+    "link": "/ bilan boshlanadigan yoʻl yoki http yoxud https bilan boshlanadigan toʻliq havola kiriting",
+    "streamUrl": "HLS (.m3u8), YouTube yoki Vimeo havolasidan yoxud media faylga toʻgʻridan-toʻgʻri havoladan foydalaning.",
+    "mediaRequired": "Eʼlon qilishdan oldin yozuv yoki uning havolasini qoʻshing."
   },
   "fields": {
     "name": "Nomi",
@@ -125,9 +138,6 @@
     "displayOrder": "Koʻrsatish tartibi",
     "specialization": "Ixtisoslik",
     "specializationAr": "Arabcha ixtisoslik",
-    "logoUrl": "Logotip havolasi",
-    "coverImageUrl": "Muqova rasmi havolasi",
-    "thumbnailUrl": "Kichik rasm havolasi",
     "mediaUrl": "Media havolasi",
     "liveStreamUrl": "Jonli efir havolasi",
     "author": "Muallif yoki maʼruzachi",
@@ -149,7 +159,6 @@
     "fullName": "Toʻliq ism",
     "phone": "Telefon raqami",
     "country": "Mamlakat",
-    "avatarUrl": "Profil rasmi havolasi",
     "preferredLanguage": "Afzal koʻrilgan til",
     "roles": "Rollar",
     "station": "Kanal",
@@ -162,7 +171,11 @@
     "none": "Yoʻq",
     "choose": "Tanlang…",
     "slugHint": "Faqat kichik lotin harflari, raqamlar va defislar",
-    "urlHint": "http yoki https bilan boshlanadigan toʻliq havola"
+    "urlHint": "http yoki https bilan boshlanadigan toʻliq havola",
+    "logo": "Logotip",
+    "coverImage": "Muqova rasmi",
+    "thumbnail": "Kichik rasm",
+    "avatar": "Profil rasmi"
   },
   "enums": {
     "contentType": {
@@ -249,6 +262,12 @@
     "partial": "Qisman tarjima qilingan",
     "notTranslated": "Interfeys hali bu tilga tarjima qilinmagan",
     "contentLanguage": "Kontent tili"
+  },
+  "theme": {
+    "label": "Koʻrinish",
+    "light": "Yorugʻ",
+    "dark": "Qorongʻi",
+    "system": "Tizimga mos"
   },
   "meta": {
     "siteTitle": "FADAA IQRAA",

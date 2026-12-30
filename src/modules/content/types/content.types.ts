@@ -8,6 +8,8 @@ export type AgeGroup = 'Ages3To6' | 'Ages7To10' | 'Ages11To14';
 export type ContentSort = 'Latest' | 'Oldest' | 'Popular' | 'Title' | 'DisplayOrder';
 
 export const CONTENT_TYPES: readonly ContentType[] = ['Video', 'Audio', 'LiveBroadcast', 'Article', 'Book', 'Documentary', 'Lesson', 'Event'];
+/** What the digital library holds, on the public site and in its dashboard section. */
+export const LIBRARY_CONTENT_TYPES: readonly ContentType[] = ['Book', 'Article'];
 export const CONTENT_STATUSES: readonly ContentStatus[] = ['Draft', 'InReview', 'Published', 'Archived'];
 export const RIGHTS_TYPES: readonly ContentRightsType[] = ['OriginalProduction', 'Licensed'];
 export const AGE_GROUPS: readonly AgeGroup[] = ['Ages3To6', 'Ages7To10', 'Ages11To14'];

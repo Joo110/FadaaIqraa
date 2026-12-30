@@ -40,7 +40,7 @@ export function StatCard({ title, value, icon, details, to }: StatCardProps) {
     </>
   );
 
-  const classes = 'flex h-full flex-col gap-4 rounded-2xl border border-line bg-white p-5 shadow-card';
+  const classes = 'flex h-full flex-col gap-4 rounded-2xl border border-line bg-surface p-5 shadow-card';
 
   return to ? (
     <Link to={to} className={cn(classes, 'transition-shadow hover:border-gold hover:shadow-raised')}>

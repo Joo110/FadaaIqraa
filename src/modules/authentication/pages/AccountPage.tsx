@@ -1,10 +1,11 @@
 import { zodResolver } from '@hookform/resolvers/zod';
 import { BookOpenText, CircleHelp, LayoutDashboard, ShieldCheck } from 'lucide-react';
-import { useMemo } from 'react';
-import { useForm } from 'react-hook-form';
+import { useCallback, useMemo } from 'react';
+import { Controller, useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 import { z } from 'zod';
 
+import { ImageUploadField } from '@/modules/mediaLibrary';
 import { useContentLanguages } from '@/modules/platform/hooks/usePlatform';
 import { PageHero } from '@/shared/components/PageHero';
 import { Seo } from '@/shared/components/Seo';
@@ -18,6 +19,7 @@ import { FIELD_LIMITS } from '@/shared/utils/validation';
 import { FormAlert } from '../components/FormAlert';
 import { PasswordField } from '../components/PasswordField';
 import { useChangePassword, useUpdateProfile } from '../hooks/useAuthMutations';
+import { useProfilePicture } from '../hooks/useProfilePicture';
 import { usePermissions, useSession } from '../hooks/useSession';
 import type { CurrentUser } from '../types/auth.types';
 
@@ -46,8 +48,10 @@ function ProfileForm({ user }: { user: CurrentUser }) {
     register,
     handleSubmit,
     setError,
+    control,
     formState: { errors, isDirty },
     reset,
+    resetField,
   } = useForm<FormValues>({
     resolver: zodResolver(schema),
     defaultValues: {
@@ -58,6 +62,10 @@ function ProfileForm({ user }: { user: CurrentUser }) {
       preferredLanguageCode: user.preferredLanguageCode ?? '',
     },
   });
+
+  // The server has already stored the picture: the field follows it without the rest of the form being touched.
+  const followPicture = useCallback((saved: CurrentUser) => resetField('avatarUrl', { defaultValue: saved.avatarUrl ?? '' }), [resetField]);
+  const picture = useProfilePicture(t('account.profileSaved'), followPicture);
 
   const languageOptions = (languages.data ?? []).filter((language) => language.isActive).map((language) => ({ value: language.code, label: language.nativeName }));
 
@@ -104,21 +112,31 @@ function ProfileForm({ user }: { user: CurrentUser }) {
           {...register('phoneNumber')}
         />
         <TextField label={t('common:fields.country')} autoComplete="country-name" maxLength={FIELD_LIMITS.short} error={errors.country?.message} {...register('country')} />
-        <TextField
-          label={t('common:fields.avatarUrl')}
-          type="url"
-          dir="ltr"
-          className="text-start"
-          hint={t('common:fields.urlHint')}
-          error={errors.avatarUrl?.message}
-          {...register('avatarUrl')}
-        />
         <SelectField
           label={t('common:fields.preferredLanguage')}
           placeholder={t('fields.languageDefault')}
           options={languageOptions}
           error={errors.preferredLanguageCode?.message}
           {...register('preferredLanguageCode')}
+        />
+        <Controller
+          control={control}
+          name="avatarUrl"
+          render={({ field }) => (
+            <ImageUploadField
+              label={t('common:fields.avatar')}
+              kind="Avatar"
+              value={field.value}
+              onChange={field.onChange}
+              onBlur={field.onBlur}
+              error={errors.avatarUrl?.message}
+              className="sm:col-span-2"
+              uploader={picture.uploader}
+              // A picture of the profile as it is saved is taken away on the server; one only typed into the form is just cleared.
+              onRemove={user.avatarUrl ? picture.remove : undefined}
+              disabled={picture.removing}
+            />
+          )}
         />
       </div>
       <div className="flex justify-end">
@@ -264,11 +282,11 @@ export function AccountPage() {
             <dd className="font-semibold text-ink">{user.lastLoginAt ? format.dateTime(user.lastLoginAt) : t('common:state.notProvided')}</dd>
           </div>
         </dl>
-        <section className="flex flex-col gap-5 rounded-3xl border border-line bg-white p-6 shadow-card sm:p-8">
+        <section className="flex flex-col gap-5 rounded-3xl border border-line bg-surface p-6 shadow-card sm:p-8">
           <h2 className="text-2xl font-bold text-primary">{t('account.profileTitle')}</h2>
           <ProfileForm key={user.id} user={user} />
         </section>
-        <section className="flex flex-col gap-5 rounded-3xl border border-line bg-white p-6 shadow-card sm:p-8">
+        <section className="flex flex-col gap-5 rounded-3xl border border-line bg-surface p-6 shadow-card sm:p-8">
           <h2 className="text-2xl font-bold text-primary">{t('account.securityTitle')}</h2>
           <PasswordForm />
         </section>

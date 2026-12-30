@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "عرض المحطة",
-    "number": "المحطة {{number}}"
+    "number": "المحطة {{number}}",
+    "subchannels": "القنوات الفرعية: {{formatted}}"
   },
   "details": {
     "about": "عن المحطة",
@@ -20,6 +21,17 @@
     "contentTitle": "محتوى المحطة",
     "contentCount": "عدد المواد المنشورة: {{count}}",
     "relatedTitle": "محطات من التصنيف نفسه",
-    "noDescription": "لم يُضف وصف لهذه المحطة بعد."
+    "noDescription": "لم يُضف وصف لهذه المحطة بعد.",
+    "subchannelsTitle": "القنوات الفرعية",
+    "partOf": "قناة فرعية من {{name}}",
+    "linksTitle": "روابط القناة",
+    "website": "الموقع الإلكتروني",
+    "statsTitle": "القناة في أرقام",
+    "stats": {
+      "content": "المواد المنشورة",
+      "views": "المشاهدات",
+      "languages": "لغات المحتوى",
+      "subchannels": "القنوات الفرعية"
+    }
   }
 }

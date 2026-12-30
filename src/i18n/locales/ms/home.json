@@ -55,5 +55,14 @@
     "title": "Bertanya",
     "subtitle": "Soalan yang dijawab oleh pakar.",
     "empty": "Belum ada jawapan diterbitkan. Jadilah yang pertama bertanya."
+  },
+  "banners": {
+    "label": "Sorotan",
+    "slide": "{{current}} daripada {{total}}",
+    "previous": "Sepanduk sebelumnya",
+    "next": "Sepanduk seterusnya",
+    "pause": "Jeda pertukaran automatik",
+    "play": "Sambung pertukaran automatik",
+    "more": "Ketahui lebih lanjut"
   }
 }

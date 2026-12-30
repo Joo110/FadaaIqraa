@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next';
 
 import { formatDuration } from '@/shared/utils/format';
 
-import { resolveMediaSource } from './mediaSource';
+import { isEmbeddedSource, resolveMediaSource } from './mediaSource';
 import { MediaUnavailable } from './VideoPlayer';
 
 const PLAYBACK_RATES = [0.75, 1, 1.25, 1.5, 2] as const;
@@ -13,9 +13,11 @@ export interface AudioPlayerProps {
   url: string | null | undefined;
   title: string;
   subtitle?: string | null;
+  /** Called when playback starts, once for every address the player is given. */
+  onPlay?: () => void;
 }
 
-export function AudioPlayer({ url, title, subtitle }: AudioPlayerProps) {
+export function AudioPlayer({ url, title, subtitle, onPlay }: AudioPlayerProps) {
   const { t } = useTranslation(['media', 'common']);
   const audioRef = useRef<HTMLAudioElement>(null);
   const seekId = useId();
@@ -26,17 +28,19 @@ export function AudioPlayer({ url, title, subtitle }: AudioPlayerProps) {
   const [duration, setDuration] = useState(0);
   const [rate, setRate] = useState<number>(1);
   const [failed, setFailed] = useState(false);
+  const reportedPlay = useRef(false);
   const source = resolveMediaSource(url);
 
   useEffect(() => {
+    reportedPlay.current = false;
     setFailed(false);
     setPlaying(false);
     setCurrentTime(0);
     setDuration(0);
   }, [url]);
 
-  if (!source || source.kind === 'youtube') {
-    return <MediaUnavailable title={t('player.unavailableTitle')} description={t('player.unavailableBody')} sourceUrl={source?.kind === 'youtube' ? source.originalUrl : null} />;
+  if (!source || isEmbeddedSource(source)) {
+    return <MediaUnavailable title={t('player.unavailableTitle')} description={t('player.unavailableBody')} sourceUrl={source?.originalUrl ?? null} />;
   }
 
   if (failed) {
@@ -90,7 +94,14 @@ export function AudioPlayer({ url, title, subtitle }: AudioPlayerProps) {
         ref={audioRef}
         src={source.url}
         preload="metadata"
-        onPlay={() => setPlaying(true)}
+        onPlay={() => {
+          setPlaying(true);
+
+          if (!reportedPlay.current) {
+            reportedPlay.current = true;
+            onPlay?.();
+          }
+        }}
         onPause={() => setPlaying(false)}
         onEnded={() => setPlaying(false)}
         onTimeUpdate={(event) => setCurrentTime(event.currentTarget.currentTime)}

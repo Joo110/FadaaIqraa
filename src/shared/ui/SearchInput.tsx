@@ -53,7 +53,7 @@ export function SearchInput({ value, onSearch, label, placeholder, tone = 'light
           '[&::-webkit-search-cancel-button]:appearance-none',
           tone === 'dark'
             ? 'border-white/20 bg-white/10 text-white placeholder:text-on-deep-muted focus:border-gold'
-            : 'border-line bg-white text-ink placeholder:text-ink-muted/70 hover:border-primary/40 focus:border-primary',
+            : 'border-line bg-surface text-ink placeholder:text-ink-muted/70 hover:border-primary/40 focus:border-primary',
         )}
       />
       {text ? (

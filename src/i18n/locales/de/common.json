@@ -79,7 +79,17 @@
     "language_code_taken": "Dieser Sprachcode wird bereits verwendet.",
     "serverDetail": "Details vom Server",
     "reference": "Referenznummer",
-    "question_not_answered": "Übersetzungen können hinzugefügt werden, sobald die Frage beantwortet ist."
+    "question_not_answered": "Übersetzungen können hinzugefügt werden, sobald die Frage beantwortet ist.",
+    "media_in_use": "Das Bild wird verwendet und kann nicht gelöscht werden.",
+    "station_has_subchannels": "Der Sender hat noch Untersender. Verschieben oder löschen Sie diese zuerst.",
+    "live_in_progress": "Diese Übertragung ist bereits von einem anderen Fenster oder Gerät aus auf Sendung.",
+    "live_ended": "Die Übertragung ist beendet. Erstellen Sie eine neue, um wieder auf Sendung zu gehen.",
+    "live_on_air": "Die Übertragung ist auf Sendung. Beenden Sie sie zuerst.",
+    "live_has_recording": "Die Übertragung hat eine Aufzeichnung und kann nicht erneut auf Sendung gehen. Erstellen Sie eine neue Übertragung.",
+    "recording_in_use": "Die Aufzeichnung wird von einer Podcast-Folge verwendet. Löschen Sie zuerst die Folge.",
+    "live_already_episode": "Die Aufzeichnung ist bereits eine Podcast-Folge.",
+    "podcast_category_in_use": "Die Kategorie wird von Podcasts oder Übertragungen verwendet. Deaktivieren Sie sie, statt sie zu löschen.",
+    "media_file_in_use": "Die Datei wird verwendet und kann nicht gelöscht werden. Entfernen Sie sie zuerst aus den Folgen, die sie abspielen."
   },
   "validation": {
     "required": "Dieses Feld ist erforderlich",
@@ -105,7 +115,10 @@
     "serverEmptyTranslation": "Geben Sie den übersetzten Text ein oder entfernen Sie diese Übersetzung.",
     "serverTooLong": "Der Text ist länger als erlaubt.",
     "serverTooMany": "Es sind mehr Elemente vorhanden als erlaubt.",
-    "serverDuplicate": "Dasselbe Element kommt mehrfach vor."
+    "serverDuplicate": "Dasselbe Element kommt mehrfach vor.",
+    "link": "Geben Sie einen Pfad ein, der mit / beginnt, oder einen vollständigen Link, der mit http oder https beginnt",
+    "streamUrl": "Verwenden Sie einen HLS- (.m3u8), YouTube- oder Vimeo-Link oder einen direkten Link zu einer Mediendatei.",
+    "mediaRequired": "Fügen Sie vor dem Veröffentlichen eine Aufnahme oder einen Link dazu hinzu."
   },
   "fields": {
     "name": "Name",
@@ -125,9 +138,6 @@
     "displayOrder": "Anzeigereihenfolge",
     "specialization": "Schwerpunkt",
     "specializationAr": "Schwerpunkt auf Arabisch",
-    "logoUrl": "Link zum Logo",
-    "coverImageUrl": "Link zum Titelbild",
-    "thumbnailUrl": "Link zum Vorschaubild",
     "mediaUrl": "Link zur Mediendatei",
     "liveStreamUrl": "Link zum Livestream",
     "author": "Autor oder Referent",
@@ -149,7 +159,6 @@
     "fullName": "Vollständiger Name",
     "phone": "Telefonnummer",
     "country": "Land",
-    "avatarUrl": "Link zum Profilbild",
     "preferredLanguage": "Bevorzugte Sprache",
     "roles": "Rollen",
     "station": "Sender",
@@ -162,7 +171,11 @@
     "none": "Keine",
     "choose": "Auswählen …",
     "slugHint": "Nur lateinische Kleinbuchstaben, Ziffern und Bindestriche",
-    "urlHint": "Ein vollständiger Link, der mit http oder https beginnt"
+    "urlHint": "Ein vollständiger Link, der mit http oder https beginnt",
+    "logo": "Logo",
+    "coverImage": "Titelbild",
+    "thumbnail": "Vorschaubild",
+    "avatar": "Profilbild"
   },
   "enums": {
     "contentType": {
@@ -249,6 +262,12 @@
     "partial": "Teilweise übersetzt",
     "notTranslated": "Die Oberfläche ist noch nicht in diese Sprache übersetzt",
     "contentLanguage": "Sprache des Inhalts"
+  },
+  "theme": {
+    "label": "Darstellung",
+    "light": "Hell",
+    "dark": "Dunkel",
+    "system": "System"
   },
   "meta": {
     "siteTitle": "FADAA IQRAA",

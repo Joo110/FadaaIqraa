@@ -17,7 +17,24 @@
     "noStationsHint": "Kanal ishga tushgach va efir manbai boshqaruv panelidan belgilangach shu yerda paydo boʻladi.",
     "notConfiguredTitle": "Efir manbai hali sozlanmagan",
     "notConfiguredBody": "Bu kanal uchun hozircha efir manbai belgilanmagan. Efir boshqaruv panelidan qoʻshilishi bilan shu yerda paydo boʻladi.",
-    "plannedBody": "Bu kanal tayyorlanmoqda va inshaalloh tez orada ishga tushadi."
+    "plannedBody": "Bu kanal tayyorlanmoqda va inshaalloh tez orada ishga tushadi.",
+    "nowTitle": "Hozir jonli efirda",
+    "upcomingTitle": "Boʻlajak efirlar",
+    "previousTitle": "Oldingi efirlar",
+    "watching": "Hozir tomosha qilmoqda: {{formatted}}",
+    "status": {
+      "Scheduled": "Yaqinda",
+      "Ended": "Tugagan"
+    },
+    "waitingTitle": "Efir bir zumdan soʻng boshlanadi",
+    "waitingBody": "Efir boshlanishi bilan tasvir shu yerda oʻzi paydo boʻladi.",
+    "scheduledTitle": "Bu efir hali boshlanmagan",
+    "scheduledBody": "U shu sahifada oʻzi boshlanadi; sahifani yangilash shart emas.",
+    "endedTitle": "Bu efir tugagan",
+    "endedBody": "Uning yozuvi mavjud emas.",
+    "recordingTitle": "Efir yozuvi",
+    "openEpisode": "Podkast epizodini ochish",
+    "noBroadcasts": "Hozircha rejalashtirilgan efirlar yoʻq"
   },
   "events": {
     "title": "Tadbirlar",
@@ -56,5 +73,35 @@
     "fileUnavailable": "Bu element uchun hali fayl qoʻshilmagan.",
     "latestByType": "Eng soʻnggi kontent",
     "featured": "Tanlangan kontent"
+  },
+  "podcasts": {
+    "title": "Podkast",
+    "subtitle": "Xohlagan paytingizda tinglash va tomosha qilish uchun koʻrsatuvlar, suhbatlar va yozib olingan efirlar.",
+    "latestEpisodes": "Soʻnggi epizodlar",
+    "featured": "Tanlangan podkastlar",
+    "popularEpisodes": "Eng koʻp tinglangan epizodlar",
+    "categories": "Podkast toifalari",
+    "searchLabel": "Epizodlardan qidirish",
+    "sort": {
+      "Latest": "Eng yangilari",
+      "Popular": "Eng koʻp tinglangan",
+      "Order": "Epizodlar tartibi"
+    },
+    "episodeCount": "Epizodlar: {{formatted}}",
+    "plays": "Ijrolar soni",
+    "hosts": "Boshlovchi",
+    "guests": "Mehmonlar",
+    "episodes": "Epizodlar",
+    "empty": "Hali birorta podkast eʼlon qilinmagan",
+    "emptyHint": "Podkastlar va ularning epizodlari boshqaruv panelidan eʼlon qilinishi bilan shu yerda koʻrinadi.",
+    "noEpisodes": "Bu podkastda hali epizod eʼlon qilinmagan",
+    "moreEpisodes": "Bu podkastning boshqa epizodlari",
+    "aboutEpisode": "Bu epizod haqida",
+    "episodeNumber": "{{number}}-epizod",
+    "seasonNumber": "{{number}}-mavsum",
+    "fromBroadcast": "Yozib olingan efir",
+    "results": "Topilgan epizodlar",
+    "featuredEpisodes": "Tanlangan epizodlar",
+    "all": "Barcha podkastlar"
   }
 }

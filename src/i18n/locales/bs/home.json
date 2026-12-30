@@ -55,5 +55,14 @@
     "title": "Pitaj",
     "subtitle": "Pitanja na koja su odgovorili stručnjaci.",
     "empty": "Još nije objavljen nijedan odgovor. Budite prvi koji će postaviti pitanje."
+  },
+  "banners": {
+    "label": "Izdvajamo",
+    "slide": "{{current}} od {{total}}",
+    "previous": "Prethodni baner",
+    "next": "Sljedeći baner",
+    "pause": "Pauziraj automatsku izmjenu",
+    "play": "Nastavi automatsku izmjenu",
+    "more": "Saznajte više"
   }
 }

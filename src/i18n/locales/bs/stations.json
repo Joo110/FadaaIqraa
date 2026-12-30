@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "Pogledaj kanal",
-    "number": "Kanal {{number}}"
+    "number": "Kanal {{number}}",
+    "subchannels": "Potkanali: {{formatted}}"
   },
   "details": {
     "about": "O kanalu",
@@ -20,6 +21,17 @@
     "contentTitle": "Sadržaj kanala",
     "contentCount": "Objavljeni elementi: {{count}}",
     "relatedTitle": "Kanali u istoj kategoriji",
-    "noDescription": "Za ovaj kanal još nije dodan opis."
+    "noDescription": "Za ovaj kanal još nije dodan opis.",
+    "subchannelsTitle": "Potkanali",
+    "partOf": "Potkanal kanala {{name}}",
+    "linksTitle": "Veze kanala",
+    "website": "Web-stranica",
+    "statsTitle": "Kanal u brojkama",
+    "stats": {
+      "content": "Objavljene stavke",
+      "views": "Pregledi",
+      "languages": "Jezici sadržaja",
+      "subchannels": "Potkanali"
+    }
   }
 }

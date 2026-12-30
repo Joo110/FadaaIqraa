@@ -55,5 +55,14 @@
     "title": "Ask",
     "subtitle": "Questions answered by specialists.",
     "empty": "No answers have been published yet. Be the first to ask a question."
+  },
+  "banners": {
+    "label": "Highlights",
+    "slide": "{{current}} of {{total}}",
+    "previous": "Previous banner",
+    "next": "Next banner",
+    "pause": "Pause automatic rotation",
+    "play": "Resume automatic rotation",
+    "more": "Learn more"
   }
 }

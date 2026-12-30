@@ -95,7 +95,7 @@ function LessonView({ lesson, courseSlug }: { lesson: Lesson; courseSlug: string
                     href={material.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center justify-between gap-4 rounded-2xl border border-line bg-white px-5 py-4 text-lg font-semibold text-primary shadow-card hover:border-primary"
+                    className="flex items-center justify-between gap-4 rounded-2xl border border-line bg-surface px-5 py-4 text-lg font-semibold text-primary shadow-card hover:border-primary"
                   >
                     <span className="flex min-w-0 items-center gap-3">
                       <FileText aria-hidden="true" className="size-5 shrink-0 text-gold-strong" />

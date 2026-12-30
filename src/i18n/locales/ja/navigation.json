@@ -13,7 +13,8 @@
     "live": "ライブ配信",
     "children": "子ども",
     "events": "イベント",
-    "search": "検索"
+    "search": "検索",
+    "podcasts": "ポッドキャスト"
   },
   "account": {
     "login": "ログイン",

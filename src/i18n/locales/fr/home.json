@@ -55,5 +55,14 @@
     "title": "Poser une question",
     "subtitle": "Des questions auxquelles répondent des spécialistes.",
     "empty": "Aucune réponse n’a encore été publiée. Soyez le premier à poser une question."
+  },
+  "banners": {
+    "label": "À la une",
+    "slide": "{{current}} sur {{total}}",
+    "previous": "Bannière précédente",
+    "next": "Bannière suivante",
+    "pause": "Mettre en pause le défilement automatique",
+    "play": "Reprendre le défilement automatique",
+    "more": "En savoir plus"
   }
 }

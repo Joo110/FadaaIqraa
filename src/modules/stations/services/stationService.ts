@@ -9,6 +9,7 @@ import type {
   StationCategory,
   StationDetails,
   StationListQuery,
+  StationOrderItem,
   StationStatus,
   StationSummary,
 } from '../types/station.types';
@@ -43,6 +44,9 @@ export const adminStationService = {
   },
   remove(id: string): Promise<void> {
     return http.delete(`/admin/stations/${id}`);
+  },
+  reorder(items: StationOrderItem[]): Promise<void> {
+    return http.put('/admin/stations/order', { items });
   },
 };
 

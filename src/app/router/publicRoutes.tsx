@@ -3,6 +3,7 @@ import type { RouteObject } from 'react-router-dom';
 import { AuthLayout } from '@/layouts/AuthLayout';
 import { PublicLayout } from '@/layouts/PublicLayout';
 import { GuestOnly, RequireAuth } from '@/modules/authentication';
+import { HomePage } from '@/modules/home/pages/HomePage';
 import { RouteErrorScreen } from '@/shared/components/ErrorBoundary';
 import { SplashScreen } from '@/shared/components/SplashScreen';
 import { NotFoundScreen } from '@/shared/components/StatusScreen';
@@ -30,7 +31,8 @@ export const publicRoutes: RouteObject[] = [
     errorElement: <RouteErrorScreen />,
     hydrateFallbackElement: <SplashScreen />,
     children: [
-      { index: true, lazy: page(() => import('@/modules/home/pages/HomePage'), (m) => m.HomePage) },
+      // The home page is where most visits start, so it ships with the application instead of in a second round of requests.
+      { index: true, element: <HomePage /> },
       { path: '/stations', lazy: page(() => import('@/modules/stations/pages/StationsPage'), (m) => m.StationsPage) },
       { path: '/stations/:slug', lazy: page(() => import('@/modules/stations/pages/StationDetailsPage'), (m) => m.StationDetailsPage) },
       { path: '/quran', lazy: stationShortcut(2) },
@@ -39,6 +41,10 @@ export const publicRoutes: RouteObject[] = [
       { path: '/watch', lazy: page(() => import('@/modules/media/pages/MediaPages'), (m) => m.WatchPage) },
       { path: '/listen', lazy: page(() => import('@/modules/media/pages/MediaPages'), (m) => m.ListenPage) },
       { path: '/live', lazy: page(() => import('@/modules/media/pages/MediaPages'), (m) => m.LivePage) },
+      { path: '/live/:slug', lazy: page(() => import('@/modules/live/pages/BroadcastPage'), (m) => m.BroadcastPage) },
+      { path: '/podcasts', lazy: page(() => import('@/modules/podcasts/pages/PodcastPages'), (m) => m.PodcastsPage) },
+      { path: '/podcasts/:slug', lazy: page(() => import('@/modules/podcasts/pages/PodcastPages'), (m) => m.PodcastDetailsPage) },
+      { path: '/episodes/:slug', lazy: page(() => import('@/modules/podcasts/pages/PodcastPages'), (m) => m.EpisodePage) },
       { path: '/library', lazy: page(() => import('@/modules/library/pages/LibraryPage'), (m) => m.LibraryPage) },
       { path: '/events', lazy: page(() => import('@/modules/content/pages/EventsPage'), (m) => m.EventsPage) },
       { path: '/content/:slug', lazy: page(() => import('@/modules/content/pages/ContentDetailsPage'), (m) => m.ContentDetailsPage) },

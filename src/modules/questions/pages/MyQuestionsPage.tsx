@@ -26,7 +26,7 @@ function MyQuestionCard({ question }: { question: MyQuestion }) {
   const category = question.categoryName ?? '';
 
   return (
-    <article className="flex flex-col gap-4 rounded-2xl border border-line bg-white p-5 shadow-card sm:p-6">
+    <article className="flex flex-col gap-4 rounded-2xl border border-line bg-surface p-5 shadow-card sm:p-6">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <h2 dir="auto" className="text-xl font-bold leading-9 text-primary">
           {question.subject}

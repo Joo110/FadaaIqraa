@@ -17,7 +17,24 @@
     "noStationsHint": "Chaneli huonekana hapa baada ya kuzinduliwa na chanzo chake cha matangazo kuwekwa kutoka kwenye paneli ya udhibiti.",
     "notConfiguredTitle": "Chanzo cha matangazo bado hakijasanidiwa",
     "notConfiguredBody": "Hadi sasa hakuna chanzo cha matangazo kilichowekwa kwa chaneli hii. Matangazo yataonekana hapa mara tu kitakapoongezwa kutoka kwenye paneli ya udhibiti.",
-    "plannedBody": "Chaneli hii inaandaliwa na itazinduliwa hivi karibuni, Mwenyezi Mungu akipenda."
+    "plannedBody": "Chaneli hii inaandaliwa na itazinduliwa hivi karibuni, Mwenyezi Mungu akipenda.",
+    "nowTitle": "Mubashara sasa",
+    "upcomingTitle": "Matangazo yajayo",
+    "previousTitle": "Matangazo yaliyopita",
+    "watching": "Wanaotazama sasa: {{formatted}}",
+    "status": {
+      "Scheduled": "Linakuja",
+      "Ended": "Limeisha"
+    },
+    "waitingTitle": "Tangazo litaanza punde",
+    "waitingBody": "Picha itaonekana hapa yenyewe mara tu tangazo litakapokuwa hewani.",
+    "scheduledTitle": "Tangazo hili bado halijaanza",
+    "scheduledBody": "Litaanza lenyewe katika ukurasa huu; hakuna haja ya kuupakia upya.",
+    "endedTitle": "Tangazo hili limeisha",
+    "endedBody": "Hakuna rekodi yake inayopatikana.",
+    "recordingTitle": "Rekodi ya tangazo",
+    "openEpisode": "Fungua kipindi cha podikasti",
+    "noBroadcasts": "Kwa sasa hakuna matangazo yaliyopangwa"
   },
   "events": {
     "title": "Matukio",
@@ -56,5 +73,35 @@
     "fileUnavailable": "Bado hakuna faili iliyoongezwa kwa kipengee hiki.",
     "latestByType": "Maudhui mapya zaidi",
     "featured": "Maudhui yaliyoangaziwa"
+  },
+  "podcasts": {
+    "title": "Podikasti",
+    "subtitle": "Vipindi, mazungumzo na matangazo yaliyorekodiwa ya kusikiliza na kutazama wakati wowote upendao.",
+    "latestEpisodes": "Vipindi vipya",
+    "featured": "Podikasti zilizochaguliwa",
+    "popularEpisodes": "Vipindi vilivyosikilizwa zaidi",
+    "categories": "Kategoria za podikasti",
+    "searchLabel": "Tafuta katika vipindi",
+    "sort": {
+      "Latest": "Mpya zaidi",
+      "Popular": "Vilivyosikilizwa zaidi",
+      "Order": "Mpangilio wa vipindi"
+    },
+    "episodeCount": "Vipindi: {{formatted}}",
+    "plays": "Mara zilizochezwa",
+    "hosts": "Imeendeshwa na",
+    "guests": "Wageni",
+    "episodes": "Vipindi",
+    "empty": "Bado hakuna podikasti iliyochapishwa",
+    "emptyHint": "Podikasti na vipindi vyake huonekana hapa mara tu vinapochapishwa kutoka kwenye dashibodi.",
+    "noEpisodes": "Bado hakuna kipindi kilichochapishwa katika podikasti hii",
+    "moreEpisodes": "Vipindi vingine vya podikasti hii",
+    "aboutEpisode": "Kuhusu kipindi hiki",
+    "episodeNumber": "Kipindi cha {{number}}",
+    "seasonNumber": "Msimu wa {{number}}",
+    "fromBroadcast": "Tangazo lililorekodiwa",
+    "results": "Vipindi vilivyopatikana",
+    "featuredEpisodes": "Vipindi vilivyochaguliwa",
+    "all": "Podikasti zote"
   }
 }

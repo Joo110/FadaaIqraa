@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "Duba tashar",
-    "number": "Tasha ta {{number}}"
+    "number": "Tasha ta {{number}}",
+    "subchannels": "Ƙananan tashoshi: {{formatted}}"
   },
   "details": {
     "about": "Game da tashar",
@@ -20,6 +21,17 @@
     "contentTitle": "Abun cikin tashar",
     "contentCount": "Abubuwan da aka wallafa: {{count}}",
     "relatedTitle": "Tashoshin rukuni ɗaya",
-    "noDescription": "Ba a ƙara bayani ga wannan tashar ba tukuna."
+    "noDescription": "Ba a ƙara bayani ga wannan tashar ba tukuna.",
+    "subchannelsTitle": "Ƙananan tashoshi",
+    "partOf": "Ƙaramar tashar {{name}}",
+    "linksTitle": "Hanyoyin haɗin tasha",
+    "website": "Shafin yanar gizo",
+    "statsTitle": "Tasha a lambobi",
+    "stats": {
+      "content": "Abubuwan da aka wallafa",
+      "views": "Kallo",
+      "languages": "Harsunan abun ciki",
+      "subchannels": "Ƙananan tashoshi"
+    }
   }
 }

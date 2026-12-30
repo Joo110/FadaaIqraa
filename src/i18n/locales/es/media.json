@@ -17,7 +17,24 @@
     "noStationsHint": "Un canal aparece aquí después de su lanzamiento y de que se configure su fuente de emisión desde el panel de control.",
     "notConfiguredTitle": "La fuente de emisión aún no está configurada",
     "notConfiguredBody": "Hasta ahora no se ha definido ninguna fuente de emisión para este canal. La emisión aparecerá aquí en cuanto se añada desde el panel de control.",
-    "plannedBody": "Este canal se está preparando y se lanzará pronto, si Dios quiere."
+    "plannedBody": "Este canal se está preparando y se lanzará pronto, si Dios quiere.",
+    "nowTitle": "En directo ahora",
+    "upcomingTitle": "Próximas emisiones",
+    "previousTitle": "Emisiones anteriores",
+    "watching": "Viendo ahora: {{formatted}}",
+    "status": {
+      "Scheduled": "Próxima",
+      "Ended": "Finalizada"
+    },
+    "waitingTitle": "La emisión comenzará en un momento",
+    "waitingBody": "La imagen aparece aquí por sí sola en cuanto la emisión está en el aire.",
+    "scheduledTitle": "Esta emisión aún no ha comenzado",
+    "scheduledBody": "Empieza en esta página por sí sola; no hace falta actualizarla.",
+    "endedTitle": "Esta emisión ha finalizado",
+    "endedBody": "No hay ninguna grabación disponible.",
+    "recordingTitle": "Grabación de la emisión",
+    "openEpisode": "Abrir el episodio del pódcast",
+    "noBroadcasts": "No hay emisiones programadas en este momento"
   },
   "events": {
     "title": "Eventos",
@@ -56,5 +73,35 @@
     "fileUnavailable": "Todavía no se ha añadido ningún archivo para este elemento.",
     "latestByType": "Contenido más reciente",
     "featured": "Contenido destacado"
+  },
+  "podcasts": {
+    "title": "Pódcast",
+    "subtitle": "Programas, charlas y emisiones grabadas para escuchar y ver cuando quieras.",
+    "latestEpisodes": "Últimos episodios",
+    "featured": "Pódcast destacados",
+    "popularEpisodes": "Episodios más escuchados",
+    "categories": "Categorías de pódcast",
+    "searchLabel": "Buscar en los episodios",
+    "sort": {
+      "Latest": "Lo más reciente",
+      "Popular": "Más escuchados",
+      "Order": "Orden de los episodios"
+    },
+    "episodeCount": "Episodios: {{formatted}}",
+    "plays": "Reproducciones",
+    "hosts": "Presentado por",
+    "guests": "Invitados",
+    "episodes": "Episodios",
+    "empty": "Aún no se ha publicado ningún pódcast",
+    "emptyHint": "Los pódcast y sus episodios aparecen aquí en cuanto se publican desde el panel de control.",
+    "noEpisodes": "Aún no hay episodios publicados en este pódcast",
+    "moreEpisodes": "Más episodios de este pódcast",
+    "aboutEpisode": "Acerca de este episodio",
+    "episodeNumber": "Episodio {{number}}",
+    "seasonNumber": "Temporada {{number}}",
+    "fromBroadcast": "Emisión grabada",
+    "results": "Episodios encontrados",
+    "featuredEpisodes": "Episodios destacados",
+    "all": "Todos los pódcast"
   }
 }

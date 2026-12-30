@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 
 import { ContentGrid } from '@/modules/content';
 import { CourseGrid } from '@/modules/courses/components/CourseCard';
+import { EpisodeGrid, PodcastGrid } from '@/modules/podcasts/components/PodcastCards';
 import { QuestionGrid } from '@/modules/questions/components/QuestionCard';
 import { StationGrid } from '@/modules/stations/components/StationCard';
 import { PageHero } from '@/shared/components/PageHero';
@@ -17,8 +18,10 @@ import type { SearchResult } from '../types/search.types';
 const FILTER_KEYS = ['q'] as const;
 
 function SearchResults({ result, onPageChange }: { result: SearchResult; onPageChange: (page: number) => void }) {
-  const { t } = useTranslation();
-  const total = result.content.totalCount + result.stations.length + result.courses.length + result.questions.length;
+  const { t } = useTranslation(['common', 'media']);
+  const podcasts = result.podcasts ?? [];
+  const episodes = result.episodes ?? [];
+  const total = result.content.totalCount + result.stations.length + result.courses.length + result.questions.length + podcasts.length + episodes.length;
 
   if (total === 0) {
     return <EmptyState title={t('search.emptyTitle')} description={t('search.emptyBody')} />;
@@ -49,6 +52,18 @@ function SearchResults({ result, onPageChange }: { result: SearchResult; onPageC
         <section className="flex flex-col gap-6">
           <SectionHeading title={t('search.questions')} />
           <QuestionGrid questions={result.questions} />
+        </section>
+      ) : null}
+      {podcasts.length > 0 ? (
+        <section className="flex flex-col gap-6">
+          <SectionHeading title={t('media:podcasts.title')} />
+          <PodcastGrid podcasts={podcasts} />
+        </section>
+      ) : null}
+      {episodes.length > 0 ? (
+        <section className="flex flex-col gap-6">
+          <SectionHeading title={t('media:podcasts.episodes')} />
+          <EpisodeGrid episodes={episodes} />
         </section>
       ) : null}
     </div>

@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "چینل وګورئ",
-    "number": "چینل {{number}}"
+    "number": "چینل {{number}}",
+    "subchannels": "فرعي چینلونه: {{formatted}}"
   },
   "details": {
     "about": "د چینل په اړه",
@@ -20,6 +21,17 @@
     "contentTitle": "د چینل منځپانګه",
     "contentCount": "خپاره شوي توکي: {{count}}",
     "relatedTitle": "د همدې کټګورۍ چینلونه",
-    "noDescription": "د دې چینل لپاره لا تشریح نه ده زیاته شوې."
+    "noDescription": "د دې چینل لپاره لا تشریح نه ده زیاته شوې.",
+    "subchannelsTitle": "فرعي چینلونه",
+    "partOf": "د {{name}} فرعي چینل",
+    "linksTitle": "د چینل لینکونه",
+    "website": "وېبپاڼه",
+    "statsTitle": "چینل په شمېرو کې",
+    "stats": {
+      "content": "خپاره شوي توکي",
+      "views": "لیدنې",
+      "languages": "د منځپانګې ژبې",
+      "subchannels": "فرعي چینلونه"
+    }
   }
 }

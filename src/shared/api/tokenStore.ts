@@ -33,6 +33,10 @@ export const tokenStore = {
     accessToken = tokens.accessToken;
     writeStorage(tokens.refreshToken);
   },
+  /** Stores a newer refresh token of the same session and keeps the access token that is still valid. */
+  replaceRefreshToken(refreshToken: string): void {
+    writeStorage(refreshToken);
+  },
   clear(): void {
     accessToken = null;
     writeStorage(null);

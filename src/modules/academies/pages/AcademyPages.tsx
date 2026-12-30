@@ -29,7 +29,7 @@ export function AcademiesPage() {
       <div className="bg-mist/40">
         <div className="container-page py-10 sm:py-14">
           <QueryState query={academies} skeleton={<CardGridSkeleton count={10} />} isEmpty={(items) => items.length === 0}>
-            {(items) => <AcademyGrid academies={items} />}
+            {(items) => <AcademyGrid academies={items} leading />}
           </QueryState>
         </div>
       </div>
@@ -65,7 +65,9 @@ function AcademyView({ academy }: { academy: AcademyDetails }) {
             src={academy.logoUrl ?? academy.coverImageUrl}
             alt={name}
             fit={academy.logoUrl ? 'contain' : 'cover'}
+            priority="high"
             className="size-40 rounded-3xl border border-gold/40 bg-[#fcf4e9] sm:size-48"
+            sizes="192px"
             fallback={<PatternArt icon={<GraduationCap className="size-16" />} />}
           />
         }

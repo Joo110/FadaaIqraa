@@ -31,7 +31,7 @@ export function PasswordField({ label, error, hint, id, required, className, ref
           aria-describedby={describedBy}
           aria-required={required || undefined}
           className={cn(
-            'h-12 w-full rounded-xl border bg-white ps-4 pe-12 text-base text-ink transition-colors',
+            'h-12 w-full rounded-xl border bg-surface ps-4 pe-12 text-base text-ink transition-colors',
             'focus:border-primary focus:outline-none focus:ring-3 focus:ring-gold/35',
             error ? 'border-danger' : 'border-line hover:border-primary/40',
             className,

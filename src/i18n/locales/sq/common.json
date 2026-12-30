@@ -79,7 +79,17 @@
     "language_code_taken": "Ky kod gjuhe është tashmë në përdorim.",
     "serverDetail": "Hollësi nga serveri",
     "reference": "Numër reference",
-    "question_not_answered": "Përkthimet mund të shtohen pasi pyetja të ketë marrë përgjigje."
+    "question_not_answered": "Përkthimet mund të shtohen pasi pyetja të ketë marrë përgjigje.",
+    "media_in_use": "Imazhi është në përdorim dhe nuk mund të fshihet.",
+    "station_has_subchannels": "Kanali ka ende nënkanale. Zhvendosini ose fshijini më parë.",
+    "live_in_progress": "Ky transmetim është tashmë në eter nga një dritare ose pajisje tjetër.",
+    "live_ended": "Transmetimi ka përfunduar. Krijoni një të ri për të dalë sërish në eter.",
+    "live_on_air": "Transmetimi është në eter. Përfundojeni më parë.",
+    "live_has_recording": "Transmetimi ka një regjistrim dhe nuk mund të dalë sërish në eter. Krijoni një transmetim të ri.",
+    "recording_in_use": "Regjistrimi përdoret nga një episod podkasti. Fshini më parë episodin.",
+    "live_already_episode": "Regjistrimi është tashmë episod podkasti.",
+    "podcast_category_in_use": "Kategoria përdoret nga podkaste ose transmetime. Çaktivizojeni në vend që ta fshini.",
+    "media_file_in_use": "Skedari është në përdorim dhe nuk mund të fshihet. Hiqeni më parë nga episodet që e luajnë."
   },
   "validation": {
     "required": "Kjo fushë është e domosdoshme",
@@ -105,7 +115,10 @@
     "serverEmptyTranslation": "Jepni tekstin e përkthyer ose hiqeni këtë përkthim.",
     "serverTooLong": "Teksti është më i gjatë se sa lejohet.",
     "serverTooMany": "Ka më shumë elementë se sa lejohet.",
-    "serverDuplicate": "I njëjti element shfaqet më shumë se një herë."
+    "serverDuplicate": "I njëjti element shfaqet më shumë se një herë.",
+    "link": "Shkruani një shteg që fillon me / ose një lidhje të plotë që fillon me http ose https",
+    "streamUrl": "Përdorni një lidhje HLS (.m3u8), YouTube ose Vimeo, ose një lidhje të drejtpërdrejtë te një skedar mediash.",
+    "mediaRequired": "Shtoni një regjistrim, ose lidhjen e tij, përpara publikimit."
   },
   "fields": {
     "name": "Emër",
@@ -125,9 +138,6 @@
     "displayOrder": "Radhë shfaqjeje",
     "specialization": "Specializim",
     "specializationAr": "Specializimi në arabisht",
-    "logoUrl": "Lidhja e logos",
-    "coverImageUrl": "Lidhja e figurës së kopertinës",
-    "thumbnailUrl": "Lidhja e miniaturës",
     "mediaUrl": "Lidhja e medias",
     "liveStreamUrl": "Lidhja e transmetimit të drejtpërdrejtë",
     "author": "Autor ose folës",
@@ -149,7 +159,6 @@
     "fullName": "Emër i plotë",
     "phone": "Numër telefoni",
     "country": "Vend",
-    "avatarUrl": "Lidhja e fotos së profilit",
     "preferredLanguage": "Gjuhë e parapëlqyer",
     "roles": "Role",
     "station": "Kanal",
@@ -162,7 +171,11 @@
     "none": "Asnjë",
     "choose": "Zgjidhni…",
     "slugHint": "Vetëm shkronja latine të vogla, shifra dhe vija ndarëse",
-    "urlHint": "Një lidhje e plotë që fillon me http ose https"
+    "urlHint": "Një lidhje e plotë që fillon me http ose https",
+    "logo": "Logo",
+    "coverImage": "Imazhi i kopertinës",
+    "thumbnail": "Miniaturë",
+    "avatar": "Foto e profilit"
   },
   "enums": {
     "contentType": {
@@ -249,6 +262,12 @@
     "partial": "E përkthyer pjesërisht",
     "notTranslated": "Ndërfaqja s’është përkthyer ende në këtë gjuhë",
     "contentLanguage": "Gjuha e përmbajtjes"
+  },
+  "theme": {
+    "label": "Pamja",
+    "light": "E çelët",
+    "dark": "E errët",
+    "system": "Sipas sistemit"
   },
   "meta": {
     "siteTitle": "FADAA IQRAA",

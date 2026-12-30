@@ -13,7 +13,8 @@
     "live": "Direct",
     "children": "Enfants",
     "events": "Événements",
-    "search": "Rechercher"
+    "search": "Rechercher",
+    "podcasts": "Podcast"
   },
   "account": {
     "login": "Se connecter",

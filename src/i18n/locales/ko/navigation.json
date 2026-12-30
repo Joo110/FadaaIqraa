@@ -13,7 +13,8 @@
     "live": "생방송",
     "children": "어린이",
     "events": "행사",
-    "search": "검색"
+    "search": "검색",
+    "podcasts": "팟캐스트"
   },
   "account": {
     "login": "로그인",

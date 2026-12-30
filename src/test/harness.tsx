@@ -126,6 +126,7 @@ export function categoriesFor(language: string): StationCategory[] {
     nameEn: seed.names.en ?? null,
     slug: seed.slug,
     description: null,
+    imageUrl: null,
     displayOrder: seed.displayOrder,
     isActive: true,
     stationCount: seed.stationCount,
@@ -178,6 +179,9 @@ export function stationsFor(language: string): StationSummary[] {
     categoryId: seed.categoryId,
     categorySlug: seed.categorySlug,
     displayOrder: seed.number,
+    parentStationId: null,
+    parentSlug: null,
+    subchannelCount: 0,
   }));
 }
 
@@ -209,6 +213,11 @@ export function adminStation(source: StationSummary, overrides: Partial<AdminSta
     categoryNameAr: categoryName(source.categoryId, 'ar'),
     displayOrder: source.displayOrder,
     contentCount: 0,
+    parentStationId: null,
+    parentName: null,
+    parentNameAr: null,
+    subchannelCount: 0,
+    links: [],
     createdAt: '2026-01-01T00:00:00Z',
     updatedAt: null,
     translations: Object.entries(seed?.names ?? {}).map(([languageCode, name]) => ({

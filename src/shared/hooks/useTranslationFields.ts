@@ -8,6 +8,7 @@ import { FIELD_LIMITS } from '@/shared/utils/validation';
 export type ProfileField = 'name' | 'specialization' | 'description';
 export type CategoryField = 'name' | 'description';
 export type NameField = 'name';
+export type BannerField = 'name' | 'description';
 export type ContentField = 'title' | 'summary' | 'body' | 'metaTitle' | 'metaDescription' | 'metaKeywords';
 export type CourseField = 'title' | 'summary' | 'description';
 export type ModuleField = 'title' | 'description';
@@ -18,6 +19,7 @@ export interface TranslationFieldSets {
   profile: readonly TranslationFieldSpec<ProfileField>[];
   category: readonly TranslationFieldSpec<CategoryField>[];
   name: readonly TranslationFieldSpec<NameField>[];
+  banner: readonly TranslationFieldSpec<BannerField>[];
   content: readonly TranslationFieldSpec<ContentField>[];
   course: readonly TranslationFieldSpec<CourseField>[];
   module: readonly TranslationFieldSpec<ModuleField>[];
@@ -44,6 +46,11 @@ export function useTranslationFields(): TranslationFieldSets {
         { name: 'description', label: t('common:fields.description'), maxLength: FIELD_LIMITS.summary, multiline: true, rows: 3 },
       ],
       name: [{ name: 'name', label: t('common:fields.name'), maxLength: FIELD_LIMITS.name, primary: true }],
+      // The API stores the title of a banner as its name.
+      banner: [
+        { name: 'name', label: t('common:fields.title'), maxLength: FIELD_LIMITS.name, primary: true },
+        { name: 'description', label: t('common:fields.description'), maxLength: FIELD_LIMITS.summary, multiline: true, rows: 3 },
+      ],
       content: [
         { name: 'title', label: t('common:fields.title'), maxLength: FIELD_LIMITS.title, primary: true },
         { name: 'summary', label: t('common:fields.summary'), maxLength: FIELD_LIMITS.summary, multiline: true, rows: 3 },

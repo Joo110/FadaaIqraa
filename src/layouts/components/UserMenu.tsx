@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { useLocation, useNavigate } from 'react-router-dom';
 
 import { loginPathFor, useLogout, usePermissions, useSession } from '@/modules/authentication';
+import { SmartImage } from '@/shared/components/SmartImage';
 import { LinkButton } from '@/shared/ui/Button';
 import { DropdownMenu } from '@/shared/ui/DropdownMenu';
 import type { MenuItem } from '@/shared/ui/DropdownMenu';
@@ -43,6 +44,7 @@ export function UserMenu({ tone = 'dark', showAdminLink = true }: UserMenuProps)
   }
 
   const iconClass = 'size-5 text-primary';
+  const initials = initialsOf(user.fullName) || <UserRound className="size-5" />;
 
   const items: MenuItem[] = [
     { key: 'profile', label: t('account.profile'), to: '/account', icon: <UserRound aria-hidden="true" className={iconClass} /> },
@@ -68,9 +70,27 @@ export function UserMenu({ tone = 'dark', showAdminLink = true }: UserMenuProps)
       items={items}
       triggerClassName={cn(
         'inline-flex size-10 items-center justify-center rounded-full border text-sm font-bold transition-colors',
-        tone === 'dark' ? 'border-gold/60 bg-white/10 text-gold hover:bg-white/20' : 'border-primary/30 bg-mist text-primary hover:border-primary',
+        tone === 'dark' ? 'border-gold/60 bg-deep text-gold hover:bg-deep-raised' : 'border-primary/30 bg-mist text-primary hover:border-primary',
       )}
-      trigger={<span aria-hidden="true">{initialsOf(user.fullName) || <UserRound className="size-5" />}</span>}
+      trigger={
+        user.avatarUrl ? (
+          // The person's own picture, when they have one. The button is already named, so the picture says nothing
+          // to a screen reader; if it cannot be loaded, the initials take its place.
+          <SmartImage
+            src={user.avatarUrl}
+            alt=""
+            sizes="40px"
+            className="size-full rounded-full"
+            fallback={
+              <span aria-hidden="true" className="flex size-full items-center justify-center">
+                {initials}
+              </span>
+            }
+          />
+        ) : (
+          <span aria-hidden="true">{initials}</span>
+        )
+      }
       header={
         <div className="mb-1 border-b border-line px-3 pb-3 pt-1">
           <p className="truncate text-base font-bold text-primary">{user.fullName}</p>

@@ -2,7 +2,7 @@ import { screen, waitFor, within } from '@testing-library/react';
 import type MockAdapter from 'axios-mock-adapter';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 
-import { createApiMock, fail, finishApiMock, ok, paged, renderApp } from '@/test/harness';
+import { categoriesFor, createApiMock, fail, finishApiMock, ok, paged, renderApp } from '@/test/harness';
 import { mockPublicStations } from '@/test/stationApi';
 
 import type { StationDetails } from './types/station.types';
@@ -33,6 +33,12 @@ function stationDetails(overrides: Partial<StationDetails> = {}): StationDetails
     displayOrder: 2,
     publishedContentCount: 0,
     sections: [],
+    parentStationId: null,
+    parent: null,
+    subchannels: [],
+    links: [],
+    totalViews: 0,
+    languages: [],
     ...overrides,
   };
 }
@@ -67,6 +73,23 @@ describe('public stations and category filtering', () => {
     expect(screen.queryByText('محطات تبث الآن')).not.toBeInTheDocument();
   });
 
+  it('offers no tab for a category that holds no station, unless the address asks for it', async () => {
+    const empty = { ...categoriesFor('ar')[0], id: 'cat-empty', slug: 'empty-category', name: 'تصنيف بلا محطات', nameAr: 'تصنيف بلا محطات', stationCount: 0 };
+    mock.onGet('/categories/stations').reply(200, ok([...categoriesFor('ar'), empty]));
+    mockPublicStations(mock);
+    finishApiMock(mock);
+    const first = renderApp('/stations');
+
+    const tabs = await screen.findByRole('tablist');
+    expect(await within(tabs).findByRole('tab', { name: 'محطات الأولوية' })).toBeInTheDocument();
+    expect(within(tabs).queryByRole('tab', { name: 'تصنيف بلا محطات' })).not.toBeInTheDocument();
+
+    first.unmount();
+    renderApp('/stations?category=empty-category');
+
+    expect(await within(await screen.findByRole('tablist')).findByRole('tab', { name: 'تصنيف بلا محطات' })).toHaveAttribute('aria-selected', 'true');
+  });
+
   it('filters by category through the API and keeps the choice in the address', async () => {
     mockPublicStations(mock);
     finishApiMock(mock);
@@ -79,7 +102,7 @@ describe('public stations and category filtering', () => {
     expect(screen.getByRole('link', { name: /إقرأ للتاريخ/ })).toBeInTheDocument();
     expect(within(tabs).getByRole('tab', { name: 'المحطات المكملة' })).toHaveAttribute('aria-selected', 'true');
     expect(router.state.location.search).toBe('?category=complementary');
-    expect(stationRequests(mock)).toContainEqual({ categorySlug: 'complementary', pageSize: 100 });
+    expect(stationRequests(mock)).toContainEqual({ categorySlug: 'complementary', topLevelOnly: true, pageSize: 100 });
 
     await user.click(within(tabs).getByRole('tab', { name: 'كل التصنيفات' }));
     expect(await screen.findByRole('link', { name: /إقرأ للقرآن الكريم/ })).toBeInTheDocument();
@@ -93,7 +116,7 @@ describe('public stations and category filtering', () => {
 
     expect(await screen.findByRole('link', { name: /إقرأ للقرآن الكريم/ })).toBeInTheDocument();
     expect(screen.queryByRole('link', { name: /إقرأ للتاريخ/ })).not.toBeInTheDocument();
-    expect(stationRequests(mock)).toContainEqual({ categorySlug: 'priority', pageSize: 100 });
+    expect(stationRequests(mock)).toContainEqual({ categorySlug: 'priority', topLevelOnly: true, pageSize: 100 });
     expect(screen.getByRole('tab', { name: 'محطات الأولوية' })).toHaveAttribute('aria-selected', 'true');
   });
 

@@ -79,7 +79,17 @@
     "language_code_taken": "この言語コードはすでに使用されています。",
     "serverDetail": "サーバーからの詳細",
     "reference": "照会番号",
-    "question_not_answered": "翻訳は、質問に回答が付いてから追加できます。"
+    "question_not_answered": "翻訳は、質問に回答が付いてから追加できます。",
+    "media_in_use": "画像は使用中のため削除できません。",
+    "station_has_subchannels": "このチャンネルにはまだサブチャンネルがあります。先に移動するか削除してください。",
+    "live_in_progress": "この配信は、別のウィンドウまたは端末からすでに配信中です。",
+    "live_ended": "配信は終了しました。もう一度配信するには、新しい配信を作成してください。",
+    "live_on_air": "配信中です。先に配信を終了してください。",
+    "live_has_recording": "この配信には録画があり、再び配信することはできません。新しい配信を作成してください。",
+    "recording_in_use": "この録画はポッドキャストのエピソードで使用されています。先にエピソードを削除してください。",
+    "live_already_episode": "この録画はすでにポッドキャストのエピソードになっています。",
+    "podcast_category_in_use": "このカテゴリはポッドキャストまたは配信で使用されています。削除せずに無効にしてください。",
+    "media_file_in_use": "ファイルは使用中のため削除できません。先に、このファイルを再生するエピソードから外してください。"
   },
   "validation": {
     "required": "この項目は必須です",
@@ -105,7 +115,10 @@
     "serverEmptyTranslation": "訳文を入力するか、この翻訳を削除してください。",
     "serverTooLong": "テキストが上限の長さを超えています。",
     "serverTooMany": "項目数が上限を超えています。",
-    "serverDuplicate": "同じ項目が複数回含まれています。"
+    "serverDuplicate": "同じ項目が複数回含まれています。",
+    "link": "/ で始まるパス、または http か https で始まる完全なリンクを入力してください",
+    "streamUrl": "HLS（.m3u8）、YouTube、Vimeo のリンク、またはメディアファイルへの直接リンクを使用してください。",
+    "mediaRequired": "公開する前に、録音・録画またはそのリンクを追加してください。"
   },
   "fields": {
     "name": "名称",
@@ -125,9 +138,6 @@
     "displayOrder": "表示順",
     "specialization": "専門分野",
     "specializationAr": "アラビア語の専門分野",
-    "logoUrl": "ロゴのリンク",
-    "coverImageUrl": "カバー画像のリンク",
-    "thumbnailUrl": "サムネイルのリンク",
     "mediaUrl": "メディアのリンク",
     "liveStreamUrl": "ライブ配信のリンク",
     "author": "著者または講演者",
@@ -149,7 +159,6 @@
     "fullName": "氏名",
     "phone": "電話番号",
     "country": "国",
-    "avatarUrl": "プロフィール画像のリンク",
     "preferredLanguage": "優先言語",
     "roles": "ロール",
     "station": "チャンネル",
@@ -162,7 +171,11 @@
     "none": "なし",
     "choose": "選択…",
     "slugHint": "半角の英小文字、数字、ハイフンのみ",
-    "urlHint": "http または https で始まる完全なリンク"
+    "urlHint": "http または https で始まる完全なリンク",
+    "logo": "ロゴ",
+    "coverImage": "カバー画像",
+    "thumbnail": "サムネイル",
+    "avatar": "プロフィール画像"
   },
   "enums": {
     "contentType": {
@@ -249,6 +262,12 @@
     "partial": "一部のみ翻訳",
     "notTranslated": "画面はまだこの言語に翻訳されていません",
     "contentLanguage": "コンテンツの言語"
+  },
+  "theme": {
+    "label": "外観",
+    "light": "ライト",
+    "dark": "ダーク",
+    "system": "システム設定に従う"
   },
   "meta": {
     "siteTitle": "FADAA IQRAA",

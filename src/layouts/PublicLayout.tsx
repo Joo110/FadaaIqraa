@@ -12,7 +12,7 @@ export function PublicLayout() {
   const { t } = useTranslation();
 
   return (
-    <div className="flex min-h-dvh flex-col bg-white">
+    <div className="flex min-h-dvh flex-col bg-canvas">
       <a
         href="#main-content"
         className="fixed start-4 top-4 z-[110] -translate-y-24 rounded-full bg-gold px-5 py-2 font-bold text-deep transition-transform focus:translate-y-0"
@@ -20,7 +20,8 @@ export function PublicLayout() {
         {t('a11y.skipToContent')}
       </a>
       <PublicHeader />
-      <main id="main-content" tabIndex={-1} className="flex-1">
+      {/* At least one screen tall: the footer then never shows above content that is still loading, only to be pushed away by it. */}
+      <main id="main-content" tabIndex={-1} className="min-h-dvh flex-1">
         <ErrorBoundary>
           <Suspense fallback={<PageLoader />}>
             <Outlet />

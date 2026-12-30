@@ -17,7 +17,24 @@
     "noStationsHint": "チャンネルは、開始後に管理画面で配信ソースが設定されるとここに表示されます。",
     "notConfiguredTitle": "配信ソースがまだ設定されていません",
     "notConfiguredBody": "このチャンネルには、まだ配信ソースが設定されていません。管理画面から追加されるとすぐに、配信がここに表示されます。",
-    "plannedBody": "このチャンネルは準備中で、インシャーアッラー、まもなく開始します。"
+    "plannedBody": "このチャンネルは準備中で、インシャーアッラー、まもなく開始します。",
+    "nowTitle": "ライブ配信中",
+    "upcomingTitle": "今後の配信",
+    "previousTitle": "過去の配信",
+    "watching": "視聴中：{{formatted}}",
+    "status": {
+      "Scheduled": "配信予定",
+      "Ended": "終了"
+    },
+    "waitingTitle": "まもなく配信が始まります",
+    "waitingBody": "配信が始まると、映像はここに自動で表示されます。",
+    "scheduledTitle": "この配信はまだ始まっていません",
+    "scheduledBody": "このページで自動的に始まります。再読み込みは不要です。",
+    "endedTitle": "この配信は終了しました",
+    "endedBody": "録画はありません。",
+    "recordingTitle": "配信の録画",
+    "openEpisode": "ポッドキャストのエピソードを開く",
+    "noBroadcasts": "現在、予定されている配信はありません"
   },
   "events": {
     "title": "イベント",
@@ -56,5 +73,35 @@
     "fileUnavailable": "この項目にはまだファイルが追加されていません。",
     "latestByType": "最新のコンテンツ",
     "featured": "注目のコンテンツ"
+  },
+  "podcasts": {
+    "title": "ポッドキャスト",
+    "subtitle": "番組、対談、配信の録画を、いつでも聴いたり視聴したりできます。",
+    "latestEpisodes": "最新のエピソード",
+    "featured": "おすすめのポッドキャスト",
+    "popularEpisodes": "よく聴かれているエピソード",
+    "categories": "ポッドキャストのカテゴリ",
+    "searchLabel": "エピソードを検索",
+    "sort": {
+      "Latest": "新着",
+      "Popular": "再生数順",
+      "Order": "エピソード順"
+    },
+    "episodeCount": "エピソード：{{formatted}}",
+    "plays": "再生回数",
+    "hosts": "進行",
+    "guests": "ゲスト",
+    "episodes": "エピソード",
+    "empty": "公開されているポッドキャストはまだありません",
+    "emptyHint": "ポッドキャストとそのエピソードは、管理画面で公開されるとここに表示されます。",
+    "noEpisodes": "このポッドキャストには公開されたエピソードがまだありません",
+    "moreEpisodes": "このポッドキャストの他のエピソード",
+    "aboutEpisode": "このエピソードについて",
+    "episodeNumber": "第{{number}}回",
+    "seasonNumber": "シーズン{{number}}",
+    "fromBroadcast": "配信の録画",
+    "results": "見つかったエピソード",
+    "featuredEpisodes": "おすすめのエピソード",
+    "all": "すべてのポッドキャスト"
   }
 }

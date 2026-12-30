@@ -1,11 +1,12 @@
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useEffect, useMemo } from 'react';
-import { useForm, useWatch } from 'react-hook-form';
+import { Controller, useForm, useWatch } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 import { z } from 'zod';
 
 import { languageAttributes } from '@/i18n/languages';
 import { useAcademyOptions } from '@/modules/academies/hooks/useAdminAcademies';
+import { ImageUploadField } from '@/modules/mediaLibrary';
 import { useContentLanguages } from '@/modules/platform/hooks/usePlatform';
 import { AdminCard } from '@/shared/components/admin/AdminPage';
 import { TranslationsField } from '@/shared/components/admin/TranslationsEditor';
@@ -16,7 +17,7 @@ import { useValidationMessages, useValidationRules } from '@/shared/hooks/useVal
 import { Button, CheckboxField, LinkButton, SelectField, TextAreaField, TextField } from '@/shared/ui';
 import { emptyToNull } from '@/shared/utils/format';
 import { toTranslationFormValues, toTranslationPayload, translationsSchema } from '@/shared/utils/translations';
-import { FIELD_LIMITS, LATIN_SLUG_PATTERN } from '@/shared/utils/validation';
+import { FIELD_LIMITS } from '@/shared/utils/validation';
 
 import { useSaveCourse } from '../hooks/useAdminCourses';
 import { COURSE_LEVELS } from '../types/course.types';
@@ -64,7 +65,7 @@ export function CourseForm({ course, canManage, defaultAcademyId = '', onSaved }
     () =>
       z.object({
         title: rules.requiredText(FIELD_LIMITS.title),
-        slug: rules.optionalText(FIELD_LIMITS.slug).refine((value) => value === '' || LATIN_SLUG_PATTERN.test(value), t('common:validation.slug')),
+        slug: rules.optionalSlug(),
         summary: rules.optionalText(FIELD_LIMITS.summary),
         description: z.string(),
         translations: translationsSchema(translationFields, messages),
@@ -172,7 +173,7 @@ export function CourseForm({ course, canManage, defaultAcademyId = '', onSaved }
           <TextField label={t('courses.instructor')} maxLength={FIELD_LIMITS.personName} error={errors.instructorName?.message} {...register('instructorName')} />
           <TextField
             label={t('common:fields.slug')}
-            dir="ltr"
+            dir="auto"
             maxLength={FIELD_LIMITS.slug}
             hint={t('content.slugHint')}
             error={errors.slug?.message}
@@ -187,14 +188,20 @@ export function CourseForm({ course, canManage, defaultAcademyId = '', onSaved }
             error={errors.displayOrder?.message}
             {...register('displayOrder', { valueAsNumber: true })}
           />
-          <TextField
-            label={t('common:fields.thumbnailUrl')}
-            type="url"
-            dir="ltr"
-            hint={t('common:fields.urlHint')}
-            error={errors.thumbnailUrl?.message}
-            containerClassName="sm:col-span-2"
-            {...register('thumbnailUrl')}
+          <Controller
+            control={control}
+            name="thumbnailUrl"
+            render={({ field }) => (
+              <ImageUploadField
+                label={t('common:fields.thumbnail')}
+                kind="Thumbnail"
+                value={field.value}
+                onChange={field.onChange}
+                onBlur={field.onBlur}
+                error={errors.thumbnailUrl?.message}
+                className="sm:col-span-2"
+              />
+            )}
           />
           <TextAreaField
             label={t('common:fields.summary')}

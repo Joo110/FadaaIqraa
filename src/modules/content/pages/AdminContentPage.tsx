@@ -16,8 +16,8 @@ import type { Column, MenuItem } from '@/shared/ui';
 
 import { availableContentActions, CONTENT_STATUS_TONES } from '../constants/workflow';
 import { useAdminContentList, useContentAction, useContentFeatured, useDeleteContent } from '../hooks/useAdminContent';
-import { CONTENT_STATUSES, CONTENT_TYPES, isContentType } from '../types/content.types';
-import type { AdminContent, ContentStatus } from '../types/content.types';
+import { CONTENT_STATUSES, CONTENT_TYPES, isContentType, LIBRARY_CONTENT_TYPES } from '../types/content.types';
+import type { AdminContent, ContentStatus, ContentType } from '../types/content.types';
 
 const FILTER_KEYS = ['q', 'type', 'status', 'station'] as const;
 
@@ -25,8 +25,19 @@ function isContentStatus(value: string): value is ContentStatus {
   return (CONTENT_STATUSES as readonly string[]).includes(value);
 }
 
-export function AdminContentPage() {
+export interface AdminContentPageProps {
+  /** `library` is the digital library section: the same list, limited to books and articles. */
+  scope?: 'all' | 'library';
+}
+
+export function AdminLibraryPage() {
+  return <AdminContentPage scope="library" />;
+}
+
+export function AdminContentPage({ scope = 'all' }: AdminContentPageProps) {
   const { t } = useTranslation(['admin', 'common']);
+  const isLibrary = scope === 'library';
+  const typeOptions = isLibrary ? LIBRARY_CONTENT_TYPES : CONTENT_TYPES;
   const format = useFormatters();
   const permissions = usePermissions();
   const canManage = permissions.has(PERMISSIONS.contentManage);
@@ -38,9 +49,14 @@ export function AdminContentPage() {
   const featured = useContentFeatured();
   const remove = useDeleteContent();
 
+  const chosenType: ContentType | undefined = isContentType(filters.type) && typeOptions.includes(filters.type) ? filters.type : undefined;
+  // The API filters by one type, so the library always shows one of its two.
+  const activeType = chosenType ?? (isLibrary ? LIBRARY_CONTENT_TYPES[0] : undefined);
+  const pageTitle = isLibrary ? t('nav.library') : t('nav.content');
+
   const content = useAdminContentList({
     search: filters.q || undefined,
-    type: isContentType(filters.type) ? filters.type : undefined,
+    type: activeType,
     status: isContentStatus(filters.status) ? filters.status : undefined,
     stationId: filters.station || undefined,
     page,
@@ -97,11 +113,15 @@ export function AdminContentPage() {
 
   return (
     <AdminPage
-      title={t('nav.content')}
-      description={t('content.subtitle')}
+      title={pageTitle}
+      description={isLibrary ? t('content.librarySubtitle') : t('content.subtitle')}
       actions={
         canManage ? (
-          <LinkButton to="/admin/content/new" variant="primary" icon={<Plus aria-hidden="true" className="size-5" />}>
+          <LinkButton
+            to={isLibrary && activeType ? `/admin/content/new?type=${activeType}` : '/admin/content/new'}
+            variant="primary"
+            icon={<Plus aria-hidden="true" className="size-5" />}
+          >
             {t('content.add')}
           </LinkButton>
         ) : null
@@ -111,10 +131,10 @@ export function AdminContentPage() {
         <SearchInput value={filters.q} onSearch={(value) => setFilter('q', value)} label={t('content.searchLabel')} className="lg:max-w-sm" />
         <FilterSelect
           label={t('common:fields.type')}
-          value={filters.type}
+          value={activeType ?? ''}
           onValueChange={(value) => setFilter('type', value)}
-          allLabel={t('common:fields.all')}
-          options={CONTENT_TYPES.map((value) => ({ value, label: t(`common:enums.contentType.${value}`) }))}
+          allLabel={isLibrary ? undefined : t('common:fields.all')}
+          options={typeOptions.map((value) => ({ value, label: t(`common:enums.contentType.${value}`) }))}
         />
         <FilterSelect
           label={t('common:fields.status')}
@@ -138,7 +158,7 @@ export function AdminContentPage() {
       ) : (
         <>
           <DataTable
-            caption={t('nav.content')}
+            caption={pageTitle}
             columns={columns}
             rows={content.data?.items}
             rowKey={(row) => row.id}

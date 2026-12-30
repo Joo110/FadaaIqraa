@@ -16,7 +16,7 @@ export function QuestionCard({ question }: { question: PublishedQuestion }) {
   const text = contentTextAttributes(question.displayLanguageCode || question.languageCode);
 
   return (
-    <article className="relative flex h-full flex-col gap-3 rounded-2xl border border-line bg-white p-5 shadow-card transition-shadow hover:shadow-raised">
+    <article className="relative flex h-full flex-col gap-3 rounded-2xl border border-line bg-surface p-5 shadow-card transition-shadow hover:shadow-raised">
       <div className="flex flex-wrap items-center gap-2">
         <span className="flex size-10 items-center justify-center rounded-full bg-mist text-primary">
           <CircleHelp aria-hidden="true" className="size-5" />

@@ -25,7 +25,7 @@ function EnrollmentPanel({ course, enrollment }: { course: CourseDetails; enroll
   const [confirming, setConfirming] = useState(false);
 
   return (
-    <aside className="flex w-full flex-col gap-4 rounded-3xl border border-gold/40 bg-white p-6 text-ink shadow-raised lg:w-88">
+    <aside className="flex w-full flex-col gap-4 rounded-3xl border border-gold/40 bg-surface p-6 text-ink shadow-raised lg:w-88">
       <ul className="flex flex-col gap-3 text-base">
         {course.instructorName ? (
           <li className="flex items-center gap-3">
@@ -193,7 +193,7 @@ function CourseView({ course }: { course: CourseDetails }) {
           {hasLessons ? (
             <div className="flex flex-col gap-4">
               {modules.map((module) => (
-                <details key={module.id} open className="overflow-hidden rounded-2xl border border-line bg-white shadow-card">
+                <details key={module.id} open className="overflow-hidden rounded-2xl border border-line bg-surface shadow-card">
                   <summary className="flex cursor-pointer flex-wrap items-center justify-between gap-3 bg-mist/60 px-4 py-4 text-xl font-bold text-primary sm:px-6">
                     <bdi>{module.title}</bdi>
                     <span className="text-base font-semibold text-ink-muted">{t('course.lessonCount', { count: module.lessons.length })}</span>

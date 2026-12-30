@@ -55,5 +55,14 @@
     "title": "Preguntar",
     "subtitle": "Preguntas respondidas por especialistas.",
     "empty": "Todavía no se ha publicado ninguna respuesta. Sé el primero en hacer una pregunta."
+  },
+  "banners": {
+    "label": "Destacados",
+    "slide": "{{current}} de {{total}}",
+    "previous": "Banner anterior",
+    "next": "Banner siguiente",
+    "pause": "Pausar el cambio automático",
+    "play": "Reanudar el cambio automático",
+    "more": "Más información"
   }
 }

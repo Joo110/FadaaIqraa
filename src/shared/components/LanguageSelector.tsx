@@ -108,7 +108,7 @@ export function LanguageSelector({ tone = 'dark', variant = 'popover', onChanged
 
   if (variant === 'inline') {
     return (
-      <section aria-label={t('language.choose')} className="rounded-2xl bg-white p-3 text-ink">
+      <section aria-label={t('language.choose')} className="rounded-2xl bg-surface p-3 text-ink">
         <h3 className="px-2 pb-2 text-base font-bold text-primary">{t('language.choose')}</h3>
         <LanguageGrid onSelect={select} />
       </section>
@@ -126,7 +126,7 @@ export function LanguageSelector({ tone = 'dark', variant = 'popover', onChanged
         onClick={() => setOpen((value) => !value)}
         className={cn(
           'inline-flex h-10 items-center gap-1 rounded-full border px-2 text-sm font-semibold transition-colors sm:gap-2 sm:px-3',
-          tone === 'dark' ? 'border-white/25 text-white hover:border-gold hover:text-gold' : 'border-line bg-white text-primary hover:border-primary',
+          tone === 'dark' ? 'border-white/25 text-white hover:border-gold hover:text-gold' : 'border-line bg-surface text-primary hover:border-primary',
         )}
       >
         <Globe aria-hidden="true" className="size-5" />
@@ -140,7 +140,7 @@ export function LanguageSelector({ tone = 'dark', variant = 'popover', onChanged
           id={panelId}
           role="dialog"
           aria-label={t('language.choose')}
-          className="absolute end-0 top-full z-50 mt-2 w-[min(calc(100vw-2rem),34rem)] rounded-2xl border border-line bg-white p-4 text-ink shadow-raised animate-rise"
+          className="absolute end-0 top-full z-50 mt-2 w-[min(calc(100vw-2rem),34rem)] rounded-2xl border border-line bg-surface p-4 text-ink shadow-raised animate-rise"
         >
           <h2 className="pb-3 text-lg font-bold text-primary">{t('language.choose')}</h2>
           <LanguageGrid onSelect={select} />

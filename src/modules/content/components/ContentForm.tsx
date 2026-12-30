@@ -1,11 +1,12 @@
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useEffect, useMemo } from 'react';
-import { useForm, useWatch } from 'react-hook-form';
+import { Controller, useForm, useWatch } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 import { z } from 'zod';
 
 import { languageAttributes } from '@/i18n/languages';
 import { useAcademies } from '@/modules/academies/hooks/useAcademies';
+import { ImageUploadField } from '@/modules/mediaLibrary';
 import { useContentLanguages } from '@/modules/platform/hooks/usePlatform';
 import { useStationOptions } from '@/modules/stations/hooks/useAdminStations';
 import { AdminCard } from '@/shared/components/admin/AdminPage';
@@ -18,13 +19,13 @@ import { useValidationMessages, useValidationRules } from '@/shared/hooks/useVal
 import { Button, CheckboxField, LinkButton, SelectField, TextAreaField, TextField } from '@/shared/ui';
 import { emptyToNull, fromDateInputValue, toDateInputValue } from '@/shared/utils/format';
 import { toTranslationFormValues, toTranslationPayload, translationsSchema } from '@/shared/utils/translations';
-import { FIELD_LIMITS, LATIN_SLUG_PATTERN, toNullableNumber } from '@/shared/utils/validation';
+import { FIELD_LIMITS, toNullableNumber } from '@/shared/utils/validation';
 
 import { MEDIA_REQUIRED_TYPES } from '../constants/workflow';
 import { useSaveContent } from '../hooks/useAdminContent';
 import { useContentCategories } from '../hooks/useContent';
 import { AGE_GROUPS, CONTENT_TYPES, RIGHTS_TYPES } from '../types/content.types';
-import type { AdminContent, AgeGroup } from '../types/content.types';
+import type { AdminContent, AgeGroup, ContentType } from '../types/content.types';
 
 const TRANSLATION_KEYS: readonly ContentField[] = ['title', 'summary', 'body', 'metaTitle', 'metaDescription', 'metaKeywords'];
 
@@ -33,11 +34,13 @@ const PINNED_TRANSLATIONS: readonly string[] = ['ar', 'en'];
 
 export interface ContentFormProps {
   content: AdminContent | null;
+  /** The type a new item starts with. */
+  initialType?: ContentType;
   canManage: boolean;
   onSaved: (content: AdminContent) => void;
 }
 
-export function ContentForm({ content, canManage, onSaved }: ContentFormProps) {
+export function ContentForm({ content, initialType, canManage, onSaved }: ContentFormProps) {
   const { t } = useTranslation(['admin', 'common']);
   const rules = useValidationRules();
   const messages = useValidationMessages();
@@ -53,7 +56,7 @@ export function ContentForm({ content, canManage, onSaved }: ContentFormProps) {
       z
         .object({
           title: rules.requiredText(FIELD_LIMITS.title),
-          slug: rules.optionalText(FIELD_LIMITS.slug).refine((value) => value === '' || LATIN_SLUG_PATTERN.test(value), t('common:validation.slug')),
+          slug: rules.optionalSlug(),
           summary: rules.optionalText(FIELD_LIMITS.summary),
           body: z.string(),
           type: z.enum(['Video', 'Audio', 'LiveBroadcast', 'Article', 'Book', 'Documentary', 'Lesson', 'Event']),
@@ -101,7 +104,7 @@ export function ContentForm({ content, canManage, onSaved }: ContentFormProps) {
     reset,
   } = useForm<FormValues>({
     resolver: zodResolver(schema),
-    defaultValues: toFormValues(content),
+    defaultValues: toFormValues(content, initialType),
   });
 
   const [type, stationId, rightsType, languageId] = useWatch({ control, name: ['type', 'stationId', 'rightsType', 'languageId'] });
@@ -225,7 +228,7 @@ export function ContentForm({ content, canManage, onSaved }: ContentFormProps) {
             />
             <TextField
               label={t('common:fields.slug')}
-              dir="ltr"
+              dir="auto"
               maxLength={FIELD_LIMITS.slug}
               hint={t('content.slugHint')}
               error={errors.slug?.message}
@@ -270,14 +273,20 @@ export function ContentForm({ content, canManage, onSaved }: ContentFormProps) {
               containerClassName="sm:col-span-2"
               {...register('mediaUrl')}
             />
-            <TextField
-              label={t('common:fields.thumbnailUrl')}
-              type="url"
-              dir="ltr"
-              hint={t('common:fields.urlHint')}
-              error={errors.thumbnailUrl?.message}
-              containerClassName="sm:col-span-2"
-              {...register('thumbnailUrl')}
+            <Controller
+              control={control}
+              name="thumbnailUrl"
+              render={({ field }) => (
+                <ImageUploadField
+                  label={t('common:fields.thumbnail')}
+                  kind="Thumbnail"
+                  value={field.value}
+                  onChange={field.onChange}
+                  onBlur={field.onBlur}
+                  error={errors.thumbnailUrl?.message}
+                  className="sm:col-span-2"
+                />
+              )}
             />
             <TextField label={t('common:fields.author')} maxLength={FIELD_LIMITS.personName} error={errors.authorName?.message} {...register('authorName')} />
             <TextField
@@ -382,7 +391,7 @@ export function ContentForm({ content, canManage, onSaved }: ContentFormProps) {
       </fieldset>
 
       {canManage ? (
-        <div className="sticky bottom-0 z-10 flex flex-wrap items-center justify-end gap-3 rounded-2xl border border-line bg-white/95 p-4 shadow-raised backdrop-blur">
+        <div className="sticky bottom-0 z-10 flex flex-wrap items-center justify-end gap-3 rounded-2xl border border-line bg-surface/95 p-4 shadow-raised backdrop-blur">
           {content ? null : <FormNotice tone="info" className="me-auto border-0 bg-transparent p-0">{t('content.draftNotice')}</FormNotice>}
           <LinkButton to="/admin/content" variant="outline">
             {t('common:actions.cancel')}
@@ -396,13 +405,13 @@ export function ContentForm({ content, canManage, onSaved }: ContentFormProps) {
   );
 }
 
-function toFormValues(content: AdminContent | null) {
+function toFormValues(content: AdminContent | null, initialType: ContentType = 'Video') {
   return {
     title: content?.title ?? '',
     slug: content?.slug ?? '',
     summary: content?.summary ?? '',
     body: content?.body ?? '',
-    type: content?.type ?? ('Video' as const),
+    type: content?.type ?? initialType,
     stationId: content?.stationId ?? '',
     categoryId: content?.categoryId ?? '',
     academyId: content?.academyId ?? '',

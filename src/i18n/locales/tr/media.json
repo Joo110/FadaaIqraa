@@ -17,7 +17,24 @@
     "noStationsHint": "Bir kanal, yayına başladıktan ve yayın kaynağı yönetim panelinden ayarlandıktan sonra burada görünür.",
     "notConfiguredTitle": "Yayın kaynağı henüz ayarlanmadı",
     "notConfiguredBody": "Bu kanal için şimdiye kadar bir yayın kaynağı belirlenmedi. Yayın, yönetim panelinden eklenir eklenmez burada görünecek.",
-    "plannedBody": "Bu kanal hazırlanıyor ve inşallah yakında yayına başlayacak."
+    "plannedBody": "Bu kanal hazırlanıyor ve inşallah yakında yayına başlayacak.",
+    "nowTitle": "Şimdi canlı",
+    "upcomingTitle": "Yaklaşan yayınlar",
+    "previousTitle": "Önceki yayınlar",
+    "watching": "Şu anda izleyen: {{formatted}}",
+    "status": {
+      "Scheduled": "Yaklaşan",
+      "Ended": "Sona erdi"
+    },
+    "waitingTitle": "Yayın birazdan başlayacak",
+    "waitingBody": "Yayın başlar başlamaz görüntü burada kendiliğinden belirir.",
+    "scheduledTitle": "Bu yayın henüz başlamadı",
+    "scheduledBody": "Bu sayfada kendiliğinden başlar; sayfayı yenilemeye gerek yok.",
+    "endedTitle": "Bu yayın sona erdi",
+    "endedBody": "Kaydı bulunmuyor.",
+    "recordingTitle": "Yayının kaydı",
+    "openEpisode": "Podcast bölümünü aç",
+    "noBroadcasts": "Şu anda planlanmış yayın yok"
   },
   "events": {
     "title": "Etkinlikler",
@@ -56,5 +73,35 @@
     "fileUnavailable": "Bu öğe için henüz dosya eklenmedi.",
     "latestByType": "En yeni içerikler",
     "featured": "Öne çıkan içerikler"
+  },
+  "podcasts": {
+    "title": "Podcast",
+    "subtitle": "Dilediğiniz zaman dinleyip izleyebileceğiniz programlar, sohbetler ve kayıtlı yayınlar.",
+    "latestEpisodes": "Son bölümler",
+    "featured": "Öne çıkan podcastler",
+    "popularEpisodes": "En çok dinlenen bölümler",
+    "categories": "Podcast kategorileri",
+    "searchLabel": "Bölümlerde ara",
+    "sort": {
+      "Latest": "En yeniler",
+      "Popular": "En çok dinlenen",
+      "Order": "Bölüm sırası"
+    },
+    "episodeCount": "Bölümler: {{formatted}}",
+    "plays": "Oynatma sayısı",
+    "hosts": "Sunan",
+    "guests": "Konuklar",
+    "episodes": "Bölümler",
+    "empty": "Henüz yayımlanmış podcast yok",
+    "emptyHint": "Podcastler ve bölümleri, kontrol panelinden yayımlanır yayımlanmaz burada görünür.",
+    "noEpisodes": "Bu podcastte henüz yayımlanmış bölüm yok",
+    "moreEpisodes": "Bu podcastin diğer bölümleri",
+    "aboutEpisode": "Bu bölüm hakkında",
+    "episodeNumber": "Bölüm {{number}}",
+    "seasonNumber": "Sezon {{number}}",
+    "fromBroadcast": "Kayıtlı yayın",
+    "results": "Bulunan bölümler",
+    "featuredEpisodes": "Öne çıkan bölümler",
+    "all": "Tüm podcastler"
   }
 }

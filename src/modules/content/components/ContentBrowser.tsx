@@ -97,7 +97,7 @@ export function ContentBrowser({ label, types, allowAllTypes = false, stationSlu
         >
           {(data) => (
             <div className="flex flex-col gap-8">
-              <ContentGrid items={data.items} />
+              <ContentGrid items={data.items} leading />
               <Pagination page={data.page} totalPages={data.totalPages} totalCount={data.totalCount} onPageChange={setPage} />
             </div>
           )}

@@ -60,7 +60,7 @@ export function Tabs<TId extends string = string>({ label, tabs, value, onChange
                   : 'border-white/20 text-white hover:border-gold hover:text-gold'
                 : selected
                   ? 'border-primary bg-primary text-white'
-                  : 'border-line bg-white text-primary hover:border-primary',
+                  : 'border-line bg-surface text-primary hover:border-primary',
             )}
           >
             {tab.label}

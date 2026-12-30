@@ -17,7 +17,24 @@
     "noStationsHint": "Saluran muncul di sini setelah diluncurkan dan sumber siarannya diatur dari panel kendali.",
     "notConfiguredTitle": "Sumber siaran belum diatur",
     "notConfiguredBody": "Sejauh ini belum ada sumber siaran yang ditetapkan untuk saluran ini. Siaran akan muncul di sini segera setelah ditambahkan dari panel kendali.",
-    "plannedBody": "Saluran ini sedang disiapkan dan insyaallah segera diluncurkan."
+    "plannedBody": "Saluran ini sedang disiapkan dan insyaallah segera diluncurkan.",
+    "nowTitle": "Siaran langsung sekarang",
+    "upcomingTitle": "Siaran mendatang",
+    "previousTitle": "Siaran sebelumnya",
+    "watching": "Sedang menonton: {{formatted}}",
+    "status": {
+      "Scheduled": "Mendatang",
+      "Ended": "Selesai"
+    },
+    "waitingTitle": "Siaran akan dimulai sebentar lagi",
+    "waitingBody": "Gambar muncul di sini dengan sendirinya begitu siaran mengudara.",
+    "scheduledTitle": "Siaran ini belum dimulai",
+    "scheduledBody": "Siaran dimulai di halaman ini dengan sendirinya; tidak perlu memuat ulang.",
+    "endedTitle": "Siaran ini telah selesai",
+    "endedBody": "Rekamannya tidak tersedia.",
+    "recordingTitle": "Rekaman siaran",
+    "openEpisode": "Buka episode podcast",
+    "noBroadcasts": "Saat ini tidak ada siaran yang dijadwalkan"
   },
   "events": {
     "title": "Acara",
@@ -56,5 +73,35 @@
     "fileUnavailable": "Belum ada berkas yang ditambahkan untuk item ini.",
     "latestByType": "Konten terbaru",
     "featured": "Konten unggulan"
+  },
+  "podcasts": {
+    "title": "Podcast",
+    "subtitle": "Program, bincang-bincang, dan siaran rekaman untuk didengar dan ditonton kapan saja.",
+    "latestEpisodes": "Episode terbaru",
+    "featured": "Podcast pilihan",
+    "popularEpisodes": "Episode paling banyak didengar",
+    "categories": "Kategori podcast",
+    "searchLabel": "Cari di episode",
+    "sort": {
+      "Latest": "Terbaru",
+      "Popular": "Paling banyak didengar",
+      "Order": "Urutan episode"
+    },
+    "episodeCount": "Episode: {{formatted}}",
+    "plays": "Jumlah pemutaran",
+    "hosts": "Dibawakan oleh",
+    "guests": "Tamu",
+    "episodes": "Episode",
+    "empty": "Belum ada podcast yang diterbitkan",
+    "emptyHint": "Podcast dan episodenya tampil di sini segera setelah diterbitkan dari dasbor.",
+    "noEpisodes": "Belum ada episode yang diterbitkan di podcast ini",
+    "moreEpisodes": "Episode lain dari podcast ini",
+    "aboutEpisode": "Tentang episode ini",
+    "episodeNumber": "Episode {{number}}",
+    "seasonNumber": "Musim {{number}}",
+    "fromBroadcast": "Siaran rekaman",
+    "results": "Episode yang ditemukan",
+    "featuredEpisodes": "Episode pilihan",
+    "all": "Semua podcast"
   }
 }

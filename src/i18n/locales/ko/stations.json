@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "채널 보기",
-    "number": "채널 {{number}}"
+    "number": "채널 {{number}}",
+    "subchannels": "하위 채널: {{formatted}}"
   },
   "details": {
     "about": "채널 소개",
@@ -20,6 +21,17 @@
     "contentTitle": "채널 콘텐츠",
     "contentCount": "게시된 항목: {{count}}",
     "relatedTitle": "같은 분류의 채널",
-    "noDescription": "이 채널에는 아직 설명이 추가되지 않았습니다."
+    "noDescription": "이 채널에는 아직 설명이 추가되지 않았습니다.",
+    "subchannelsTitle": "하위 채널",
+    "partOf": "{{name}}의 하위 채널",
+    "linksTitle": "채널 링크",
+    "website": "웹사이트",
+    "statsTitle": "숫자로 보는 채널",
+    "stats": {
+      "content": "게시된 항목",
+      "views": "조회수",
+      "languages": "콘텐츠 언어",
+      "subchannels": "하위 채널"
+    }
   }
 }

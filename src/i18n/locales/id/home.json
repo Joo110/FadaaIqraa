@@ -55,5 +55,14 @@
     "title": "Bertanya",
     "subtitle": "Pertanyaan yang dijawab oleh para ahli.",
     "empty": "Belum ada jawaban yang diterbitkan. Jadilah yang pertama bertanya."
+  },
+  "banners": {
+    "label": "Sorotan",
+    "slide": "{{current}} dari {{total}}",
+    "previous": "Spanduk sebelumnya",
+    "next": "Spanduk berikutnya",
+    "pause": "Jeda pergantian otomatis",
+    "play": "Lanjutkan pergantian otomatis",
+    "more": "Selengkapnya"
   }
 }

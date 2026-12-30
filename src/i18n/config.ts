@@ -5,7 +5,6 @@ import { initReactI18next } from 'react-i18next';
 import { DEFAULT_LANGUAGE_CODE, fallbackLanguages, findLanguage, registerRemoteLanguages, resolveLanguage, subscribeToLanguages } from './languages';
 import type { RemoteLanguage } from './languages';
 import arAcademies from './locales/ar/academies.json';
-import arAdmin from './locales/ar/admin.json';
 import arAuth from './locales/ar/auth.json';
 import arCommon from './locales/ar/common.json';
 import arHome from './locales/ar/home.json';
@@ -19,6 +18,11 @@ export const NAMESPACES = ['common', 'navigation', 'home', 'stations', 'academie
 
 export type Namespace = (typeof NAMESPACES)[number];
 
+/**
+ * The Arabic texts every visitor may need, shipped with the application so that the default language never waits.
+ * The dictionary of the dashboard is the largest one and only its users need it, so it is loaded on demand like
+ * the dictionaries of the other languages.
+ */
 export const arabicResources = {
   common: arCommon,
   navigation: arNavigation,
@@ -29,8 +33,10 @@ export const arabicResources = {
   media: arMedia,
   questions: arQuestions,
   auth: arAuth,
-  admin: arAdmin,
 } as const;
+
+/** The shape of every dictionary, the lazily loaded one included; this is what `t()` is typed against. */
+export type TranslationResources = typeof arabicResources & { admin: typeof import('./locales/ar/admin.json') };
 
 const LANGUAGE_STORAGE_KEY = 'fadaa-iqraa.language';
 
@@ -38,7 +44,10 @@ const LANGUAGE_STORAGE_KEY = 'fadaa-iqraa.language';
  * Every `locales/<code>/<namespace>.json` file in the project. Adding a folder is all it takes to give a language an
  * interface translation: the files are found here and loaded when the language is selected.
  */
-const lazyLocales = import.meta.glob<{ default: ResourceKey }>(['./locales/*/*.json', '!./locales/ar/*.json']);
+const lazyLocales = import.meta.glob<{ default: ResourceKey }>([
+  './locales/*/*.json',
+  '!./locales/ar/{academies,auth,common,home,library,media,navigation,questions,stations}.json',
+]);
 
 /** The codes that have a locale folder, Arabic included. */
 export const BUNDLED_LANGUAGE_CODES: ReadonlySet<string> = new Set([

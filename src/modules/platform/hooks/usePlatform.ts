@@ -1,6 +1,7 @@
 import { useQuery } from '@tanstack/react-query';
 import { useMemo } from 'react';
 
+import { currentLanguageCode } from '@/i18n/config';
 import { useCurrentLanguage } from '@/i18n/useLanguages';
 import { isHttpUrl } from '@/shared/utils/url';
 
@@ -16,11 +17,62 @@ export const platformKeys = {
 
 const FIVE_MINUTES = 5 * 60_000;
 
+const SETTINGS_SNAPSHOT_KEY = 'fadaa-iqraa.settings';
+
+/**
+ * The public settings as the server last sent them, kept in the browser between visits.
+ *
+ * The name, colours, hero texts and languages of the platform come from the settings, and without a copy at hand
+ * every visit first drew the built-in defaults and replaced them a moment later. With the snapshot a returning
+ * visitor gets the right page at once; the server is still asked straight away and its answer replaces the snapshot.
+ * Only public settings are stored: the same data any visitor receives without signing in.
+ */
+function readSettingsSnapshot(): PublicSettings | undefined {
+  try {
+    const stored = window.localStorage.getItem(SETTINGS_SNAPSHOT_KEY);
+
+    if (!stored) {
+      return undefined;
+    }
+
+    const snapshot = JSON.parse(stored) as Partial<PublicSettings> | null;
+    const usable =
+      snapshot !== null &&
+      typeof snapshot === 'object' &&
+      typeof snapshot.values === 'object' &&
+      snapshot.values !== null &&
+      typeof snapshot.localized === 'object' &&
+      snapshot.localized !== null &&
+      Array.isArray(snapshot.supportedLanguages) &&
+      typeof snapshot.languageCode === 'string' &&
+      snapshot.languageCode.toLowerCase() === currentLanguageCode().toLowerCase();
+
+    return usable ? (snapshot as PublicSettings) : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
+function storeSettingsSnapshot(settings: PublicSettings): void {
+  try {
+    window.localStorage.setItem(SETTINGS_SNAPSHOT_KEY, JSON.stringify(settings));
+  } catch {
+    return;
+  }
+}
+
 export function usePublicSettings() {
   return useQuery({
     queryKey: platformKeys.settings,
-    queryFn: ({ signal }) => platformService.getPublicSettings(signal),
+    queryFn: async ({ signal }) => {
+      const settings = await platformService.getPublicSettings(signal);
+      storeSettingsSnapshot(settings);
+      return settings;
+    },
     staleTime: FIVE_MINUTES,
+    initialData: readSettingsSnapshot,
+    // The snapshot is shown but never trusted: it counts as out of date, so the server is asked at once.
+    initialDataUpdatedAt: 0,
   });
 }
 

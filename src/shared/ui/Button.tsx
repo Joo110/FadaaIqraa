@@ -9,8 +9,8 @@ export type ButtonSize = 'sm' | 'md' | 'lg';
 
 const variantClasses: Record<ButtonVariant, string> = {
   gold: 'bg-gold text-deep hover:bg-gold-strong hover:text-white shadow-sm',
-  primary: 'bg-primary text-white hover:bg-primary-strong shadow-sm',
-  outline: 'border border-primary/30 bg-white text-primary hover:border-primary hover:bg-mist',
+  primary: 'bg-primary text-white hover:bg-primary-strong shadow-sm dark:bg-primary-soft dark:hover:bg-primary',
+  outline: 'border border-primary/30 bg-surface text-primary hover:border-primary hover:bg-mist',
   outlineLight: 'border border-white/35 text-white hover:border-gold hover:bg-white/10',
   ghost: 'text-primary hover:bg-mist',
   ghostLight: 'text-white hover:bg-white/10',
@@ -23,7 +23,7 @@ const sizeClasses: Record<ButtonSize, string> = {
   lg: 'min-h-13 px-7 text-lg gap-2.5',
 };
 
-interface ButtonStyleOptions {
+export interface ButtonStyleOptions {
   variant?: ButtonVariant;
   size?: ButtonSize;
   fullWidth?: boolean;

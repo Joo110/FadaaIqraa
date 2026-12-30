@@ -12,7 +12,8 @@
   },
   "card": {
     "view": "查看频道",
-    "number": "第 {{number}} 频道"
+    "number": "第 {{number}} 频道",
+    "subchannels": "子频道：{{formatted}}"
   },
   "details": {
     "about": "频道简介",
@@ -20,6 +21,17 @@
     "contentTitle": "频道内容",
     "contentCount": "已发布内容：{{count}}",
     "relatedTitle": "同一分类的频道",
-    "noDescription": "尚未为该频道添加简介。"
+    "noDescription": "尚未为该频道添加简介。",
+    "subchannelsTitle": "子频道",
+    "partOf": "{{name}} 的子频道",
+    "linksTitle": "频道链接",
+    "website": "网站",
+    "statsTitle": "频道数据",
+    "stats": {
+      "content": "已发布内容",
+      "views": "观看次数",
+      "languages": "内容语言",
+      "subchannels": "子频道"
+    }
   }
 }

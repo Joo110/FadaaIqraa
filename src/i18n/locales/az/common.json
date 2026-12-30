@@ -79,7 +79,17 @@
     "language_code_taken": "Bu dil kodu artıq istifadə olunur.",
     "serverDetail": "Serverdən gələn təfərrüatlar",
     "reference": "İstinad nömrəsi",
-    "question_not_answered": "Tərcümələr sual cavablandıqdan sonra əlavə edilə bilər."
+    "question_not_answered": "Tərcümələr sual cavablandıqdan sonra əlavə edilə bilər.",
+    "media_in_use": "Şəkil istifadə olunur və silinə bilməz.",
+    "station_has_subchannels": "Kanalın hələ alt kanalları var. Əvvəlcə onları köçürün və ya silin.",
+    "live_in_progress": "Bu yayım artıq başqa pəncərədən və ya cihazdan efirdədir.",
+    "live_ended": "Yayım bitib. Yenidən efirə çıxmaq üçün yenisini yaradın.",
+    "live_on_air": "Yayım efirdədir. Əvvəlcə onu bitirin.",
+    "live_has_recording": "Yayımın yazısı var və o, yenidən efirə çıxa bilməz. Yeni yayım yaradın.",
+    "recording_in_use": "Yazı podkast buraxılışında istifadə olunur. Əvvəlcə buraxılışı silin.",
+    "live_already_episode": "Yazı artıq podkast buraxılışıdır.",
+    "podcast_category_in_use": "Kateqoriya podkastlarda və ya yayımlarda istifadə olunur. Silmək əvəzinə onu deaktiv edin.",
+    "media_file_in_use": "Fayl istifadədədir və silinə bilməz. Əvvəlcə onu səsləndirən buraxılışlardan çıxarın."
   },
   "validation": {
     "required": "Bu sahə mütləqdir",
@@ -105,7 +115,10 @@
     "serverEmptyTranslation": "Tərcümə olunmuş mətni daxil edin və ya bu tərcüməni silin.",
     "serverTooLong": "Mətn icazə veriləndən uzundur.",
     "serverTooMany": "Elementlərin sayı icazə veriləndən çoxdur.",
-    "serverDuplicate": "Eyni element bir dəfədən çox təkrarlanır."
+    "serverDuplicate": "Eyni element bir dəfədən çox təkrarlanır.",
+    "link": "/ ilə başlayan yol və ya http, yaxud https ilə başlayan tam keçid daxil edin",
+    "streamUrl": "HLS (.m3u8), YouTube və ya Vimeo keçidi, yaxud media faylına birbaşa keçid istifadə edin.",
+    "mediaRequired": "Dərc etməzdən əvvəl yazı və ya onun keçidini əlavə edin."
   },
   "fields": {
     "name": "Ad",
@@ -125,9 +138,6 @@
     "displayOrder": "Göstərilmə sırası",
     "specialization": "İxtisas",
     "specializationAr": "Ərəbcə ixtisas",
-    "logoUrl": "Loqo keçidi",
-    "coverImageUrl": "Üz qabığı şəklinin keçidi",
-    "thumbnailUrl": "Kiçik şəklin keçidi",
     "mediaUrl": "Media keçidi",
     "liveStreamUrl": "Canlı yayım keçidi",
     "author": "Müəllif və ya məruzəçi",
@@ -149,7 +159,6 @@
     "fullName": "Tam ad",
     "phone": "Telefon nömrəsi",
     "country": "Ölkə",
-    "avatarUrl": "Profil şəklinin keçidi",
     "preferredLanguage": "Üstünlük verilən dil",
     "roles": "Rollar",
     "station": "Kanal",
@@ -162,7 +171,11 @@
     "none": "Yoxdur",
     "choose": "Seçin…",
     "slugHint": "Yalnız kiçik latın hərfləri, rəqəmlər və defislər",
-    "urlHint": "http və ya https ilə başlayan tam keçid"
+    "urlHint": "http və ya https ilə başlayan tam keçid",
+    "logo": "Loqo",
+    "coverImage": "Üz qabığı şəkli",
+    "thumbnail": "Kiçik şəkil",
+    "avatar": "Profil şəkli"
   },
   "enums": {
     "contentType": {
@@ -249,6 +262,12 @@
     "partial": "Qismən tərcümə olunub",
     "notTranslated": "İnterfeys hələ bu dilə tərcümə olunmayıb",
     "contentLanguage": "Məzmun dili"
+  },
+  "theme": {
+    "label": "Görünüş",
+    "light": "Açıq",
+    "dark": "Tünd",
+    "system": "Sistemə uyğun"
   },
   "meta": {
     "siteTitle": "FADAA IQRAA",

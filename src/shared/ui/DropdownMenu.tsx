@@ -11,6 +11,8 @@ export interface MenuItem {
   to?: string;
   onSelect?: () => void;
   tone?: 'default' | 'danger';
+  /** Set on the items of a menu that offers a choice; the chosen one is announced as checked. */
+  selected?: boolean;
 }
 
 export interface DropdownMenuProps {
@@ -20,9 +22,11 @@ export interface DropdownMenuProps {
   align?: 'start' | 'end';
   triggerClassName?: string;
   header?: ReactNode;
+  /** Shown at the end of the chosen item of a menu that offers a choice. */
+  selectedIcon?: ReactNode;
 }
 
-export function DropdownMenu({ label, trigger, items, align = 'end', triggerClassName, header }: DropdownMenuProps) {
+export function DropdownMenu({ label, trigger, items, align = 'end', triggerClassName, header, selectedIcon }: DropdownMenuProps) {
   const [open, setOpen] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
   const triggerRef = useRef<HTMLButtonElement>(null);
@@ -44,7 +48,7 @@ export function DropdownMenu({ label, trigger, items, align = 'end', triggerClas
   }, [open]);
 
   const focusItem = (offset: number) => {
-    const entries = Array.from(containerRef.current?.querySelectorAll<HTMLElement>('[role="menuitem"]') ?? []);
+    const entries = Array.from(containerRef.current?.querySelectorAll<HTMLElement>('[role="menuitem"], [role="menuitemradio"]') ?? []);
     const currentIndex = entries.findIndex((entry) => entry === document.activeElement);
     const nextIndex = (currentIndex + offset + entries.length) % entries.length;
     entries[nextIndex]?.focus();
@@ -89,7 +93,7 @@ export function DropdownMenu({ label, trigger, items, align = 'end', triggerClas
           role="menu"
           aria-label={label}
           className={cn(
-            'absolute top-full z-50 mt-2 min-w-60 rounded-2xl border border-line bg-white p-2 text-ink shadow-raised animate-rise',
+            'absolute top-full z-50 mt-2 min-w-60 rounded-2xl border border-line bg-surface p-2 text-ink shadow-raised animate-rise',
             align === 'end' ? 'end-0' : 'start-0',
           )}
         >
@@ -104,7 +108,8 @@ export function DropdownMenu({ label, trigger, items, align = 'end', triggerClas
               <button
                 key={item.key}
                 type="button"
-                role="menuitem"
+                role={item.selected === undefined ? 'menuitem' : 'menuitemradio'}
+                aria-checked={item.selected}
                 className={itemClasses(item.tone)}
                 onClick={() => {
                   setOpen(false);
@@ -113,6 +118,7 @@ export function DropdownMenu({ label, trigger, items, align = 'end', triggerClas
               >
                 {item.icon}
                 {item.label}
+                {item.selected ? selectedIcon : null}
               </button>
             ),
           )}
