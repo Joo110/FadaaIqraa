@@ -256,7 +256,7 @@ export const serverLanguages: ContentLanguage[] = APP_LANGUAGES.map((language, i
 
 const SETTING_VALUES: Record<string, string> = {
   'platform.name.ar': 'فضاء إقرأ الخيرية',
-  'platform.slogan.ar': 'من مكة المكرمة إلى كل بيت في العالم',
+  'platform.slogan.ar': 'من أم القرى إلى كل دار في أرجاء الأرض',
 };
 
 /** The public settings as the API returns them for one request language. */
