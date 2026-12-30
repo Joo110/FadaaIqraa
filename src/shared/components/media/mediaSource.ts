@@ -99,7 +99,7 @@ export function resolveMediaSource(rawUrl: string | null | undefined): MediaSour
   let url: URL;
 
   try {
-    url = new URL(value);
+    url = new URL(value, value.startsWith('/') ? globalThis.location?.origin : undefined);
   } catch {
     return null;
   }
