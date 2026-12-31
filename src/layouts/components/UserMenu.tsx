@@ -1,4 +1,4 @@
-import { BookOpenText, CircleHelp, LayoutDashboard, LogIn, LogOut, UserRound } from 'lucide-react';
+import { BookOpenText, CircleHelp, Heart, LayoutDashboard, LogIn, LogOut, Rss, UserRound } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { useLocation, useNavigate } from 'react-router-dom';
 
@@ -49,6 +49,8 @@ export function UserMenu({ tone = 'dark', showAdminLink = true }: UserMenuProps)
   const items: MenuItem[] = [
     { key: 'profile', label: t('account.profile'), to: '/account', icon: <UserRound aria-hidden="true" className={iconClass} /> },
     { key: 'courses', label: t('account.myCourses'), to: '/account/courses', icon: <BookOpenText aria-hidden="true" className={iconClass} /> },
+    { key: 'favorites', label: t('account.favorites'), to: '/account/favorites', icon: <Heart aria-hidden="true" className={iconClass} /> },
+    { key: 'following', label: t('account.following'), to: '/account/following', icon: <Rss aria-hidden="true" className={iconClass} /> },
     { key: 'questions', label: t('account.myQuestions'), to: '/account/questions', icon: <CircleHelp aria-hidden="true" className={iconClass} /> },
   ];
 

@@ -124,7 +124,8 @@ export const http = {
     const response = await httpClient.patch<ApiEnvelope<T>>(url, body ?? {}, toConfig(options));
     return unwrap(response.data);
   },
-  async delete(url: string, options?: RequestOptions): Promise<void> {
-    await httpClient.delete(url, toConfig(options));
+  async delete<T = void>(url: string, options?: RequestOptions): Promise<T> {
+    const response = await httpClient.delete<ApiEnvelope<T> | ''>(url, toConfig(options));
+    return unwrap(response.data);
   },
 };

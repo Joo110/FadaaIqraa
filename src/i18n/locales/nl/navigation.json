@@ -23,7 +23,9 @@
     "myQuestions": "Mijn vragen",
     "admin": "Beheerpaneel",
     "logout": "Afmelden",
-    "viewSite": "Site bekijken"
+    "viewSite": "Site bekijken",
+    "favorites": "Mijn favorieten",
+    "following": "Volgend"
   },
   "footer": {
     "about": "Eén platform dat live-uitzendingen, kijken op aanvraag, audiokanalen, academies en digitale bibliotheken samenbrengt.",

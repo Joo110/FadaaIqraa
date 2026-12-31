@@ -41,7 +41,8 @@
     "home": "Shafin farko",
     "podcasts": "Fodkas",
     "podcastCategories": "Rukunan fodkas",
-    "live": "Watsa shirye-shirye kai tsaye"
+    "live": "Watsa shirye-shirye kai tsaye",
+    "assistant": "Mataimaki"
   },
   "dashboard": {
     "subtitle": "Alƙaluma na ainihin lokaci daga rumbun bayanan dandalin.",
@@ -561,7 +562,8 @@
       "Settings": "Saituna",
       "Media": "Ɗakin hotuna",
       "Podcasts": "Fodkas",
-      "Live": "Watsa shirye-shirye kai tsaye"
+      "Live": "Watsa shirye-shirye kai tsaye",
+      "Assistant": "Mataimaki"
     },
     "permissionNames": {
       "dashboard_view": "Duba alƙaluman allon bayanai",
@@ -597,7 +599,10 @@
       "podcasts_publish": "Wallafawa, tsara lokaci, janye wallafa da zaɓar fodkas da kashi",
       "live_view": "Ganin watsa shirye-shirye kai tsaye a kowane hali",
       "live_manage": "Ƙarawa, gyarawa, tsarawa, nunawa da goge watsa shirye-shirye kai tsaye",
-      "live_broadcast": "Fara watsawa da ƙare watsa shiri daga situdiyo"
+      "live_broadcast": "Fara watsawa da ƙare watsa shiri daga situdiyo",
+      "live_moderate": "Sa ido kan sharhin kai tsaye: gogewa, liƙawa, taƙaita mutane, da kunna ko kashe sharhi",
+      "assistant_view": "Duba saitunan mataimaki, tushensa da yadda ake amfani da shi",
+      "assistant_manage": "Sarrafa mataimaki: saituna, tushen da aka amince da su da tsara fihirisa"
     }
   },
   "settings": {
@@ -610,7 +615,10 @@
       "branding": "Siffar gani",
       "contact": "Tuntuɓa",
       "social": "Asusun kafafen sada zumunta",
-      "homepage": "Shafin farko"
+      "homepage": "Shafin farko",
+      "live": "Sharhin kai tsaye",
+      "prayer": "Lokutan sallah",
+      "assistant": "Mataimaki"
     },
     "labels": {
       "platform_website": "Adireshin gidan yanar gizo na jama’a",
@@ -639,7 +647,14 @@
       "platform_name": "Sunan dandali",
       "platform_slogan": "Kirarin dandali",
       "homepage_hero_title": "Taken babban allon shafin farko",
-      "homepage_hero_subtitle": "Ƙaramin taken babban allon shafin farko"
+      "homepage_hero_subtitle": "Ƙaramin taken babban allon shafin farko",
+      "live_chatBlockedWords": "Kalmomin da ake ƙi a sharhin kai tsaye, ɗaya a kowane layi",
+      "prayer_tickerEnabled": "Nuna sandar lokutan sallah a ƙarƙashin babban menu",
+      "prayer_adhanAudioUrl": "Adireshin rikodin kiran sallah da ake kunnawa a lokacin sallah",
+      "assistant_enabled": "Mataimaki yana amsa wa baƙi",
+      "assistant_instructions": "Ƙarin jagororin da mataimaki ke bi",
+      "assistant_dailyLimitMember": "Tambayoyin da memba zai iya yi a rana",
+      "assistant_dailyLimitGuest": "Tambayoyin da baƙo zai iya yi a rana (0 yana rufe mataimaki ga baƙi)"
     },
     "localized": {
       "title": "Rubutu da wasu harsuna",
@@ -744,7 +759,9 @@
     "noPodcasts": "Da farko ƙirƙiri fodkas, sannan ka mayar da naɗin zuwa ɗaya daga cikin kashinsa.",
     "openEpisode": "Buɗe kashin",
     "deleteRecording": "Goge naɗin",
-    "deleteRecordingBody": "A goge naɗin “{{name}}”? Ba za a iya mayar da wannan aikin ba."
+    "deleteRecordingBody": "A goge naɗin “{{name}}”? Ba za a iya mayar da wannan aikin ba.",
+    "chatEnabled": "Bari masu kallo su yi sharhi",
+    "chatHint": "Masu kallo da suka shiga za su iya rubutu a gefen hoton. Mai sa ido zai iya kunna wannan ko kashe shi yayin watsa shirin."
   },
   "studio": {
     "subtitle": "Yi watsawa daga kyamara da makirufon wannan na'urar. Bar wannan shafin a buɗe muddin kana watsawa.",
@@ -806,5 +823,92 @@
     "recordingReady": "Naɗin ya shirya ({{duration}}).",
     "noRecording": "Ba a naɗa wannan watsa shirin ba.",
     "externalNotice": "Wannan watsa shirin yana nuna wani rafi na waje, don haka ba shi da situdiyo. Sauya tushensa zuwa kyamarar situdiyo domin watsawa daga nan."
+  },
+  "assistant": {
+    "subtitle": "Ko mataimaki yana amsawa, madogaran da yake amsawa daga cikinsu, da yawan amfani da shi.",
+    "settingsTitle": "Aiki",
+    "providerMissing": "Ba a saita mai ba da AI a kan sabar ba, don haka mataimaki ba zai iya amsawa ba. Ku saita mai bayarwa, maɓallinsa da samfurinsa a cikin tsarin sabar.",
+    "provider": "Mai bayarwa",
+    "model": "Samfuri",
+    "notConfigured": "Ba a saita ba",
+    "answering": "Amsa wa baƙi",
+    "on": "A kunne",
+    "off": "A kashe",
+    "expansion": "Kalmomin bincike da samfurin ya ba da shawara",
+    "testProvider": "Gwada mai bayarwa",
+    "testPassed": "Mai bayarwa ya amsa cikin {{milliseconds}} ms.",
+    "testFailed": "Mai bayarwa bai amsa ba.",
+    "enabled": "Mataimaki yana amsa wa baƙi",
+    "enabledHint": "Idan an kashe, ba a nuna maɓallin mataimaki a shafin.",
+    "limitMember": "Tambayoyin da memba zai iya yi a rana",
+    "limitGuest": "Tambayoyin da baƙo zai iya yi a rana",
+    "limitGuestHint": "0 yana rufe mataimaki ga baƙin da ba su shiga ba.",
+    "instructions": "Ƙarin jagorori",
+    "instructionsHint": "Ana bin su a kowace amsa, bayan ƙa’idodin dindindin: amsawa daga tushen da aka amince da su kawai, ambaton su, da rashin bayar da fatawa.",
+    "saved": "An adana saitunan mataimaki",
+    "knowledgeTitle": "Rumbun ilimi",
+    "sourcesCount": "Madogarai",
+    "sourcesUsed": "Ana amfani da shi",
+    "sourcesIndexed": "An tsara fihirisa",
+    "sourcesWaiting": "Suna jiran fihirisa",
+    "sourcesFailed": "Sun gaza",
+    "passages": "Sassa",
+    "sourcesTitle": "Madogaran da aka amince da su",
+    "sourcesHint": "Mataimaki yana amsa tambayoyin addini daga waɗannan madogara kawai, kuma yana ambaton madogarar a kowace amsa.",
+    "addSource": "Ƙara madogara",
+    "editSource": "Gyara madogarar",
+    "searchSources": "Bincika cikin madogara",
+    "noSources": "Babu madogara tukuna",
+    "noSourcesHint": "Har sai an ƙara madogara, mataimaki yana gaya wa baƙi cewa ba shi da tushe abin dogaro.",
+    "status": "Yanayi",
+    "statuses": {
+      "Pending": "Tana jira",
+      "Indexing": "Ana tsara fihirisa",
+      "Indexed": "An tsara fihirisa",
+      "Failed": "Sun gaza"
+    },
+    "notUsed": "Ba a amfani da ita",
+    "language": "Harshe",
+    "updated": "An sabunta",
+    "author": "Marubuci",
+    "referenceUrl": "Adireshin madogarar",
+    "referenceUrlHint": "Ana nuna wa baƙi a matsayin hanyar haɗin tushe.",
+    "file": "Takarda",
+    "replaceFile": "Musanya takardar",
+    "fileHint": "Ana karɓa: {{extensions}}, har zuwa MB {{megabytes}}.",
+    "fileTooLarge": "Takardar ta fi MB {{megabytes}} girma.",
+    "text": "Ko ku rubuta rubutun a nan",
+    "replaceText": "Musanya rubutun",
+    "textHint": "Ana amfani da shi idan ba a zaɓi takarda ba.",
+    "sourceNeedsContent": "Ku zaɓi takarda ko ku rubuta rubutun madogarar.",
+    "sourceNotice": "Ku ƙara rubutun da dandalin ya duba kuma ya amince da su kawai: mataimaki yana ambaton su ga baƙi a matsayin abin dogaro.",
+    "sourceEnabled": "Yi amfani da wannan madogara a cikin amsoshi",
+    "sourceEnabledHint": "Madogarar da ba a amfani da ita tana nan a wurin kuma ba a ambaton ta.",
+    "sourceAdded": "An ƙara madogarar kuma za a tsara fihirisarta",
+    "sourceSaved": "An adana madogarar",
+    "sourceDeleted": "An goge madogarar",
+    "deleteSourceTitle": "A goge madogarar?",
+    "deleteSourceBody": "Ana cire “{{title}}” da sassanta, kuma mataimaki ba zai ƙara amsawa daga cikinta ba.",
+    "reindex": "Sake tsara fihirisa",
+    "reindexAll": "Sake tsara fihirisar duka",
+    "reindexQueued": "An sanya tsara fihirisa a layi",
+    "preview": "Samfoti",
+    "characters": "Haruffa",
+    "indexedAt": "An tsara fihirisa a",
+    "textStart": "Farkon rubutun",
+    "firstPassages": "Sassan farko",
+    "usageTitle": "Amfani",
+    "period": "Lokaci",
+    "lastDays": "Kwanaki {{days}} na ƙarshe",
+    "day": "Rana",
+    "questions": "Tambayoyi",
+    "members": "Mambobi (tambayoyi / mutane)",
+    "guests": "Baƙi (tambayoyi / mutane)",
+    "refused": "An ƙi a iyaka",
+    "tokens": "Tokens (shiga / fita)",
+    "inputTokens": "Tokens da aka aika",
+    "outputTokens": "Tokens da aka karɓa",
+    "noUsage": "Babu tambayoyi a wannan lokaci",
+    "usageHint": "Lambobi kawai ake ajiyewa a nan. Abin da mutane suke tambaya su kaɗai ke gani."
   }
 }

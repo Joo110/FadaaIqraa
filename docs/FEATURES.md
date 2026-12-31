@@ -1,8 +1,8 @@
 # FADAA IQRAA — completed and remaining features
 
-Status on 30 December 2026 for the pair `FadaaIqraa-Backend` and `FadaaIqraa-Frontend`, after the round "Final stabilisation of the Podcast and Live Studio module". The other features of Phase 2 have not been started, as instructed.
+Status on 31 December 2026 for the pair `FadaaIqraa-Backend-Phase2.zip` and `FadaaIqraa-Frontend-Phase2.zip`, after the round "Phase 2: five features".
 
-The first section below is this delivery. Section 2 is the delivery of 29 December (Phase 1 stabilisation, podcasts and live studio), requirement by requirement, brought up to date where this round changed something. Sections 3 and 4 are the earlier deliveries. Sections 5 to 7 are what is left.
+The first section below is this delivery; its full account is `docs/PHASE2_IMPLEMENTATION_REPORT.md`. The second is the delivery before it. Section 2 is the delivery of 29 December (Phase 1 stabilisation, podcasts and live studio), requirement by requirement. Sections 3 and 4 are the earlier deliveries. Sections 5 to 7 are what is left.
 
 How to read the "Checked by" column:
 
@@ -14,7 +14,23 @@ How to read the "Checked by" column:
 
 A requirement without a letter was implemented and not exercised by a check of its own; the text says so. "Tested" always means: tested with the means named in the verification report, which has the limits of a machine without camera, phone or screen.
 
-## This delivery (30 December 2026): final stabilisation of the Podcast and Live Studio
+## This delivery (31 December 2026): Phase 2, five features
+
+Five features were added to the platform, and nothing else: no page, endpoint, table or row of the earlier deliveries was removed or changed in meaning, and subscriptions, payments and donations were not touched. `docs/PHASE2_IMPLEMENTATION_REPORT.md` lists every point of the brief with what was done and how it was checked, the files, the migration, the 45 new endpoints, the test results in four separate groups (tested, simulated, needs your credentials, not tested), the configuration of the AI provider, of Google and of Apple, and the deployment steps.
+
+| Feature | State | What stands between it and production |
+| --- | --- | --- |
+| 1. Favourites and channel following | Complete. Tested through the API, the database and a real browser | Nothing |
+| 2. The assistant, with approved references | Complete. Everything around the model was tested; **the model was a local stand-in** | An AI provider (key and model), references added in the dashboard, and your own trial of the answers with the real model (report, section 9) |
+| 3. Real-time comments on live broadcasts, with moderation | Complete. Tested with three browsers, two API processes on one database, a restart with viewers connected, and 800 connected listeners | A proxy that passes the WebSocket (setup guide, 8.2), or the comments arrive with a delay of up to six seconds |
+| 4. Prayer-time bar under the main menu, with the Adhan | Complete. The calculation was compared with a second implementation; position, phone and the moment of a prayer were emulated in Chrome | An Adhan recording you may use (the site ships none and plays a tone until one is set) |
+| 5. Sign-in with Google and Apple | Complete. Token verification and every account rule were tested; **Google and Apple were a local stand-in** | A Google OAuth client and an Apple Services ID (report, sections 10 and 11) |
+
+Until an AI provider and the client ids are configured, the assistant's button and the two sign-in buttons are not shown, and nothing else is affected.
+
+In numbers: 14 new tables and 3 new columns in one migration that only adds; 45 new endpoints (254 in all) and one WebSocket hub; 366 new interface texts in each of the 30 languages; 13 new backend unit tests and 34 new integration tests (309 and 158 in all, the latter on SQLite and on SQL Server 2022); 80 new frontend tests (592 in all); 59 scripted browser steps for the five features; and the whole regression of the earlier deliveries on the final build (report, 6.6).
+
+## The delivery before it (30 December 2026): final stabilisation of the Podcast and Live Studio
 
 The module of 29 December, made steadier, measured and checked harder. Nothing else was added: there is no new page, no new setting and no change to the database (no migration). The one new function is the one you asked for, podcasts in the site-wide search. The verification report has the figures behind every line of this section.
 
@@ -137,7 +153,7 @@ Everything in this table was exercised in a browser with Chrome's synthetic came
 | Schedule upcoming broadcasts | Done | A broadcast with a start time is listed under "Upcoming broadcasts". A camera broadcast still needs its person to press "Go live"; an external one starts and ends by its times | I, A, B |
 | Monitor connection status | Done | "Connecting", "On air", "Reconnecting", "Broadcast stopped" in the studio; "Signal received" or "No signal" in the dashboard list | U, B |
 | Current number of viewers | Done | In the studio, in the dashboard and on the watch page; the highest number is kept | I, A, B |
-| Reconnect automatically after temporary interruptions | Done | Parts that could not be sent are sent when the connection returns; after a longer break the stream restarts by itself; viewers continue | U, I, B (31 and 107 seconds without a connection, a connection too slow for the picture, restarts of the API and of SQL Server on air: no second of the recording lost) |
+| Reconnect automatically after temporary interruptions | Done | Parts that could not be sent are sent when the connection returns; after a longer break the stream restarts by itself. A viewer's player goes on by itself after a break of a few seconds. After a break long enough for the page to show its waiting notice (no picture for eight seconds), and after a restart of the API, the picture is back on the page by itself and the viewer presses play again | U, I, B (31 and 107 seconds without a connection, a connection too slow for the picture, restarts of the API and of SQL Server on air: no second of the recording lost) |
 | Record broadcasts | Done | Switch per broadcast; the recording is a complete HLS recording in the media storage | I, A, B (checked with ffprobe) |
 | Convert recorded broadcasts into podcast episodes | Done | A draft episode with the texts, translations and thumbnail of the broadcast | I, A, B |
 | The broadcast must actually reach public viewers | Done | Played by a separate browser process on a computer-sized and a phone-sized screen, about six seconds behind the camera | B |
@@ -157,7 +173,7 @@ Everything in this table was exercised in a browser with Chrome's synthetic came
 | Schedule start and end times | Done | The server sets an external broadcast on air and ends it at its times | I, A |
 | Upload thumbnails | Done | | B |
 | Publish or unpublish broadcasts | Done | "Show" and "Hide" | I, A, B |
-| Switch between camera and external stream | Done | In both directions, also on air; viewers follow without reloading | I, A, B |
+| Switch between camera and external stream | Done | In both directions, also on air; the viewers' pages show the new source without reloading, and its player starts with a press on play | I, A, B |
 
 ### 2.6 Public podcast and live section (brief, section 5)
 
@@ -411,30 +427,30 @@ The brief asks to improve the existing design without replacing it. What was don
 4. **Review of the 210 new interface texts** in the 28 machine-drafted languages.
 5. ~~Podcasts in the site-wide search of the header.~~ Done on 30 December.
 6. **A run against the real S3 service and a CDN.** The emulator run of this round covered images, audio and video files and a live recording; AWS itself was not used.
-7. What the studio does not do by design (2.9), should it be wanted later: several qualities with transcoding and a shorter delay (both need a media server or a streaming service behind the API), more than one API instance (a shared store for the running stream), chat, screen sharing, guests.
+7. What the studio does not do by design (2.9), should it be wanted later: several qualities with transcoding and a shorter delay (both need a media server or a streaming service behind the API), more than one API instance for the stream itself (a shared store for the running stream), screen sharing, guests. ~~Chat.~~ Comments on broadcasts were added in Phase 2 and work across several API instances.
 8. Not asked for and natural next steps: an RSS feed per podcast for podcast applications; reminders for upcoming broadcasts (part of Phase 3 of the plan).
 
 ### 5.2 Inside Phase 1
 
 Running on SQL Server, the first item of this list in the previous delivery, is done. What remains are feature items, none of them a defect:
 
-1. Followers with the follow button, and the free/premium flag of a channel and of a banner: with the following and subscription modules of Phase 2.
+1. ~~Followers with the follow button.~~ Done in Phase 2. The free/premium flag of a channel and of a banner waits for the subscription module.
 2. A run of the S3 provider against the real service you choose, and of the file addresses behind your CDN.
-3. Review of the machine-drafted interface translations by native speakers (190 texts of Phase 1 and the 210 of this round, in 28 languages).
+3. Review of the machine-drafted interface translations by native speakers (190 texts of Phase 1, the 210 of the podcast and live sections and the 366 of Phase 2, in 28 languages).
 4. AVIF copies beside WebP. The image library of the backend (SkiaSharp) has no AVIF encoder; adding one means another native library. WebP is served to every browser the platform supports.
 5. Pictures for content sections and question topics. No page of the current design shows one; it needs a design decision first.
 6. Smaller items marked "partly" in section 4: a blurred preview while an image loads, infinite scrolling instead of pages, a content category on the banner, separate rows for featured, latest and popular videos on a channel page.
 7. A decision on the renewal window of 30 seconds (3.1). It is a setting; nothing has to be built.
 
-## 6. Not started: the other features of Phase 2, and Phases 3 to 5
+## 6. Not started: the other features of the plan
 
-In the order of the enhancement brief.
+In the order of the enhancement brief. Done since that brief: favourites and following, the assistant with references, comments on live broadcasts, the prayer-time bar, sign-in with Google and Apple (this delivery).
 
-**Phase 2** — subscription packages; supporter programme; payment management and a payment provider; user profiles; favourites and following.
+**Phase 2** — subscription packages; supporter programme; payment management and a payment provider. These were excluded from this round by instruction.
 
 **Phase 3** — learning paths; lecturer profiles; advanced search; audio library; the remaining live streaming improvements (a programme guide and reminders; scheduling is part of this delivery).
 
-**Phase 4** — AI assistant with references; search in video transcripts; multilingual subtitles; competitions; achievements; certificates.
+**Phase 4** — search in video transcripts; multilingual subtitles; competitions; achievements; certificates. Voice for the assistant.
 
 **Phase 5** — Kids Mode; interactive global map; partnerships and institutions; analytics and reporting; a final performance pass.
 
@@ -442,7 +458,7 @@ In the order of the enhancement brief.
 
 Unchanged by this version, listed so they are not forgotten:
 
-- Password recovery and email verification (no email sender in the backend).
+- Password recovery and email verification (no email sender in the backend). Because addresses are not verified by the platform, an account with a password is never linked automatically to a Google or Apple identity with the same address; its owner links it by hand from the account page.
 - Sessions in HttpOnly cookies. The backend returns tokens in the response body, so the frontend keeps the refresh token in `sessionStorage`; the frontend README explains the risk and the change needed.
 - Per-user notifications.
 - Upload of the video, audio and documents of the *content* module (the items of stations and academies). Those are still addresses; podcast episodes are the first place where audio and video files are uploaded.

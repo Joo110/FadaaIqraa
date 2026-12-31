@@ -41,7 +41,8 @@
     "home": "Halaman utama",
     "podcasts": "Podcast",
     "podcastCategories": "Kategori podcast",
-    "live": "Siaran langsung"
+    "live": "Siaran langsung",
+    "assistant": "Pembantu"
   },
   "dashboard": {
     "subtitle": "Angka semasa daripada pangkalan data platform.",
@@ -561,7 +562,8 @@
       "Settings": "Tetapan",
       "Media": "Pustaka media",
       "Podcasts": "Podcast",
-      "Live": "Siaran langsung"
+      "Live": "Siaran langsung",
+      "Assistant": "Pembantu"
     },
     "permissionNames": {
       "dashboard_view": "Melihat angka papan pemuka",
@@ -597,7 +599,10 @@
       "podcasts_publish": "Menerbitkan, menjadualkan, membatalkan terbitan dan menjadikan pilihan podcast dan episod",
       "live_view": "Melihat siaran langsung dalam setiap status",
       "live_manage": "Menambah, menyunting, menjadualkan, memaparkan dan memadam siaran langsung",
-      "live_broadcast": "Ke udara dan menamatkan siaran dari studio"
+      "live_broadcast": "Ke udara dan menamatkan siaran dari studio",
+      "live_moderate": "Memoderasi komen langsung: memadam, menyemat, menyekat orang serta menghidupkan atau mematikan komen",
+      "assistant_view": "Melihat tetapan, sumber dan penggunaan pembantu",
+      "assistant_manage": "Mengurus pembantu: tetapan, sumber yang diluluskan dan pengindeksan"
     }
   },
   "settings": {
@@ -610,7 +615,10 @@
       "branding": "Identiti visual",
       "contact": "Perhubungan",
       "social": "Akaun media sosial",
-      "homepage": "Laman utama"
+      "homepage": "Laman utama",
+      "live": "Komen langsung",
+      "prayer": "Waktu solat",
+      "assistant": "Pembantu"
     },
     "labels": {
       "platform_website": "Alamat laman web awam",
@@ -639,7 +647,14 @@
       "platform_name": "Nama platform",
       "platform_slogan": "Slogan platform",
       "homepage_hero_title": "Tajuk sepanduk utama",
-      "homepage_hero_subtitle": "Subtajuk sepanduk utama"
+      "homepage_hero_subtitle": "Subtajuk sepanduk utama",
+      "live_chatBlockedWords": "Perkataan yang ditolak dalam komen langsung, satu pada setiap baris",
+      "prayer_tickerEnabled": "Tunjukkan bar waktu solat di bawah menu utama",
+      "prayer_adhanAudioUrl": "Alamat rakaman azan yang dimainkan pada waktu solat",
+      "assistant_enabled": "Pembantu menjawab pelawat",
+      "assistant_instructions": "Panduan tambahan yang dipatuhi pembantu",
+      "assistant_dailyLimitMember": "Soalan yang boleh ditanya oleh ahli setiap hari",
+      "assistant_dailyLimitGuest": "Soalan yang boleh ditanya oleh pelawat setiap hari (0 menutup pembantu kepada pelawat)"
     },
     "localized": {
       "title": "Teks dalam bahasa lain",
@@ -744,7 +759,9 @@
     "noPodcasts": "Cipta podcast dahulu, kemudian tukar rakaman menjadi salah satu episodnya.",
     "openEpisode": "Buka episod",
     "deleteRecording": "Padam rakaman",
-    "deleteRecordingBody": "Padam rakaman “{{name}}”? Tindakan ini tidak boleh dibatalkan."
+    "deleteRecordingBody": "Padam rakaman “{{name}}”? Tindakan ini tidak boleh dibatalkan.",
+    "chatEnabled": "Benarkan penonton memberi komen",
+    "chatHint": "Penonton yang telah log masuk boleh menulis di sebelah gambar. Moderator boleh menghidupkan dan mematikannya semasa siaran."
   },
   "studio": {
     "subtitle": "Siarkan daripada kamera dan mikrofon peranti ini. Biarkan halaman ini terbuka selagi anda ke udara.",
@@ -806,5 +823,92 @@
     "recordingReady": "Rakaman sedia ({{duration}}).",
     "noRecording": "Siaran ini tidak dirakam.",
     "externalNotice": "Siaran ini memaparkan strim luaran, jadi tiada studio untuknya. Tukar sumbernya kepada kamera studio untuk menyiarkan dari sini."
+  },
+  "assistant": {
+    "subtitle": "Sama ada pembantu menjawab, rujukan yang menjadi asas jawapannya dan sebanyak mana ia digunakan.",
+    "settingsTitle": "Operasi",
+    "providerMissing": "Tiada penyedia AI dikonfigurasikan pada pelayan, maka pembantu tidak dapat menjawab. Tetapkan penyedia, kunci dan modelnya dalam konfigurasi pelayan.",
+    "provider": "Penyedia",
+    "model": "Model",
+    "notConfigured": "Belum dikonfigurasikan",
+    "answering": "Menjawab pelawat",
+    "on": "Hidup",
+    "off": "Mati",
+    "expansion": "Kata carian yang dicadangkan oleh model",
+    "testProvider": "Uji penyedia",
+    "testPassed": "Penyedia menjawab dalam {{milliseconds}} ms.",
+    "testFailed": "Penyedia tidak menjawab.",
+    "enabled": "Pembantu menjawab pelawat",
+    "enabledHint": "Apabila dimatikan, butang pembantu tidak ditunjukkan di laman.",
+    "limitMember": "Soalan yang boleh ditanya oleh ahli setiap hari",
+    "limitGuest": "Soalan yang boleh ditanya oleh pelawat setiap hari",
+    "limitGuestHint": "0 menutup pembantu kepada pelawat yang belum log masuk.",
+    "instructions": "Panduan tambahan",
+    "instructionsHint": "Dipatuhi dalam setiap jawapan, selepas peraturan tetap: menjawab hanya daripada sumber yang diluluskan, menyebutnya dan tidak mengeluarkan fatwa.",
+    "saved": "Tetapan pembantu telah disimpan",
+    "knowledgeTitle": "Pangkalan pengetahuan",
+    "sourcesCount": "Rujukan",
+    "sourcesUsed": "Sedang digunakan",
+    "sourcesIndexed": "Diindeks",
+    "sourcesWaiting": "Menunggu pengindeksan",
+    "sourcesFailed": "Gagal",
+    "passages": "Petikan",
+    "sourcesTitle": "Rujukan yang diluluskan",
+    "sourcesHint": "Pembantu menjawab soalan agama hanya daripada rujukan ini dan menyebut rujukannya pada setiap jawapan.",
+    "addSource": "Tambah rujukan",
+    "editSource": "Sunting rujukan",
+    "searchSources": "Cari dalam rujukan",
+    "noSources": "Belum ada rujukan",
+    "noSourcesHint": "Sehingga satu rujukan ditambah, pembantu memberitahu pelawat bahawa ia tidak mempunyai sumber yang boleh dipercayai.",
+    "status": "Status",
+    "statuses": {
+      "Pending": "Menunggu",
+      "Indexing": "Sedang diindeks",
+      "Indexed": "Diindeks",
+      "Failed": "Gagal"
+    },
+    "notUsed": "Tidak digunakan",
+    "language": "Bahasa",
+    "updated": "Dikemas kini",
+    "author": "Pengarang",
+    "referenceUrl": "Alamat rujukan",
+    "referenceUrlHint": "Ditunjukkan kepada pelawat sebagai pautan sumber.",
+    "file": "Dokumen",
+    "replaceFile": "Gantikan dokumen",
+    "fileHint": "Diterima: {{extensions}}, hingga {{megabytes}} MB.",
+    "fileTooLarge": "Dokumen lebih besar daripada {{megabytes}} MB.",
+    "text": "Atau tulis teksnya di sini",
+    "replaceText": "Gantikan teks",
+    "textHint": "Digunakan apabila tiada dokumen dipilih.",
+    "sourceNeedsContent": "Pilih dokumen atau tulis teks rujukan.",
+    "sourceNotice": "Tambah hanya teks yang telah disemak dan diluluskan oleh platform: pembantu memetiknya kepada pelawat sebagai boleh dipercayai.",
+    "sourceEnabled": "Gunakan rujukan ini dalam jawapan",
+    "sourceEnabledHint": "Rujukan yang tidak digunakan kekal di sini dan tidak dipetik.",
+    "sourceAdded": "Rujukan telah ditambah dan akan diindeks",
+    "sourceSaved": "Rujukan telah disimpan",
+    "sourceDeleted": "Rujukan telah dipadam",
+    "deleteSourceTitle": "Padam rujukan?",
+    "deleteSourceBody": "“{{title}}” dan petikannya dibuang, dan pembantu tidak lagi menjawab daripadanya.",
+    "reindex": "Indeks semula",
+    "reindexAll": "Indeks semula semuanya",
+    "reindexQueued": "Pengindeksan telah dimasukkan ke dalam giliran",
+    "preview": "Pratonton",
+    "characters": "Aksara",
+    "indexedAt": "Diindeks pada",
+    "textStart": "Permulaan teks",
+    "firstPassages": "Petikan pertama",
+    "usageTitle": "Penggunaan",
+    "period": "Tempoh",
+    "lastDays": "{{days}} hari terakhir",
+    "day": "Hari",
+    "questions": "Soalan",
+    "members": "Ahli (soalan / orang)",
+    "guests": "Pelawat (soalan / orang)",
+    "refused": "Ditolak pada had",
+    "tokens": "Token (masuk / keluar)",
+    "inputTokens": "Token dihantar",
+    "outputTokens": "Token diterima",
+    "noUsage": "Tiada soalan dalam tempoh ini",
+    "usageHint": "Hanya angka disimpan di sini. Apa yang ditanya orang hanya dapat dilihat oleh mereka sendiri."
   }
 }

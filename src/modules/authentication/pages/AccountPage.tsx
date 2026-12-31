@@ -1,10 +1,11 @@
 import { zodResolver } from '@hookform/resolvers/zod';
-import { BookOpenText, CircleHelp, LayoutDashboard, ShieldCheck } from 'lucide-react';
+import { BookOpenText, CircleHelp, Heart, LayoutDashboard, Rss, ShieldCheck } from 'lucide-react';
 import { useCallback, useMemo } from 'react';
 import { Controller, useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 import { z } from 'zod';
 
+import { useLibraryCounts } from '@/modules/favorites/hooks/useLibrary';
 import { ImageUploadField } from '@/modules/mediaLibrary';
 import { useContentLanguages } from '@/modules/platform/hooks/usePlatform';
 import { PageHero } from '@/shared/components/PageHero';
@@ -17,6 +18,7 @@ import { emptyToNull } from '@/shared/utils/format';
 import { FIELD_LIMITS } from '@/shared/utils/validation';
 
 import { FormAlert } from '../components/FormAlert';
+import { LoginMethodsSection } from '../components/LoginMethods';
 import { PasswordField } from '../components/PasswordField';
 import { useChangePassword, useUpdateProfile } from '../hooks/useAuthMutations';
 import { useProfilePicture } from '../hooks/useProfilePicture';
@@ -238,6 +240,7 @@ export function AccountPage() {
   const { user } = useSession();
   const permissions = usePermissions();
   const format = useFormatters();
+  const library = useLibraryCounts();
 
   if (!user) {
     return null;
@@ -259,6 +262,14 @@ export function AccountPage() {
           <>
             <LinkButton to="/account/courses" variant="outlineLight" icon={<BookOpenText aria-hidden="true" className="size-5" />}>
               {t('navigation:account.myCourses')}
+            </LinkButton>
+            <LinkButton to="/account/favorites" variant="outlineLight" icon={<Heart aria-hidden="true" className="size-5" />}>
+              {t('navigation:account.favorites')}
+              <span className="rounded-full bg-white/15 px-2 text-sm">{format.number(library.favorites)}</span>
+            </LinkButton>
+            <LinkButton to="/account/following" variant="outlineLight" icon={<Rss aria-hidden="true" className="size-5" />}>
+              {t('navigation:account.following')}
+              <span className="rounded-full bg-white/15 px-2 text-sm">{format.number(library.following)}</span>
             </LinkButton>
             <LinkButton to="/account/questions" variant="outlineLight" icon={<CircleHelp aria-hidden="true" className="size-5" />}>
               {t('navigation:account.myQuestions')}
@@ -287,9 +298,16 @@ export function AccountPage() {
           <ProfileForm key={user.id} user={user} />
         </section>
         <section className="flex flex-col gap-5 rounded-3xl border border-line bg-surface p-6 shadow-card sm:p-8">
-          <h2 className="text-2xl font-bold text-primary">{t('account.securityTitle')}</h2>
-          <PasswordForm />
+          <h2 className="text-2xl font-bold text-primary">{t('methods.title')}</h2>
+          <p className="text-base text-ink-muted">{t('methods.subtitle')}</p>
+          <LoginMethodsSection />
         </section>
+        {user.hasPassword ? (
+          <section className="flex flex-col gap-5 rounded-3xl border border-line bg-surface p-6 shadow-card sm:p-8">
+            <h2 className="text-2xl font-bold text-primary">{t('account.securityTitle')}</h2>
+            <PasswordForm />
+          </section>
+        ) : null}
       </div>
     </>
   );

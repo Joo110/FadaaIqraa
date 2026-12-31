@@ -19,7 +19,7 @@ function FooterLink({ to, label }: { to: string; label: string }) {
 export function PublicFooter() {
   const { t } = useTranslation(['navigation', 'common']);
   const identity = usePlatformIdentity();
-  const slogan = t('common:brand.footerSlogan');
+  const slogan = identity.slogan || t('common:brand.slogan');
   const platformName = identity.name || t('common:brand.name');
 
   return (

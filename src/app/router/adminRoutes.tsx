@@ -68,6 +68,7 @@ export const adminRoutes: RouteObject[] = [
       guarded([PERMISSIONS.liveView], [{ path: 'live', lazy: page(() => import('@/modules/live/pages/AdminLivePage'), (m) => m.AdminLivePage) }]),
       // The studio sends the camera of this device, so it takes the permission to go on air, not only to look.
       guarded([PERMISSIONS.liveBroadcast], [{ path: 'live/:id/studio', lazy: page(() => import('@/modules/live/pages/LiveStudioPage'), (m) => m.LiveStudioPage) }]),
+      guarded([PERMISSIONS.assistantView], [{ path: 'assistant', lazy: page(() => import('@/modules/assistant/AdminAssistantPage'), (m) => m.AdminAssistantPage) }]),
       guarded([PERMISSIONS.academiesView], [{ path: 'academies', lazy: page(() => import('@/modules/academies/pages/AdminAcademiesPage'), (m) => m.AdminAcademiesPage) }]),
       guarded(
         [PERMISSIONS.coursesView],

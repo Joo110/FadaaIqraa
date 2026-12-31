@@ -23,7 +23,9 @@
     "myQuestions": "Moja pitanja",
     "admin": "Kontrolna ploča",
     "logout": "Odjava",
-    "viewSite": "Pogledaj web-stranicu"
+    "viewSite": "Pogledaj web-stranicu",
+    "favorites": "Moji omiljeni",
+    "following": "Pratite"
   },
   "footer": {
     "about": "Jedna platforma koja objedinjuje prijenos uživo, gledanje na zahtjev, audio kanale, akademije i digitalne biblioteke.",

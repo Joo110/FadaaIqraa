@@ -41,7 +41,8 @@
     "home": "Startseite",
     "podcasts": "Podcasts",
     "podcastCategories": "Podcast-Kategorien",
-    "live": "Liveübertragungen"
+    "live": "Liveübertragungen",
+    "assistant": "Assistent"
   },
   "dashboard": {
     "subtitle": "Aktuelle Zahlen aus der Datenbank der Plattform.",
@@ -561,7 +562,8 @@
       "Settings": "Einstellungen",
       "Media": "Mediathek",
       "Podcasts": "Podcasts",
-      "Live": "Liveübertragungen"
+      "Live": "Liveübertragungen",
+      "Assistant": "Assistent"
     },
     "permissionNames": {
       "dashboard_view": "Zahlen der Übersicht einsehen",
@@ -597,7 +599,10 @@
       "podcasts_publish": "Podcasts und Folgen veröffentlichen, planen, zurückziehen und hervorheben",
       "live_view": "Liveübertragungen in jedem Status ansehen",
       "live_manage": "Liveübertragungen hinzufügen, bearbeiten, planen, anzeigen und löschen",
-      "live_broadcast": "Aus dem Studio auf Sendung gehen und eine Übertragung beenden"
+      "live_broadcast": "Aus dem Studio auf Sendung gehen und eine Übertragung beenden",
+      "live_moderate": "Live-Kommentare moderieren: löschen, anheften, Personen einschränken und Kommentare ein- oder ausschalten",
+      "assistant_view": "Einstellungen, Quellen und Nutzung des Assistenten ansehen",
+      "assistant_manage": "Den Assistenten verwalten: Einstellungen, freigegebene Quellen und Indexierung"
     }
   },
   "settings": {
@@ -610,7 +615,10 @@
       "branding": "Visuelle Identität",
       "contact": "Kontakt",
       "social": "Soziale Netzwerke",
-      "homepage": "Startseite"
+      "homepage": "Startseite",
+      "live": "Live-Kommentare",
+      "prayer": "Gebetszeiten",
+      "assistant": "Assistent"
     },
     "labels": {
       "platform_website": "Adresse der öffentlichen Website",
@@ -639,7 +647,14 @@
       "platform_name": "Name der Plattform",
       "platform_slogan": "Leitspruch der Plattform",
       "homepage_hero_title": "Titel im Kopfbereich",
-      "homepage_hero_subtitle": "Untertitel im Kopfbereich"
+      "homepage_hero_subtitle": "Untertitel im Kopfbereich",
+      "live_chatBlockedWords": "In Live-Kommentaren abgelehnte Wörter, eines pro Zeile",
+      "prayer_tickerEnabled": "Die Leiste mit den Gebetszeiten unter dem Hauptmenü anzeigen",
+      "prayer_adhanAudioUrl": "Adresse der Adhan-Aufnahme, die zur Gebetszeit abgespielt wird",
+      "assistant_enabled": "Der Assistent antwortet Besuchern",
+      "assistant_instructions": "Zusätzliche Vorgaben, denen der Assistent folgt",
+      "assistant_dailyLimitMember": "Fragen, die ein Mitglied pro Tag stellen darf",
+      "assistant_dailyLimitGuest": "Fragen, die ein Besucher pro Tag stellen darf (0 schließt den Assistenten für Besucher)"
     },
     "localized": {
       "title": "Texte in weiteren Sprachen",
@@ -744,7 +759,9 @@
     "noPodcasts": "Erstellen Sie zuerst einen Podcast und wandeln Sie dann die Aufzeichnung in eine seiner Folgen um.",
     "openEpisode": "Folge öffnen",
     "deleteRecording": "Aufzeichnung löschen",
-    "deleteRecordingBody": "Aufzeichnung von „{{name}}“ löschen? Diese Aktion kann nicht rückgängig gemacht werden."
+    "deleteRecordingBody": "Aufzeichnung von „{{name}}“ löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
+    "chatEnabled": "Zuschauern das Kommentieren erlauben",
+    "chatHint": "Angemeldete Zuschauer können neben dem Bild schreiben. Ein Moderator kann dies während der Sendung ein- und ausschalten."
   },
   "studio": {
     "subtitle": "Senden Sie von der Kamera und dem Mikrofon dieses Geräts. Lassen Sie diese Seite geöffnet, solange Sie auf Sendung sind.",
@@ -806,5 +823,92 @@
     "recordingReady": "Die Aufzeichnung ist bereit ({{duration}}).",
     "noRecording": "Diese Übertragung wurde nicht aufgezeichnet.",
     "externalNotice": "Diese Übertragung zeigt einen externen Stream und hat daher kein Studio. Stellen Sie ihre Quelle auf die Studiokamera um, um von hier aus zu senden."
+  },
+  "assistant": {
+    "subtitle": "Ob der Assistent antwortet, aus welchen Quellen er antwortet und wie stark er genutzt wird.",
+    "settingsTitle": "Betrieb",
+    "providerMissing": "Auf dem Server ist kein KI-Anbieter eingerichtet, daher kann der Assistent nicht antworten. Legen Sie Anbieter, Schlüssel und Modell in der Serverkonfiguration fest.",
+    "provider": "Anbieter",
+    "model": "Modell",
+    "notConfigured": "Nicht eingerichtet",
+    "answering": "Antwortet Besuchern",
+    "on": "Ein",
+    "off": "Aus",
+    "expansion": "Vom Modell vorgeschlagene Suchwörter",
+    "testProvider": "Anbieter testen",
+    "testPassed": "Der Anbieter hat in {{milliseconds}} ms geantwortet.",
+    "testFailed": "Der Anbieter hat nicht geantwortet.",
+    "enabled": "Der Assistent antwortet Besuchern",
+    "enabledHint": "Ist dies ausgeschaltet, wird die Schaltfläche des Assistenten auf der Website nicht angezeigt.",
+    "limitMember": "Fragen, die ein Mitglied pro Tag stellen darf",
+    "limitGuest": "Fragen, die ein Besucher pro Tag stellen darf",
+    "limitGuestHint": "0 schließt den Assistenten für nicht angemeldete Besucher.",
+    "instructions": "Zusätzliche Vorgaben",
+    "instructionsHint": "Werden in jeder Antwort befolgt, nach den festen Regeln: nur aus den freigegebenen Quellen antworten, sie nennen und keine Rechtsgutachten erteilen.",
+    "saved": "Die Einstellungen des Assistenten wurden gespeichert",
+    "knowledgeTitle": "Wissensbasis",
+    "sourcesCount": "Quellenangaben",
+    "sourcesUsed": "In Verwendung",
+    "sourcesIndexed": "Indexiert",
+    "sourcesWaiting": "Warten auf Indexierung",
+    "sourcesFailed": "Fehlgeschlagen",
+    "passages": "Abschnitte",
+    "sourcesTitle": "Freigegebene Quellen",
+    "sourcesHint": "Der Assistent beantwortet religiöse Fragen nur aus diesen Quellen und nennt die Quelle bei jeder Antwort.",
+    "addSource": "Quelle hinzufügen",
+    "editSource": "Quelle bearbeiten",
+    "searchSources": "Quellen durchsuchen",
+    "noSources": "Noch keine Quellen",
+    "noSourcesHint": "Bis eine Quelle hinzugefügt ist, teilt der Assistent Besuchern mit, dass er keine verlässliche Quelle hat.",
+    "status": "Status",
+    "statuses": {
+      "Pending": "Wartet",
+      "Indexing": "Wird indexiert",
+      "Indexed": "Indexiert",
+      "Failed": "Fehlgeschlagen"
+    },
+    "notUsed": "Nicht in Verwendung",
+    "language": "Sprache",
+    "updated": "Aktualisiert",
+    "author": "Autor",
+    "referenceUrl": "Adresse der Quelle",
+    "referenceUrlHint": "Wird Besuchern als Link zur Quelle angezeigt.",
+    "file": "Dokument",
+    "replaceFile": "Dokument ersetzen",
+    "fileHint": "Zulässig: {{extensions}}, bis {{megabytes}} MB.",
+    "fileTooLarge": "Das Dokument ist größer als {{megabytes}} MB.",
+    "text": "Oder schreiben Sie den Text hier",
+    "replaceText": "Text ersetzen",
+    "textHint": "Wird verwendet, wenn kein Dokument gewählt ist.",
+    "sourceNeedsContent": "Wählen Sie ein Dokument oder schreiben Sie den Text der Quelle.",
+    "sourceNotice": "Fügen Sie nur Texte hinzu, die die Plattform geprüft und freigegeben hat: Der Assistent zitiert sie Besuchern gegenüber als verlässlich.",
+    "sourceEnabled": "Diese Quelle in Antworten verwenden",
+    "sourceEnabledHint": "Eine nicht verwendete Quelle bleibt hier und wird nicht zitiert.",
+    "sourceAdded": "Die Quelle wurde hinzugefügt und wird indexiert",
+    "sourceSaved": "Die Quelle wurde gespeichert",
+    "sourceDeleted": "Die Quelle wurde gelöscht",
+    "deleteSourceTitle": "Quelle löschen?",
+    "deleteSourceBody": "„{{title}}“ und ihre Abschnitte werden entfernt, und der Assistent antwortet nicht mehr daraus.",
+    "reindex": "Neu indexieren",
+    "reindexAll": "Alles neu indexieren",
+    "reindexQueued": "Die Indexierung wurde eingereiht",
+    "preview": "Vorschau",
+    "characters": "Zeichen",
+    "indexedAt": "Indexiert am",
+    "textStart": "Anfang des Textes",
+    "firstPassages": "Erste Abschnitte",
+    "usageTitle": "Verwendung",
+    "period": "Zeitraum",
+    "lastDays": "Letzte {{days}} Tage",
+    "day": "Tag",
+    "questions": "Fragen",
+    "members": "Mitglieder (Fragen / Personen)",
+    "guests": "Besucher (Fragen / Personen)",
+    "refused": "Am Limit abgelehnt",
+    "tokens": "Tokens (ein / aus)",
+    "inputTokens": "Gesendete Tokens",
+    "outputTokens": "Empfangene Tokens",
+    "noUsage": "Keine Fragen in diesem Zeitraum",
+    "usageHint": "Hier werden nur Zahlen gespeichert. Was Menschen fragen, sehen nur sie selbst."
   }
 }

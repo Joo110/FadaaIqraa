@@ -42,6 +42,7 @@ function user(overrides: Partial<CurrentUser>): CurrentUser {
     preferredLanguageCode: 'ar',
     createdAt: '2026-01-01T00:00:00Z',
     lastLoginAt: null,
+    hasPassword: true,
     roles: ['Member'],
     permissions: [],
     ...overrides,
@@ -182,6 +183,7 @@ export function stationsFor(language: string): StationSummary[] {
     parentStationId: null,
     parentSlug: null,
     subchannelCount: 0,
+    followersCount: 0,
   }));
 }
 
@@ -256,7 +258,7 @@ export const serverLanguages: ContentLanguage[] = APP_LANGUAGES.map((language, i
 
 const SETTING_VALUES: Record<string, string> = {
   'platform.name.ar': 'فضاء إقرأ الخيرية',
-  'platform.slogan.ar': 'من أم القرى إلى كل دار في أرجاء الأرض',
+  'platform.slogan.ar': 'من مكة المكرمة إلى كل بيت في العالم',
 };
 
 /** The public settings as the API returns them for one request language. */
@@ -277,6 +279,9 @@ export function createApiMock(): MockAdapter {
 
   mock.onGet('/settings').reply((config) => [200, ok(publicSettingsFor(requestLanguage(config)))]);
   mock.onGet('/categories/stations').reply((config) => [200, ok(categoriesFor(requestLanguage(config)))]);
+  // A server without Google or Apple credentials, and a member who saved nothing: what most tests start from.
+  mock.onGet('/auth/external/options').reply(200, ok({ providers: [] }));
+  mock.onGet('/me/library/state').reply(200, ok({ content: [], podcasts: [], episodes: [], stations: [], following: [], favoritesLimit: 2000 }));
 
   return mock;
 }

@@ -10,7 +10,7 @@ Commands are written for a POSIX shell. In PowerShell, set a variable for one co
 | --- | --- | --- |
 | .NET SDK | 9.0.x | the backend |
 | SQL Server | 2019 or later, Azure SQL, LocalDB, or the Docker image | the database |
-| Node.js and npm | 22.12 or later, npm 10 or later | the frontend; the backend's two check scripts run on Node 18 or later |
+| Node.js and npm | 22.12 or later, npm 10 or later | the frontend, and the backend's two check scripts (they start on Node 18, but `api-check.mjs` checks the WebSocket of the live comments only on Node 22 or later, which has a WebSocket client built in) |
 | Docker | any current version | only if you want SQL Server in a container |
 | A current Chrome or Edge, or Safari | Chrome/Edge 126 or later | only for the person who broadcasts from the studio page; visitors can use any current browser |
 
@@ -34,7 +34,7 @@ dotnet build -c Release
 dotnet test
 ```
 
-Expected: the restore reads from nuget.org only; the build reports `0 Warning(s)` and `0 Error(s)`; the tests report 211 passed in `FadaaIqraa.UnitTests` and 104 passed in `FadaaIqraa.IntegrationTests`. Run like this, the tests use SQLite in memory and need no database server; section 3 runs them on SQL Server.
+Expected: the restore reads from nuget.org only; the build reports `0 Warning(s)` and `0 Error(s)`; the tests report 309 passed in `FadaaIqraa.UnitTests` and 158 passed in `FadaaIqraa.IntegrationTests`. Run like this, the tests use SQLite in memory and need no database server; section 3 runs them on SQL Server.
 
 ### 2.3 Secrets
 
@@ -59,20 +59,21 @@ The administrator password needs 8 to 128 characters with an upper-case letter, 
 dotnet ef database update --project FadaaIqraa.Infrastructure --startup-project FadaaIqraa.API
 ```
 
-It creates the database and applies eight migrations: `InitialCreate`, `AddMultilingualContent`, `AddMediaLibrary`, `AddStationHierarchy`, `AddHomeLayout`, `AddPersonalImagesAndCategoryImages`, `AddHomeRows`, `AddPodcastsAndLive`. The last one is new in this delivery. On SQL Server 2022 the result is 51 tables, 586 columns, 70 foreign keys and 123 indexes besides the primary keys.
+It creates the database and applies nine migrations: `InitialCreate`, `AddMultilingualContent`, `AddMediaLibrary`, `AddStationHierarchy`, `AddHomeLayout`, `AddPersonalImagesAndCategoryImages`, `AddHomeRows`, `AddPodcastsAndLive`, `AddPhaseTwo`. The last one is new in this delivery. On SQL Server 2022 the result is 65 tables, 704 columns, 83 foreign keys and 147 indexes besides the primary keys.
 
 The database must run at compatibility level 130 or higher (the default of a database created on SQL Server 2016 or later): lists of ids are passed to queries with `OPENJSON`. A database restored from a much older server can be raised with `ALTER DATABASE FadaaIqraa SET COMPATIBILITY_LEVEL = 150`.
 
-**An existing database:** take a backup, then run the same command. Only the migrations your database does not have yet are applied, and every one of them only adds tables and columns; no existing table, column or row is dropped or rewritten. A database that received the previous delivery gets one migration: nine new tables and two new columns of `MediaAssets`. If your history table holds an `InitialCreate` under another id (a database created from the MVP), read "Existing databases" in the backend README first; that path was carried out on SQL Server for this delivery.
+**An existing database:** take a backup, then run the same command. Only the migrations your database does not have yet are applied, and every one of them only adds tables and columns; no existing table, column or row is dropped or rewritten. A database that received the previous delivery gets one migration: fourteen new tables and three new columns (`Users.HasPassword`, `Users.EmailVerifiedAt`, `LiveBroadcasts.ChatEnabled`); every existing account is marked as having a password and every existing broadcast as open to comments. If your history table holds an `InitialCreate` under another id (a database created from the MVP), read "Existing databases" in the backend README first; that path was carried out on SQL Server for this delivery.
 
 **With SQL scripts instead of the tool** (for a DBA who wants to review what runs):
 
 | Script | Use |
 | --- | --- |
-| `database/migrations-idempotent.sql` | all eight migrations; on an empty database, or on any earlier state whose history table uses the shipped ids |
+| `database/migrations-idempotent.sql` | all nine migrations; on an empty database, or on any earlier state whose history table uses the shipped ids |
 | `database/upgrade-to-multilingual.sql` | the second migration, for a database at the MVP schema |
 | `database/upgrade-to-phase-1.sql` | the five migrations of Phase 1 |
 | `database/upgrade-to-podcasts-and-live.sql` | the eighth migration, for a database that already has Phase 1 |
+| `database/upgrade-to-phase-2.sql` | the ninth migration, for a database that already has podcasts and live broadcasts (the previous delivery). It also runs as one batch with its two `GO` lines removed, for the query window of a web control panel |
 
 Each script skips a step whose migration is already recorded, so running one twice changes nothing.
 
@@ -96,13 +97,13 @@ The API seeds the reference data and the administrator on its first start and li
 
 These were run for this delivery on SQL Server 2022 (the container of 2.1); the results are in the verification report, section 3. They are worth repeating on your own server, because that is the one the platform will live on. Together they take about ten minutes.
 
-1. **The integration tests on SQL Server.** Each test class creates its own database with a random name, applies the eight migrations, runs, and drops the database. The login must be allowed to create databases.
+1. **The integration tests on SQL Server.** Each test class creates its own database with a random name, applies the nine migrations, runs, and drops the database. The login must be allowed to create databases.
 
    ```bash
    FADAA_TEST_SQLSERVER="Server=localhost,1433;User Id=sa;Password=<the password>;Encrypt=True;TrustServerCertificate=True" dotnet test tests/FadaaIqraa.IntegrationTests
    ```
 
-   Expected: 104 passed, in about a minute and a half.
+   Expected: 158 passed, in a minute or two.
 
 2. **The migrations on an empty database.** Section 2.4, then:
 
@@ -111,7 +112,7 @@ These were run for this delivery on SQL Server 2022 (the container of 2.1); the 
    dotnet ef migrations has-pending-model-changes --project FadaaIqraa.Infrastructure --startup-project FadaaIqraa.API
    ```
 
-   Expected: the eight migrations, none marked `(Pending)`, and `No changes have been made to the model since the last migration.`
+   Expected: the nine migrations, none marked `(Pending)`, and `No changes have been made to the model since the last migration.`
 
 3. **The API on SQL Server, endpoint by endpoint.** The script signs in as several users, more often than the API's default limit of 10 sign-ins per minute allows, so start the API for this run with a higher limit:
 
@@ -125,7 +126,7 @@ These were run for this delivery on SQL Server 2022 (the container of 2.1); the 
    node verification/api-check.mjs --base=https://localhost:7080 --email=<administrator email> --password=<administrator password>
    ```
 
-   Expected: `Checks: 687 passed, 0 failed` and `Endpoints: 209 of 209 in the OpenAPI document were called`. The script creates and removes records and lists what it had to leave behind; use a database you can discard. It sends a small stream of its own, built from MP4 boxes, so no camera is needed. Near its end it waits about half a minute: it checks that a spent refresh token is refused once the renewal window has passed. If you changed `Auth:RefreshTokenReuseGraceSeconds`, tell the script with `--grace-seconds=<the value>`. If Node refuses the development certificate, run the API with `--launch-profile http` and use `--base=http://localhost:5080`.
+   Expected: `Checks: 961 passed, 0 failed` (960 or 962 in some runs: while the script waits for a reference to be indexed it asks every half second, and every answer counts as a check) and `Endpoints: 254 of 254 in the OpenAPI document were called` (on Node 22 or later; an older Node skips the WebSocket of the live comments and reports a few checks fewer). With an AI provider configured, add `--assistant-chat=true` to let the script ask the assistant one question as well; that sends one request to your provider. The script creates and removes records and lists what it had to leave behind; use a database you can discard. It sends a small stream of its own, built from MP4 boxes, so no camera is needed. Near its end it waits about half a minute: it checks that a spent refresh token is refused once the renewal window has passed. If you changed `Auth:RefreshTokenReuseGraceSeconds`, tell the script with `--grace-seconds=<the value>`. If Node refuses the development certificate, run the API with `--launch-profile http` and use `--base=http://localhost:5080`.
 
 4. **The upgrade of your own data.** Restore a copy of your current database under another name, point the connection string at the copy, note the row counts, and update:
 
@@ -139,7 +140,7 @@ These were run for this delivery on SQL Server 2022 (the container of 2.1); the 
    dotnet ef database update --project FadaaIqraa.Infrastructure --startup-project FadaaIqraa.API
    ```
 
-   Run the query again: the counts must be the same. Start the API against the copy and sign in: the dashboard must show your stations, content and images, and **Roles and permissions** must show the six new permissions (`podcasts.*`, `live.*`) on the administrator roles.
+   Run the query again: the counts must be the same. Start the API against the copy and sign in: the dashboard must show your stations, content and images, and **Roles and permissions** must show the three new permissions (`live.moderate`, `assistant.view`, `assistant.manage`) on the administrator roles.
 
 5. **The frontend on that API.** Sections 5 and 6 below.
 
@@ -153,7 +154,7 @@ npm run build
 npm test
 ```
 
-Expected: the translation check ends with `Translation files are consistent.`; the build ends without errors; the tests report 400 passed in 40 files.
+Expected: the translation check ends with `Translation files are consistent.`; the build ends without errors; the tests report 592 passed in 51 files.
 
 ```bash
 npm run dev
@@ -218,6 +219,17 @@ npx http-server ext-live -p 8090 --cors -c-1
 
 The stream address is then `http://localhost:8090/index.m3u8`. This server was checked for the two headers and the content types; the verification itself served the stream from a small server of its own with the same headers. Stop `ffmpeg` to end the stream.
 
+### 5.4 Favourites, comments, the prayer bar, the assistant and provider sign-in (Phase 2)
+
+1. **Favourites.** Sign in as a normal member and open the public site. Press the heart on a card ("Add to favorites", إضافة إلى المفضلة): it fills. Open a video and press "Save" (حفظ); it turns into "Saved" (محفوظ). Reload: the hearts are still filled. Do the same for a podcast, an episode and a channel. From the account menu of the header open **"My favorites" (مفضلتي)**: everything is there, with a tab per kind; remove one. Sign out and press a heart: the site asks you to sign in and brings you back to the same page.
+2. **Following.** Open a channel and press **"Follow" (متابعة)**: the number beside "Followers" (المتابعون) rises by one. Open **"Following" (المتابَعات)** from the account menu: the channel, and under it the latest content it published. The account page links to both pages with their counts.
+3. **Comments on a broadcast.** Set a broadcast on air (5.3) and open its page in two browsers, one signed in as the member and one as the administrator. "Live chat" (التعليقات المباشرة) stands beside the player, or under it on a narrow screen. Write a comment as the member: it appears in both at once, and the header of the panel counts the people taking part. As the administrator open the menu of that comment: "Reply" (رد), "Pin" (تثبيت), "Restrict" (تقييد), delete. From the menu "Moderation of the chat" (إشراف التعليقات) in the header of the panel choose "Switch comments off" (إيقاف التعليقات), then on again, and open "Restrictions and moderation log" (القيود وسجل الإشراف). Try a link and the same comment twice as the member: both are refused with their reason. A visitor who is not signed in reads the comments and sees a link to sign in where the field would be. End the broadcast: the panel shows what was written and takes nothing new.
+4. In the dashboard, **Settings (الإعدادات) → "Live comments" (التعليقات المباشرة)** holds the words that are refused, one on each line; extend the list. The form of a broadcast has a checkbox **"Allow viewers to comment" (السماح للمشاهدين بالتعليق)**.
+5. **The prayer bar** is under the main menu of every public page. On a first visit it shows the main city of your time zone, marked "approximate" (تقريبي). Press **"Prayer times settings" (إعدادات مواقيت الصلاة)** at the end of the bar (on a phone, the pin at the start of the bar opens the same settings): "Use my position" (استخدام موقعي) makes the browser ask for permission; "Find a city" (ابحث عن مدينة) searches the list. Change the "Calculation method" (طريقة حساب المواقيت) and the "Afternoon prayer (Asr)" (صلاة العصر) and watch the times change. Switch on "Play the Adhan at prayer time" (تشغيل الأذان وقت الصلاة) and press "Test the sound" (تجربة الصوت): until a recording is set in the dashboard, a short tone plays. Narrow the window: the content travels through the bar; the pause button stops it.
+6. In the dashboard, **Settings → "Prayer times" (مواقيت الصلاة)**: "Address of the Adhan recording played at prayer time", and the switch that removes the bar for everyone.
+7. **The assistant** shows nothing until an AI provider is configured (section 10). Then: dashboard, **"Assistant" (المساعد)**: "Test the provider" (اختبار المزوّد); "Add a reference" (إضافة مرجع) with a title and a pasted text or a document, and wait until its status is "Indexed" (مفهرس); switch on "The assistant answers visitors" (المساعد يجيب الزوار) and save. On the site a round button "Ask the assistant" (اسأل المساعد) appears in the lower corner. Ask something your reference answers: the answer is written piece by piece, is labelled "From the approved sources" (من المصادر المعتمدة) and lists the reference. Ask something it does not answer: "No approved source was found" (لم يُعثر على مصدر معتمد). As a member, open "Conversations" (المحادثات): rename and delete.
+8. **Google and Apple** show nothing until their client ids are configured (section 9). Then the login and registration pages show "Continue with Google" and "Continue with Apple", and the account page has a section **"Sign-in methods" (وسائل الدخول)** to link and unlink them and, for an account created that way, to set a password.
+
 ## 6. Trying the live studio with a real camera
 
 The verification sent real streams from the studio page to separate viewers, for up to an hour and through every interruption that could be staged, but the camera was always Chrome's built-in synthetic one or a file, on a machine without camera, microphone or screen (verification report, section 5). What a physical camera, a phone and other browsers do is for you to try; this section is the procedure. 6.6 has the interruptions as steps, 6.7 YouTube and Vimeo.
@@ -235,13 +247,13 @@ The verification sent real streams from the studio page to separate viewers, for
 | Wave at the camera and count until the viewer shows it | 6 to 10 seconds (measured with the synthetic camera: about 6) |
 | Speak; listen on the viewer | sound in step with the picture |
 | Open two more viewer windows | the studio's viewer number follows within half a minute |
-| In the studio tab open the developer tools, Network, and choose "Offline" for ten seconds, then "No throttling" | the studio shows "Reconnecting…" and returns to "On air" by itself; viewers pause and continue; the recording has no gap (6.6) |
+| In the studio tab open the developer tools, Network, and choose "Offline" for ten seconds, then "No throttling" | the studio shows "Reconnecting…" and returns to "On air" by itself; the recording has no gap (6.6). Viewers: after a break of a few seconds their player goes on by itself; once the page has shown its waiting notice (no picture for eight seconds) the picture comes back by itself and they press play |
 | Change "Quality" (الجودة) on air | the picture is interrupted for a moment and continues in the new size |
 | Choose another camera or microphone on air | the same |
 | Close the studio tab without ending, and open the studio again within two minutes | "Continue the broadcast here" (متابعة البث من هنا) takes the broadcast over |
 | Close the studio tab and wait more than two minutes | the server ends the broadcast and keeps the recording up to that point |
-| Restart the API while on air | the studio reconnects and continues; viewers continue after a break of a few seconds; the recording has no gap (measured: no second missing, viewer playing again 3.8 seconds after the restart began) |
-| Stop SQL Server for half a minute while on air | nobody notices: the studio stays on air, viewers play on, and the recording is complete afterwards |
+| Restart the API while on air | the studio reconnects and continues, and the recording has no gap (measured: no second missing). The stream is back five to eight seconds after the restart began; a viewer's player has stopped by then and is started again with its play button |
+| Stop SQL Server for half a minute while on air | the studio stays on air and the recording is complete afterwards. Viewers play on for as long as the API still remembers the permissions of the studio's account, which it reads from the database again every 60 seconds. If the database is still away at that moment, the parts the studio sends are refused until it is back: the studio keeps them and sends them afterwards, as it does when its own connection is away; viewers meanwhile see the waiting notice and press play when the picture returns |
 | End the broadcast | the recording has the length of the broadcast and plays from start to end |
 | On a computer without a camera, or with the camera unplugged: go live | the studio goes on air with the microphone alone; viewers hear the broadcast, the picture stays black |
 
@@ -318,7 +330,7 @@ These are the interruptions the verification staged, as steps for a person with 
 
 | Try, while on air with recording switched on | Expected | Measured |
 | --- | --- | --- |
-| Developer tools of the studio tab → Network → "Offline" for 30 seconds, then "No throttling" | "Reconnecting…"; from five seconds on, a notice that says how much of the broadcast is waiting; back to "On air" by itself; viewers wait and continue | on air again 1.4 seconds after the connection was back; viewer playing again after 5 seconds; **no second missing** from the recording |
+| Developer tools of the studio tab → Network → "Offline" for 30 seconds, then "No throttling" | "Reconnecting…"; from five seconds on, a notice that says how much of the broadcast is waiting; back to "On air" by itself; viewers see the waiting notice after eight seconds, get the picture back by themselves and press play | on air again 1.4 seconds after the connection was back; the picture playable at the viewer 5 seconds after that; **no second missing** from the recording |
 | The same for 100 seconds | the same; the notice counts up to about a minute and a half | **no second missing** |
 | The same for more than two minutes | the API ends the broadcast after 120 seconds of silence (`Live:IngestTimeoutSeconds`); the studio says that the broadcast has ended; the recording is whole up to the cut | as described |
 | Network → add a custom profile with 480 kbit/s upload, and select it for 45 seconds at "Standard (720p)" | the notice "The connection is slow…"; viewers fall behind and freeze now and then; after the speed returns the broadcast catches up within seconds | notice after 5 seconds; caught up 1 second after; **no second missing** |
@@ -380,6 +392,15 @@ Expected last line: `No findings.`
 ## 8. Going to production
 
 The two READMEs cover deployment in full. The points that matter most:
+
+**New with Phase 2**
+
+- **The live comments use a WebSocket** at `/hubs/live-chat`, outside `/api`. The proxy must pass the upgrade (8.2). Without it the comments still work, with a delay of up to six seconds. Several instances of the API may serve the comments; the stream itself still needs one (below).
+- **The assistant streams its answers** from `/api/v1/assistant/chat`. The proxy must not buffer or compress that address (8.2).
+- **Tell the API the visitor's address.** The assistant's daily limit for visitors and the limits per minute count by client address. Behind a proxy, set `ASPNETCORE_FORWARDEDHEADERS_ENABLED=true` for the API, and only when the API cannot be reached except through the proxy (8.2).
+- **One new secret**: the key of the AI provider (`Ai__OpenAI__ApiKey` or `Ai__Anthropic__ApiKey`). Google and Apple sign-in need no secret on the server.
+- **A Content-Security-Policy**, if you set one, needs the additions listed in the frontend README, "Content security policy and permissions". The site must not send `Permissions-Policy: geolocation=()`.
+- **Permissions.** `SuperAdmin` and `Admin` receive `live.moderate`, `assistant.view` and `assistant.manage` at the first start of this version, `ContentManager` receives `live.moderate`. Roles you created yourself receive nothing.
 
 **New with the podcast section and the live studio**
 
@@ -474,3 +495,89 @@ Notes:
 - **A CDN** needs the same three rules. With most products that is: a rule for `*.m4s` and `init.mp4` that respects the origin's `Cache-Control`; a rule for `index.m3u8` with an edge lifetime of one second and the query string left out of the cache key; and no caching for the rest of `/api/`. This was not run with a CDN product.
 - The recordings under `/media/live/` never change once written and are served with a long cache lifetime already; a cache or CDN in front of `/media/` needs no special rule.
 - The live addresses still have to reach **one** instance of the API; a cache does not change that.
+
+### 8.2 The live comments and the assistant behind a proxy
+
+Add to the server block of 8.1, before `location /api/`:
+
+```nginx
+  # The comments of live broadcasts: a WebSocket. It may go to any instance of the API.
+  location /hubs/ {
+    proxy_pass http://fadaa_api;
+    proxy_http_version 1.1;
+    proxy_set_header Upgrade $http_upgrade;
+    proxy_set_header Connection "upgrade";
+    proxy_set_header Host $host;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+    proxy_read_timeout 120s;
+  }
+
+  # The assistant writes its answer as it arrives from the model.
+  location = /api/v1/assistant/chat {
+    proxy_pass http://fadaa_api;
+    proxy_http_version 1.1;
+    proxy_set_header Connection "";
+    proxy_set_header Host $host;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+    proxy_buffering off;
+    gzip off;
+    proxy_read_timeout 180s;
+  }
+```
+
+- The API sends a keep-alive over the WebSocket every fifteen seconds, so the connection is never idle for as long as the timeout.
+- The API marks the assistant's stream with `X-Accel-Buffering: no`, which nginx obeys even without the second block; the block makes the timeout explicit. A CDN in front of the site must be told the same: no buffering, no compression and no caching for that address.
+- **The visitor's address.** With the headers above, the proxy tells the API who is asking; the API believes them only when started with `ASPNETCORE_FORWARDEDHEADERS_ENABLED=true`. Without that setting every visitor counts as the proxy, and the assistant's daily limit for visitors is shared by all of them. With it, the API trusts the header from whoever connects, so the API's port must not be reachable from outside.
+- This configuration was **not run here**: there is no proxy in the verification environment. What was verified without one is in the Phase 2 report, section 6.
+
+## 9. Sign-in with Google and Apple
+
+Both are off until their client id is set, and neither needs a secret on the server. The Phase 2 report, sections 10 and 11, has every step; in short:
+
+**Google**
+
+1. Google Cloud console, "Google Auth Platform": fill in **Branding** (name, support email, authorised domain, privacy policy link).
+2. **Clients → Create client → Web application**. Under **Authorized JavaScript origins** add the origin of the site, for example `https://www.example.org`. For a development machine add `http://localhost` and `http://localhost:5173`. No redirect URI is needed.
+3. Give the client id to the API and restart it:
+
+   ```bash
+   dotnet user-secrets set "Auth:External:Google:ClientId" "<client-id>.apps.googleusercontent.com"     # development
+   Auth__External__Google__ClientId=<client-id>.apps.googleusercontent.com                              # hosting
+   ```
+
+4. The login page shows "Continue with Google".
+
+**Apple** (needs the deployed site: Apple accepts neither `localhost` nor plain `http`)
+
+1. Apple Developer, "Certificates, Identifiers & Profiles" → **Identifiers**: an App ID with "Sign in with Apple" enabled must exist.
+2. **+ → Services IDs**: a description and an identifier such as `org.example.web`. Open it, select **Sign in with Apple**, **Configure**: choose the primary App ID; under **Website URLs** enter the host of the site as a domain (`www.example.org`) and its origin as a return URL (`https://www.example.org`). Save.
+3. Give the identifier to the API and restart it:
+
+   ```bash
+   Auth__External__Apple__ClientId=org.example.web
+   ```
+
+4. The login page shows "Continue with Apple".
+
+Neither provider was contacted during the verification; the flows ran against a local stand-in that signs tokens of the same format (Phase 2 report, 6.3).
+
+## 10. The assistant: connecting an AI provider
+
+```bash
+# an OpenAI-compatible service
+Ai__Provider=OpenAI
+Ai__OpenAI__ApiKey=<api-key>
+Ai__OpenAI__Model=<model-name>
+# Ai__OpenAI__BaseUrl=https://<service-host>/v1     only for a service other than OpenAI itself
+
+# or Anthropic
+Ai__Provider=Anthropic
+Ai__Anthropic__ApiKey=<api-key>
+Ai__Anthropic__Model=<model-name>
+```
+
+In development the same settings can be user secrets (`dotnet user-secrets set "Ai:Provider" "OpenAI"`, `"Ai:OpenAI:ApiKey"`, `"Ai:OpenAI:Model"`). Restart the API, then follow step 7 of 5.4. The key stays on the server; the dashboard shows the provider and the model only.
+
+Before opening the assistant to visitors, go through the eight questions of the Phase 2 report, section 9.4: no real model was connected during the verification, so how your model keeps to the rules is yours to check.

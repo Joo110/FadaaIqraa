@@ -43,6 +43,8 @@
   --border-color-primary: var(--color-primary);
   /* Gold darkened until small text in it is readable on white and ivory. */
   --text-color-gold-strong: color-mix(in srgb, var(--color-gold) 55%, var(--color-deep));
+  /* Gold lightened until small text in it is readable on the brand's dark green, which is the same in both themes. */
+  --text-color-gold-on-primary: color-mix(in srgb, var(--color-gold) 82%, #ffffff);
   --text-color-danger: var(--color-danger);
   --border-color-danger: var(--color-danger);
   --text-color-warning: var(--color-warning);

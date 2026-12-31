@@ -23,7 +23,9 @@
     "myQuestions": "내 질문",
     "admin": "관리 화면",
     "logout": "로그아웃",
-    "viewSite": "사이트 보기"
+    "viewSite": "사이트 보기",
+    "favorites": "내 즐겨찾기",
+    "following": "팔로우 중"
   },
   "footer": {
     "about": "생방송, 다시보기, 오디오 채널, 아카데미, 디지털 도서관을 한데 모은 하나의 플랫폼.",

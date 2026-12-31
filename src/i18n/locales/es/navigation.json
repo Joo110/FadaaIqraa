@@ -23,7 +23,9 @@
     "myQuestions": "Mis preguntas",
     "admin": "Panel de control",
     "logout": "Cerrar sesión",
-    "viewSite": "Ver el sitio"
+    "viewSite": "Ver el sitio",
+    "favorites": "Mis favoritos",
+    "following": "Siguiendo"
   },
   "footer": {
     "about": "Una sola plataforma que reúne emisión en directo, visionado a la carta, canales de audio, academias y bibliotecas digitales.",

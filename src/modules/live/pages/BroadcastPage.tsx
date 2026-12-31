@@ -5,6 +5,7 @@ import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useParams } from 'react-router-dom';
 
+import { PERMISSIONS, usePermissions } from '@/modules/authentication';
 import { VideoPlayer } from '@/shared/components/media/VideoPlayer';
 import { PageHero } from '@/shared/components/PageHero';
 import { QueryState } from '@/shared/components/QueryState';
@@ -13,6 +14,7 @@ import { useFormatters } from '@/shared/hooks/useFormatters';
 import { Badge, LinkButton } from '@/shared/ui';
 import { formatDuration } from '@/shared/utils/format';
 
+import { LiveChatPanel } from '../chat/LiveChatPanel';
 import { BroadcastStatusBadge } from '../components/BroadcastCard';
 import { liveKeys, useBroadcast, useBroadcastState } from '../hooks/useLive';
 import { liveStreamUrl } from '../services/liveService';
@@ -46,7 +48,10 @@ function BroadcastView({ broadcast }: { broadcast: LiveBroadcast }) {
   const { t } = useTranslation(['media', 'navigation', 'common']);
   const format = useFormatters();
   const queryClient = useQueryClient();
+  const permissions = usePermissions();
   const state = useBroadcastState(broadcast);
+  // The conversation is shown where comments are on, and to a moderator always, who is the one to switch them on.
+  const showChat = broadcast.chatEnabled || permissions.has(PERMISSIONS.liveModerate);
   const status = state.data?.status ?? broadcast.status;
   const source = state.data?.source ?? broadcast.source;
   const hasSignal = state.data?.hasSignal ?? false;
@@ -163,13 +168,23 @@ function BroadcastView({ broadcast }: { broadcast: LiveBroadcast }) {
         </div>
       </PageHero>
 
-      <div className="container-page flex flex-col gap-6 py-10 sm:py-14">
-        {status === 'Ended' && broadcast.recordingUrl ? <h2 className="text-2xl font-bold text-primary">{t('live.recordingTitle')}</h2> : null}
-        {picture}
-        {status === 'Ended' && broadcast.episodeSlug ? (
-          <LinkButton to={`/episodes/${encodeURIComponent(broadcast.episodeSlug)}`} variant="primary" className="self-start" icon={<Podcast aria-hidden="true" className="size-5" />}>
-            {t('live.openEpisode')}
-          </LinkButton>
+      <div className={showChat ? 'container-page grid gap-6 py-10 sm:py-14 lg:grid-cols-[minmax(0,2fr)_minmax(20rem,1fr)] lg:items-start' : 'container-page py-10 sm:py-14'}>
+        <div className="flex min-w-0 flex-col gap-6">
+          {status === 'Ended' && broadcast.recordingUrl ? <h2 className="text-2xl font-bold text-primary">{t('live.recordingTitle')}</h2> : null}
+          {picture}
+          {status === 'Ended' && broadcast.episodeSlug ? (
+            <LinkButton to={`/episodes/${encodeURIComponent(broadcast.episodeSlug)}`} variant="primary" className="self-start" icon={<Podcast aria-hidden="true" className="size-5" />}>
+              {t('live.openEpisode')}
+            </LinkButton>
+          ) : null}
+        </div>
+        {/* Beside the picture on a wide screen and as tall as the screen allows; under the picture on a narrow one. */}
+        {showChat ? (
+          <LiveChatPanel
+            broadcastId={broadcast.id}
+            phase={status === 'Live' ? 'live' : status === 'Ended' ? 'ended' : 'upcoming'}
+            className="h-[30rem] lg:sticky lg:top-24 lg:h-[min(40rem,calc(100dvh-8rem))]"
+          />
         ) : null}
       </div>
     </>

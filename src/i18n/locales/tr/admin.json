@@ -41,7 +41,8 @@
     "home": "Ana sayfa",
     "podcasts": "Podcastler",
     "podcastCategories": "Podcast kategorileri",
-    "live": "Canlı yayınlar"
+    "live": "Canlı yayınlar",
+    "assistant": "Asistan"
   },
   "dashboard": {
     "subtitle": "Platform veritabanından canlı rakamlar.",
@@ -561,7 +562,8 @@
       "Settings": "Ayarlar",
       "Media": "Medya kitaplığı",
       "Podcasts": "Podcastler",
-      "Live": "Canlı yayınlar"
+      "Live": "Canlı yayınlar",
+      "Assistant": "Asistan"
     },
     "permissionNames": {
       "dashboard_view": "Pano rakamlarını görüntüleme",
@@ -597,7 +599,10 @@
       "podcasts_publish": "Podcastleri ve bölümleri yayımlama, zamanlama, yayından kaldırma ve öne çıkarma",
       "live_view": "Canlı yayınları her durumda görüntüleme",
       "live_manage": "Canlı yayınları ekleme, düzenleme, zamanlama, gösterme ve silme",
-      "live_broadcast": "Stüdyodan yayına geçme ve yayını bitirme"
+      "live_broadcast": "Stüdyodan yayına geçme ve yayını bitirme",
+      "live_moderate": "Canlı yorumları yönetme: silme, sabitleme, kişileri kısıtlama ve yorumları açıp kapatma",
+      "assistant_view": "Asistanın ayarlarını, kaynaklarını ve kullanımını görüntüleme",
+      "assistant_manage": "Asistanı yönetme: ayarlar, onaylı kaynaklar ve dizinleme"
     }
   },
   "settings": {
@@ -610,7 +615,10 @@
       "branding": "Görsel kimlik",
       "contact": "İletişim",
       "social": "Sosyal medya hesapları",
-      "homepage": "Ana sayfa"
+      "homepage": "Ana sayfa",
+      "live": "Canlı yorumlar",
+      "prayer": "Namaz vakitleri",
+      "assistant": "Asistan"
     },
     "labels": {
       "platform_website": "Herkese açık site adresi",
@@ -639,7 +647,14 @@
       "platform_name": "Platformun adı",
       "platform_slogan": "Platformun sloganı",
       "homepage_hero_title": "Karşılama başlığı",
-      "homepage_hero_subtitle": "Karşılama alt başlığı"
+      "homepage_hero_subtitle": "Karşılama alt başlığı",
+      "live_chatBlockedWords": "Canlı yorumlarda reddedilen sözcükler, her satıra bir tane",
+      "prayer_tickerEnabled": "Namaz vakitleri şeridini ana menünün altında göster",
+      "prayer_adhanAudioUrl": "Namaz vaktinde çalınan ezan kaydının adresi",
+      "assistant_enabled": "Asistan ziyaretçilere yanıt verir",
+      "assistant_instructions": "Asistanın uyduğu ek yönergeler",
+      "assistant_dailyLimitMember": "Bir üyenin günde sorabileceği soru sayısı",
+      "assistant_dailyLimitGuest": "Bir ziyaretçinin günde sorabileceği soru sayısı (0, asistanı ziyaretçilere kapatır)"
     },
     "localized": {
       "title": "Başka dillerdeki metinler",
@@ -744,7 +759,9 @@
     "noPodcasts": "Önce bir podcast oluşturun, ardından kaydı onun bölümlerinden birine dönüştürün.",
     "openEpisode": "Bölümü aç",
     "deleteRecording": "Kaydı sil",
-    "deleteRecordingBody": "“{{name}}” yayınının kaydı silinsin mi? Bu işlem geri alınamaz."
+    "deleteRecordingBody": "“{{name}}” yayınının kaydı silinsin mi? Bu işlem geri alınamaz.",
+    "chatEnabled": "İzleyicilerin yorum yapmasına izin ver",
+    "chatHint": "Giriş yapmış izleyiciler görüntünün yanında yazabilir. Bir moderatör bunu yayın sırasında açıp kapatabilir."
   },
   "studio": {
     "subtitle": "Bu cihazın kamerasından ve mikrofonundan yayın yapın. Yayında olduğunuz sürece bu sayfayı açık tutun.",
@@ -806,5 +823,92 @@
     "recordingReady": "Kayıt hazır ({{duration}}).",
     "noRecording": "Bu yayın kaydedilmedi.",
     "externalNotice": "Bu yayın harici bir akış gösteriyor, bu yüzden stüdyosu yok. Buradan yayın yapmak için kaynağını stüdyo kamerasına çevirin."
+  },
+  "assistant": {
+    "subtitle": "Asistanın yanıt verip vermediği, yanıtladığı kaynaklar ve ne kadar kullanıldığı.",
+    "settingsTitle": "Çalışma",
+    "providerMissing": "Sunucuda yapılandırılmış bir yapay zekâ sağlayıcısı yok; bu yüzden asistan yanıt veremez. Sağlayıcıyı, anahtarını ve modelini sunucu yapılandırmasında belirleyin.",
+    "provider": "Sağlayıcı",
+    "model": "Model",
+    "notConfigured": "Yapılandırılmadı",
+    "answering": "Ziyaretçilere yanıt verme",
+    "on": "Açık",
+    "off": "Kapalı",
+    "expansion": "Modelin önerdiği arama sözcükleri",
+    "testProvider": "Sağlayıcıyı dene",
+    "testPassed": "Sağlayıcı {{milliseconds}} ms içinde yanıt verdi.",
+    "testFailed": "Sağlayıcı yanıt vermedi.",
+    "enabled": "Asistan ziyaretçilere yanıt verir",
+    "enabledHint": "Kapalıyken asistanın düğmesi sitede gösterilmez.",
+    "limitMember": "Bir üyenin günde sorabileceği soru sayısı",
+    "limitGuest": "Bir ziyaretçinin günde sorabileceği soru sayısı",
+    "limitGuestHint": "0, asistanı giriş yapmamış ziyaretçilere kapatır.",
+    "instructions": "Ek yönergeler",
+    "instructionsHint": "Her yanıtta, sabit kurallardan sonra uygulanır: yalnızca onaylı kaynaklardan yanıt vermek, kaynakları belirtmek ve fetva vermemek.",
+    "saved": "Asistan ayarları kaydedildi",
+    "knowledgeTitle": "Bilgi tabanı",
+    "sourcesCount": "Kaynaklar",
+    "sourcesUsed": "Kullanılıyor",
+    "sourcesIndexed": "Dizinlendi",
+    "sourcesWaiting": "Dizinlenmeyi bekliyor",
+    "sourcesFailed": "Başarısız",
+    "passages": "Bölümler",
+    "sourcesTitle": "Onaylı kaynaklar",
+    "sourcesHint": "Asistan dinî soruları yalnızca bu kaynaklardan yanıtlar ve her yanıtta kaynağı belirtir.",
+    "addSource": "Kaynak ekle",
+    "editSource": "Kaynağı düzenle",
+    "searchSources": "Kaynaklarda ara",
+    "noSources": "Henüz kaynak yok",
+    "noSourcesHint": "Bir kaynak eklenene kadar asistan, ziyaretçilere güvenilir bir kaynağı olmadığını söyler.",
+    "status": "Durum",
+    "statuses": {
+      "Pending": "Bekliyor",
+      "Indexing": "Dizinleniyor",
+      "Indexed": "Dizinlendi",
+      "Failed": "Başarısız"
+    },
+    "notUsed": "Kullanılmıyor",
+    "language": "Dil",
+    "updated": "Güncellendi",
+    "author": "Yazar",
+    "referenceUrl": "Kaynağın adresi",
+    "referenceUrlHint": "Ziyaretçilere kaynağın bağlantısı olarak gösterilir.",
+    "file": "Belge",
+    "replaceFile": "Belgeyi değiştir",
+    "fileHint": "Kabul edilen: {{extensions}}, en çok {{megabytes}} MB.",
+    "fileTooLarge": "Belge {{megabytes}} MB’den büyük.",
+    "text": "Veya metni buraya yazın",
+    "replaceText": "Metni değiştir",
+    "textHint": "Belge seçilmediğinde kullanılır.",
+    "sourceNeedsContent": "Bir belge seçin veya kaynağın metnini yazın.",
+    "sourceNotice": "Yalnızca platformun incelediği ve onayladığı metinleri ekleyin: asistan bunları ziyaretçilere güvenilir olarak aktarır.",
+    "sourceEnabled": "Bu kaynağı yanıtlarda kullan",
+    "sourceEnabledHint": "Kullanılmayan bir kaynak burada kalır ve ondan alıntı yapılmaz.",
+    "sourceAdded": "Kaynak eklendi ve dizinlenecek",
+    "sourceSaved": "Kaynak kaydedildi",
+    "sourceDeleted": "Kaynak silindi",
+    "deleteSourceTitle": "Kaynak silinsin mi?",
+    "deleteSourceBody": "“{{title}}” ve bölümleri kaldırılır; asistan artık ondan yanıt vermez.",
+    "reindex": "Yeniden dizinle",
+    "reindexAll": "Tümünü yeniden dizinle",
+    "reindexQueued": "Dizinleme sıraya alındı",
+    "preview": "Önizleme",
+    "characters": "Karakter",
+    "indexedAt": "Dizinlenme zamanı",
+    "textStart": "Metnin başı",
+    "firstPassages": "İlk bölümler",
+    "usageTitle": "Kullanım",
+    "period": "Dönem",
+    "lastDays": "Son {{days}} gün",
+    "day": "Gün",
+    "questions": "Sorular",
+    "members": "Üyeler (soru / kişi)",
+    "guests": "Ziyaretçiler (soru / kişi)",
+    "refused": "Sınırda reddedilen",
+    "tokens": "Jetonlar (giren / çıkan)",
+    "inputTokens": "Gönderilen jetonlar",
+    "outputTokens": "Alınan jetonlar",
+    "noUsage": "Bu dönemde soru yok",
+    "usageHint": "Burada yalnızca sayılar tutulur. İnsanların ne sorduğunu yalnızca kendileri görür."
   }
 }

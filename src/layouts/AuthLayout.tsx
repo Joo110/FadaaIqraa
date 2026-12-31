@@ -4,6 +4,7 @@ import { Link, Outlet } from 'react-router-dom';
 
 import logoFull240 from '@/assets/images/logo-full-240.webp';
 import logoFull416 from '@/assets/images/logo-full-416.webp';
+import { AssistantWidget } from '@/modules/assistant/AssistantWidget';
 import { usePlatformIdentity } from '@/modules/platform/hooks/usePlatform';
 import { LanguageSelector } from '@/shared/components/LanguageSelector';
 import { ThemeSelector } from '@/shared/components/ThemeSelector';
@@ -52,6 +53,7 @@ export function AuthLayout() {
           </div>
         </main>
       </div>
+      <AssistantWidget />
     </div>
   );
 }

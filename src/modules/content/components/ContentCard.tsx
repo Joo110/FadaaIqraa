@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 
 import { useCurrentLanguage } from '@/i18n/useLanguages';
+import { FavoriteButton } from '@/modules/favorites/components/LibraryButtons';
 import { contentTextAttributes } from '@/shared/components/ContentLanguage';
 import { PatternArt } from '@/shared/components/PatternArt';
 import { leadingImagePriority, RailImages, SmartImage } from '@/shared/components/SmartImage';
@@ -77,11 +78,14 @@ export function ContentCard({ item, tone = 'light', imagePriority }: ContentCard
         </span>
       ) : null}
       <div className="flex flex-1 flex-col gap-2 p-4">
-        <h3 {...text} className={cn('line-clamp-2 text-lg font-bold leading-8', dark ? 'text-white' : 'text-primary')}>
-          <Link to={`/content/${encodeURIComponent(item.slug)}`} className="after:absolute after:inset-0 after:rounded-2xl">
-            {item.title}
-          </Link>
-        </h3>
+        <div className="flex items-start gap-2">
+          <h3 {...text} className={cn('line-clamp-2 min-w-0 flex-1 text-lg font-bold leading-8', dark ? 'text-white' : 'text-primary')}>
+            <Link to={`/content/${encodeURIComponent(item.slug)}`} className="after:absolute after:inset-0 after:rounded-2xl">
+              {item.title}
+            </Link>
+          </h3>
+          <FavoriteButton type="Content" targetId={item.id} name={item.title} tone={tone} />
+        </div>
         {item.summary ? (
           <p {...text} className={cn('line-clamp-2 text-base', dark ? 'text-on-deep-muted' : 'text-ink-muted')}>
             {item.summary}

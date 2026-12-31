@@ -4,6 +4,7 @@ import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useParams } from 'react-router-dom';
 
+import { FavoriteButton } from '@/modules/favorites/components/LibraryButtons';
 import { BroadcastGrid } from '@/modules/live/components/BroadcastCard';
 import { AudioPlayer } from '@/shared/components/media/AudioPlayer';
 import { VideoPlayer } from '@/shared/components/media/VideoPlayer';
@@ -250,6 +251,7 @@ function PodcastView({ podcast }: { podcast: Podcast }) {
         title={podcast.title}
         subtitle={podcast.description}
         breadcrumbs={[{ label: t('navigation:main.home'), to: '/' }, { label: t('podcasts.title'), to: '/podcasts' }, { label: podcast.title }]}
+        actions={<FavoriteButton variant="full" tone="dark" type="Podcast" targetId={podcast.id} name={podcast.title} />}
         eyebrow={
           <>
             <Badge tone="onDeep" icon={<PodcastIcon aria-hidden="true" className="size-4" />}>
@@ -347,6 +349,7 @@ function EpisodeView({ episode }: { episode: Episode }) {
           { label: episode.podcastTitle, to: `/podcasts/${encodeURIComponent(episode.podcastSlug)}` },
           { label: episode.title },
         ]}
+        actions={<FavoriteButton variant="full" tone="dark" type="Episode" targetId={episode.id} name={episode.title} />}
         eyebrow={
           <>
             <Badge tone="onDeep" icon={<Icon aria-hidden="true" className="size-4" />}>

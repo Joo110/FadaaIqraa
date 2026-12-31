@@ -41,7 +41,8 @@
     "home": "Početna stranica",
     "podcasts": "Podcasti",
     "podcastCategories": "Kategorije podcasta",
-    "live": "Prijenosi uživo"
+    "live": "Prijenosi uživo",
+    "assistant": "Asistent"
   },
   "dashboard": {
     "subtitle": "Aktuelni pokazatelji iz baze podataka platforme.",
@@ -561,7 +562,8 @@
       "Settings": "Postavke",
       "Media": "Medijska biblioteka",
       "Podcasts": "Podcasti",
-      "Live": "Prijenosi uživo"
+      "Live": "Prijenosi uživo",
+      "Assistant": "Asistent"
     },
     "permissionNames": {
       "dashboard_view": "Pregled pokazatelja informativne ploče",
@@ -597,7 +599,10 @@
       "podcasts_publish": "Objavljivanje, zakazivanje, povlačenje i izdvajanje podcasta i epizoda",
       "live_view": "Pregled prijenosa uživo u svakom stanju",
       "live_manage": "Dodavanje, uređivanje, zakazivanje, prikazivanje i brisanje prijenosa uživo",
-      "live_broadcast": "Izlazak u eter i završavanje prijenosa iz studija"
+      "live_broadcast": "Izlazak u eter i završavanje prijenosa iz studija",
+      "live_moderate": "Moderiranje komentara uživo: brisanje, prikvačivanje, ograničavanje osoba te uključivanje ili isključivanje komentara",
+      "assistant_view": "Pregled postavki, izvora i korištenja asistenta",
+      "assistant_manage": "Upravljanje asistentom: postavke, odobreni izvori i indeksiranje"
     }
   },
   "settings": {
@@ -610,7 +615,10 @@
       "branding": "Vizuelni identitet",
       "contact": "Kontakt",
       "social": "Računi na društvenim mrežama",
-      "homepage": "Početna stranica"
+      "homepage": "Početna stranica",
+      "live": "Komentari uživo",
+      "prayer": "Namaska vremena",
+      "assistant": "Asistent"
     },
     "labels": {
       "platform_website": "Adresa javne web-stranice",
@@ -639,7 +647,14 @@
       "platform_name": "Naziv platforme",
       "platform_slogan": "Slogan platforme",
       "homepage_hero_title": "Naslov glavnog banera",
-      "homepage_hero_subtitle": "Podnaslov glavnog banera"
+      "homepage_hero_subtitle": "Podnaslov glavnog banera",
+      "live_chatBlockedWords": "Riječi koje se odbijaju u komentarima uživo, po jedna u redu",
+      "prayer_tickerEnabled": "Prikaži traku s namaskim vremenima ispod glavnog menija",
+      "prayer_adhanAudioUrl": "Adresa snimka ezana koji se pušta u vrijeme namaza",
+      "assistant_enabled": "Asistent odgovara posjetiocima",
+      "assistant_instructions": "Dodatne smjernice kojih se asistent pridržava",
+      "assistant_dailyLimitMember": "Broj pitanja koja član može postaviti dnevno",
+      "assistant_dailyLimitGuest": "Broj pitanja koja posjetilac može postaviti dnevno (0 zatvara asistenta za posjetioce)"
     },
     "localized": {
       "title": "Tekstovi na drugim jezicima",
@@ -744,7 +759,9 @@
     "noPodcasts": "Najprije kreirajte podcast, a zatim pretvorite snimak u jednu od njegovih epizoda.",
     "openEpisode": "Otvori epizodu",
     "deleteRecording": "Izbriši snimak",
-    "deleteRecordingBody": "Izbrisati snimak prijenosa „{{name}}“? Ova radnja se ne može poništiti."
+    "deleteRecordingBody": "Izbrisati snimak prijenosa „{{name}}“? Ova radnja se ne može poništiti.",
+    "chatEnabled": "Dozvoli gledaocima da komentarišu",
+    "chatHint": "Prijavljeni gledaoci mogu pisati pored slike. Moderator to može uključiti i isključiti tokom prijenosa."
   },
   "studio": {
     "subtitle": "Emitujte s kamere i mikrofona ovog uređaja. Držite ovu stranicu otvorenom sve dok ste u eteru.",
@@ -806,5 +823,92 @@
     "recordingReady": "Snimak je spreman ({{duration}}).",
     "noRecording": "Ovaj prijenos nije sniman.",
     "externalNotice": "Ovaj prijenos prikazuje vanjski tok, pa nema studio. Prebacite mu izvor na studijsku kameru da biste emitovali odavde."
+  },
+  "assistant": {
+    "subtitle": "Da li asistent odgovara, iz kojih izvora odgovara i koliko se koristi.",
+    "settingsTitle": "Rad",
+    "providerMissing": "Na serveru nije podešen pružalac umjetne inteligencije, pa asistent ne može odgovarati. Postavite pružaoca, njegov ključ i model u konfiguraciji servera.",
+    "provider": "Pružalac",
+    "model": "Model",
+    "notConfigured": "Nije podešeno",
+    "answering": "Odgovara posjetiocima",
+    "on": "Uključeno",
+    "off": "Isključeno",
+    "expansion": "Riječi za pretragu koje predlaže model",
+    "testProvider": "Isprobaj pružaoca",
+    "testPassed": "Pružalac je odgovorio za {{milliseconds}} ms.",
+    "testFailed": "Pružalac nije odgovorio.",
+    "enabled": "Asistent odgovara posjetiocima",
+    "enabledHint": "Kada je isključeno, dugme asistenta ne prikazuje se na stranici.",
+    "limitMember": "Broj pitanja koja član može postaviti dnevno",
+    "limitGuest": "Broj pitanja koja posjetilac može postaviti dnevno",
+    "limitGuestHint": "0 zatvara asistenta za posjetioce koji nisu prijavljeni.",
+    "instructions": "Dodatne smjernice",
+    "instructionsHint": "Primjenjuju se u svakom odgovoru, nakon stalnih pravila: odgovarati samo iz odobrenih izvora, navoditi ih i ne izdavati fetve.",
+    "saved": "Postavke asistenta su sačuvane",
+    "knowledgeTitle": "Baza znanja",
+    "sourcesCount": "Reference",
+    "sourcesUsed": "U upotrebi",
+    "sourcesIndexed": "Indeksirano",
+    "sourcesWaiting": "Čeka indeksiranje",
+    "sourcesFailed": "Neuspjelo",
+    "passages": "Odlomci",
+    "sourcesTitle": "Odobreni izvori",
+    "sourcesHint": "Asistent na vjerska pitanja odgovara samo iz ovih izvora i uz svaki odgovor navodi izvor.",
+    "addSource": "Dodaj izvor",
+    "editSource": "Uredi izvor",
+    "searchSources": "Pretraži izvore",
+    "noSources": "Još nema izvora",
+    "noSourcesHint": "Dok se ne doda izvor, asistent posjetiocima govori da nema pouzdan izvor.",
+    "status": "Status",
+    "statuses": {
+      "Pending": "Čeka",
+      "Indexing": "Indeksira se",
+      "Indexed": "Indeksirano",
+      "Failed": "Neuspjelo"
+    },
+    "notUsed": "Nije u upotrebi",
+    "language": "Jezik",
+    "updated": "Ažurirano",
+    "author": "Autor",
+    "referenceUrl": "Adresa izvora",
+    "referenceUrlHint": "Prikazuje se posjetiocima kao link izvora.",
+    "file": "Dokument",
+    "replaceFile": "Zamijeni dokument",
+    "fileHint": "Prihvata se: {{extensions}}, do {{megabytes}} MB.",
+    "fileTooLarge": "Dokument je veći od {{megabytes}} MB.",
+    "text": "Ili ovdje napišite tekst",
+    "replaceText": "Zamijeni tekst",
+    "textHint": "Koristi se kada nije odabran dokument.",
+    "sourceNeedsContent": "Odaberite dokument ili napišite tekst izvora.",
+    "sourceNotice": "Dodajte samo tekstove koje je platforma pregledala i odobrila: asistent ih posjetiocima navodi kao pouzdane.",
+    "sourceEnabled": "Koristi ovaj izvor u odgovorima",
+    "sourceEnabledHint": "Izvor koji nije u upotrebi ostaje ovdje i ne navodi se.",
+    "sourceAdded": "Izvor je dodan i bit će indeksiran",
+    "sourceSaved": "Izvor je sačuvan",
+    "sourceDeleted": "Izvor je izbrisan",
+    "deleteSourceTitle": "Izbrisati izvor?",
+    "deleteSourceBody": "„{{title}}” i njegovi odlomci se uklanjaju, a asistent više ne odgovara iz njega.",
+    "reindex": "Ponovo indeksiraj",
+    "reindexAll": "Ponovo indeksiraj sve",
+    "reindexQueued": "Indeksiranje je stavljeno u red čekanja",
+    "preview": "Pregled",
+    "characters": "Znakova",
+    "indexedAt": "Indeksirano",
+    "textStart": "Početak teksta",
+    "firstPassages": "Prvi odlomci",
+    "usageTitle": "Upotreba",
+    "period": "Period",
+    "lastDays": "Posljednjih {{days}} dana",
+    "day": "Dan",
+    "questions": "Pitanja",
+    "members": "Članovi (pitanja / osobe)",
+    "guests": "Posjetioci (pitanja / osobe)",
+    "refused": "Odbijeno na ograničenju",
+    "tokens": "Tokeni (ulaz / izlaz)",
+    "inputTokens": "Poslani tokeni",
+    "outputTokens": "Primljeni tokeni",
+    "noUsage": "Nema pitanja u ovom periodu",
+    "usageHint": "Ovdje se čuvaju samo brojevi. Ono što ljudi pitaju vidljivo je samo njima."
   }
 }

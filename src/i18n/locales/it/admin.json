@@ -41,7 +41,8 @@
     "home": "Pagina iniziale",
     "podcasts": "Podcast",
     "podcastCategories": "Categorie dei podcast",
-    "live": "Dirette"
+    "live": "Dirette",
+    "assistant": "Assistente"
   },
   "dashboard": {
     "subtitle": "Dati in tempo reale dal database della piattaforma.",
@@ -561,7 +562,8 @@
       "Settings": "Impostazioni",
       "Media": "Libreria multimediale",
       "Podcasts": "Podcast",
-      "Live": "Dirette"
+      "Live": "Dirette",
+      "Assistant": "Assistente"
     },
     "permissionNames": {
       "dashboard_view": "Visualizzare i dati del quadro riepilogativo",
@@ -597,7 +599,10 @@
       "podcasts_publish": "Pubblicare, programmare, ritirare e mettere in evidenza podcast ed episodi",
       "live_view": "Vedere le dirette in qualsiasi stato",
       "live_manage": "Aggiungere, modificare, programmare, mostrare ed eliminare le dirette",
-      "live_broadcast": "Andare in onda e terminare una diretta dallo studio"
+      "live_broadcast": "Andare in onda e terminare una diretta dallo studio",
+      "live_moderate": "Moderare i commenti in diretta: eliminare, fissare, limitare le persone e attivare o disattivare i commenti",
+      "assistant_view": "Vedere impostazioni, fonti e utilizzo dell’assistente",
+      "assistant_manage": "Gestire l’assistente: impostazioni, fonti approvate e indicizzazione"
     }
   },
   "settings": {
@@ -610,7 +615,10 @@
       "branding": "Identità visiva",
       "contact": "Contatti",
       "social": "Account social",
-      "homepage": "Pagina iniziale"
+      "homepage": "Pagina iniziale",
+      "live": "Commenti in diretta",
+      "prayer": "Orari di preghiera",
+      "assistant": "Assistente"
     },
     "labels": {
       "platform_website": "Indirizzo del sito pubblico",
@@ -639,7 +647,14 @@
       "platform_name": "Nome della piattaforma",
       "platform_slogan": "Motto della piattaforma",
       "homepage_hero_title": "Titolo del banner principale",
-      "homepage_hero_subtitle": "Sottotitolo del banner principale"
+      "homepage_hero_subtitle": "Sottotitolo del banner principale",
+      "live_chatBlockedWords": "Parole rifiutate nei commenti in diretta, una per riga",
+      "prayer_tickerEnabled": "Mostra la barra degli orari di preghiera sotto il menu principale",
+      "prayer_adhanAudioUrl": "Indirizzo della registrazione dell’adhan riprodotta all’ora della preghiera",
+      "assistant_enabled": "L’assistente risponde ai visitatori",
+      "assistant_instructions": "Indicazioni aggiuntive seguite dall’assistente",
+      "assistant_dailyLimitMember": "Domande che un membro può porre ogni giorno",
+      "assistant_dailyLimitGuest": "Domande che un visitatore può porre ogni giorno (0 chiude l’assistente ai visitatori)"
     },
     "localized": {
       "title": "Testi in altre lingue",
@@ -744,7 +759,9 @@
     "noPodcasts": "Crea prima un podcast, poi trasforma la registrazione in uno dei suoi episodi.",
     "openEpisode": "Apri l’episodio",
     "deleteRecording": "Elimina la registrazione",
-    "deleteRecordingBody": "Eliminare la registrazione di «{{name}}»? L’azione non può essere annullata."
+    "deleteRecordingBody": "Eliminare la registrazione di «{{name}}»? L’azione non può essere annullata.",
+    "chatEnabled": "Consenti agli spettatori di commentare",
+    "chatHint": "Gli spettatori che hanno effettuato l’accesso possono scrivere accanto all’immagine. Un moderatore può attivarlo e disattivarlo durante la diretta."
   },
   "studio": {
     "subtitle": "Trasmetti dalla telecamera e dal microfono di questo dispositivo. Tieni aperta questa pagina finché sei in onda.",
@@ -806,5 +823,92 @@
     "recordingReady": "La registrazione è pronta ({{duration}}).",
     "noRecording": "Questa diretta non è stata registrata.",
     "externalNotice": "Questa diretta mostra un flusso esterno, quindi non ha uno studio. Imposta la telecamera dello studio come sorgente per trasmettere da qui."
+  },
+  "assistant": {
+    "subtitle": "Se l’assistente risponde, i riferimenti da cui risponde e quanto viene usato.",
+    "settingsTitle": "Funzionamento",
+    "providerMissing": "Sul server non è configurato alcun fornitore di IA, quindi l’assistente non può rispondere. Imposta il fornitore, la sua chiave e il suo modello nella configurazione del server.",
+    "provider": "Fornitore",
+    "model": "Modello",
+    "notConfigured": "Non configurato",
+    "answering": "Risposta ai visitatori",
+    "on": "Attiva",
+    "off": "Disattiva",
+    "expansion": "Parole di ricerca suggerite dal modello",
+    "testProvider": "Prova il fornitore",
+    "testPassed": "Il fornitore ha risposto in {{milliseconds}} ms.",
+    "testFailed": "Il fornitore non ha risposto.",
+    "enabled": "L’assistente risponde ai visitatori",
+    "enabledHint": "Quando è disattivato, il pulsante dell’assistente non viene mostrato sul sito.",
+    "limitMember": "Domande che un membro può porre ogni giorno",
+    "limitGuest": "Domande che un visitatore può porre ogni giorno",
+    "limitGuestHint": "0 chiude l’assistente ai visitatori che non hanno effettuato l’accesso.",
+    "instructions": "Indicazioni aggiuntive",
+    "instructionsHint": "Seguite in ogni risposta, dopo le regole fisse: rispondere solo dalle fonti approvate, citarle e non emettere pareri.",
+    "saved": "Le impostazioni dell’assistente sono state salvate",
+    "knowledgeTitle": "Base di conoscenza",
+    "sourcesCount": "Riferimenti",
+    "sourcesUsed": "In uso",
+    "sourcesIndexed": "Indicizzati",
+    "sourcesWaiting": "In attesa di indicizzazione",
+    "sourcesFailed": "Non riusciti",
+    "passages": "Passaggi",
+    "sourcesTitle": "Riferimenti approvati",
+    "sourcesHint": "L’assistente risponde alle domande religiose solo da questi riferimenti e cita il riferimento in ogni risposta.",
+    "addSource": "Aggiungi un riferimento",
+    "editSource": "Modifica il riferimento",
+    "searchSources": "Cerca nei riferimenti",
+    "noSources": "Ancora nessun riferimento",
+    "noSourcesHint": "Finché non viene aggiunto un riferimento, l’assistente dice ai visitatori di non avere una fonte affidabile.",
+    "status": "Stato",
+    "statuses": {
+      "Pending": "In attesa",
+      "Indexing": "In indicizzazione",
+      "Indexed": "Indicizzati",
+      "Failed": "Non riusciti"
+    },
+    "notUsed": "Non in uso",
+    "language": "Lingua",
+    "updated": "Aggiornato",
+    "author": "Autore",
+    "referenceUrl": "Indirizzo del riferimento",
+    "referenceUrlHint": "Mostrato ai visitatori come link della fonte.",
+    "file": "Documento",
+    "replaceFile": "Sostituisci il documento",
+    "fileHint": "Accettati: {{extensions}}, fino a {{megabytes}} MB.",
+    "fileTooLarge": "Il documento supera {{megabytes}} MB.",
+    "text": "Oppure scrivi qui il testo",
+    "replaceText": "Sostituisci il testo",
+    "textHint": "Usato quando non è scelto alcun documento.",
+    "sourceNeedsContent": "Scegli un documento o scrivi il testo del riferimento.",
+    "sourceNotice": "Aggiungi solo testi che la piattaforma ha rivisto e approvato: l’assistente li cita ai visitatori come affidabili.",
+    "sourceEnabled": "Usa questo riferimento nelle risposte",
+    "sourceEnabledHint": "Un riferimento non in uso resta qui e non viene citato.",
+    "sourceAdded": "Il riferimento è stato aggiunto e sarà indicizzato",
+    "sourceSaved": "Il riferimento è stato salvato",
+    "sourceDeleted": "Il riferimento è stato eliminato",
+    "deleteSourceTitle": "Eliminare il riferimento?",
+    "deleteSourceBody": "«{{title}}» e i suoi passaggi vengono rimossi, e l’assistente non risponde più a partire da esso.",
+    "reindex": "Indicizza di nuovo",
+    "reindexAll": "Indicizza tutto di nuovo",
+    "reindexQueued": "L’indicizzazione è stata messa in coda",
+    "preview": "Anteprima",
+    "characters": "Caratteri",
+    "indexedAt": "Indicizzato il",
+    "textStart": "Inizio del testo",
+    "firstPassages": "Primi passaggi",
+    "usageTitle": "Utilizzo",
+    "period": "Periodo",
+    "lastDays": "Ultimi {{days}} giorni",
+    "day": "Giorno",
+    "questions": "Domande",
+    "members": "Membri (domande / persone)",
+    "guests": "Visitatori (domande / persone)",
+    "refused": "Rifiutate al limite",
+    "tokens": "Token (ingresso / uscita)",
+    "inputTokens": "Token inviati",
+    "outputTokens": "Token ricevuti",
+    "noUsage": "Nessuna domanda in questo periodo",
+    "usageHint": "Qui si conservano solo numeri. Ciò che le persone chiedono è visibile soltanto a loro."
   }
 }

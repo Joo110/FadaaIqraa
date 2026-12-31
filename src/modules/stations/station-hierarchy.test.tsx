@@ -318,6 +318,7 @@ function details(overrides: Partial<StationDetails>): StationDetails {
     subchannels: [],
     links: [],
     totalViews: 0,
+    followersCount: 0,
     languages: [],
     ...overrides,
   };

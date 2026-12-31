@@ -41,7 +41,8 @@
     "home": "Bogga hore",
     "podcasts": "Podkaastyo",
     "podcastCategories": "Qaybaha podkaastka",
-    "live": "Baahinno toos ah"
+    "live": "Baahinno toos ah",
+    "assistant": "Kaaliye"
   },
   "dashboard": {
     "subtitle": "Tirooyin waqtiga dhabta ah oo ka socda keydka xogta ee madasha.",
@@ -561,7 +562,8 @@
       "Settings": "Dejinno",
       "Media": "Maktabadda sawirrada",
       "Podcasts": "Podkaastyo",
-      "Live": "Baahinno toos ah"
+      "Live": "Baahinno toos ah",
+      "Assistant": "Kaaliye"
     },
     "permissionNames": {
       "dashboard_view": "Eeg tirooyinka guddiga xogta",
@@ -597,7 +599,10 @@
       "podcasts_publish": "Daabicidda, jadwalaynta, ka noqoshada daabicidda iyo xulidda podkaastyada iyo qaybaha",
       "live_view": "Daawashada baahinnada tooska ah xaalad kasta",
       "live_manage": "Ku darista, wax-ka-beddelka, jadwalaynta, muujinta iyo tirtiridda baahinnada tooska ah",
-      "live_broadcast": "Hawada gelista iyo dhammaynta baahinta ee istuudiyaha"
+      "live_broadcast": "Hawada gelista iyo dhammaynta baahinta ee istuudiyaha",
+      "live_moderate": "Dhexdhexaadinta faallooyinka tooska ah: tirtirid, dhejin, xaddididda dadka iyo shidista ama daminta faallooyinka",
+      "assistant_view": "Aragtida dejinta, ilaha iyo isticmaalka kaaliyaha",
+      "assistant_manage": "Maamulka kaaliyaha: dejinta, ilaha la ansixiyay iyo tusmaynta"
     }
   },
   "settings": {
@@ -610,7 +615,10 @@
       "branding": "Aqoonsiga muuqaalka",
       "contact": "Xiriir",
       "social": "Akoonnada baraha bulshada",
-      "homepage": "Bogga hore"
+      "homepage": "Bogga hore",
+      "live": "Faallooyinka tooska ah",
+      "prayer": "Waqtiyada salaadda",
+      "assistant": "Kaaliye"
     },
     "labels": {
       "platform_website": "Cinwaanka degelka dadweynaha",
@@ -639,7 +647,14 @@
       "platform_name": "Magaca madasha",
       "platform_slogan": "Halku-dhegga madasha",
       "homepage_hero_title": "Cinwaanka muuqaalka hore",
-      "homepage_hero_subtitle": "Cinwaan-hoosaadka muuqaalka hore"
+      "homepage_hero_subtitle": "Cinwaan-hoosaadka muuqaalka hore",
+      "live_chatBlockedWords": "Ereyada laga diido faallooyinka tooska ah, midkiiba sadar",
+      "prayer_tickerEnabled": "Ku muuji xariijinta waqtiyada salaadda liiska ugu weyn hoostiisa",
+      "prayer_adhanAudioUrl": "Cinwaanka duubista aadaanka ee la daaro waqtiga salaadda",
+      "assistant_enabled": "Kaaliyuhu wuu u jawaabaa booqdayaasha",
+      "assistant_instructions": "Tilmaamo dheeraad ah oo uu kaaliyuhu raaco",
+      "assistant_dailyLimitMember": "Su'aalaha uu xubin weydiin karo maalintii",
+      "assistant_dailyLimitGuest": "Su'aalaha uu booqde weydiin karo maalintii (0 wuxuu kaaliyaha ka xiraa booqdayaasha)"
     },
     "localized": {
       "title": "Qoraallo luqado kale ah",
@@ -744,7 +759,9 @@
     "noPodcasts": "Marka hore samee podkaast, ka dibna duubista u beddel mid ka mid ah qaybihiisa.",
     "openEpisode": "Fur qaybta",
     "deleteRecording": "Tirtir duubista",
-    "deleteRecordingBody": "Ma la tirtiraa duubista “{{name}}”? Tallaabadan dib looma celin karo."
+    "deleteRecordingBody": "Ma la tirtiraa duubista “{{name}}”? Tallaabadan dib looma celin karo.",
+    "chatEnabled": "U oggolow daawadayaasha inay faalleeyaan",
+    "chatHint": "Daawadayaasha soo galay waxay wax ku qori karaan sawirka dhiniciisa. Dhexdhexaadiye ayaa shidi kara oo damin kara inta baahintu socoto."
   },
   "studio": {
     "subtitle": "Ka baahi kamaradda iyo makarafoonka qalabkan. Boggan furnaan u daa inta aad hawada ku jirto.",
@@ -806,5 +823,92 @@
     "recordingReady": "Duubistu waa diyaar ({{duration}}).",
     "noRecording": "Baahintan lama duubin.",
     "externalNotice": "Baahintani waxay muujinaysaa qulqul dibadda ah, sidaa darteed istuudiyo ma leh. Isheeda u beddel kamaradda istuudiyaha si aad halkan uga baahiso."
+  },
+  "assistant": {
+    "subtitle": "In kaaliyuhu jawaabo iyo in kale, tixraacyada uu ka jawaabo iyo inta la isticmaalo.",
+    "settingsTitle": "Shaqaynta",
+    "providerMissing": "Bixiye garaadka macmalka ah lagama habayn serverka, sidaas darteed kaaliyuhu ma jawaabi karo. Ku deji bixiyaha, furihiisa iyo moodeelkiisa habaynta serverka.",
+    "provider": "Bixiye",
+    "model": "Moodeel",
+    "notConfigured": "Lama habayn",
+    "answering": "U jawaabidda booqdayaasha",
+    "on": "Shidan",
+    "off": "Dansan",
+    "expansion": "Ereyada raadinta ee uu moodeelku soo jeediyo",
+    "testProvider": "Tijaabi bixiyaha",
+    "testPassed": "Bixiyuhu wuxuu ku jawaabay {{milliseconds}} ms.",
+    "testFailed": "Bixiyuhu ma jawaabin.",
+    "enabled": "Kaaliyuhu wuu u jawaabaa booqdayaasha",
+    "enabledHint": "Marka la damiyo, badhanka kaaliyaha laguma muujiyo bogga.",
+    "limitMember": "Su'aalaha uu xubin weydiin karo maalintii",
+    "limitGuest": "Su'aalaha uu booqde weydiin karo maalintii",
+    "limitGuestHint": "0 wuxuu kaaliyaha ka xiraa booqdayaasha aan soo gelin.",
+    "instructions": "Tilmaamo dheeraad ah",
+    "instructionsHint": "Waxaa lagu raacaa jawaab kasta, ka dib xeerarka go'an: in laga jawaabo ilaha la ansixiyay oo keliya, in la xuso, iyo in aan fatwo la bixin.",
+    "saved": "Dejinta kaaliyaha waa la kaydiyay",
+    "knowledgeTitle": "Kaydka aqoonta",
+    "sourcesCount": "Tixraacyo",
+    "sourcesUsed": "Waa la isticmaalayaa",
+    "sourcesIndexed": "Waa la tusmeeyay",
+    "sourcesWaiting": "Waxay sugayaan tusmayn",
+    "sourcesFailed": "Way fashilmeen",
+    "passages": "Qaybo",
+    "sourcesTitle": "Tixraacyada la ansixiyay",
+    "sourcesHint": "Kaaliyuhu wuxuu su'aalaha diiniga ah uga jawaabaa tixraacyadan oo keliya, wuxuuna xusaa tixraaca jawaab kasta.",
+    "addSource": "Ku dar tixraac",
+    "editSource": "Wax ka beddel tixraaca",
+    "searchSources": "Ka raadi tixraacyada",
+    "noSources": "Weli tixraac ma jiro",
+    "noSourcesHint": "Ilaa tixraac lagu daro, kaaliyuhu wuxuu booqdayaasha u sheegaa inuusan haysan il la isku halleeyo.",
+    "status": "Xaalad",
+    "statuses": {
+      "Pending": "Wuu sugayaa",
+      "Indexing": "Waa la tusmaynayaa",
+      "Indexed": "Waa la tusmeeyay",
+      "Failed": "Way fashilmeen"
+    },
+    "notUsed": "Lama isticmaalo",
+    "language": "Luqad",
+    "updated": "Waa la cusboonaysiiyay",
+    "author": "Qoraa",
+    "referenceUrl": "Cinwaanka tixraaca",
+    "referenceUrlHint": "Waxaa booqdayaasha loogu muujiyaa xiriiriyaha isha.",
+    "file": "Dukumenti",
+    "replaceFile": "Beddel dukumentiga",
+    "fileHint": "Waxaa la aqbalaa: {{extensions}}, ilaa {{megabytes}} MB.",
+    "fileTooLarge": "Dukumentigu wuu ka weyn yahay {{megabytes}} MB.",
+    "text": "Ama qoraalka halkan ku qor",
+    "replaceText": "Beddel qoraalka",
+    "textHint": "Waxaa la isticmaalaa marka aan dukumenti la dooran.",
+    "sourceNeedsContent": "Dooro dukumenti ama qor qoraalka tixraaca.",
+    "sourceNotice": "Ku dar oo keliya qoraallo ay madashu dib u eegtay oo ansixisay: kaaliyuhu wuxuu booqdayaasha ugu soo xigtaa sidii kuwo la isku halleeyo.",
+    "sourceEnabled": "Ku isticmaal tixraacan jawaabaha",
+    "sourceEnabledHint": "Tixraac aan la isticmaalin halkan ayuu ku hadhaa, lagamana soo xigto.",
+    "sourceAdded": "Tixraaca waa lagu daray, waana la tusmayn doonaa",
+    "sourceSaved": "Tixraaca waa la kaydiyay",
+    "sourceDeleted": "Tixraaca waa la tirtiray",
+    "deleteSourceTitle": "Ma la tirtiraa tixraaca?",
+    "deleteSourceBody": "“{{title}}” iyo qaybihiisa waa la saarayaa, kaaliyuhuna kama jawaabi doono mar dambe.",
+    "reindex": "Mar kale tusmee",
+    "reindexAll": "Dhammaan mar kale tusmee",
+    "reindexQueued": "Tusmaynta waxaa la geliyay safka",
+    "preview": "Horudhac",
+    "characters": "Xarfo",
+    "indexedAt": "Waxaa la tusmeeyay",
+    "textStart": "Bilowga qoraalka",
+    "firstPassages": "Qaybaha ugu horreeya",
+    "usageTitle": "Isticmaalka",
+    "period": "Muddada",
+    "lastDays": "{{days}} maalmood ee u dambeeyay",
+    "day": "Maalin",
+    "questions": "Su’aalo",
+    "members": "Xubnaha (su'aalo / dad)",
+    "guests": "Booqdayaasha (su'aalo / dad)",
+    "refused": "Laga diiday xadka",
+    "tokens": "Tookinno (gelid / bixid)",
+    "inputTokens": "Tookinnada la diray",
+    "outputTokens": "Tookinnada la helay",
+    "noUsage": "Muddadan su'aalo ma jiraan",
+    "usageHint": "Halkan waxaa lagu hayaa tirooyin oo keliya. Waxa ay dadku weydiiyaan iyaga uun baa arka."
   }
 }

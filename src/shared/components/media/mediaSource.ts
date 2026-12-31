@@ -99,6 +99,9 @@ export function resolveMediaSource(rawUrl: string | null | undefined): MediaSour
   let url: URL;
 
   try {
+    // The platform's own addresses (the playlist of a live broadcast, a recording, an uploaded file) are
+    // site-relative when the site and the API share one origin, so those are read against the page. External
+    // addresses are always absolute: the API refuses any other, so a relative value never names one.
     url = new URL(value, value.startsWith('/') ? globalThis.location?.origin : undefined);
   } catch {
     return null;

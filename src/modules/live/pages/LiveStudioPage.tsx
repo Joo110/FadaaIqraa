@@ -13,6 +13,7 @@ import type { BadgeTone } from '@/shared/ui';
 import { cn } from '@/shared/utils/cn';
 import { formatDuration } from '@/shared/utils/format';
 
+import { LiveChatPanel } from '../chat/LiveChatPanel';
 import { ConvertRecordingDialog } from '../components/BroadcastDialogs';
 import { useAdminBroadcast } from '../hooks/useAdminLive';
 import { STUDIO_QUALITIES } from '../studio/broadcaster';
@@ -288,6 +289,15 @@ function Studio({ broadcast }: { broadcast: AdminLiveBroadcast }) {
             </a>
           ) : null}
         </AdminCard>
+
+        {/* The presenter reads the conversation here, without opening the public page beside the studio. */}
+        {broadcast.chatEnabled ? (
+          <LiveChatPanel
+            broadcastId={broadcast.id}
+            phase={broadcast.status === 'Ended' ? 'ended' : studio.onAir || broadcast.status === 'Live' ? 'live' : 'upcoming'}
+            className="h-[28rem]"
+          />
+        ) : null}
       </div>
 
       <ConfirmDialog

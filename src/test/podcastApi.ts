@@ -111,6 +111,8 @@ export function broadcast(id: string, overrides: Partial<LiveBroadcast> = {}): L
     recordingDurationSeconds: null,
     episodeSlug: null,
     viewers: 0,
+    // Off unless a test is about the conversation, so the other pages are tested without a push channel.
+    chatEnabled: false,
     ...overrides,
   };
 }

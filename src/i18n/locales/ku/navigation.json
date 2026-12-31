@@ -23,7 +23,9 @@
     "myQuestions": "Pirsên min",
     "admin": "Panela kontrolê",
     "logout": "Derkeve",
-    "viewSite": "Malperê bibîne"
+    "viewSite": "Malperê bibîne",
+    "favorites": "Bijarteyên min",
+    "following": "Tê şopandin"
   },
   "footer": {
     "about": "Platformek ku weşana zindî, temaşekirina li gor daxwazê, kanalên dengî, akademî û pirtûkxaneyên dîjîtal tîne cem hev.",

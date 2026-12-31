@@ -33,6 +33,9 @@ export const PERMISSIONS = {
   liveView: 'live.view',
   liveManage: 'live.manage',
   liveBroadcast: 'live.broadcast',
+  liveModerate: 'live.moderate',
+  assistantView: 'assistant.view',
+  assistantManage: 'assistant.manage',
 } as const;
 
 export type PermissionCode = (typeof PERMISSIONS)[keyof typeof PERMISSIONS];

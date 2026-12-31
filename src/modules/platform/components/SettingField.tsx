@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { getLanguages } from '@/i18n/languages';
 import type { AppLanguage } from '@/i18n/languages';
 import { ImageUploadField } from '@/modules/mediaLibrary';
-import { CheckboxField, FieldShell, TextField } from '@/shared/ui';
+import { CheckboxField, FieldShell, TextAreaField, TextField } from '@/shared/ui';
 import { isHttpUrl } from '@/shared/utils/url';
 import { FIELD_LIMITS } from '@/shared/utils/validation';
 
@@ -38,6 +38,13 @@ const SETTING_LABEL_KEYS = [
   'homepage_latestContentCount',
   'homepage_popularContentCount',
   'homepage_showAcademies',
+  'live_chatBlockedWords',
+  'prayer_tickerEnabled',
+  'prayer_adhanAudioUrl',
+  'assistant_enabled',
+  'assistant_instructions',
+  'assistant_dailyLimitMember',
+  'assistant_dailyLimitGuest',
 ] as const;
 
 type SettingLabelKey = (typeof SETTING_LABEL_KEYS)[number];
@@ -47,6 +54,9 @@ type SettingLabelKey = (typeof SETTING_LABEL_KEYS)[number];
  * The site icon stays an address: uploads are stored as WebP, which not every browser accepts for a tab icon.
  */
 const IMAGE_SETTINGS: readonly string[] = ['branding.logoUrl', 'branding.logoDarkUrl'];
+
+/** Settings that hold several lines: a list with one entry on each line, or a longer text. */
+const MULTILINE_SETTINGS: readonly string[] = ['live.chatBlockedWords', 'assistant.instructions'];
 
 const COLOR_PATTERN = /^#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{6})$/;
 const EMAIL_PATTERN = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
@@ -175,6 +185,22 @@ export function SettingField({ setting, value, problem, disabled, onChange }: Se
   if (IMAGE_SETTINGS.includes(setting.key)) {
     // A wordmark is rarely square, so the picture is uploaded in its own shape.
     return <ImageUploadField label={label} kind="Logo" aspect={null} value={value} disabled={disabled} error={error} onChange={onChange} className="sm:col-span-2" />;
+  }
+
+  if (MULTILINE_SETTINGS.includes(setting.key)) {
+    return (
+      <TextAreaField
+        label={label}
+        rows={6}
+        dir="auto"
+        value={value}
+        disabled={disabled}
+        error={error}
+        maxLength={FIELD_LIMITS.description}
+        onChange={(event) => onChange(event.target.value)}
+        containerClassName="sm:col-span-2"
+      />
+    );
   }
 
   return (

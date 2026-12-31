@@ -15,6 +15,7 @@ import { FIELD_LIMITS } from '@/shared/utils/validation';
 
 import { FormAlert } from '../components/FormAlert';
 import { PasswordField } from '../components/PasswordField';
+import { SocialSignIn } from '../components/SocialSignIn';
 import { useRegister } from '../hooks/useAuthMutations';
 
 export function RegisterPage() {
@@ -118,6 +119,7 @@ export function RegisterPage() {
           {t('register.submit')}
         </Button>
       </form>
+      <SocialSignIn />
       <p className="text-base text-ink-muted">
         {t('register.haveAccount')}{' '}
         <Link to={loginPath} className="font-bold text-primary hover:underline">

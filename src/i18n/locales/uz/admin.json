@@ -41,7 +41,8 @@
     "home": "Bosh sahifa",
     "podcasts": "Podkastlar",
     "podcastCategories": "Podkast toifalari",
-    "live": "Jonli efirlar"
+    "live": "Jonli efirlar",
+    "assistant": "Yordamchi"
   },
   "dashboard": {
     "subtitle": "Platforma maʼlumotlar bazasidan olingan joriy koʻrsatkichlar.",
@@ -561,7 +562,8 @@
       "Settings": "Sozlamalar",
       "Media": "Media kutubxonasi",
       "Podcasts": "Podkastlar",
-      "Live": "Jonli efirlar"
+      "Live": "Jonli efirlar",
+      "Assistant": "Yordamchi"
     },
     "permissionNames": {
       "dashboard_view": "Maʼlumotlar paneli koʻrsatkichlarini koʻrish",
@@ -597,7 +599,10 @@
       "podcasts_publish": "Podkastlar va epizodlarni eʼlon qilish, rejalashtirish, eʼlondan olish va tanlanganlarga qoʻshish",
       "live_view": "Jonli efirlarni istalgan holatda koʻrish",
       "live_manage": "Jonli efirlarni qoʻshish, tahrirlash, rejalashtirish, koʻrsatish va oʻchirish",
-      "live_broadcast": "Studiyadan efirga chiqish va efirni tugatish"
+      "live_broadcast": "Studiyadan efirga chiqish va efirni tugatish",
+      "live_moderate": "Jonli izohlarni boshqarish: oʻchirish, qadash, shaxslarni cheklash hamda izohlarni yoqish yoki oʻchirib qoʻyish",
+      "assistant_view": "Yordamchining sozlamalari, manbalari va foydalanilishini koʻrish",
+      "assistant_manage": "Yordamchini boshqarish: sozlamalar, tasdiqlangan manbalar va indekslash"
     }
   },
   "settings": {
@@ -610,7 +615,10 @@
       "branding": "Vizual qiyofa",
       "contact": "Aloqa",
       "social": "Ijtimoiy tarmoqlardagi hisoblar",
-      "homepage": "Bosh sahifa"
+      "homepage": "Bosh sahifa",
+      "live": "Jonli izohlar",
+      "prayer": "Namoz vaqtlari",
+      "assistant": "Yordamchi"
     },
     "labels": {
       "platform_website": "Ommaviy sayt manzili",
@@ -639,7 +647,14 @@
       "platform_name": "Platforma nomi",
       "platform_slogan": "Platforma shiori",
       "homepage_hero_title": "Asosiy banner sarlavhasi",
-      "homepage_hero_subtitle": "Asosiy banner kichik sarlavhasi"
+      "homepage_hero_subtitle": "Asosiy banner kichik sarlavhasi",
+      "live_chatBlockedWords": "Jonli izohlarda rad etiladigan soʻzlar, har qatorda bittadan",
+      "prayer_tickerEnabled": "Namoz vaqtlari tasmasini asosiy menyu ostida koʻrsatish",
+      "prayer_adhanAudioUrl": "Namoz vaqtida ijro etiladigan azon yozuvining manzili",
+      "assistant_enabled": "Yordamchi tashrif buyuruvchilarga javob beradi",
+      "assistant_instructions": "Yordamchi amal qiladigan qoʻshimcha koʻrsatmalar",
+      "assistant_dailyLimitMember": "Aʼzo kuniga bera oladigan savollar soni",
+      "assistant_dailyLimitGuest": "Tashrif buyuruvchi kuniga bera oladigan savollar soni (0 yordamchini tashrif buyuruvchilar uchun yopadi)"
     },
     "localized": {
       "title": "Boshqa tillardagi matnlar",
@@ -744,7 +759,9 @@
     "noPodcasts": "Avval podkast yarating, soʻng yozuvni uning epizodlaridan biriga aylantiring.",
     "openEpisode": "Epizodni ochish",
     "deleteRecording": "Yozuvni oʻchirish",
-    "deleteRecordingBody": "“{{name}}” yozuvi oʻchirilsinmi? Bu amalni ortga qaytarib boʻlmaydi."
+    "deleteRecordingBody": "“{{name}}” yozuvi oʻchirilsinmi? Bu amalni ortga qaytarib boʻlmaydi.",
+    "chatEnabled": "Tomoshabinlarga izoh yozishga ruxsat berish",
+    "chatHint": "Tizimga kirgan tomoshabinlar tasvir yonida yozishlari mumkin. Moderator buni efir davomida yoqib-oʻchirishi mumkin."
   },
   "studio": {
     "subtitle": "Ushbu qurilmaning kamerasi va mikrofonidan efir uzating. Efirda boʻlganingizda bu sahifani ochiq qoldiring.",
@@ -806,5 +823,92 @@
     "recordingReady": "Yozuv tayyor ({{duration}}).",
     "noRecording": "Bu efir yozib olinmagan.",
     "externalNotice": "Bu efir tashqi oqimni koʻrsatadi, shuning uchun studiyasi yoʻq. Shu yerdan efir uzatish uchun manbasini studiya kamerasiga almashtiring."
+  },
+  "assistant": {
+    "subtitle": "Yordamchi javob beradimi, qaysi manbalardan javob beradi va qancha foydalaniladi.",
+    "settingsTitle": "Ishlashi",
+    "providerMissing": "Serverda sunʼiy intellekt provayderi sozlanmagan, shuning uchun yordamchi javob bera olmaydi. Provayder, uning kaliti va modelini server konfiguratsiyasida belgilang.",
+    "provider": "Provayder",
+    "model": "Model",
+    "notConfigured": "Sozlanmagan",
+    "answering": "Tashrif buyuruvchilarga javob berish",
+    "on": "Yoqilgan",
+    "off": "Oʻchirilgan",
+    "expansion": "Model tavsiya etgan qidiruv soʻzlari",
+    "testProvider": "Provayderni sinash",
+    "testPassed": "Provayder {{milliseconds}} ms ichida javob berdi.",
+    "testFailed": "Provayder javob bermadi.",
+    "enabled": "Yordamchi tashrif buyuruvchilarga javob beradi",
+    "enabledHint": "Oʻchirilganida yordamchi tugmasi saytda koʻrsatilmaydi.",
+    "limitMember": "Aʼzo kuniga bera oladigan savollar soni",
+    "limitGuest": "Tashrif buyuruvchi kuniga bera oladigan savollar soni",
+    "limitGuestHint": "0 yordamchini tizimga kirmagan tashrif buyuruvchilar uchun yopadi.",
+    "instructions": "Qoʻshimcha koʻrsatmalar",
+    "instructionsHint": "Har bir javobda, qatʼiy qoidalardan keyin amal qilinadi: faqat tasdiqlangan manbalardan javob berish, ularni koʻrsatish va fatvo bermaslik.",
+    "saved": "Yordamchi sozlamalari saqlandi",
+    "knowledgeTitle": "Bilimlar bazasi",
+    "sourcesCount": "Manbalar",
+    "sourcesUsed": "Ishlatilmoqda",
+    "sourcesIndexed": "Indekslangan",
+    "sourcesWaiting": "Indekslashni kutmoqda",
+    "sourcesFailed": "Muvaffaqiyatsiz",
+    "passages": "Parchalar",
+    "sourcesTitle": "Tasdiqlangan manbalar",
+    "sourcesHint": "Yordamchi diniy savollarga faqat shu manbalardan javob beradi va har bir javobda manbani koʻrsatadi.",
+    "addSource": "Manba qoʻshish",
+    "editSource": "Manbani tahrirlash",
+    "searchSources": "Manbalardan qidirish",
+    "noSources": "Hali manba yoʻq",
+    "noSourcesHint": "Manba qoʻshilmaguncha yordamchi tashrif buyuruvchilarga ishonchli manbasi yoʻqligini aytadi.",
+    "status": "Holat",
+    "statuses": {
+      "Pending": "Kutmoqda",
+      "Indexing": "Indekslanmoqda",
+      "Indexed": "Indekslangan",
+      "Failed": "Muvaffaqiyatsiz"
+    },
+    "notUsed": "Foydalanilmaydi",
+    "language": "Til",
+    "updated": "Yangilangan",
+    "author": "Muallif",
+    "referenceUrl": "Manba manzili",
+    "referenceUrlHint": "Tashrif buyuruvchilarga manba havolasi sifatida koʻrsatiladi.",
+    "file": "Hujjat",
+    "replaceFile": "Hujjatni almashtirish",
+    "fileHint": "Qabul qilinadi: {{extensions}}, {{megabytes}} MB gacha.",
+    "fileTooLarge": "Hujjat {{megabytes}} MB dan katta.",
+    "text": "Yoki matnni shu yerga yozing",
+    "replaceText": "Matnni almashtirish",
+    "textHint": "Hujjat tanlanmaganda ishlatiladi.",
+    "sourceNeedsContent": "Hujjat tanlang yoki manba matnini yozing.",
+    "sourceNotice": "Faqat platforma koʻrib chiqib tasdiqlagan matnlarni qoʻshing: yordamchi ularni tashrif buyuruvchilarga ishonchli deb keltiradi.",
+    "sourceEnabled": "Bu manbadan javoblarda foydalanish",
+    "sourceEnabledHint": "Foydalanilmaydigan manba shu yerda qoladi va undan iqtibos keltirilmaydi.",
+    "sourceAdded": "Manba qoʻshildi va indekslanadi",
+    "sourceSaved": "Manba saqlandi",
+    "sourceDeleted": "Manba oʻchirildi",
+    "deleteSourceTitle": "Manba oʻchirilsinmi?",
+    "deleteSourceBody": "“{{title}}” va uning parchalari olib tashlanadi, yordamchi endi undan javob bermaydi.",
+    "reindex": "Qayta indekslash",
+    "reindexAll": "Hammasini qayta indekslash",
+    "reindexQueued": "Indekslash navbatga qoʻyildi",
+    "preview": "Oldindan koʻrish",
+    "characters": "Belgilar",
+    "indexedAt": "Indekslangan vaqti",
+    "textStart": "Matn boshi",
+    "firstPassages": "Birinchi parchalar",
+    "usageTitle": "Foydalanish",
+    "period": "Davr",
+    "lastDays": "Oxirgi {{days}} kun",
+    "day": "Kun",
+    "questions": "Savollar",
+    "members": "Aʼzolar (savollar / shaxslar)",
+    "guests": "Tashrif buyuruvchilar (savollar / shaxslar)",
+    "refused": "Chegarada rad etilgan",
+    "tokens": "Tokenlar (kirish / chiqish)",
+    "inputTokens": "Yuborilgan tokenlar",
+    "outputTokens": "Qabul qilingan tokenlar",
+    "noUsage": "Bu davrda savol yoʻq",
+    "usageHint": "Bu yerda faqat sonlar saqlanadi. Odamlar nimani soʻraganini faqat oʻzlari koʻradi."
   }
 }

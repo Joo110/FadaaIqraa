@@ -6,6 +6,18 @@ import examples from './externalStreams.fixture.json';
 import { isEmbeddedSource, resolveMediaSource } from './mediaSource';
 
 describe('what the players do with an address', () => {
+  // When the site and the API share one origin, the API base is empty and the platform's own addresses are
+  // site-relative. They must play; what is not an address at all must still be refused.
+  it("reads the platform's own site-relative addresses against the page", () => {
+    expect(resolveMediaSource('/api/v1/live/f2a553bb-9b59-44bd-6f1a-08df665fc557/index.m3u8?v=abc123')).toEqual({
+      kind: 'hls',
+      url: '/api/v1/live/f2a553bb-9b59-44bd-6f1a-08df665fc557/index.m3u8?v=abc123',
+    });
+    expect(resolveMediaSource('/media/live/0f3a/index-42.m3u8')).toEqual({ kind: 'hls', url: '/media/live/0f3a/index-42.m3u8' });
+    expect(resolveMediaSource('/media/files/talk.mp3')).toEqual({ kind: 'file', url: '/media/files/talk.mp3' });
+    expect(resolveMediaSource('/watch?v=aqz-KE-bpKQ')).toEqual({ kind: 'file', url: '/watch?v=aqz-KE-bpKQ' });
+  });
+
   it.each([
     ['https://www.youtube.com/watch?v=aqz-KE-bpKQ', 'https://www.youtube-nocookie.com/embed/aqz-KE-bpKQ?playsinline=1'],
     ['https://youtu.be/aqz-KE-bpKQ?t=30', 'https://www.youtube-nocookie.com/embed/aqz-KE-bpKQ?playsinline=1'],

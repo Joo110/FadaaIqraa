@@ -1,128 +1,128 @@
 {
   "totals": {
-    "public": 552,
-    "admin": 688
+    "public": 818,
+    "admin": 788
   },
   "languages": {
     "ar": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "en": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "fr": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "es": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "de": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "tr": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "ur": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "fa": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "id": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "ms": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "bn": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "hi": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "zh-CN": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "zh-TW": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "ja": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "ko": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "ru": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "pt": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "it": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "nl": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "sw": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "ha": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "so": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "ps": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "ku": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "az": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "uz": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "kk": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "sq": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     },
     "bs": {
-      "public": 552,
-      "admin": 688
+      "public": 818,
+      "admin": 788
     }
   }
 }

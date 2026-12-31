@@ -41,7 +41,8 @@
     "home": "Home page",
     "podcasts": "Podcasts",
     "podcastCategories": "Podcast categories",
-    "live": "Live broadcasts"
+    "live": "Live broadcasts",
+    "assistant": "Assistant"
   },
   "dashboard": {
     "subtitle": "Live figures from the platform database.",
@@ -561,7 +562,8 @@
       "Settings": "Settings",
       "Media": "Media library",
       "Podcasts": "Podcasts",
-      "Live": "Live broadcasts"
+      "Live": "Live broadcasts",
+      "Assistant": "Assistant"
     },
     "permissionNames": {
       "dashboard_view": "View dashboard figures",
@@ -597,7 +599,10 @@
       "podcasts_publish": "Publish, schedule, unpublish and feature podcasts and episodes",
       "live_view": "View live broadcasts in every status",
       "live_manage": "Add, edit, schedule, show and delete live broadcasts",
-      "live_broadcast": "Go on air and end a broadcast from the studio"
+      "live_broadcast": "Go on air and end a broadcast from the studio",
+      "live_moderate": "Moderate live comments: delete, pin, restrict people and switch comments on or off",
+      "assistant_view": "View the assistant settings, sources and usage",
+      "assistant_manage": "Manage the assistant: settings, approved sources and indexing"
     }
   },
   "settings": {
@@ -610,7 +615,10 @@
       "branding": "Visual identity",
       "contact": "Contact",
       "social": "Social accounts",
-      "homepage": "Homepage"
+      "homepage": "Homepage",
+      "live": "Live comments",
+      "prayer": "Prayer times",
+      "assistant": "Assistant"
     },
     "labels": {
       "platform_website": "Public website address",
@@ -639,7 +647,14 @@
       "platform_name": "Platform name",
       "platform_slogan": "Platform slogan",
       "homepage_hero_title": "Hero title",
-      "homepage_hero_subtitle": "Hero subtitle"
+      "homepage_hero_subtitle": "Hero subtitle",
+      "live_chatBlockedWords": "Words refused in live comments, one on each line",
+      "prayer_tickerEnabled": "Show the prayer times bar under the main menu",
+      "prayer_adhanAudioUrl": "Address of the Adhan recording played at prayer time",
+      "assistant_enabled": "The assistant answers visitors",
+      "assistant_instructions": "Additional guidance the assistant follows",
+      "assistant_dailyLimitMember": "Questions a member may ask each day",
+      "assistant_dailyLimitGuest": "Questions a visitor may ask each day (0 closes the assistant to visitors)"
     },
     "localized": {
       "title": "Texts in other languages",
@@ -744,7 +759,9 @@
     "noPodcasts": "Create a podcast first, then turn the recording into one of its episodes.",
     "openEpisode": "Open the episode",
     "deleteRecording": "Delete the recording",
-    "deleteRecordingBody": "Delete the recording of “{{name}}”? This action cannot be undone."
+    "deleteRecordingBody": "Delete the recording of “{{name}}”? This action cannot be undone.",
+    "chatEnabled": "Allow viewers to comment",
+    "chatHint": "Signed-in viewers can write beside the picture. A moderator can switch this on and off while on air."
   },
   "studio": {
     "subtitle": "Broadcast from the camera and microphone of this device. Keep this page open for as long as you are on air.",
@@ -806,5 +823,92 @@
     "recordingReady": "The recording is ready ({{duration}}).",
     "noRecording": "This broadcast was not recorded.",
     "externalNotice": "This broadcast shows an external stream, so it has no studio. Switch its source to the studio camera to broadcast from here."
+  },
+  "assistant": {
+    "subtitle": "Whether the assistant answers, the references it answers from, and how much it is used.",
+    "settingsTitle": "Operation",
+    "providerMissing": "No AI provider is configured on the server, so the assistant cannot answer. Set the provider, its key and its model in the server configuration.",
+    "provider": "Provider",
+    "model": "Model",
+    "notConfigured": "Not configured",
+    "answering": "Answering visitors",
+    "on": "On",
+    "off": "Off",
+    "expansion": "Search words suggested by the model",
+    "testProvider": "Test the provider",
+    "testPassed": "The provider answered in {{milliseconds}} ms.",
+    "testFailed": "The provider did not answer.",
+    "enabled": "The assistant answers visitors",
+    "enabledHint": "When this is off, the button of the assistant is not shown on the site.",
+    "limitMember": "Questions a member may ask each day",
+    "limitGuest": "Questions a visitor may ask each day",
+    "limitGuestHint": "0 closes the assistant to visitors who are not signed in.",
+    "instructions": "Additional guidance",
+    "instructionsHint": "Followed in every answer, after the fixed rules: answer from the approved sources only, name them, and issue no rulings.",
+    "saved": "The settings of the assistant were saved",
+    "knowledgeTitle": "Knowledge base",
+    "sourcesCount": "References",
+    "sourcesUsed": "In use",
+    "sourcesIndexed": "Indexed",
+    "sourcesWaiting": "Waiting to be indexed",
+    "sourcesFailed": "Failed",
+    "passages": "Passages",
+    "sourcesTitle": "Approved references",
+    "sourcesHint": "The assistant answers religious questions from these references only, and names the reference with every answer.",
+    "addSource": "Add a reference",
+    "editSource": "Edit the reference",
+    "searchSources": "Search the references",
+    "noSources": "No references yet",
+    "noSourcesHint": "Until a reference is added, the assistant tells visitors that it has no reliable source.",
+    "status": "Status",
+    "statuses": {
+      "Pending": "Waiting",
+      "Indexing": "Being indexed",
+      "Indexed": "Indexed",
+      "Failed": "Failed"
+    },
+    "notUsed": "Not in use",
+    "language": "Language",
+    "updated": "Updated",
+    "author": "Author",
+    "referenceUrl": "Address of the reference",
+    "referenceUrlHint": "Shown to visitors as the link of the source.",
+    "file": "Document",
+    "replaceFile": "Replace the document",
+    "fileHint": "Accepted: {{extensions}}, up to {{megabytes}} MB.",
+    "fileTooLarge": "The document is larger than {{megabytes}} MB.",
+    "text": "Or write the text here",
+    "replaceText": "Replace the text",
+    "textHint": "Used when no document is chosen.",
+    "sourceNeedsContent": "Choose a document or write the text of the reference.",
+    "sourceNotice": "Add only texts the platform has reviewed and approved: the assistant quotes them to visitors as reliable.",
+    "sourceEnabled": "Use this reference in answers",
+    "sourceEnabledHint": "A reference that is not in use stays here and is not quoted.",
+    "sourceAdded": "The reference was added and will be indexed",
+    "sourceSaved": "The reference was saved",
+    "sourceDeleted": "The reference was deleted",
+    "deleteSourceTitle": "Delete the reference?",
+    "deleteSourceBody": "\"{{title}}\" and its passages are removed, and the assistant no longer answers from it.",
+    "reindex": "Index again",
+    "reindexAll": "Index everything again",
+    "reindexQueued": "Indexing was queued",
+    "preview": "Preview",
+    "characters": "Characters",
+    "indexedAt": "Indexed at",
+    "textStart": "Beginning of the text",
+    "firstPassages": "First passages",
+    "usageTitle": "Usage",
+    "period": "Period",
+    "lastDays": "Last {{days}} days",
+    "day": "Day",
+    "questions": "Questions",
+    "members": "Members (questions / people)",
+    "guests": "Visitors (questions / people)",
+    "refused": "Refused at the limit",
+    "tokens": "Tokens (in / out)",
+    "inputTokens": "Tokens sent",
+    "outputTokens": "Tokens received",
+    "noUsage": "No questions in this period",
+    "usageHint": "Only numbers are kept here. What people ask is visible to them alone."
   }
 }

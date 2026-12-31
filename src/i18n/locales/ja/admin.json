@@ -41,7 +41,8 @@
     "home": "ホームページ",
     "podcasts": "ポッドキャスト",
     "podcastCategories": "ポッドキャストのカテゴリ",
-    "live": "ライブ配信"
+    "live": "ライブ配信",
+    "assistant": "アシスタント"
   },
   "dashboard": {
     "subtitle": "プラットフォームのデータベースからの最新の数値。",
@@ -561,7 +562,8 @@
       "Settings": "設定",
       "Media": "メディアライブラリ",
       "Podcasts": "ポッドキャスト",
-      "Live": "ライブ配信"
+      "Live": "ライブ配信",
+      "Assistant": "アシスタント"
     },
     "permissionNames": {
       "dashboard_view": "ダッシュボードの数値を閲覧",
@@ -597,7 +599,10 @@
       "podcasts_publish": "ポッドキャストとエピソードを公開、予約、非公開、おすすめに設定する",
       "live_view": "すべての状態のライブ配信を表示する",
       "live_manage": "ライブ配信を追加・編集・予約・表示・削除する",
-      "live_broadcast": "スタジオから配信を開始・終了する"
+      "live_broadcast": "スタジオから配信を開始・終了する",
+      "live_moderate": "ライブコメントのモデレーション：削除、固定、利用者の制限、コメントのオン・オフ",
+      "assistant_view": "アシスタントの設定、ソース、利用状況の閲覧",
+      "assistant_manage": "アシスタントの管理：設定、承認済みソース、インデックス作成"
     }
   },
   "settings": {
@@ -610,7 +615,10 @@
       "branding": "ビジュアルアイデンティティ",
       "contact": "連絡先",
       "social": "SNSアカウント",
-      "homepage": "トップページ"
+      "homepage": "トップページ",
+      "live": "ライブコメント",
+      "prayer": "礼拝時刻",
+      "assistant": "アシスタント"
     },
     "labels": {
       "platform_website": "公開サイトのアドレス",
@@ -639,7 +647,14 @@
       "platform_name": "プラットフォーム名",
       "platform_slogan": "プラットフォームのスローガン",
       "homepage_hero_title": "トップバナーのタイトル",
-      "homepage_hero_subtitle": "トップバナーのサブタイトル"
+      "homepage_hero_subtitle": "トップバナーのサブタイトル",
+      "live_chatBlockedWords": "ライブコメントで拒否する言葉（1 行に 1 つ）",
+      "prayer_tickerEnabled": "メインメニューの下に礼拝時刻バーを表示する",
+      "prayer_adhanAudioUrl": "礼拝時刻に再生するアザーン音源のアドレス",
+      "assistant_enabled": "アシスタントが訪問者に回答する",
+      "assistant_instructions": "アシスタントが従う追加の指示",
+      "assistant_dailyLimitMember": "メンバーが 1 日に質問できる回数",
+      "assistant_dailyLimitGuest": "訪問者が 1 日に質問できる回数（0 にすると訪問者はアシスタントを利用できません）"
     },
     "localized": {
       "title": "ほかの言語のテキスト",
@@ -744,7 +759,9 @@
     "noPodcasts": "先にポッドキャストを作成してから、録画をそのエピソードにしてください。",
     "openEpisode": "エピソードを開く",
     "deleteRecording": "録画を削除",
-    "deleteRecordingBody": "「{{name}}」の録画を削除しますか？この操作は元に戻せません。"
+    "deleteRecordingBody": "「{{name}}」の録画を削除しますか？この操作は元に戻せません。",
+    "chatEnabled": "視聴者のコメントを許可する",
+    "chatHint": "ログインした視聴者は映像の横にコメントを書けます。モデレーターは配信中にオン・オフを切り替えられます。"
   },
   "studio": {
     "subtitle": "この端末のカメラとマイクから配信します。配信中はこのページを開いたままにしてください。",
@@ -806,5 +823,92 @@
     "recordingReady": "録画の準備ができました（{{duration}}）。",
     "noRecording": "この配信は録画されませんでした。",
     "externalNotice": "この配信は外部ストリームを表示しているため、スタジオはありません。ここから配信するには、配信元をスタジオのカメラに切り替えてください。"
+  },
+  "assistant": {
+    "subtitle": "アシスタントが回答するかどうか、回答のもとになる参考資料、利用状況。",
+    "settingsTitle": "稼働状況",
+    "providerMissing": "サーバーに AI プロバイダーが設定されていないため、アシスタントは回答できません。サーバーの設定でプロバイダー、キー、モデルを指定してください。",
+    "provider": "プロバイダー",
+    "model": "モデル",
+    "notConfigured": "未設定",
+    "answering": "訪問者への回答",
+    "on": "オン",
+    "off": "オフ",
+    "expansion": "モデルが提案する検索語",
+    "testProvider": "プロバイダーをテスト",
+    "testPassed": "プロバイダーは {{milliseconds}} ミリ秒で応答しました。",
+    "testFailed": "プロバイダーが応答しませんでした。",
+    "enabled": "アシスタントが訪問者に回答する",
+    "enabledHint": "オフにすると、サイトにアシスタントのボタンは表示されません。",
+    "limitMember": "メンバーが 1 日に質問できる回数",
+    "limitGuest": "訪問者が 1 日に質問できる回数",
+    "limitGuestHint": "0 にすると、ログインしていない訪問者はアシスタントを利用できません。",
+    "instructions": "追加の指示",
+    "instructionsHint": "固定のルール（承認済みのソースだけから回答する、出典を示す、裁定を出さない）に続いて、すべての回答で適用されます。",
+    "saved": "アシスタントの設定を保存しました",
+    "knowledgeTitle": "ナレッジベース",
+    "sourcesCount": "参考文献",
+    "sourcesUsed": "使用中",
+    "sourcesIndexed": "インデックス済み",
+    "sourcesWaiting": "インデックス待ち",
+    "sourcesFailed": "失敗",
+    "passages": "パッセージ",
+    "sourcesTitle": "承認済みの参考資料",
+    "sourcesHint": "アシスタントは宗教に関する質問にこれらの参考資料だけから回答し、回答ごとに出典を示します。",
+    "addSource": "参考資料を追加",
+    "editSource": "参考資料を編集",
+    "searchSources": "参考資料を検索",
+    "noSources": "参考資料はまだありません",
+    "noSourcesHint": "参考資料が追加されるまで、アシスタントは信頼できるソースがないことを訪問者に伝えます。",
+    "status": "状態",
+    "statuses": {
+      "Pending": "待機中",
+      "Indexing": "インデックス作成中",
+      "Indexed": "インデックス済み",
+      "Failed": "失敗"
+    },
+    "notUsed": "使用しない",
+    "language": "言語",
+    "updated": "更新日時",
+    "author": "著者",
+    "referenceUrl": "参考資料のアドレス",
+    "referenceUrlHint": "ソースへのリンクとして訪問者に表示されます。",
+    "file": "ドキュメント",
+    "replaceFile": "ドキュメントを差し替える",
+    "fileHint": "使用できる形式：{{extensions}}（{{megabytes}} MB まで）。",
+    "fileTooLarge": "ドキュメントが {{megabytes}} MB を超えています。",
+    "text": "または、ここに本文を入力",
+    "replaceText": "本文を差し替える",
+    "textHint": "ドキュメントを選択しない場合に使用されます。",
+    "sourceNeedsContent": "ドキュメントを選択するか、参考資料の本文を入力してください。",
+    "sourceNotice": "プラットフォームが確認して承認した文章だけを追加してください。アシスタントはそれを信頼できる情報として訪問者に引用します。",
+    "sourceEnabled": "この参考資料を回答に使用する",
+    "sourceEnabledHint": "使用しない参考資料はここに残りますが、引用されません。",
+    "sourceAdded": "参考資料を追加しました。これからインデックスが作成されます",
+    "sourceSaved": "参考資料を保存しました",
+    "sourceDeleted": "参考資料を削除しました",
+    "deleteSourceTitle": "参考資料を削除しますか？",
+    "deleteSourceBody": "「{{title}}」とそのパッセージが削除され、アシスタントはこの資料から回答しなくなります。",
+    "reindex": "インデックスを再作成",
+    "reindexAll": "すべてのインデックスを再作成",
+    "reindexQueued": "インデックス作成をキューに追加しました",
+    "preview": "プレビュー",
+    "characters": "文字数",
+    "indexedAt": "インデックス作成日時",
+    "textStart": "本文の冒頭",
+    "firstPassages": "最初のパッセージ",
+    "usageTitle": "使用状況",
+    "period": "期間",
+    "lastDays": "過去 {{days}} 日間",
+    "day": "日付",
+    "questions": "質問",
+    "members": "メンバー（質問数 / 人数）",
+    "guests": "訪問者（質問数 / 人数）",
+    "refused": "上限により拒否",
+    "tokens": "トークン（入力 / 出力）",
+    "inputTokens": "送信トークン数",
+    "outputTokens": "受信トークン数",
+    "noUsage": "この期間の質問はありません",
+    "usageHint": "ここに保存されるのは数値だけです。質問の内容は本人にしか表示されません。"
   }
 }

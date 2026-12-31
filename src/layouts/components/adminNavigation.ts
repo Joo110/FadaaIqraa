@@ -18,6 +18,7 @@ import {
   Radio,
   Settings,
   ShieldCheck,
+  Sparkles,
   Tags,
   TvMinimal,
   Users,
@@ -38,6 +39,7 @@ export type AdminNavKey =
   | 'podcasts'
   | 'podcastCategories'
   | 'live'
+  | 'assistant'
   | 'home'
   | 'contentCategories'
   | 'academies'
@@ -103,6 +105,7 @@ export const ADMIN_NAVIGATION: readonly AdminNavGroup[] = [
     items: [
       { key: 'questions', to: '/admin/questions', icon: CircleHelp, anyOf: [PERMISSIONS.questionsView] },
       { key: 'questionCategories', to: '/admin/question-categories', icon: ListTree, anyOf: [PERMISSIONS.categoriesView] },
+      { key: 'assistant', to: '/admin/assistant', icon: Sparkles, anyOf: [PERMISSIONS.assistantView] },
     ],
   },
   {

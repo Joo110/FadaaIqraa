@@ -41,7 +41,8 @@
     "home": "Faqja kryesore",
     "podcasts": "Podkaste",
     "podcastCategories": "Kategoritë e podkasteve",
-    "live": "Transmetime të drejtpërdrejta"
+    "live": "Transmetime të drejtpërdrejta",
+    "assistant": "Asistenti"
   },
   "dashboard": {
     "subtitle": "Shifra të çastit nga baza e të dhënave të platformës.",
@@ -561,7 +562,8 @@
       "Settings": "Cilësime",
       "Media": "Biblioteka e medias",
       "Podcasts": "Podkaste",
-      "Live": "Transmetime të drejtpërdrejta"
+      "Live": "Transmetime të drejtpërdrejta",
+      "Assistant": "Asistenti"
     },
     "permissionNames": {
       "dashboard_view": "Parje e shifrave të panelit të të dhënave",
@@ -597,7 +599,10 @@
       "podcasts_publish": "Publikimi, planifikimi, heqja nga publikimi dhe veçimi i podkasteve dhe episodeve",
       "live_view": "Shikimi i transmetimeve të drejtpërdrejta në çdo gjendje",
       "live_manage": "Shtimi, përpunimi, planifikimi, shfaqja dhe fshirja e transmetimeve të drejtpërdrejta",
-      "live_broadcast": "Dalja në eter dhe përfundimi i një transmetimi nga studioja"
+      "live_broadcast": "Dalja në eter dhe përfundimi i një transmetimi nga studioja",
+      "live_moderate": "Moderimi i komenteve drejtpërdrejt: fshirja, fiksimi, kufizimi i personave dhe aktivizimi ose çaktivizimi i komenteve",
+      "assistant_view": "Shikimi i cilësimeve, burimeve dhe përdorimit të asistentit",
+      "assistant_manage": "Menaxhimi i asistentit: cilësimet, burimet e miratuara dhe indeksimi"
     }
   },
   "settings": {
@@ -610,7 +615,10 @@
       "branding": "Identiteti pamor",
       "contact": "Kontakt",
       "social": "Llogari në rrjete shoqërore",
-      "homepage": "Faqja kryesore"
+      "homepage": "Faqja kryesore",
+      "live": "Komentet drejtpërdrejt",
+      "prayer": "Kohët e namazit",
+      "assistant": "Asistenti"
     },
     "labels": {
       "platform_website": "Adresa e sajtit publik",
@@ -639,7 +647,14 @@
       "platform_name": "Emri i platformës",
       "platform_slogan": "Motoja e platformës",
       "homepage_hero_title": "Titulli i banderolës kryesore",
-      "homepage_hero_subtitle": "Nëntitulli i banderolës kryesore"
+      "homepage_hero_subtitle": "Nëntitulli i banderolës kryesore",
+      "live_chatBlockedWords": "Fjalë që refuzohen në komentet drejtpërdrejt, nga një në çdo rresht",
+      "prayer_tickerEnabled": "Shfaq shiritin e kohëve të namazit nën menynë kryesore",
+      "prayer_adhanAudioUrl": "Adresa e incizimit të ezanit që lëshohet në kohën e namazit",
+      "assistant_enabled": "Asistenti u përgjigjet vizitorëve",
+      "assistant_instructions": "Udhëzime shtesë që ndjek asistenti",
+      "assistant_dailyLimitMember": "Pyetjet që një anëtar mund të bëjë në ditë",
+      "assistant_dailyLimitGuest": "Pyetjet që një vizitor mund të bëjë në ditë (0 e mbyll asistentin për vizitorët)"
     },
     "localized": {
       "title": "Tekste në gjuhë të tjera",
@@ -744,7 +759,9 @@
     "noPodcasts": "Krijoni më parë një podkast, pastaj kthejeni regjistrimin në një nga episodet e tij.",
     "openEpisode": "Hap episodin",
     "deleteRecording": "Fshi regjistrimin",
-    "deleteRecordingBody": "Të fshihet regjistrimi i “{{name}}”? Ky veprim nuk mund të zhbëhet."
+    "deleteRecordingBody": "Të fshihet regjistrimi i “{{name}}”? Ky veprim nuk mund të zhbëhet.",
+    "chatEnabled": "Lejo shikuesit të komentojnë",
+    "chatHint": "Shikuesit e kyçur mund të shkruajnë pranë figurës. Një moderator mund ta aktivizojë dhe çaktivizojë këtë gjatë transmetimit."
   },
   "studio": {
     "subtitle": "Transmetoni nga kamera dhe mikrofoni i kësaj pajisjeje. Mbajeni këtë faqe të hapur për sa kohë jeni në eter.",
@@ -806,5 +823,92 @@
     "recordingReady": "Regjistrimi është gati ({{duration}}).",
     "noRecording": "Ky transmetim nuk është regjistruar.",
     "externalNotice": "Ky transmetim shfaq një rrjedhë të jashtme, prandaj nuk ka studio. Kalojeni burimin te kamera e studios për të transmetuar nga këtu."
+  },
+  "assistant": {
+    "subtitle": "Nëse asistenti përgjigjet, burimet nga të cilat përgjigjet dhe sa përdoret.",
+    "settingsTitle": "Funksionimi",
+    "providerMissing": "Në server nuk është konfiguruar asnjë ofrues i inteligjencës artificiale, prandaj asistenti nuk mund të përgjigjet. Caktoni ofruesin, çelësin dhe modelin e tij në konfigurimin e serverit.",
+    "provider": "Ofruesi",
+    "model": "Modeli",
+    "notConfigured": "I pakonfiguruar",
+    "answering": "U përgjigjet vizitorëve",
+    "on": "Ndezur",
+    "off": "Fikur",
+    "expansion": "Fjalë kërkimi të sugjeruara nga modeli",
+    "testProvider": "Provo ofruesin",
+    "testPassed": "Ofruesi u përgjigj për {{milliseconds}} ms.",
+    "testFailed": "Ofruesi nuk u përgjigj.",
+    "enabled": "Asistenti u përgjigjet vizitorëve",
+    "enabledHint": "Kur është i çaktivizuar, butoni i asistentit nuk shfaqet në faqe.",
+    "limitMember": "Pyetjet që një anëtar mund të bëjë në ditë",
+    "limitGuest": "Pyetjet që një vizitor mund të bëjë në ditë",
+    "limitGuestHint": "0 e mbyll asistentin për vizitorët që nuk janë të kyçur.",
+    "instructions": "Udhëzime shtesë",
+    "instructionsHint": "Ndiqen në çdo përgjigje, pas rregullave të pandryshueshme: përgjigje vetëm nga burimet e miratuara, përmendja e tyre dhe mosdhënia e fetvave.",
+    "saved": "Cilësimet e asistentit u ruajtën",
+    "knowledgeTitle": "Baza e njohurive",
+    "sourcesCount": "Referenca",
+    "sourcesUsed": "Në përdorim",
+    "sourcesIndexed": "Të indeksuara",
+    "sourcesWaiting": "Në pritje të indeksimit",
+    "sourcesFailed": "Të dështuara",
+    "passages": "Pjesë",
+    "sourcesTitle": "Burimet e miratuara",
+    "sourcesHint": "Asistenti u përgjigjet pyetjeve fetare vetëm nga këto burime dhe e përmend burimin në çdo përgjigje.",
+    "addSource": "Shto një burim",
+    "editSource": "Ndrysho burimin",
+    "searchSources": "Kërko në burime",
+    "noSources": "Ende nuk ka burime",
+    "noSourcesHint": "Derisa të shtohet një burim, asistenti u thotë vizitorëve se nuk ka burim të besueshëm.",
+    "status": "Gjendje",
+    "statuses": {
+      "Pending": "Në pritje",
+      "Indexing": "Po indeksohet",
+      "Indexed": "Të indeksuara",
+      "Failed": "Të dështuara"
+    },
+    "notUsed": "Jashtë përdorimit",
+    "language": "Gjuhë",
+    "updated": "Përditësuar",
+    "author": "Autori",
+    "referenceUrl": "Adresa e burimit",
+    "referenceUrlHint": "U shfaqet vizitorëve si lidhje e burimit.",
+    "file": "Dokumenti",
+    "replaceFile": "Zëvendëso dokumentin",
+    "fileHint": "Pranohen: {{extensions}}, deri në {{megabytes}} MB.",
+    "fileTooLarge": "Dokumenti është më i madh se {{megabytes}} MB.",
+    "text": "Ose shkruani tekstin këtu",
+    "replaceText": "Zëvendëso tekstin",
+    "textHint": "Përdoret kur nuk zgjidhet asnjë dokument.",
+    "sourceNeedsContent": "Zgjidhni një dokument ose shkruani tekstin e burimit.",
+    "sourceNotice": "Shtoni vetëm tekste që platforma i ka shqyrtuar dhe miratuar: asistenti ua citon vizitorëve si të besueshme.",
+    "sourceEnabled": "Përdore këtë burim në përgjigje",
+    "sourceEnabledHint": "Një burim jashtë përdorimit mbetet këtu dhe nuk citohet.",
+    "sourceAdded": "Burimi u shtua dhe do të indeksohet",
+    "sourceSaved": "Burimi u ruajt",
+    "sourceDeleted": "Burimi u fshi",
+    "deleteSourceTitle": "Të fshihet burimi?",
+    "deleteSourceBody": "“{{title}}” dhe pjesët e tij hiqen, dhe asistenti nuk përgjigjet më prej tij.",
+    "reindex": "Indekso përsëri",
+    "reindexAll": "Indekso gjithçka përsëri",
+    "reindexQueued": "Indeksimi u vendos në radhë",
+    "preview": "Parapamje",
+    "characters": "Karaktere",
+    "indexedAt": "Indeksuar më",
+    "textStart": "Fillimi i tekstit",
+    "firstPassages": "Pjesët e para",
+    "usageTitle": "Përdorimi",
+    "period": "Periudha",
+    "lastDays": "{{days}} ditët e fundit",
+    "day": "Dita",
+    "questions": "Pyetje",
+    "members": "Anëtarë (pyetje / persona)",
+    "guests": "Vizitorë (pyetje / persona)",
+    "refused": "Të refuzuara te kufiri",
+    "tokens": "Tokenë (hyrje / dalje)",
+    "inputTokens": "Tokenë të dërguar",
+    "outputTokens": "Tokenë të marrë",
+    "noUsage": "Asnjë pyetje në këtë periudhë",
+    "usageHint": "Këtu mbahen vetëm numra. Atë që pyesin njerëzit e shohin vetëm ata vetë."
   }
 }

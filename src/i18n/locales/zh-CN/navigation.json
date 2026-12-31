@@ -23,7 +23,9 @@
     "myQuestions": "我的提问",
     "admin": "管理后台",
     "logout": "退出登录",
-    "viewSite": "查看网站"
+    "viewSite": "查看网站",
+    "favorites": "我的收藏",
+    "following": "已关注"
   },
   "footer": {
     "about": "一个平台，汇集直播、点播观看、音频频道、学院和数字图书馆。",

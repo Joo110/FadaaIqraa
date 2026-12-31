@@ -41,7 +41,8 @@
     "home": "Rûpela sereke",
     "podcasts": "Podkast",
     "podcastCategories": "Kategoriyên podkastan",
-    "live": "Weşanên zindî"
+    "live": "Weşanên zindî",
+    "assistant": "Alîkar"
   },
   "dashboard": {
     "subtitle": "Hejmarên zindî ji danegeha platformê.",
@@ -561,7 +562,8 @@
       "Settings": "Mîheng",
       "Media": "Pirtûkxaneya medyayê",
       "Podcasts": "Podkast",
-      "Live": "Weşanên zindî"
+      "Live": "Weşanên zindî",
+      "Assistant": "Alîkar"
     },
     "permissionNames": {
       "dashboard_view": "Dîtina hejmarên panela agahiyan",
@@ -597,7 +599,10 @@
       "podcasts_publish": "Weşandin, plankirin, rakirina ji weşanê û bijartina podkast û beşan",
       "live_view": "Dîtina weşanên zindî di her rewşê de",
       "live_manage": "Zêdekirin, sererastkirin, plankirin, nîşandan û jêbirina weşanên zindî",
-      "live_broadcast": "Destpêkirin û qedandina weşanê ji studyoyê"
+      "live_broadcast": "Destpêkirin û qedandina weşanê ji studyoyê",
+      "live_moderate": "Moderasyona şîroveyên zindî: jêbirin, çespandin, sînordarkirina kesan û vekirin an vemirandina şîroveyan",
+      "assistant_view": "Dîtina mîheng, çavkanî û bikaranîna alîkar",
+      "assistant_manage": "Birêvebirina alîkar: mîheng, çavkaniyên pejirandî û endekskirin"
     }
   },
   "settings": {
@@ -610,7 +615,10 @@
       "branding": "Nasnameya dîtbarî",
       "contact": "Têkilî",
       "social": "Hesabên medyaya civakî",
-      "homepage": "Serûpel"
+      "homepage": "Serûpel",
+      "live": "Şîroveyên zindî",
+      "prayer": "Demên nimêjê",
+      "assistant": "Alîkar"
     },
     "labels": {
       "platform_website": "Navnîşana malpera giştî",
@@ -639,7 +647,14 @@
       "platform_name": "Navê platformê",
       "platform_slogan": "Dirûşma platformê",
       "homepage_hero_title": "Sernavê pankarta sereke",
-      "homepage_hero_subtitle": "Binsernavê pankarta sereke"
+      "homepage_hero_subtitle": "Binsernavê pankarta sereke",
+      "live_chatBlockedWords": "Peyvên ku di şîroveyên zindî de tên redkirin, di her rêzê de yek",
+      "prayer_tickerEnabled": "Şerîta demên nimêjê li bin menûya sereke nîşan bide",
+      "prayer_adhanAudioUrl": "Navnîşana tomara azanê ya ku di dema nimêjê de tê lêdan",
+      "assistant_enabled": "Alîkar bersiva mêvanan dide",
+      "assistant_instructions": "Rêbernameyên zêde yên ku alîkar dişopîne",
+      "assistant_dailyLimitMember": "Pirsên ku endamek dikare rojê bipirse",
+      "assistant_dailyLimitGuest": "Pirsên ku mêvanek dikare rojê bipirse (0 alîkar ji mêvanan re digire)"
     },
     "localized": {
       "title": "Nivîsên bi zimanên din",
@@ -744,7 +759,9 @@
     "noPodcasts": "Pêşî podkastekê çêbike, paşê tomarê bike yek ji beşên wê.",
     "openEpisode": "Beşê veke",
     "deleteRecording": "Tomarê jê bibe",
-    "deleteRecordingBody": "Tomara “{{name}}” were jêbirin? Ev kirin nayê vegerandin."
+    "deleteRecordingBody": "Tomara “{{name}}” were jêbirin? Ev kirin nayê vegerandin.",
+    "chatEnabled": "Destûrê bide temaşevanan ku şîrove bikin",
+    "chatHint": "Temaşevanên têketî dikarin li kêleka wêneyê binivîsin. Moderatorek dikare di dema weşanê de vê veke û vemirîne."
   },
   "studio": {
     "subtitle": "Ji kamera û mîkrofona vê amûrê weşanê bike. Heta ku tu di weşanê de yî vê rûpelê vekirî bihêle.",
@@ -806,5 +823,92 @@
     "recordingReady": "Tomar amade ye ({{duration}}).",
     "noRecording": "Ev weşan nehatiye tomarkirin.",
     "externalNotice": "Ev weşan herikeke derveyî nîşan dide, loma studyoya wê tune ye. Ji bo weşana ji vir çavkaniya wê bike kameraya studyoyê."
+  },
+  "assistant": {
+    "subtitle": "Gelo alîkar bersivê dide, ji kîjan çavkaniyan bersivê dide û çiqas tê bikaranîn.",
+    "settingsTitle": "Xebat",
+    "providerMissing": "Li ser serverê pêşkêşkerekî AI nehatiye sazkirin, lewma alîkar nikare bersivê bide. Pêşkêşker, mifteya wî û modela wî di veavakirina serverê de diyar bikin.",
+    "provider": "Pêşkêşker",
+    "model": "Model",
+    "notConfigured": "Nehatiye sazkirin",
+    "answering": "Bersivdana mêvanan",
+    "on": "Vekirî",
+    "off": "Girtî",
+    "expansion": "Peyvên lêgerînê yên ku model pêşniyar dike",
+    "testProvider": "Pêşkêşker biceribîne",
+    "testPassed": "Pêşkêşker di {{milliseconds}} ms de bersiv da.",
+    "testFailed": "Pêşkêşker bersiv neda.",
+    "enabled": "Alîkar bersiva mêvanan dide",
+    "enabledHint": "Dema vemirandî be, bişkoka alîkar li ser malperê nayê nîşandan.",
+    "limitMember": "Pirsên ku endamek dikare rojê bipirse",
+    "limitGuest": "Pirsên ku mêvanek dikare rojê bipirse",
+    "limitGuestHint": "0 alîkar ji mêvanên ku têneketine re digire.",
+    "instructions": "Rêbernameyên zêde",
+    "instructionsHint": "Di her bersivê de, piştî qaîdeyên sabît tên şopandin: tenê ji çavkaniyên pejirandî bersiv dayîn, navê wan dayîn û fetwa nedayîn.",
+    "saved": "Mîhengên alîkar hatin tomarkirin",
+    "knowledgeTitle": "Bingeha zanînê",
+    "sourcesCount": "Çavkanî",
+    "sourcesUsed": "Tê bikaranîn",
+    "sourcesIndexed": "Endekskirî",
+    "sourcesWaiting": "Li benda endekskirinê",
+    "sourcesFailed": "Têkçûyî",
+    "passages": "Beş",
+    "sourcesTitle": "Çavkaniyên pejirandî",
+    "sourcesHint": "Alîkar tenê ji van çavkaniyan bersiva pirsên olî dide û di her bersivê de çavkaniyê nîşan dide.",
+    "addSource": "Çavkaniyekê zêde bike",
+    "editSource": "Çavkaniyê sererast bike",
+    "searchSources": "Di çavkaniyan de bigere",
+    "noSources": "Hê çavkanî tune ne",
+    "noSourcesHint": "Heta ku çavkaniyek neyê zêdekirin, alîkar ji mêvanan re dibêje ku çavkaniyeke wî ya pêbawer tune ye.",
+    "status": "Rewş",
+    "statuses": {
+      "Pending": "Li bendê ye",
+      "Indexing": "Tê endekskirin",
+      "Indexed": "Endekskirî",
+      "Failed": "Têkçûyî"
+    },
+    "notUsed": "Nayê bikaranîn",
+    "language": "Ziman",
+    "updated": "Hat nûkirin",
+    "author": "Nivîskar",
+    "referenceUrl": "Navnîşana çavkaniyê",
+    "referenceUrlHint": "Ji mêvanan re wek lînka çavkaniyê tê nîşandan.",
+    "file": "Belge",
+    "replaceFile": "Belgeyê biguherîne",
+    "fileHint": "Tên pejirandin: {{extensions}}, heta {{megabytes}} MB.",
+    "fileTooLarge": "Belge ji {{megabytes}} MB mezintir e.",
+    "text": "An jî nivîsê li vir binivîsin",
+    "replaceText": "Nivîsê biguherîne",
+    "textHint": "Dema belge neyê hilbijartin tê bikaranîn.",
+    "sourceNeedsContent": "Belgeyekê hilbijêrin an nivîsa çavkaniyê binivîsin.",
+    "sourceNotice": "Tenê nivîsên ku platformê nirxandine û pejirandine zêde bikin: alîkar wan ji mêvanan re wek pêbawer vedibêje.",
+    "sourceEnabled": "Vê çavkaniyê di bersivan de bi kar bîne",
+    "sourceEnabledHint": "Çavkaniyeke ku nayê bikaranîn li vir dimîne û jê nayê veguhastin.",
+    "sourceAdded": "Çavkanî hat zêdekirin û dê were endekskirin",
+    "sourceSaved": "Çavkanî hat tomarkirin",
+    "sourceDeleted": "Çavkanî hat jêbirin",
+    "deleteSourceTitle": "Çavkanî were jêbirin?",
+    "deleteSourceBody": "“{{title}}” û beşên wê tên rakirin, û alîkar êdî jê bersivê nade.",
+    "reindex": "Ji nû ve endeks bike",
+    "reindexAll": "Hemûyan ji nû ve endeks bike",
+    "reindexQueued": "Endekskirin ket dorê",
+    "preview": "Pêşdîtin",
+    "characters": "Tîp",
+    "indexedAt": "Dema endekskirinê",
+    "textStart": "Destpêka nivîsê",
+    "firstPassages": "Beşên pêşîn",
+    "usageTitle": "Bikaranîn",
+    "period": "Dewr",
+    "lastDays": "{{days}} rojên dawî",
+    "day": "Roj",
+    "questions": "Pirs",
+    "members": "Endam (pirs / kes)",
+    "guests": "Mêvan (pirs / kes)",
+    "refused": "Li sînor hatin redkirin",
+    "tokens": "Token (ketin / derketin)",
+    "inputTokens": "Tokenên şandî",
+    "outputTokens": "Tokenên wergirtî",
+    "noUsage": "Di vê dewrê de pirs tune ne",
+    "usageHint": "Li vir tenê hejmar tên parastin. Tiştê ku mirov dipirsin tenê ji wan re xuya dike."
   }
 }

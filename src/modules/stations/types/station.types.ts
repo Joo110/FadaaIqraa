@@ -28,6 +28,8 @@ export interface StationSummary {
   parentSlug: string | null;
   /** How many visible subchannels a main channel has. */
   subchannelCount: number;
+  /** How many members follow the channel. */
+  followersCount: number;
 }
 
 export type SocialPlatform = 'Website' | 'YouTube' | 'X' | 'Facebook' | 'Instagram' | 'Telegram' | 'WhatsApp' | 'TikTok';
@@ -84,6 +86,8 @@ export interface StationDetails {
   links: StationLink[];
   /** Views of everything the channel has published. */
   totalViews: number;
+  /** How many members follow the channel. */
+  followersCount: number;
   /** Codes of the languages the published content is in. */
   languages: string[];
 }

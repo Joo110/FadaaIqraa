@@ -3,6 +3,7 @@ import type { LucideIcon } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 
+import { FavoriteButton } from '@/modules/favorites/components/LibraryButtons';
 import { PatternArt } from '@/shared/components/PatternArt';
 import { leadingImagePriority, RailImages, SmartImage } from '@/shared/components/SmartImage';
 import type { ImagePriority } from '@/shared/components/SmartImage';
@@ -88,12 +89,15 @@ export function StationCard({ station, categoryName, tone = 'dark', imagePriorit
         <StationStatusBadge status={station.status} hasLiveStream={station.hasLiveStream} onDeep overImage />
       </div>
       <div className="flex flex-1 flex-col gap-2 p-4">
-        <h3 className={cn('flex items-start gap-2 text-lg font-bold leading-8', dark ? 'text-white' : 'text-primary')}>
-          <Icon aria-hidden="true" className="mt-1.5 size-5 shrink-0 text-gold" />
-          <Link to={`/stations/${station.slug}`} className="after:absolute after:inset-0 after:rounded-2xl">
-            {name}
-          </Link>
-        </h3>
+        <div className="flex items-start gap-2">
+          <h3 className={cn('flex min-w-0 flex-1 items-start gap-2 text-lg font-bold leading-8', dark ? 'text-white' : 'text-primary')}>
+            <Icon aria-hidden="true" className="mt-1.5 size-5 shrink-0 text-gold" />
+            <Link to={`/stations/${station.slug}`} className="after:absolute after:inset-0 after:rounded-2xl">
+              {name}
+            </Link>
+          </h3>
+          <FavoriteButton type="Station" targetId={station.id} name={name} tone={tone} />
+        </div>
         <p className={cn('line-clamp-2 text-base', dark ? 'text-on-deep-muted' : 'text-ink-muted')}>
           {station.specialization}
         </p>

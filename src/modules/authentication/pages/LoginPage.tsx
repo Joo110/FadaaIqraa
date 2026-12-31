@@ -13,6 +13,7 @@ import { FIELD_LIMITS } from '@/shared/utils/validation';
 
 import { FormAlert } from '../components/FormAlert';
 import { PasswordField } from '../components/PasswordField';
+import { SocialSignIn } from '../components/SocialSignIn';
 import { useLogin } from '../hooks/useAuthMutations';
 
 export function LoginPage() {
@@ -72,6 +73,7 @@ export function LoginPage() {
           {t('login.submit')}
         </Button>
       </form>
+      <SocialSignIn />
       <p className="text-base text-ink-muted">
         {t('login.noAccount')}{' '}
         <Link to={registerPath} className="font-bold text-primary hover:underline">

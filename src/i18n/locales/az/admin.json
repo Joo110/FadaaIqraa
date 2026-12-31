@@ -41,7 +41,8 @@
     "home": "Ana səhifə",
     "podcasts": "Podkastlar",
     "podcastCategories": "Podkast kateqoriyaları",
-    "live": "Canlı yayımlar"
+    "live": "Canlı yayımlar",
+    "assistant": "Köməkçi"
   },
   "dashboard": {
     "subtitle": "Platformanın məlumat bazasından canlı göstəricilər.",
@@ -561,7 +562,8 @@
       "Settings": "Ayarlar",
       "Media": "Media kitabxanası",
       "Podcasts": "Podkastlar",
-      "Live": "Canlı yayımlar"
+      "Live": "Canlı yayımlar",
+      "Assistant": "Köməkçi"
     },
     "permissionNames": {
       "dashboard_view": "Məlumat lövhəsinin göstəricilərinə baxmaq",
@@ -597,7 +599,10 @@
       "podcasts_publish": "Podkastları və buraxılışları dərc etmək, planlaşdırmaq, dərcdən çıxarmaq və seçilmiş etmək",
       "live_view": "Canlı yayımlara istənilən vəziyyətdə baxmaq",
       "live_manage": "Canlı yayımları əlavə etmək, redaktə etmək, planlaşdırmaq, göstərmək və silmək",
-      "live_broadcast": "Studiyadan efirə çıxmaq və yayımı bitirmək"
+      "live_broadcast": "Studiyadan efirə çıxmaq və yayımı bitirmək",
+      "live_moderate": "Canlı şərhləri idarə etmək: silmək, sancmaq, şəxsləri məhdudlaşdırmaq və şərhləri yandırıb söndürmək",
+      "assistant_view": "Köməkçinin ayarlarına, mənbələrinə və istifadəsinə baxmaq",
+      "assistant_manage": "Köməkçini idarə etmək: ayarlar, təsdiqlənmiş mənbələr və indeksləmə"
     }
   },
   "settings": {
@@ -610,7 +615,10 @@
       "branding": "Vizual kimlik",
       "contact": "Əlaqə",
       "social": "Sosial şəbəkə hesabları",
-      "homepage": "Ana səhifə"
+      "homepage": "Ana səhifə",
+      "live": "Canlı şərhlər",
+      "prayer": "Namaz vaxtları",
+      "assistant": "Köməkçi"
     },
     "labels": {
       "platform_website": "İctimai saytın ünvanı",
@@ -639,7 +647,14 @@
       "platform_name": "Platformanın adı",
       "platform_slogan": "Platformanın şüarı",
       "homepage_hero_title": "Əsas bannerin başlığı",
-      "homepage_hero_subtitle": "Əsas bannerin alt başlığı"
+      "homepage_hero_subtitle": "Əsas bannerin alt başlığı",
+      "live_chatBlockedWords": "Canlı şərhlərdə rədd edilən sözlər, hər sətirdə bir söz",
+      "prayer_tickerEnabled": "Namaz vaxtları zolağını əsas menyunun altında göstər",
+      "prayer_adhanAudioUrl": "Namaz vaxtında səsləndirilən azan yazısının ünvanı",
+      "assistant_enabled": "Köməkçi ziyarətçilərə cavab verir",
+      "assistant_instructions": "Köməkçinin əməl etdiyi əlavə göstərişlər",
+      "assistant_dailyLimitMember": "Üzvün gündə verə biləcəyi sualların sayı",
+      "assistant_dailyLimitGuest": "Ziyarətçinin gündə verə biləcəyi sualların sayı (0 köməkçini ziyarətçilərə bağlayır)"
     },
     "localized": {
       "title": "Başqa dillərdə mətnlər",
@@ -744,7 +759,9 @@
     "noPodcasts": "Əvvəlcə podkast yaradın, sonra yazını onun buraxılışlarından birinə çevirin.",
     "openEpisode": "Buraxılışı aç",
     "deleteRecording": "Yazını sil",
-    "deleteRecordingBody": "“{{name}}” yayımının yazısı silinsin? Bu əməliyyat geri qaytarıla bilməz."
+    "deleteRecordingBody": "“{{name}}” yayımının yazısı silinsin? Bu əməliyyat geri qaytarıla bilməz.",
+    "chatEnabled": "İzləyicilərə şərh yazmağa icazə ver",
+    "chatHint": "Daxil olmuş izləyicilər görüntünün yanında yaza bilər. Moderator bunu yayım zamanı yandırıb söndürə bilər."
   },
   "studio": {
     "subtitle": "Bu cihazın kamerası və mikrofonu ilə yayım edin. Efirdə olduğunuz müddətdə bu səhifəni açıq saxlayın.",
@@ -806,5 +823,92 @@
     "recordingReady": "Yazı hazırdır ({{duration}}).",
     "noRecording": "Bu yayım yazılmayıb.",
     "externalNotice": "Bu yayım xarici axını göstərir, ona görə də studiyası yoxdur. Buradan yayım etmək üçün mənbəyini studiya kamerasına dəyişin."
+  },
+  "assistant": {
+    "subtitle": "Köməkçinin cavab verib-verməməsi, cavab verdiyi mənbələr və nə qədər istifadə olunması.",
+    "settingsTitle": "İş rejimi",
+    "providerMissing": "Serverdə süni intellekt provayderi qurulmayıb, buna görə köməkçi cavab verə bilmir. Provayderi, açarını və modelini server konfiqurasiyasında təyin edin.",
+    "provider": "Provayder",
+    "model": "Model",
+    "notConfigured": "Qurulmayıb",
+    "answering": "Ziyarətçilərə cavab verir",
+    "on": "Açıq",
+    "off": "Bağlı",
+    "expansion": "Modelin təklif etdiyi axtarış sözləri",
+    "testProvider": "Provayderi yoxla",
+    "testPassed": "Provayder {{milliseconds}} ms ərzində cavab verdi.",
+    "testFailed": "Provayder cavab vermədi.",
+    "enabled": "Köməkçi ziyarətçilərə cavab verir",
+    "enabledHint": "Söndürüləndə köməkçinin düyməsi saytda göstərilmir.",
+    "limitMember": "Üzvün gündə verə biləcəyi sualların sayı",
+    "limitGuest": "Ziyarətçinin gündə verə biləcəyi sualların sayı",
+    "limitGuestHint": "0 köməkçini daxil olmamış ziyarətçilərə bağlayır.",
+    "instructions": "Əlavə göstərişlər",
+    "instructionsHint": "Hər cavabda, sabit qaydalardan sonra əməl olunur: yalnız təsdiqlənmiş mənbələrdən cavab vermək, onları göstərmək və fətva verməmək.",
+    "saved": "Köməkçinin ayarları yadda saxlanıldı",
+    "knowledgeTitle": "Bilik bazası",
+    "sourcesCount": "İstinadlar",
+    "sourcesUsed": "İstifadə olunur",
+    "sourcesIndexed": "İndekslənib",
+    "sourcesWaiting": "İndekslənməni gözləyir",
+    "sourcesFailed": "Uğursuz",
+    "passages": "Parçalar",
+    "sourcesTitle": "Təsdiqlənmiş mənbələr",
+    "sourcesHint": "Köməkçi dini suallara yalnız bu mənbələrdən cavab verir və hər cavabda mənbəni göstərir.",
+    "addSource": "Mənbə əlavə et",
+    "editSource": "Mənbəni redaktə et",
+    "searchSources": "Mənbələrdə axtar",
+    "noSources": "Hələ mənbə yoxdur",
+    "noSourcesHint": "Mənbə əlavə olunanadək köməkçi ziyarətçilərə etibarlı mənbəsinin olmadığını bildirir.",
+    "status": "Vəziyyət",
+    "statuses": {
+      "Pending": "Gözləyir",
+      "Indexing": "İndekslənir",
+      "Indexed": "İndekslənib",
+      "Failed": "Uğursuz"
+    },
+    "notUsed": "İstifadə olunmur",
+    "language": "Dil",
+    "updated": "Yenilənib",
+    "author": "Müəllif",
+    "referenceUrl": "Mənbənin ünvanı",
+    "referenceUrlHint": "Ziyarətçilərə mənbənin keçidi kimi göstərilir.",
+    "file": "Sənəd",
+    "replaceFile": "Sənədi əvəz et",
+    "fileHint": "Qəbul olunur: {{extensions}}, {{megabytes}} MB-dək.",
+    "fileTooLarge": "Sənəd {{megabytes}} MB-dən böyükdür.",
+    "text": "Və ya mətni bura yazın",
+    "replaceText": "Mətni əvəz et",
+    "textHint": "Sənəd seçilmədikdə istifadə olunur.",
+    "sourceNeedsContent": "Sənəd seçin və ya mənbənin mətnini yazın.",
+    "sourceNotice": "Yalnız platformanın yoxlayıb təsdiqlədiyi mətnləri əlavə edin: köməkçi onları ziyarətçilərə etibarlı kimi çatdırır.",
+    "sourceEnabled": "Bu mənbədən cavablarda istifadə et",
+    "sourceEnabledHint": "İstifadə olunmayan mənbə burada qalır və ondan sitat gətirilmir.",
+    "sourceAdded": "Mənbə əlavə edildi və indekslənəcək",
+    "sourceSaved": "Mənbə yadda saxlanıldı",
+    "sourceDeleted": "Mənbə silindi",
+    "deleteSourceTitle": "Mənbə silinsin?",
+    "deleteSourceBody": "“{{title}}” və onun parçaları silinir, köməkçi daha ondan cavab vermir.",
+    "reindex": "Yenidən indekslə",
+    "reindexAll": "Hamısını yenidən indekslə",
+    "reindexQueued": "İndeksləmə növbəyə qoyuldu",
+    "preview": "Önizləmə",
+    "characters": "Simvol",
+    "indexedAt": "İndekslənmə vaxtı",
+    "textStart": "Mətnin əvvəli",
+    "firstPassages": "İlk parçalar",
+    "usageTitle": "İstifadə",
+    "period": "Dövr",
+    "lastDays": "Son {{days}} gün",
+    "day": "Gün",
+    "questions": "Suallar",
+    "members": "Üzvlər (sual / şəxs)",
+    "guests": "Ziyarətçilər (sual / şəxs)",
+    "refused": "Limitdə rədd edilənlər",
+    "tokens": "Tokenlər (giriş / çıxış)",
+    "inputTokens": "Göndərilən tokenlər",
+    "outputTokens": "Alınan tokenlər",
+    "noUsage": "Bu dövrdə sual yoxdur",
+    "usageHint": "Burada yalnız rəqəmlər saxlanılır. İnsanların nə soruşduğunu yalnız özləri görür."
   }
 }

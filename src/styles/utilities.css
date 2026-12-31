@@ -94,3 +94,56 @@
   unicode-bidi: plaintext;
   text-align: start;
 }
+
+/*
+ * The prayer times bar.
+ *
+ * Its content is written twice, one copy after the other, and the pair slides by the width of one copy: the second
+ * copy arrives exactly where the first one started, so the bar runs on without a seam. In a right-to-left page the
+ * copies are laid out from the right and slide to the right. The bar stands still while the pointer or the keyboard
+ * is on it, and it never moves for a visitor who asked their device for less motion.
+ */
+@keyframes prayer-slide {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes prayer-slide-rtl {
+  to {
+    transform: translateX(50%);
+  }
+}
+
+.prayer-track[data-moving='true'] {
+  animation: prayer-slide var(--prayer-round, 40s) linear infinite;
+  will-change: transform;
+}
+
+[dir='rtl'] .prayer-track[data-moving='true'] {
+  animation-name: prayer-slide-rtl;
+}
+
+.prayer-viewport:hover .prayer-track,
+.prayer-viewport:focus-within .prayer-track {
+  animation-play-state: paused;
+}
+
+.prayer-viewport {
+  scrollbar-width: none;
+}
+
+/* What slides in and out fades at the two ends instead of being cut by a hard edge. */
+.prayer-viewport[data-moving='true'] {
+  mask-image: linear-gradient(to right, transparent, #000 1.5rem, #000 calc(100% - 1.5rem), transparent);
+}
+
+.prayer-viewport::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .prayer-track[data-moving='true'] {
+    animation: none !important;
+  }
+}

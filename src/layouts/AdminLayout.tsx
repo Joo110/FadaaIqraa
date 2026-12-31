@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { Link, Outlet, ScrollRestoration, useLocation } from 'react-router-dom';
 
 import { findLanguage } from '@/i18n/languages';
+import { AssistantWidget } from '@/modules/assistant/AssistantWidget';
 import { AdminTrailProvider } from '@/shared/components/admin/AdminTrail';
 import type { AdminTrail } from '@/shared/components/admin/AdminTrail';
 import { FormNotice } from '@/shared/components/admin/FormSection';
@@ -127,6 +128,7 @@ export function AdminLayout() {
           </ErrorBoundary>
         </main>
       </div>
+      <AssistantWidget />
       <ScrollRestoration />
     </div>
   );

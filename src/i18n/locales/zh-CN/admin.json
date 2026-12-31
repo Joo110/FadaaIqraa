@@ -41,7 +41,8 @@
     "home": "首页",
     "podcasts": "播客",
     "podcastCategories": "播客分类",
-    "live": "直播"
+    "live": "直播",
+    "assistant": "助手"
   },
   "dashboard": {
     "subtitle": "来自平台数据库的实时数据。",
@@ -561,7 +562,8 @@
       "Settings": "设置",
       "Media": "媒体库",
       "Podcasts": "播客",
-      "Live": "直播"
+      "Live": "直播",
+      "Assistant": "助手"
     },
     "permissionNames": {
       "dashboard_view": "查看看板数据",
@@ -597,7 +599,10 @@
       "podcasts_publish": "发布、定时发布、取消发布和精选播客与单集",
       "live_view": "查看所有状态的直播",
       "live_manage": "添加、编辑、安排、显示和删除直播",
-      "live_broadcast": "从演播室开播和结束直播"
+      "live_broadcast": "从演播室开播和结束直播",
+      "live_moderate": "管理直播评论：删除、置顶、限制人员以及开启或关闭评论",
+      "assistant_view": "查看助手的设置、来源和使用情况",
+      "assistant_manage": "管理助手：设置、已批准的来源和索引"
     }
   },
   "settings": {
@@ -610,7 +615,10 @@
       "branding": "视觉标识",
       "contact": "联系方式",
       "social": "社交账号",
-      "homepage": "首页"
+      "homepage": "首页",
+      "live": "直播评论",
+      "prayer": "礼拜时间",
+      "assistant": "助手"
     },
     "labels": {
       "platform_website": "公开网站地址",
@@ -639,7 +647,14 @@
       "platform_name": "平台名称",
       "platform_slogan": "平台口号",
       "homepage_hero_title": "首页横幅标题",
-      "homepage_hero_subtitle": "首页横幅副标题"
+      "homepage_hero_subtitle": "首页横幅副标题",
+      "live_chatBlockedWords": "直播评论中拒绝出现的词语，每行一个",
+      "prayer_tickerEnabled": "在主菜单下方显示礼拜时间栏",
+      "prayer_adhanAudioUrl": "礼拜时间播放的宣礼录音地址",
+      "assistant_enabled": "助手回答访客的提问",
+      "assistant_instructions": "助手遵循的补充指引",
+      "assistant_dailyLimitMember": "成员每天可提问的次数",
+      "assistant_dailyLimitGuest": "访客每天可提问的次数（0 表示对访客关闭助手）"
     },
     "localized": {
       "title": "其他语言的文字",
@@ -744,7 +759,9 @@
     "noPodcasts": "请先创建一个播客，然后将录像转为它的单集。",
     "openEpisode": "打开单集",
     "deleteRecording": "删除录像",
-    "deleteRecordingBody": "要删除“{{name}}”的录像吗？此操作无法撤销。"
+    "deleteRecordingBody": "要删除“{{name}}”的录像吗？此操作无法撤销。",
+    "chatEnabled": "允许观众评论",
+    "chatHint": "已登录的观众可以在画面旁发表评论。管理员可在直播过程中开启或关闭此功能。"
   },
   "studio": {
     "subtitle": "使用本设备的摄像头和麦克风进行直播。直播期间请保持本页面打开。",
@@ -806,5 +823,92 @@
     "recordingReady": "录像已就绪（{{duration}}）。",
     "noRecording": "本场直播未录制。",
     "externalNotice": "本场直播显示的是外部流，因此没有演播室。请将来源切换为演播室摄像头后再从这里直播。"
+  },
+  "assistant": {
+    "subtitle": "助手是否回答、依据哪些参考资料回答以及使用情况。",
+    "settingsTitle": "运行",
+    "providerMissing": "服务器上未配置 AI 服务方，因此助手无法回答。请在服务器配置中设置服务方、密钥和模型。",
+    "provider": "服务方",
+    "model": "模型",
+    "notConfigured": "未配置",
+    "answering": "回答访客",
+    "on": "开启",
+    "off": "关闭",
+    "expansion": "由模型建议的搜索词",
+    "testProvider": "测试服务方",
+    "testPassed": "服务方在 {{milliseconds}} 毫秒内作出了响应。",
+    "testFailed": "服务方没有响应。",
+    "enabled": "助手回答访客的提问",
+    "enabledHint": "关闭后，网站上不显示助手按钮。",
+    "limitMember": "成员每天可提问的次数",
+    "limitGuest": "访客每天可提问的次数",
+    "limitGuestHint": "0 表示对未登录的访客关闭助手。",
+    "instructions": "补充指引",
+    "instructionsHint": "在每次回答中遵循，位于固定规则之后：只依据已批准的来源回答、注明来源、不发布教法裁决。",
+    "saved": "助手设置已保存",
+    "knowledgeTitle": "知识库",
+    "sourcesCount": "参考资料",
+    "sourcesUsed": "使用中",
+    "sourcesIndexed": "已索引",
+    "sourcesWaiting": "等待索引",
+    "sourcesFailed": "失败",
+    "passages": "段落",
+    "sourcesTitle": "已批准的参考资料",
+    "sourcesHint": "助手只依据这些参考资料回答宗教问题，并在每个回答中注明出处。",
+    "addSource": "添加参考资料",
+    "editSource": "编辑参考资料",
+    "searchSources": "搜索参考资料",
+    "noSources": "暂无参考资料",
+    "noSourcesHint": "在添加参考资料之前，助手会告知访客它没有可靠的来源。",
+    "status": "状态",
+    "statuses": {
+      "Pending": "等待中",
+      "Indexing": "正在索引",
+      "Indexed": "已索引",
+      "Failed": "失败"
+    },
+    "notUsed": "未启用",
+    "language": "语言",
+    "updated": "更新时间",
+    "author": "作者",
+    "referenceUrl": "参考资料地址",
+    "referenceUrlHint": "作为来源链接显示给访客。",
+    "file": "文档",
+    "replaceFile": "替换文档",
+    "fileHint": "可接受：{{extensions}}，最大 {{megabytes}} MB。",
+    "fileTooLarge": "文档大于 {{megabytes}} MB。",
+    "text": "或在此输入文本",
+    "replaceText": "替换文本",
+    "textHint": "未选择文档时使用。",
+    "sourceNeedsContent": "请选择文档或输入参考资料的文本。",
+    "sourceNotice": "只添加平台已审阅并批准的文本：助手会将其作为可靠内容引用给访客。",
+    "sourceEnabled": "在回答中使用此参考资料",
+    "sourceEnabledHint": "未启用的参考资料会保留在这里，但不会被引用。",
+    "sourceAdded": "参考资料已添加，即将建立索引",
+    "sourceSaved": "参考资料已保存",
+    "sourceDeleted": "参考资料已删除",
+    "deleteSourceTitle": "要删除此参考资料吗？",
+    "deleteSourceBody": "“{{title}}”及其段落将被移除，助手不再依据它回答。",
+    "reindex": "重新索引",
+    "reindexAll": "全部重新索引",
+    "reindexQueued": "索引任务已加入队列",
+    "preview": "预览",
+    "characters": "字符数",
+    "indexedAt": "索引时间",
+    "textStart": "文本开头",
+    "firstPassages": "最前面的段落",
+    "usageTitle": "使用情况",
+    "period": "时间段",
+    "lastDays": "最近 {{days}} 天",
+    "day": "日期",
+    "questions": "问题",
+    "members": "成员（提问 / 人数）",
+    "guests": "访客（提问 / 人数）",
+    "refused": "因达到上限被拒绝",
+    "tokens": "Token（输入 / 输出）",
+    "inputTokens": "发送的 Token",
+    "outputTokens": "接收的 Token",
+    "noUsage": "此时间段内没有提问",
+    "usageHint": "这里只保存数字。人们提问的内容只有他们自己能看到。"
   }
 }

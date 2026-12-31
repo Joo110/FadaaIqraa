@@ -86,6 +86,7 @@ export function BroadcastDialog({ broadcast, onClose, onSaved }: { broadcast: Ad
           scheduledStartAt: z.string(),
           scheduledEndAt: z.string(),
           recordingEnabled: z.boolean(),
+          chatEnabled: z.boolean(),
           slug: rules.optionalSlug(),
         })
         .refine((values) => values.source !== 'External' || detectProvider(values.externalUrl) !== null, { path: ['externalUrl'], message: t('common:validation.streamUrl') })
@@ -114,6 +115,7 @@ export function BroadcastDialog({ broadcast, onClose, onSaved }: { broadcast: Ad
       scheduledStartAt: toDateInputValue(broadcast?.scheduledStartAt),
       scheduledEndAt: toDateInputValue(broadcast?.scheduledEndAt),
       recordingEnabled: broadcast?.recordingEnabled ?? true,
+      chatEnabled: broadcast?.chatEnabled ?? true,
       slug: broadcast?.slug ?? '',
     },
   });
@@ -135,6 +137,7 @@ export function BroadcastDialog({ broadcast, onClose, onSaved }: { broadcast: Ad
           scheduledStartAt: fromDateInputValue(values.scheduledStartAt),
           scheduledEndAt: fromDateInputValue(values.scheduledEndAt),
           recordingEnabled: values.recordingEnabled,
+          chatEnabled: values.chatEnabled,
           translations: toTranslationPayload(values.translations, TEXT_KEYS),
         },
       },
@@ -214,6 +217,7 @@ export function BroadcastDialog({ broadcast, onClose, onSaved }: { broadcast: Ad
                 <ExternalStreamPreview address={externalUrl} title={titleAr} />
               </>
             )}
+            <CheckboxField label={t('live.chatEnabled')} description={t('live.chatHint')} className="sm:col-span-2" {...register('chatEnabled')} />
           </FormSection>
 
           <FormSection title={t('home.schedule.title')}>

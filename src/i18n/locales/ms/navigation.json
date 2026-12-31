@@ -23,7 +23,9 @@
     "myQuestions": "Soalan saya",
     "admin": "Panel kawalan",
     "logout": "Log keluar",
-    "viewSite": "Lihat laman"
+    "viewSite": "Lihat laman",
+    "favorites": "Kegemaran saya",
+    "following": "Mengikuti"
   },
   "footer": {
     "about": "Satu platform yang menghimpunkan siaran langsung, tontonan atas permintaan, saluran audio, akademi dan perpustakaan digital.",

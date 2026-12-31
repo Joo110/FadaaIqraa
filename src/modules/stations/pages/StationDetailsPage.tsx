@@ -5,6 +5,7 @@ import { Link, Navigate, useParams } from 'react-router-dom';
 
 import { getLanguages } from '@/i18n/languages';
 import { ContentBrowser, CONTENT_TYPES } from '@/modules/content';
+import { FavoriteButton, FollowButton } from '@/modules/favorites/components/LibraryButtons';
 import { MediaUnavailable, VideoPlayer } from '@/shared/components/media/VideoPlayer';
 import { PageHero } from '@/shared/components/PageHero';
 import { PatternArt } from '@/shared/components/PatternArt';
@@ -63,6 +64,12 @@ function StationView({ station }: { station: StationDetails }) {
           ...(station.parent ? [{ label: station.parent.name, to: `/stations/${station.parent.slug}` }] : []),
           { label: name },
         ]}
+        actions={
+          <>
+            <FollowButton stationId={station.id} slug={station.slug} name={name} followersCount={station.followersCount} />
+            <FavoriteButton variant="full" tone="dark" type="Station" targetId={station.id} name={name} />
+          </>
+        }
         banner={
           station.coverImageUrl ? (
             <SmartImage src={station.coverImageUrl} alt="" priority="high" sizes="100vw" className="h-40 w-full sm:h-56 lg:h-72" fallback={null} />

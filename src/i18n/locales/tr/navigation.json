@@ -23,7 +23,9 @@
     "myQuestions": "Sorularım",
     "admin": "Yönetim paneli",
     "logout": "Oturumu kapat",
-    "viewSite": "Siteyi görüntüle"
+    "viewSite": "Siteyi görüntüle",
+    "favorites": "Favorilerim",
+    "following": "Takip ediliyor"
   },
   "footer": {
     "about": "Canlı yayını, isteğe bağlı izlemeyi, sesli kanalları, akademileri ve dijital kütüphaneleri bir araya getiren tek bir platform.",

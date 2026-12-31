@@ -41,7 +41,8 @@
     "home": "Startpagina",
     "podcasts": "Podcasts",
     "podcastCategories": "Podcastcategorieën",
-    "live": "Live-uitzendingen"
+    "live": "Live-uitzendingen",
+    "assistant": "Assistent"
   },
   "dashboard": {
     "subtitle": "Actuele cijfers uit de database van het platform.",
@@ -561,7 +562,8 @@
       "Settings": "Instellingen",
       "Media": "Mediabibliotheek",
       "Podcasts": "Podcasts",
-      "Live": "Live-uitzendingen"
+      "Live": "Live-uitzendingen",
+      "Assistant": "Assistent"
     },
     "permissionNames": {
       "dashboard_view": "Dashboardcijfers bekijken",
@@ -597,7 +599,10 @@
       "podcasts_publish": "Podcasts en afleveringen publiceren, inplannen, intrekken en uitlichten",
       "live_view": "Live-uitzendingen in elke status bekijken",
       "live_manage": "Live-uitzendingen toevoegen, bewerken, inplannen, tonen en verwijderen",
-      "live_broadcast": "Vanuit de studio de lucht in gaan en een uitzending beëindigen"
+      "live_broadcast": "Vanuit de studio de lucht in gaan en een uitzending beëindigen",
+      "live_moderate": "Livereacties modereren: verwijderen, vastzetten, personen beperken en reacties in- of uitschakelen",
+      "assistant_view": "De instellingen, bronnen en het gebruik van de assistent bekijken",
+      "assistant_manage": "De assistent beheren: instellingen, goedgekeurde bronnen en indexering"
     }
   },
   "settings": {
@@ -610,7 +615,10 @@
       "branding": "Visuele identiteit",
       "contact": "Contact",
       "social": "Socialemedia-accounts",
-      "homepage": "Startpagina"
+      "homepage": "Startpagina",
+      "live": "Livereacties",
+      "prayer": "Gebedstijden",
+      "assistant": "Assistent"
     },
     "labels": {
       "platform_website": "Adres van de openbare website",
@@ -639,7 +647,14 @@
       "platform_name": "Naam van het platform",
       "platform_slogan": "Slogan van het platform",
       "homepage_hero_title": "Titel van de hoofdbanner",
-      "homepage_hero_subtitle": "Ondertitel van de hoofdbanner"
+      "homepage_hero_subtitle": "Ondertitel van de hoofdbanner",
+      "live_chatBlockedWords": "Woorden die in livereacties worden geweigerd, één per regel",
+      "prayer_tickerEnabled": "De balk met gebedstijden onder het hoofdmenu tonen",
+      "prayer_adhanAudioUrl": "Adres van de adhan-opname die op gebedstijd wordt afgespeeld",
+      "assistant_enabled": "De assistent beantwoordt bezoekers",
+      "assistant_instructions": "Aanvullende richtlijnen die de assistent volgt",
+      "assistant_dailyLimitMember": "Vragen die een lid per dag mag stellen",
+      "assistant_dailyLimitGuest": "Vragen die een bezoeker per dag mag stellen (0 sluit de assistent voor bezoekers)"
     },
     "localized": {
       "title": "Teksten in andere talen",
@@ -744,7 +759,9 @@
     "noPodcasts": "Maak eerst een podcast en zet de opname daarna om in een van de afleveringen.",
     "openEpisode": "De aflevering openen",
     "deleteRecording": "De opname verwijderen",
-    "deleteRecordingBody": "De opname van ‘{{name}}’ verwijderen? Deze actie kan niet ongedaan worden gemaakt."
+    "deleteRecordingBody": "De opname van ‘{{name}}’ verwijderen? Deze actie kan niet ongedaan worden gemaakt.",
+    "chatEnabled": "Kijkers laten reageren",
+    "chatHint": "Ingelogde kijkers kunnen naast het beeld schrijven. Een moderator kan dit tijdens de uitzending in- en uitschakelen."
   },
   "studio": {
     "subtitle": "Zend uit met de camera en microfoon van dit apparaat. Houd deze pagina open zolang u in de lucht bent.",
@@ -806,5 +823,92 @@
     "recordingReady": "De opname is klaar ({{duration}}).",
     "noRecording": "Deze uitzending is niet opgenomen.",
     "externalNotice": "Deze uitzending toont een externe stream en heeft daarom geen studio. Zet de bron op de studiocamera om vanaf hier uit te zenden."
+  },
+  "assistant": {
+    "subtitle": "Of de assistent antwoordt, uit welke bronnen hij antwoordt en hoeveel hij wordt gebruikt.",
+    "settingsTitle": "Werking",
+    "providerMissing": "Op de server is geen AI-aanbieder ingesteld, dus de assistent kan niet antwoorden. Stel de aanbieder, de sleutel en het model in de serverconfiguratie in.",
+    "provider": "Aanbieder",
+    "model": "Model",
+    "notConfigured": "Niet ingesteld",
+    "answering": "Beantwoordt bezoekers",
+    "on": "Aan",
+    "off": "Uit",
+    "expansion": "Zoekwoorden voorgesteld door het model",
+    "testProvider": "De aanbieder testen",
+    "testPassed": "De aanbieder antwoordde in {{milliseconds}} ms.",
+    "testFailed": "De aanbieder heeft niet geantwoord.",
+    "enabled": "De assistent beantwoordt bezoekers",
+    "enabledHint": "Als dit uit staat, wordt de knop van de assistent niet op de site getoond.",
+    "limitMember": "Vragen die een lid per dag mag stellen",
+    "limitGuest": "Vragen die een bezoeker per dag mag stellen",
+    "limitGuestHint": "0 sluit de assistent voor bezoekers die niet zijn ingelogd.",
+    "instructions": "Aanvullende richtlijnen",
+    "instructionsHint": "Worden in elk antwoord gevolgd, na de vaste regels: alleen uit de goedgekeurde bronnen antwoorden, ze noemen en geen uitspraken doen.",
+    "saved": "De instellingen van de assistent zijn opgeslagen",
+    "knowledgeTitle": "Kennisbank",
+    "sourcesCount": "Bronnen",
+    "sourcesUsed": "In gebruik",
+    "sourcesIndexed": "Geïndexeerd",
+    "sourcesWaiting": "Wachten op indexering",
+    "sourcesFailed": "Mislukt",
+    "passages": "Passages",
+    "sourcesTitle": "Goedgekeurde bronnen",
+    "sourcesHint": "De assistent beantwoordt religieuze vragen alleen uit deze bronnen en noemt de bron bij elk antwoord.",
+    "addSource": "Een bron toevoegen",
+    "editSource": "De bron bewerken",
+    "searchSources": "In de bronnen zoeken",
+    "noSources": "Nog geen bronnen",
+    "noSourcesHint": "Zolang er geen bron is toegevoegd, zegt de assistent tegen bezoekers dat hij geen betrouwbare bron heeft.",
+    "status": "Status",
+    "statuses": {
+      "Pending": "Wacht",
+      "Indexing": "Wordt geïndexeerd",
+      "Indexed": "Geïndexeerd",
+      "Failed": "Mislukt"
+    },
+    "notUsed": "Niet in gebruik",
+    "language": "Taal",
+    "updated": "Bijgewerkt",
+    "author": "Auteur",
+    "referenceUrl": "Adres van de bron",
+    "referenceUrlHint": "Wordt aan bezoekers getoond als link naar de bron.",
+    "file": "Document",
+    "replaceFile": "Het document vervangen",
+    "fileHint": "Toegestaan: {{extensions}}, tot {{megabytes}} MB.",
+    "fileTooLarge": "Het document is groter dan {{megabytes}} MB.",
+    "text": "Of schrijf de tekst hier",
+    "replaceText": "De tekst vervangen",
+    "textHint": "Wordt gebruikt als er geen document is gekozen.",
+    "sourceNeedsContent": "Kies een document of schrijf de tekst van de bron.",
+    "sourceNotice": "Voeg alleen teksten toe die het platform heeft beoordeeld en goedgekeurd: de assistent haalt ze voor bezoekers aan als betrouwbaar.",
+    "sourceEnabled": "Deze bron in antwoorden gebruiken",
+    "sourceEnabledHint": "Een bron die niet in gebruik is, blijft hier staan en wordt niet aangehaald.",
+    "sourceAdded": "De bron is toegevoegd en wordt geïndexeerd",
+    "sourceSaved": "De bron is opgeslagen",
+    "sourceDeleted": "De bron is verwijderd",
+    "deleteSourceTitle": "De bron verwijderen?",
+    "deleteSourceBody": "‘{{title}}’ en de passages ervan worden verwijderd, en de assistent antwoordt er niet meer uit.",
+    "reindex": "Opnieuw indexeren",
+    "reindexAll": "Alles opnieuw indexeren",
+    "reindexQueued": "De indexering is in de wachtrij gezet",
+    "preview": "Voorbeeld",
+    "characters": "Tekens",
+    "indexedAt": "Geïndexeerd op",
+    "textStart": "Begin van de tekst",
+    "firstPassages": "Eerste passages",
+    "usageTitle": "Gebruik",
+    "period": "Periode",
+    "lastDays": "Laatste {{days}} dagen",
+    "day": "Dag",
+    "questions": "Vragen",
+    "members": "Leden (vragen / personen)",
+    "guests": "Bezoekers (vragen / personen)",
+    "refused": "Geweigerd bij de limiet",
+    "tokens": "Tokens (in / uit)",
+    "inputTokens": "Verzonden tokens",
+    "outputTokens": "Ontvangen tokens",
+    "noUsage": "Geen vragen in deze periode",
+    "usageHint": "Hier worden alleen aantallen bewaard. Wat mensen vragen, is alleen voor henzelf zichtbaar."
   }
 }

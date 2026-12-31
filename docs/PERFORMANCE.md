@@ -1,8 +1,48 @@
 # Performance report
 
-The newest measurements are in the first section: the mobile home page before and after the stabilisation round, measured on the evening of 29 December 2026 with the API on SQL Server. The sections after it are the record of the two earlier deliveries of Phase 1 (29 December at midday and 28 December), measured with the API on SQLite; one experiment (covers uploaded through the media library) was only run on the 28th.
+The newest measurements are in the first section: what the five features of Phase 2 added to the pages, measured on 30 and 31 December 2026. The section after it is the mobile home page before and after the stabilisation round, measured on the evening of 29 December 2026 with the API on SQL Server. The sections after it are the record of the two earlier deliveries of Phase 1 (29 December at midday and 28 December), measured with the API on SQLite; one experiment (covers uploaded through the media library) was only run on the 28th.
 
 Read the conditions before the numbers. They are laboratory figures from one small machine. They are good for comparing two builds measured in the same session. They do not predict what a visitor in a particular place will see.
+
+## Phase 2: what the five features cost
+
+Phase 2 puts three things on every public page: the prayer-time bar under the menu, the round button of the assistant (only while the assistant is switched on) and the hearts on the cards. The rule for all three was that the first screen must not wait for them.
+
+- **The prayer bar** is a chunk of its own, requested alongside the page; the first paint does not wait for it. Its height is reserved in the layout from the start, so the content below does not move when it arrives. Its calculation runs once a day, and once more when the place or the method changes.
+- **The list of cities** (86 kB compressed) is requested only when a visitor opens the city search.
+- **The assistant's window** is requested when the button is pressed. While the assistant is off, there is no button and nothing is requested but its status.
+- **The comments** bring the SignalR client only to the page of a broadcast that is on air.
+- **Google's and Apple's scripts** are requested only on the login and registration pages, and only for a provider the backend reports as configured.
+- **The hearts** need one request after sign-in for everything a member saved; a visitor who is not signed in causes none.
+
+Scripts, compressed with Brotli, production builds of the previous delivery and of this one made the same way:
+
+| | Before | Now |
+| --- | --- | --- |
+| What the home page loads first | 188.9 kB | 197.5 kB |
+| The chunk the other public pages share | 11.3 kB | 19.3 kB |
+| Style sheet | 12.6 kB | 13.6 kB |
+| The prayer bar, a chunk of its own | — | 17.7 kB |
+| The list of cities, on demand | — | 85.8 kB |
+| The SignalR client, on the page of a broadcast on air | — | 12.4 kB |
+| The assistant's window, on demand | — | 4.0 kB |
+
+### Lighthouse, before and after
+
+Lighthouse 13 in headless Chrome 158, on the build of the previous delivery and on this one in turns, against the same API and data: desktop preset (3 runs each) and the default phone preset with a slow processor and network (5 runs each). The home page was measured in four rounds and the page of a broadcast on air in two, in two sittings two and a half hours apart. Each cell gives the lowest and the highest median of its rounds. (A sitting in between was thrown away: a server that another check had left running on the port of the previous build answered there with an older build, so the "previous" figures of that sitting were not those of the previous delivery. The measuring script now refuses to start in that case.)
+
+| Page and preset | Build | Score | First contentful paint | Largest contentful paint | Total blocking time | Layout shift | Requests | Transferred | Of that, scripts |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Home, desktop (4 rounds) | previous | 100 | 0.26 to 0.28 s | 0.58 to 0.60 s | 5 to 10 ms | 0.030 | 32 to 33 | 1,570 to 1,571 kB | 207 kB |
+| Home, desktop (4 rounds) | this | 100 | 0.26 to 0.27 s | 0.63 to 0.67 s | 4 to 19 ms | 0.024 | 34 to 35 | 1,601 to 1,602 kB | 236 kB |
+| Home, phone (4 rounds) | previous | 90 to 94 | 0.97 to 1.02 s | 2.67 to 2.74 s | 168 to 288 ms | 0.000 | 29 to 30 | 1,303 to 1,304 kB | 207 kB |
+| Home, phone (4 rounds) | this | 89 to 93 | 0.97 to 1.02 s | 2.77 to 2.86 s | 188 to 322 ms | 0.000 | 32 | 1,335 kB | 236 kB |
+| A broadcast on air, desktop (2 rounds) | previous | 99 | 0.26 to 0.27 s | 1.02 to 1.03 s | 0 ms | 0.001 | 30 | 1,038 kB | 380 kB |
+| A broadcast on air, desktop (2 rounds) | this | 98 | 0.26 to 0.27 s | 1.14 s | 0 ms | 0.001 | 37 | 1,095 kB | 432 kB |
+| A broadcast on air, phone (2 rounds) | previous | 81 to 84 | 0.95 to 0.97 s | 3.84 to 3.96 s | 217 to 257 ms | 0.000 | 30 | 1,038 kB | 380 kB |
+| A broadcast on air, phone (2 rounds) | this | 79 | 0.97 to 0.98 s | 4.32 s | 275 to 308 ms | 0.000 | 37 | 1,095 kB | 432 kB |
+
+**What the numbers say.** On a desktop both pages keep their score to within a point. The home page shows its largest element 0.05 to 0.08 seconds later, the page of a broadcast 0.11 to 0.12 seconds later. On the phone preset, which slows the processor four times, the home page shows its largest element 0.03 to 0.19 seconds later in each of the four rounds; its score was lower in three of them (94 and 92, 92 and 89, 94 and 93) and higher in one (90 and 91), and the time its scripts hold the page differs between the builds by less than it differs between rounds. The page of a broadcast on air is slower on the phone preset in both rounds: its largest element appears 0.36 and 0.48 seconds later and it scores 2 and 5 points lower (81 and 79, 84 and 79). That page now loads the conversation with the picture: seven more requests and 52 kB more script as transferred. The home page transfers 29 kB more script, for the prayer bar, the state of the hearts and the button of the assistant. Layout shift did not grow on either page. These are comparisons of two builds on one small machine that also ran the API and the database; they are not forecasts for your server, and nothing here was made faster in this phase.
 
 ## Mobile home page: the stabilisation round
 

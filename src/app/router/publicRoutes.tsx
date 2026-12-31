@@ -22,6 +22,8 @@ const memberRoutes: RouteObject[] = [
   { path: '/account', lazy: page(() => import('@/modules/authentication/pages/AccountPage'), (m) => m.AccountPage) },
   { path: '/account/courses', lazy: page(() => import('@/modules/courses/pages/MyCoursesPage'), (m) => m.MyCoursesPage) },
   { path: '/account/questions', lazy: page(() => import('@/modules/questions/pages/MyQuestionsPage'), (m) => m.MyQuestionsPage) },
+  { path: '/account/favorites', lazy: page(() => import('@/modules/favorites/pages/LibraryPages'), (m) => m.FavoritesPage) },
+  { path: '/account/following', lazy: page(() => import('@/modules/favorites/pages/LibraryPages'), (m) => m.FollowingPage) },
   { path: '/questions/ask', lazy: page(() => import('@/modules/questions/pages/AskQuestionPage'), (m) => m.AskQuestionPage) },
 ];
 

@@ -23,6 +23,11 @@ export function CrashScreen({ onReload }: { onReload: () => void }) {
 
 interface ErrorBoundaryProps {
   children: ReactNode;
+  /**
+   * What to show in place of a part of the page that failed, for parts the page can do without (give `null` to show
+   * nothing). Left out, the failure takes the whole screen and offers to reload.
+   */
+  fallback?: ReactNode;
 }
 
 interface ErrorBoundaryState {
@@ -42,7 +47,7 @@ export class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundarySt
 
   override render(): ReactNode {
     if (this.state.hasError) {
-      return <CrashScreen onReload={() => window.location.reload()} />;
+      return this.props.fallback !== undefined ? this.props.fallback : <CrashScreen onReload={() => window.location.reload()} />;
     }
 
     return this.props.children;

@@ -2,6 +2,7 @@ import { Clock, Headphones, ListMusic, Mic, Play, Podcast as PodcastIcon, Radio 
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 
+import { FavoriteButton } from '@/modules/favorites/components/LibraryButtons';
 import { PatternArt } from '@/shared/components/PatternArt';
 import { leadingImagePriority, RailImages, SmartImage } from '@/shared/components/SmartImage';
 import type { ImagePriority } from '@/shared/components/SmartImage';
@@ -62,11 +63,14 @@ export function EpisodeCard({ episode, tone = 'light', imagePriority, showPodcas
         </span>
       ) : null}
       <div className="flex flex-1 flex-col gap-2 p-4">
-        <h3 dir="auto" className={cn('line-clamp-2 text-lg font-bold leading-8', dark ? 'text-white' : 'text-primary')}>
-          <Link to={`/episodes/${encodeURIComponent(episode.slug)}`} className="after:absolute after:inset-0 after:rounded-2xl">
-            {episode.title}
-          </Link>
-        </h3>
+        <div className="flex items-start gap-2">
+          <h3 dir="auto" className={cn('line-clamp-2 min-w-0 flex-1 text-lg font-bold leading-8', dark ? 'text-white' : 'text-primary')}>
+            <Link to={`/episodes/${encodeURIComponent(episode.slug)}`} className="after:absolute after:inset-0 after:rounded-2xl">
+              {episode.title}
+            </Link>
+          </h3>
+          <FavoriteButton type="Episode" targetId={episode.id} name={episode.title} tone={tone} />
+        </div>
         {episode.description ? (
           <p dir="auto" className={cn('line-clamp-2 text-base', dark ? 'text-on-deep-muted' : 'text-ink-muted')}>
             {episode.description}
@@ -141,11 +145,14 @@ export function PodcastCard({ podcast, tone = 'light', imagePriority }: { podcas
         fallback={<PatternArt tone={dark ? 'primary' : 'deep'} icon={<PodcastIcon className="size-14" />} />}
       />
       <div className="flex flex-1 flex-col gap-2 p-4">
-        <h3 dir="auto" className={cn('line-clamp-2 text-lg font-bold leading-8', dark ? 'text-white' : 'text-primary')}>
-          <Link to={`/podcasts/${encodeURIComponent(podcast.slug)}`} className="after:absolute after:inset-0 after:rounded-2xl">
-            {podcast.title}
-          </Link>
-        </h3>
+        <div className="flex items-start gap-2">
+          <h3 dir="auto" className={cn('line-clamp-2 min-w-0 flex-1 text-lg font-bold leading-8', dark ? 'text-white' : 'text-primary')}>
+            <Link to={`/podcasts/${encodeURIComponent(podcast.slug)}`} className="after:absolute after:inset-0 after:rounded-2xl">
+              {podcast.title}
+            </Link>
+          </h3>
+          <FavoriteButton type="Podcast" targetId={podcast.id} name={podcast.title} tone={tone} />
+        </div>
         {podcast.hosts ? (
           <p className={cn('inline-flex items-center gap-1.5 text-base', dark ? 'text-on-deep-muted' : 'text-ink-muted')}>
             <Mic aria-hidden="true" className="size-4 shrink-0" />

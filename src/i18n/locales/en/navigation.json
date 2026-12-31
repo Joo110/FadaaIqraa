@@ -23,7 +23,9 @@
     "myQuestions": "My questions",
     "admin": "Dashboard",
     "logout": "Sign out",
-    "viewSite": "View site"
+    "viewSite": "View site",
+    "favorites": "My favorites",
+    "following": "Following"
   },
   "footer": {
     "about": "One platform that brings together live broadcasting, on-demand viewing, audio stations, academies and digital libraries.",

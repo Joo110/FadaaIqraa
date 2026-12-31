@@ -1,4 +1,8 @@
-# FADAA IQRAA — verification report
+# FADAA IQRAA — verification report (delivery before Phase 2)
+
+> **This report belongs to the delivery before Phase 2** and is kept for reference: it holds the measurements of the live studio (latency, load, recordings, bad connections) that Phase 2 did not change. The report of the current delivery is [PHASE2_IMPLEMENTATION_REPORT.md](PHASE2_IMPLEMENTATION_REPORT.md). Its section 6.6 gives the result of running everything described here again on the Phase 2 build; where a count below differs from the current one (tests, checks, endpoints, migrations, tables), the Phase 2 report is the one that holds.
+
+> **Correction, found while running these checks again for Phase 2.** In the measurements of section 4 the viewer was a script that presses play again whenever its player has stopped. Where this report says that the viewer "played again", "played on" or "continued" after an interruption, read: the picture was playable on the viewer's page again at that moment. A person who is watching presses play again after a break long enough for the page to show its waiting notice (no picture for eight seconds), after a restart of the API on air, and after a change of source; after a break of a few seconds and after a change of quality the player goes on by itself. The row about SQL Server holds for an outage that ends before the API reads the permissions of the studio's account again, which it does every 60 seconds; if the database is still away then, the studio's parts are refused until it is back, the studio keeps and sends them afterwards, and viewers wait. Item 18 of section 14 of the Phase 2 report has the measurements. The player itself is the one of this report's delivery; Phase 2 did not change it.
 
 Date: 30 December 2026. Covers the pair `FadaaIqraa-Backend` and `FadaaIqraa-Frontend` of the delivery "Final stabilisation of the Podcast and Live Studio module", which replaces the delivery of 29 December.
 

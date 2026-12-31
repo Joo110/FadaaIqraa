@@ -23,7 +23,9 @@
     "myQuestions": "Su’aalahayga",
     "admin": "Guddiga xakamaynta",
     "logout": "Ka bax",
-    "viewSite": "Eeg degelka"
+    "viewSite": "Eeg degelka",
+    "favorites": "Kuwa aan jeclahay",
+    "following": "Waad raacdaa"
   },
   "footer": {
     "about": "Hal madal oo isu keenta baahin toos ah, daawasho markaad rabto, kanaallo maqal ah, akadeemiyado iyo maktabado dijitaal ah.",

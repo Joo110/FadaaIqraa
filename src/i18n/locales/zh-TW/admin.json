@@ -41,7 +41,8 @@
     "home": "首頁",
     "podcasts": "Podcast 節目",
     "podcastCategories": "節目分類",
-    "live": "直播"
+    "live": "直播",
+    "assistant": "助理"
   },
   "dashboard": {
     "subtitle": "來自平台資料庫的即時數據。",
@@ -561,7 +562,8 @@
       "Settings": "設定",
       "Media": "媒體庫",
       "Podcasts": "Podcast 節目",
-      "Live": "直播"
+      "Live": "直播",
+      "Assistant": "助理"
     },
     "permissionNames": {
       "dashboard_view": "檢視看板數據",
@@ -597,7 +599,10 @@
       "podcasts_publish": "發布、排程、取消發布與精選節目和單集",
       "live_view": "檢視所有狀態的直播",
       "live_manage": "新增、編輯、排定、顯示與刪除直播",
-      "live_broadcast": "從攝影棚開播與結束直播"
+      "live_broadcast": "從攝影棚開播與結束直播",
+      "live_moderate": "管理直播留言：刪除、置頂、限制人員以及開啟或關閉留言",
+      "assistant_view": "檢視助理的設定、來源和使用情況",
+      "assistant_manage": "管理助理：設定、已核准的來源和索引"
     }
   },
   "settings": {
@@ -610,7 +615,10 @@
       "branding": "視覺識別",
       "contact": "聯絡方式",
       "social": "社群帳號",
-      "homepage": "首頁"
+      "homepage": "首頁",
+      "live": "直播留言",
+      "prayer": "禮拜時間",
+      "assistant": "助理"
     },
     "labels": {
       "platform_website": "公開網站位址",
@@ -639,7 +647,14 @@
       "platform_name": "平台名稱",
       "platform_slogan": "平台標語",
       "homepage_hero_title": "首頁橫幅標題",
-      "homepage_hero_subtitle": "首頁橫幅副標題"
+      "homepage_hero_subtitle": "首頁橫幅副標題",
+      "live_chatBlockedWords": "直播留言中拒絕出現的詞語，每行一個",
+      "prayer_tickerEnabled": "在主選單下方顯示禮拜時間列",
+      "prayer_adhanAudioUrl": "禮拜時間播放的宣禮錄音位址",
+      "assistant_enabled": "助理回答訪客的提問",
+      "assistant_instructions": "助理遵循的補充指引",
+      "assistant_dailyLimitMember": "成員每天可提問的次數",
+      "assistant_dailyLimitGuest": "訪客每天可提問的次數（0 表示對訪客關閉助理）"
     },
     "localized": {
       "title": "其他語言的文字",
@@ -744,7 +759,9 @@
     "noPodcasts": "請先建立一個節目，再將錄影轉為它的單集。",
     "openEpisode": "開啟單集",
     "deleteRecording": "刪除錄影",
-    "deleteRecordingBody": "要刪除「{{name}}」的錄影嗎？此動作無法復原。"
+    "deleteRecordingBody": "要刪除「{{name}}」的錄影嗎？此動作無法復原。",
+    "chatEnabled": "允許觀眾留言",
+    "chatHint": "已登入的觀眾可以在畫面旁留言。管理員可在直播過程中開啟或關閉此功能。"
   },
   "studio": {
     "subtitle": "使用此裝置的攝影機與麥克風進行直播。直播期間請保持本頁面開啟。",
@@ -806,5 +823,92 @@
     "recordingReady": "錄影已就緒（{{duration}}）。",
     "noRecording": "這場直播沒有錄製。",
     "externalNotice": "這場直播顯示的是外部串流，因此沒有攝影棚。請將來源切換為攝影棚攝影機後，再從這裡直播。"
+  },
+  "assistant": {
+    "subtitle": "助理是否回答、依據哪些參考資料回答以及使用情況。",
+    "settingsTitle": "運作",
+    "providerMissing": "伺服器上未設定 AI 服務供應方，因此助理無法回答。請在伺服器設定中指定供應方、金鑰和模型。",
+    "provider": "供應方",
+    "model": "模型",
+    "notConfigured": "未設定",
+    "answering": "回答訪客",
+    "on": "開啟",
+    "off": "關閉",
+    "expansion": "由模型建議的搜尋詞",
+    "testProvider": "測試供應方",
+    "testPassed": "供應方在 {{milliseconds}} 毫秒內作出了回應。",
+    "testFailed": "供應方沒有回應。",
+    "enabled": "助理回答訪客的提問",
+    "enabledHint": "關閉後，網站上不顯示助理按鈕。",
+    "limitMember": "成員每天可提問的次數",
+    "limitGuest": "訪客每天可提問的次數",
+    "limitGuestHint": "0 表示對未登入的訪客關閉助理。",
+    "instructions": "補充指引",
+    "instructionsHint": "在每次回答中遵循，位於固定規則之後：只依據已核准的來源回答、註明來源、不發布教法裁決。",
+    "saved": "助理設定已儲存",
+    "knowledgeTitle": "知識庫",
+    "sourcesCount": "參考資料",
+    "sourcesUsed": "使用中",
+    "sourcesIndexed": "已建立索引",
+    "sourcesWaiting": "等待建立索引",
+    "sourcesFailed": "失敗",
+    "passages": "段落",
+    "sourcesTitle": "已核准的參考資料",
+    "sourcesHint": "助理只依據這些參考資料回答宗教問題，並在每個回答中註明出處。",
+    "addSource": "新增參考資料",
+    "editSource": "編輯參考資料",
+    "searchSources": "搜尋參考資料",
+    "noSources": "尚無參考資料",
+    "noSourcesHint": "在新增參考資料之前，助理會告知訪客它沒有可靠的來源。",
+    "status": "狀態",
+    "statuses": {
+      "Pending": "等待中",
+      "Indexing": "正在建立索引",
+      "Indexed": "已建立索引",
+      "Failed": "失敗"
+    },
+    "notUsed": "未啟用",
+    "language": "語言",
+    "updated": "更新時間",
+    "author": "作者",
+    "referenceUrl": "參考資料位址",
+    "referenceUrlHint": "作為來源連結顯示給訪客。",
+    "file": "文件",
+    "replaceFile": "取代文件",
+    "fileHint": "可接受：{{extensions}}，最大 {{megabytes}} MB。",
+    "fileTooLarge": "文件大於 {{megabytes}} MB。",
+    "text": "或在此輸入文字",
+    "replaceText": "取代文字",
+    "textHint": "未選擇文件時使用。",
+    "sourceNeedsContent": "請選擇文件或輸入參考資料的文字。",
+    "sourceNotice": "只新增平台已審閱並核准的文字：助理會將其作為可靠內容引用給訪客。",
+    "sourceEnabled": "在回答中使用此參考資料",
+    "sourceEnabledHint": "未啟用的參考資料會保留在這裡，但不會被引用。",
+    "sourceAdded": "參考資料已新增，即將建立索引",
+    "sourceSaved": "參考資料已儲存",
+    "sourceDeleted": "參考資料已刪除",
+    "deleteSourceTitle": "要刪除此參考資料嗎？",
+    "deleteSourceBody": "「{{title}}」及其段落將被移除，助理不再依據它回答。",
+    "reindex": "重新建立索引",
+    "reindexAll": "全部重新建立索引",
+    "reindexQueued": "索引工作已加入佇列",
+    "preview": "預覽",
+    "characters": "字元數",
+    "indexedAt": "索引時間",
+    "textStart": "文字開頭",
+    "firstPassages": "最前面的段落",
+    "usageTitle": "使用情況",
+    "period": "期間",
+    "lastDays": "最近 {{days}} 天",
+    "day": "日期",
+    "questions": "問題",
+    "members": "成員（提問 / 人數）",
+    "guests": "訪客（提問 / 人數）",
+    "refused": "因達到上限被拒絕",
+    "tokens": "Token（輸入 / 輸出）",
+    "inputTokens": "傳送的 Token",
+    "outputTokens": "接收的 Token",
+    "noUsage": "此期間內沒有提問",
+    "usageHint": "這裡只保存數字。人們提問的內容只有他們自己能看到。"
   }
 }

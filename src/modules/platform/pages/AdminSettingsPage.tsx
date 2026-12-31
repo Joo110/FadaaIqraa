@@ -13,7 +13,7 @@ import type { SettingProblem } from '../components/SettingField';
 import { useAdminSettings, useUpdateSettings } from '../hooks/useAdminPlatform';
 import type { Setting } from '../types/platform.types';
 
-const KNOWN_GROUPS = ['platform', 'branding', 'contact', 'social', 'homepage'] as const;
+const KNOWN_GROUPS = ['platform', 'branding', 'contact', 'social', 'homepage', 'live', 'prayer', 'assistant'] as const;
 
 type KnownGroup = (typeof KNOWN_GROUPS)[number];
 

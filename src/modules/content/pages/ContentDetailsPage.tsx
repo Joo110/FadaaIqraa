@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { Link, useParams } from 'react-router-dom';
 
 import { languageAttributes } from '@/i18n/languages';
+import { FavoriteButton } from '@/modules/favorites/components/LibraryButtons';
 import { AvailableLanguages, contentTextAttributes, TranslationFallbackNotice } from '@/shared/components/ContentLanguage';
 import { AudioPlayer } from '@/shared/components/media/AudioPlayer';
 import { VideoPlayer } from '@/shared/components/media/VideoPlayer';
@@ -112,6 +113,7 @@ function ContentView({ content }: { content: ContentDetails }) {
           { label: t(`navigation:main.${section.key}`), to: section.path },
           { label: content.title },
         ]}
+        actions={<FavoriteButton variant="full" tone="dark" type="Content" targetId={content.id} name={content.title} />}
         eyebrow={
           <>
             <Badge tone={content.type === 'LiveBroadcast' ? 'live' : 'onDeep'} icon={<TypeIcon aria-hidden="true" className="size-4" />}>

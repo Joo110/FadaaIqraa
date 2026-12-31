@@ -23,7 +23,9 @@
     "myQuestions": "Meine Fragen",
     "admin": "Verwaltungsbereich",
     "logout": "Abmelden",
-    "viewSite": "Website ansehen"
+    "viewSite": "Website ansehen",
+    "favorites": "Meine Favoriten",
+    "following": "Gefolgt"
   },
   "footer": {
     "about": "Eine Plattform, die Liveübertragungen, Abruf auf Wunsch, Audiosender, Akademien und digitale Bibliotheken vereint.",

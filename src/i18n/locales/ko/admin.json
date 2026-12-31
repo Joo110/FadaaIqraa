@@ -41,7 +41,8 @@
     "home": "홈 페이지",
     "podcasts": "팟캐스트",
     "podcastCategories": "팟캐스트 카테고리",
-    "live": "라이브 방송"
+    "live": "라이브 방송",
+    "assistant": "도우미"
   },
   "dashboard": {
     "subtitle": "플랫폼 데이터베이스의 실시간 수치.",
@@ -561,7 +562,8 @@
       "Settings": "설정",
       "Media": "미디어 라이브러리",
       "Podcasts": "팟캐스트",
-      "Live": "라이브 방송"
+      "Live": "라이브 방송",
+      "Assistant": "도우미"
     },
     "permissionNames": {
       "dashboard_view": "대시보드 수치 조회",
@@ -597,7 +599,10 @@
       "podcasts_publish": "팟캐스트와 에피소드 게시, 예약, 게시 취소, 추천",
       "live_view": "모든 상태의 라이브 방송 보기",
       "live_manage": "라이브 방송 추가·수정·예약·표시·삭제",
-      "live_broadcast": "스튜디오에서 방송 시작 및 종료"
+      "live_broadcast": "스튜디오에서 방송 시작 및 종료",
+      "live_moderate": "생방송 댓글 관리: 삭제, 고정, 사용자 제한, 댓글 켜기 또는 끄기",
+      "assistant_view": "도우미의 설정, 출처 및 사용 현황 보기",
+      "assistant_manage": "도우미 관리: 설정, 승인된 출처 및 색인"
     }
   },
   "settings": {
@@ -610,7 +615,10 @@
       "branding": "시각적 아이덴티티",
       "contact": "연락처",
       "social": "소셜 계정",
-      "homepage": "홈 화면"
+      "homepage": "홈 화면",
+      "live": "생방송 댓글",
+      "prayer": "예배 시간",
+      "assistant": "도우미"
     },
     "labels": {
       "platform_website": "공개 웹사이트 주소",
@@ -639,7 +647,14 @@
       "platform_name": "플랫폼 이름",
       "platform_slogan": "플랫폼 슬로건",
       "homepage_hero_title": "메인 배너 제목",
-      "homepage_hero_subtitle": "메인 배너 부제목"
+      "homepage_hero_subtitle": "메인 배너 부제목",
+      "live_chatBlockedWords": "생방송 댓글에서 거부할 단어(한 줄에 하나씩)",
+      "prayer_tickerEnabled": "주 메뉴 아래에 예배 시간 표시줄 표시",
+      "prayer_adhanAudioUrl": "예배 시간에 재생할 아잔 녹음의 주소",
+      "assistant_enabled": "도우미가 방문자에게 답변",
+      "assistant_instructions": "도우미가 따르는 추가 지침",
+      "assistant_dailyLimitMember": "회원이 하루에 할 수 있는 질문 수",
+      "assistant_dailyLimitGuest": "방문자가 하루에 할 수 있는 질문 수(0이면 방문자는 도우미를 사용할 수 없음)"
     },
     "localized": {
       "title": "다른 언어의 텍스트",
@@ -744,7 +759,9 @@
     "noPodcasts": "먼저 팟캐스트를 만든 다음 녹화본을 그 에피소드로 전환하세요.",
     "openEpisode": "에피소드 열기",
     "deleteRecording": "녹화본 삭제",
-    "deleteRecordingBody": "“{{name}}”의 녹화본을 삭제할까요? 이 작업은 되돌릴 수 없습니다."
+    "deleteRecordingBody": "“{{name}}”의 녹화본을 삭제할까요? 이 작업은 되돌릴 수 없습니다.",
+    "chatEnabled": "시청자의 댓글 허용",
+    "chatHint": "로그인한 시청자는 영상 옆에 댓글을 작성할 수 있습니다. 관리자는 방송 중에 이 기능을 켜고 끌 수 있습니다."
   },
   "studio": {
     "subtitle": "이 기기의 카메라와 마이크로 방송합니다. 방송 중에는 이 페이지를 열어 두세요.",
@@ -806,5 +823,92 @@
     "recordingReady": "녹화본이 준비되었습니다({{duration}}).",
     "noRecording": "이 방송은 녹화되지 않았습니다.",
     "externalNotice": "이 방송은 외부 스트림을 표시하므로 스튜디오가 없습니다. 여기에서 방송하려면 소스를 스튜디오 카메라로 전환하세요."
+  },
+  "assistant": {
+    "subtitle": "도우미의 답변 여부, 답변의 근거가 되는 참고 자료, 사용 현황입니다.",
+    "settingsTitle": "운영",
+    "providerMissing": "서버에 AI 제공업체가 구성되지 않아 도우미가 답변할 수 없습니다. 서버 구성에서 제공업체, 키, 모델을 지정하세요.",
+    "provider": "제공업체",
+    "model": "모델",
+    "notConfigured": "구성되지 않음",
+    "answering": "방문자에게 답변",
+    "on": "켜짐",
+    "off": "꺼짐",
+    "expansion": "모델이 제안하는 검색어",
+    "testProvider": "제공업체 테스트",
+    "testPassed": "제공업체가 {{milliseconds}}ms 만에 응답했습니다.",
+    "testFailed": "제공업체가 응답하지 않았습니다.",
+    "enabled": "도우미가 방문자에게 답변",
+    "enabledHint": "끄면 사이트에 도우미 버튼이 표시되지 않습니다.",
+    "limitMember": "회원이 하루에 할 수 있는 질문 수",
+    "limitGuest": "방문자가 하루에 할 수 있는 질문 수",
+    "limitGuestHint": "0이면 로그인하지 않은 방문자는 도우미를 사용할 수 없습니다.",
+    "instructions": "추가 지침",
+    "instructionsHint": "고정 규칙(승인된 출처만으로 답변, 출처 표시, 판결을 내리지 않음)에 이어 모든 답변에 적용됩니다.",
+    "saved": "도우미 설정을 저장했습니다",
+    "knowledgeTitle": "지식 베이스",
+    "sourcesCount": "참고 자료",
+    "sourcesUsed": "사용 중",
+    "sourcesIndexed": "색인됨",
+    "sourcesWaiting": "색인 대기 중",
+    "sourcesFailed": "실패",
+    "passages": "구절",
+    "sourcesTitle": "승인된 참고 자료",
+    "sourcesHint": "도우미는 종교 관련 질문에 이 참고 자료만으로 답변하며, 답변마다 출처를 표시합니다.",
+    "addSource": "참고 자료 추가",
+    "editSource": "참고 자료 수정",
+    "searchSources": "참고 자료 검색",
+    "noSources": "아직 참고 자료가 없습니다",
+    "noSourcesHint": "참고 자료가 추가될 때까지 도우미는 신뢰할 수 있는 출처가 없다고 방문자에게 알립니다.",
+    "status": "상태",
+    "statuses": {
+      "Pending": "대기 중",
+      "Indexing": "색인 중",
+      "Indexed": "색인됨",
+      "Failed": "실패"
+    },
+    "notUsed": "사용 안 함",
+    "language": "언어",
+    "updated": "업데이트 날짜",
+    "author": "저자",
+    "referenceUrl": "참고 자료 주소",
+    "referenceUrlHint": "방문자에게 출처 링크로 표시됩니다.",
+    "file": "문서",
+    "replaceFile": "문서 교체",
+    "fileHint": "허용 형식: {{extensions}}, 최대 {{megabytes}}MB.",
+    "fileTooLarge": "문서가 {{megabytes}}MB보다 큽니다.",
+    "text": "또는 여기에 본문을 입력하세요",
+    "replaceText": "본문 교체",
+    "textHint": "문서를 선택하지 않은 경우에 사용됩니다.",
+    "sourceNeedsContent": "문서를 선택하거나 참고 자료의 본문을 입력하세요.",
+    "sourceNotice": "플랫폼이 검토하고 승인한 글만 추가하세요. 도우미는 이를 신뢰할 수 있는 자료로 방문자에게 인용합니다.",
+    "sourceEnabled": "답변에 이 참고 자료 사용",
+    "sourceEnabledHint": "사용하지 않는 참고 자료는 여기에 남아 있지만 인용되지 않습니다.",
+    "sourceAdded": "참고 자료를 추가했으며 곧 색인됩니다",
+    "sourceSaved": "참고 자료를 저장했습니다",
+    "sourceDeleted": "참고 자료를 삭제했습니다",
+    "deleteSourceTitle": "참고 자료를 삭제할까요?",
+    "deleteSourceBody": "“{{title}}” 및 그 구절이 삭제되며, 도우미는 더 이상 이 자료로 답변하지 않습니다.",
+    "reindex": "다시 색인",
+    "reindexAll": "모두 다시 색인",
+    "reindexQueued": "색인 작업을 대기열에 추가했습니다",
+    "preview": "미리보기",
+    "characters": "글자 수",
+    "indexedAt": "색인 날짜",
+    "textStart": "본문 시작 부분",
+    "firstPassages": "처음 구절",
+    "usageTitle": "사용 여부",
+    "period": "기간",
+    "lastDays": "최근 {{days}}일",
+    "day": "날짜",
+    "questions": "질문",
+    "members": "회원(질문 수 / 인원)",
+    "guests": "방문자(질문 수 / 인원)",
+    "refused": "한도 초과로 거부됨",
+    "tokens": "토큰(입력 / 출력)",
+    "inputTokens": "보낸 토큰",
+    "outputTokens": "받은 토큰",
+    "noUsage": "이 기간에는 질문이 없습니다",
+    "usageHint": "여기에는 숫자만 보관됩니다. 질문 내용은 본인만 볼 수 있습니다."
   }
 }

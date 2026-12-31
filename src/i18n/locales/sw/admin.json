@@ -41,7 +41,8 @@
     "home": "Ukurasa wa nyumbani",
     "podcasts": "Podikasti",
     "podcastCategories": "Kategoria za podikasti",
-    "live": "Matangazo ya moja kwa moja"
+    "live": "Matangazo ya moja kwa moja",
+    "assistant": "Msaidizi"
   },
   "dashboard": {
     "subtitle": "Takwimu za wakati halisi kutoka kwenye hifadhidata ya jukwaa.",
@@ -561,7 +562,8 @@
       "Settings": "Mipangilio",
       "Media": "Maktaba ya picha",
       "Podcasts": "Podikasti",
-      "Live": "Matangazo ya moja kwa moja"
+      "Live": "Matangazo ya moja kwa moja",
+      "Assistant": "Msaidizi"
     },
     "permissionNames": {
       "dashboard_view": "Kutazama takwimu za dashibodi",
@@ -597,7 +599,10 @@
       "podcasts_publish": "Kuchapisha, kupanga muda, kuondoa uchapishaji na kuchagua podikasti na vipindi",
       "live_view": "Kuona matangazo ya moja kwa moja katika kila hali",
       "live_manage": "Kuongeza, kuhariri, kupanga, kuonyesha na kufuta matangazo ya moja kwa moja",
-      "live_broadcast": "Kwenda hewani na kumaliza tangazo kutoka studio"
+      "live_broadcast": "Kwenda hewani na kumaliza tangazo kutoka studio",
+      "live_moderate": "Kusimamia maoni ya moja kwa moja: kufuta, kubandika, kuzuia watu, na kuwasha au kuzima maoni",
+      "assistant_view": "Kuona mipangilio, vyanzo na matumizi ya msaidizi",
+      "assistant_manage": "Kusimamia msaidizi: mipangilio, vyanzo vilivyoidhinishwa na uorodheshaji"
     }
   },
   "settings": {
@@ -610,7 +615,10 @@
       "branding": "Utambulisho wa mwonekano",
       "contact": "Mawasiliano",
       "social": "Akaunti za mitandao ya kijamii",
-      "homepage": "Ukurasa wa mwanzo"
+      "homepage": "Ukurasa wa mwanzo",
+      "live": "Maoni ya moja kwa moja",
+      "prayer": "Nyakati za swala",
+      "assistant": "Msaidizi"
     },
     "labels": {
       "platform_website": "Anwani ya tovuti ya umma",
@@ -639,7 +647,14 @@
       "platform_name": "Jina la jukwaa",
       "platform_slogan": "Kaulimbiu ya jukwaa",
       "homepage_hero_title": "Kichwa cha bango kuu",
-      "homepage_hero_subtitle": "Kichwa kidogo cha bango kuu"
+      "homepage_hero_subtitle": "Kichwa kidogo cha bango kuu",
+      "live_chatBlockedWords": "Maneno yanayokataliwa kwenye maoni ya moja kwa moja, moja kwa kila mstari",
+      "prayer_tickerEnabled": "Onyesha upau wa nyakati za swala chini ya menyu kuu",
+      "prayer_adhanAudioUrl": "Anwani ya rekodi ya adhana inayochezwa wakati wa swala",
+      "assistant_enabled": "Msaidizi huwajibu wageni",
+      "assistant_instructions": "Miongozo ya ziada ambayo msaidizi hufuata",
+      "assistant_dailyLimitMember": "Maswali ambayo mwanachama anaweza kuuliza kwa siku",
+      "assistant_dailyLimitGuest": "Maswali ambayo mgeni anaweza kuuliza kwa siku (0 humfunga msaidizi kwa wageni)"
     },
     "localized": {
       "title": "Maandishi kwa lugha nyingine",
@@ -744,7 +759,9 @@
     "noPodcasts": "Unda podikasti kwanza, kisha geuza rekodi kuwa mojawapo ya vipindi vyake.",
     "openEpisode": "Fungua kipindi",
     "deleteRecording": "Futa rekodi",
-    "deleteRecordingBody": "Futa rekodi ya “{{name}}”? Kitendo hiki hakiwezi kutenduliwa."
+    "deleteRecordingBody": "Futa rekodi ya “{{name}}”? Kitendo hiki hakiwezi kutenduliwa.",
+    "chatEnabled": "Ruhusu watazamaji kutoa maoni",
+    "chatHint": "Watazamaji walioingia wanaweza kuandika kando ya picha. Msimamizi anaweza kuwasha na kuzima hili wakati wa matangazo."
   },
   "studio": {
     "subtitle": "Tangaza kutoka kamera na maikrofoni ya kifaa hiki. Acha ukurasa huu wazi muda wote ukiwa hewani.",
@@ -806,5 +823,92 @@
     "recordingReady": "Rekodi iko tayari ({{duration}}).",
     "noRecording": "Tangazo hili halikurekodiwa.",
     "externalNotice": "Tangazo hili linaonyesha mkondo wa nje, kwa hiyo halina studio. Badilisha chanzo chake kuwa kamera ya studio ili kutangaza kutoka hapa."
+  },
+  "assistant": {
+    "subtitle": "Iwapo msaidizi anajibu, marejeo anayojibu kutoka kwayo na kiasi anachotumika.",
+    "settingsTitle": "Uendeshaji",
+    "providerMissing": "Hakuna mtoa huduma wa akili bandia aliyesanidiwa kwenye seva, kwa hivyo msaidizi hawezi kujibu. Weka mtoa huduma, ufunguo wake na modeli katika usanidi wa seva.",
+    "provider": "Mtoa huduma",
+    "model": "Modeli",
+    "notConfigured": "Haijasanidiwa",
+    "answering": "Kuwajibu wageni",
+    "on": "Imewashwa",
+    "off": "Imezimwa",
+    "expansion": "Maneno ya utafutaji yanayopendekezwa na modeli",
+    "testProvider": "Jaribu mtoa huduma",
+    "testPassed": "Mtoa huduma alijibu ndani ya ms {{milliseconds}}.",
+    "testFailed": "Mtoa huduma hakujibu.",
+    "enabled": "Msaidizi huwajibu wageni",
+    "enabledHint": "Ikizimwa, kitufe cha msaidizi hakionyeshwi kwenye tovuti.",
+    "limitMember": "Maswali ambayo mwanachama anaweza kuuliza kwa siku",
+    "limitGuest": "Maswali ambayo mgeni anaweza kuuliza kwa siku",
+    "limitGuestHint": "0 humfunga msaidizi kwa wageni ambao hawajaingia.",
+    "instructions": "Miongozo ya ziada",
+    "instructionsHint": "Hufuatwa katika kila jibu, baada ya kanuni zisizobadilika: kujibu kutoka vyanzo vilivyoidhinishwa tu, kuvitaja, na kutotoa fatwa.",
+    "saved": "Mipangilio ya msaidizi imehifadhiwa",
+    "knowledgeTitle": "Hazina ya maarifa",
+    "sourcesCount": "Marejeo",
+    "sourcesUsed": "Inatumika",
+    "sourcesIndexed": "Vimeorodheshwa",
+    "sourcesWaiting": "Vinasubiri kuorodheshwa",
+    "sourcesFailed": "Vimeshindikana",
+    "passages": "Vifungu",
+    "sourcesTitle": "Marejeo yaliyoidhinishwa",
+    "sourcesHint": "Msaidizi hujibu maswali ya kidini kutoka marejeo haya tu na hutaja rejeo katika kila jibu.",
+    "addSource": "Ongeza rejeo",
+    "editSource": "Hariri rejeo",
+    "searchSources": "Tafuta katika marejeo",
+    "noSources": "Bado hakuna marejeo",
+    "noSourcesHint": "Hadi rejeo liongezwe, msaidizi huwaambia wageni kwamba hana chanzo cha kuaminika.",
+    "status": "Hali",
+    "statuses": {
+      "Pending": "Linasubiri",
+      "Indexing": "Linaorodheshwa",
+      "Indexed": "Vimeorodheshwa",
+      "Failed": "Vimeshindikana"
+    },
+    "notUsed": "Halitumiki",
+    "language": "Lugha",
+    "updated": "Limesasishwa",
+    "author": "Mwandishi",
+    "referenceUrl": "Anwani ya rejeo",
+    "referenceUrlHint": "Huonyeshwa kwa wageni kama kiungo cha chanzo.",
+    "file": "Hati",
+    "replaceFile": "Badilisha hati",
+    "fileHint": "Zinazokubaliwa: {{extensions}}, hadi MB {{megabytes}}.",
+    "fileTooLarge": "Hati ni kubwa kuliko MB {{megabytes}}.",
+    "text": "Au andika maandishi hapa",
+    "replaceText": "Badilisha maandishi",
+    "textHint": "Hutumika pale ambapo hati haijachaguliwa.",
+    "sourceNeedsContent": "Chagua hati au andika maandishi ya rejeo.",
+    "sourceNotice": "Ongeza tu maandishi ambayo jukwaa limeyapitia na kuyaidhinisha: msaidizi huwanukulia wageni kama ya kuaminika.",
+    "sourceEnabled": "Tumia rejeo hili katika majibu",
+    "sourceEnabledHint": "Rejeo lisilotumika hubaki hapa na halinukuliwi.",
+    "sourceAdded": "Rejeo limeongezwa na litaorodheshwa",
+    "sourceSaved": "Rejeo limehifadhiwa",
+    "sourceDeleted": "Rejeo limefutwa",
+    "deleteSourceTitle": "Futa rejeo?",
+    "deleteSourceBody": "“{{title}}” na vifungu vyake vinaondolewa, na msaidizi hajibu tena kutoka kwalo.",
+    "reindex": "Orodhesha upya",
+    "reindexAll": "Orodhesha vyote upya",
+    "reindexQueued": "Uorodheshaji umewekwa kwenye foleni",
+    "preview": "Hakikisho",
+    "characters": "Herufi",
+    "indexedAt": "Liliorodheshwa",
+    "textStart": "Mwanzo wa maandishi",
+    "firstPassages": "Vifungu vya kwanza",
+    "usageTitle": "Matumizi",
+    "period": "Kipindi",
+    "lastDays": "Siku {{days}} zilizopita",
+    "day": "Siku",
+    "questions": "Maswali",
+    "members": "Wanachama (maswali / watu)",
+    "guests": "Wageni (maswali / watu)",
+    "refused": "Yaliyokataliwa kwenye kikomo",
+    "tokens": "Tokeni (kuingia / kutoka)",
+    "inputTokens": "Tokeni zilizotumwa",
+    "outputTokens": "Tokeni zilizopokelewa",
+    "noUsage": "Hakuna maswali katika kipindi hiki",
+    "usageHint": "Hapa huhifadhiwa idadi tu. Wanachouliza watu huonekana kwao wenyewe tu."
   }
 }

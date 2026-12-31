@@ -23,7 +23,9 @@
     "myQuestions": "Pyetjet e mia",
     "admin": "Paneli i kontrollit",
     "logout": "Dilni",
-    "viewSite": "Shihni sajtin"
+    "viewSite": "Shihni sajtin",
+    "favorites": "Të preferuarat e mia",
+    "following": "Po e ndiqni"
   },
   "footer": {
     "about": "Një platformë e vetme që bashkon transmetimin e drejtpërdrejtë, shikimin sipas kërkesës, kanalet audio, akademitë dhe bibliotekat dixhitale.",

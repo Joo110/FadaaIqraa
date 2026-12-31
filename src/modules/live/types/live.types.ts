@@ -46,6 +46,8 @@ export interface LiveBroadcast {
   /** The podcast episode the recording became, once that episode is public. */
   episodeSlug: string | null;
   viewers: number;
+  /** Whether viewers may comment on this broadcast. */
+  chatEnabled: boolean;
 }
 
 export interface AdminLiveBroadcast extends LiveBroadcast {
@@ -102,6 +104,7 @@ export interface SaveLiveBroadcastRequest {
   scheduledStartAt: string | null;
   scheduledEndAt: string | null;
   recordingEnabled: boolean;
+  chatEnabled: boolean;
   translations: CategoryTranslation[];
 }
 

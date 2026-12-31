@@ -23,7 +23,9 @@
     "myQuestions": "Maswali yangu",
     "admin": "Paneli ya udhibiti",
     "logout": "Toka",
-    "viewSite": "Tazama tovuti"
+    "viewSite": "Tazama tovuti",
+    "favorites": "Vipendwa vyangu",
+    "following": "Unafuata"
   },
   "footer": {
     "about": "Jukwaa moja linalokusanya matangazo ya moja kwa moja, kutazama unapotaka, chaneli za sauti, akademia na maktaba za kidijitali.",

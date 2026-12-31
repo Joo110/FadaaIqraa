@@ -23,7 +23,9 @@
     "myQuestions": "Suallarım",
     "admin": "İdarəetmə paneli",
     "logout": "Çıxış",
-    "viewSite": "Sayta bax"
+    "viewSite": "Sayta bax",
+    "favorites": "Seçilmişlərim",
+    "following": "İzlənilir"
   },
   "footer": {
     "about": "Canlı yayımı, istənilən vaxt izləməni, audio kanalları, akademiyaları və rəqəmsal kitabxanaları bir araya gətirən vahid platforma.",
