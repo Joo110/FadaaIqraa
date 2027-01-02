@@ -63,6 +63,38 @@
     "next": "Spanduk berikutnya",
     "pause": "Jeda pergantian otomatis",
     "play": "Lanjutkan pergantian otomatis",
-    "more": "Selengkapnya"
+    "more": "Selengkapnya",
+    "choose": "Pilih spanduk"
+  },
+  "sections": {
+    "rank": "Nomor {{formatted}}",
+    "more": "Tampilkan bagian lainnya"
+  },
+  "country": {
+    "title": "Dari {{country}}",
+    "open": "Buka halaman negara",
+    "empty": "Belum ada yang diterbitkan dari {{country}}"
+  },
+  "recommended": {
+    "reasons": {
+      "followedPerson": "Dari ulama yang Anda ikuti",
+      "followedChannel": "Karena Anda mengikuti {{subject}}",
+      "followedChannelPlain": "Dari kanal yang Anda ikuti",
+      "series": "Dari serial yang sedang Anda tonton",
+      "interest": "Karena Anda memilih {{subject}}",
+      "interestPlain": "Dari topik yang Anda pilih",
+      "history": "Karena Anda menonton {{subject}}",
+      "historyPlain": "Mirip dengan yang Anda tonton",
+      "country": "Dari {{country}}",
+      "countryPlain": "Dari negara Anda",
+      "popular": "Populer di Fadaa Iqraa"
+    }
+  },
+  "season": {
+    "ramadan": {
+      "title": "Ramadan Mubarak",
+      "body": "Program dan serial pilihan untuk bulan yang diberkahi.",
+      "open": "Halaman Ramadan"
+    }
   }
 }

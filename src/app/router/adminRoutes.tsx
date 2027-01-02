@@ -1,6 +1,7 @@
 import { lazy, Suspense } from 'react';
 import type { RouteObject } from 'react-router-dom';
 
+import { loadTexts } from '@/i18n/config';
 import { PERMISSIONS, RequirePermission } from '@/modules/authentication';
 import type { PermissionCode } from '@/modules/authentication';
 import { RouteErrorScreen } from '@/shared/components/ErrorBoundary';
@@ -12,7 +13,8 @@ import { page } from './lazyRoute';
 import type { LazyRoute } from './lazyRoute';
 
 // The shell of the dashboard is downloaded when someone who may use it opens it, not by every visitor of the site.
-const AdminLayout = lazy(() => import('@/layouts/AdminLayout').then((module) => ({ default: module.AdminLayout })));
+// Its texts, the largest group of all, travel at the same time instead of after it.
+const AdminLayout = lazy(() => Promise.all([import('@/layouts/AdminLayout'), loadTexts(['admin'])]).then(([module]) => ({ default: module.AdminLayout })));
 
 function guarded(anyOf: readonly PermissionCode[], children: Array<{ path: string; lazy: LazyRoute }>): RouteObject {
   return { element: <RequirePermission anyOf={anyOf} />, children };
@@ -21,6 +23,7 @@ function guarded(anyOf: readonly PermissionCode[], children: Array<{ path: strin
 const categoryPages = () => import('@/modules/categories/pages/CategoryPages');
 const contentEditor = () => import('@/modules/content/pages/AdminContentEditorPage');
 const courseEditor = () => import('@/modules/courses/pages/AdminCourseEditorPage');
+const seriesEditor = () => import('@/modules/series/pages/AdminSeriesEditorPage');
 const podcastPages = () => import('@/modules/podcasts/pages/AdminPodcastPages');
 
 export const adminRoutes: RouteObject[] = [
@@ -37,6 +40,7 @@ export const adminRoutes: RouteObject[] = [
     hydrateFallbackElement: <SplashScreen />,
     children: [
       { index: true, element: <AdminIndex /> },
+      guarded([PERMISSIONS.dashboardView], [{ path: 'analytics', lazy: page(() => import('@/modules/dashboard/pages/AnalyticsPage'), (m) => m.AnalyticsPage) }]),
       guarded([PERMISSIONS.dashboardActivity], [{ path: 'activity', lazy: page(() => import('@/modules/dashboard/pages/ActivityPage'), (m) => m.ActivityPage) }]),
       guarded([PERMISSIONS.stationsView], [{ path: 'stations', lazy: page(() => import('@/modules/stations/pages/AdminStationsPage'), (m) => m.AdminStationsPage) }]),
       guarded(
@@ -53,9 +57,18 @@ export const adminRoutes: RouteObject[] = [
           { path: 'content', lazy: page(() => import('@/modules/content/pages/AdminContentPage'), (m) => m.AdminContentPage) },
           { path: 'library', lazy: page(() => import('@/modules/content/pages/AdminContentPage'), (m) => m.AdminLibraryPage) },
           { path: 'content/:id', lazy: page(contentEditor, (m) => m.AdminContentEditPage) },
+          { path: 'editorial', lazy: page(() => import('@/modules/content/pages/AdminEditorialPage'), (m) => m.AdminEditorialPage) },
         ],
       ),
       guarded([PERMISSIONS.contentManage], [{ path: 'content/new', lazy: page(contentEditor, (m) => m.AdminContentCreatePage) }]),
+      guarded(
+        [PERMISSIONS.contentView],
+        [
+          { path: 'series', lazy: page(() => import('@/modules/series/pages/AdminSeriesPage'), (m) => m.AdminSeriesPage) },
+          { path: 'series/:id', lazy: page(seriesEditor, (m) => m.AdminSeriesEditPage) },
+        ],
+      ),
+      guarded([PERMISSIONS.contentManage], [{ path: 'series/new', lazy: page(seriesEditor, (m) => m.AdminSeriesCreatePage) }]),
       guarded([PERMISSIONS.mediaView], [{ path: 'media', lazy: page(() => import('@/modules/mediaLibrary/pages/AdminMediaPage'), (m) => m.AdminMediaPage) }]),
       guarded(
         [PERMISSIONS.podcastsView],
@@ -87,9 +100,21 @@ export const adminRoutes: RouteObject[] = [
           { path: 'questions/:id', lazy: page(() => import('@/modules/questions/pages/AdminQuestionPage'), (m) => m.AdminQuestionPage) },
         ],
       ),
+      guarded([PERMISSIONS.countriesView], [{ path: 'countries', lazy: page(() => import('@/modules/countries/pages/AdminCountriesPage'), (m) => m.AdminCountriesPage) }]),
+      guarded([PERMISSIONS.peopleView], [{ path: 'people', lazy: page(() => import('@/modules/people/pages/AdminPeoplePage'), (m) => m.AdminPeoplePage) }]),
+      guarded(
+        [PERMISSIONS.representativesView],
+        [{ path: 'representatives', lazy: page(() => import('@/modules/representatives/pages/AdminRepresentativesPage'), (m) => m.AdminRepresentativesPage) }],
+      ),
       guarded([PERMISSIONS.usersView], [{ path: 'users', lazy: page(() => import('@/modules/users/pages/AdminUsersPage'), (m) => m.AdminUsersPage) }]),
       guarded([PERMISSIONS.rolesView], [{ path: 'roles', lazy: page(() => import('@/modules/users/pages/AdminRolesPage'), (m) => m.AdminRolesPage) }]),
       guarded([PERMISSIONS.settingsView], [{ path: 'home', lazy: page(() => import('@/modules/home/pages/AdminHomePage'), (m) => m.AdminHomePage) }]),
+      guarded([PERMISSIONS.settingsView], [{ path: 'announcement', lazy: page(() => import('@/modules/announcement/pages/AdminAnnouncementPage'), (m) => m.AdminAnnouncementPage) }]),
+      guarded([PERMISSIONS.feedbackView], [{ path: 'feedback', lazy: page(() => import('@/modules/announcement/pages/AdminFeedbackPage'), (m) => m.AdminFeedbackPage) }]),
+      guarded(
+        [PERMISSIONS.notificationsSend],
+        [{ path: 'notifications', lazy: page(() => import('@/modules/notifications/pages/AdminNotificationsPage'), (m) => m.AdminNotificationsPage) }],
+      ),
       guarded([PERMISSIONS.settingsView], [{ path: 'settings', lazy: page(() => import('@/modules/platform/pages/AdminSettingsPage'), (m) => m.AdminSettingsPage) }]),
       guarded([PERMISSIONS.languagesManage], [{ path: 'languages', lazy: page(() => import('@/modules/platform/pages/AdminLanguagesPage'), (m) => m.AdminLanguagesPage) }]),
       { path: '*', element: <NotFoundScreen /> },

@@ -53,6 +53,7 @@ export function PublicFooter() {
             <FooterLink to="/listen" label={t('main.listen')} />
             <FooterLink to="/children" label={t('main.children')} />
             <FooterLink to="/events" label={t('main.events')} />
+            <FooterLink to="/countries" label={t('main.countries')} />
           </ul>
         </nav>
 
@@ -63,6 +64,8 @@ export function PublicFooter() {
             <FooterLink to="/learn" label={t('main.learn')} />
             <FooterLink to="/library" label={t('main.library')} />
             <FooterLink to="/questions" label={t('main.questions')} />
+            <FooterLink to="/scholars" label={t('main.scholars')} />
+            <FooterLink to="/representatives" label={t('main.representatives')} />
             <FooterLink to="/search" label={t('main.search')} />
           </ul>
         </nav>

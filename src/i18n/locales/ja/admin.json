@@ -14,7 +14,8 @@
       "broadcast": "チャンネルとコンテンツ",
       "learning": "学習",
       "community": "質問と回答",
-      "administration": "管理"
+      "administration": "管理",
+      "directory": "国と人物"
     },
     "collapseSidebar": "サイドバーを折りたたむ",
     "expandSidebar": "サイドバーを展開する"
@@ -42,7 +43,16 @@
     "podcasts": "ポッドキャスト",
     "podcastCategories": "ポッドキャストのカテゴリ",
     "live": "ライブ配信",
-    "assistant": "アシスタント"
+    "assistant": "アシスタント",
+    "announcement": "お知らせバー",
+    "feedback": "訪問者からのフィードバック",
+    "series": "シリーズ",
+    "countries": "国",
+    "people": "学者と司会者",
+    "representatives": "代表者",
+    "editorial": "編集審査",
+    "notifications": "通知",
+    "analytics": "レポート"
   },
   "dashboard": {
     "subtitle": "プラットフォームのデータベースからの最新の数値。",
@@ -144,7 +154,9 @@
     "linksHint": "チャンネルページに表示される任意のリンクです。",
     "website": "ウェブサイト",
     "hidesSubchannels": "メインチャンネルを非表示にすると、そのサブチャンネルとコンテンツも訪問者に表示されなくなります。",
-    "subchannels": "サブチャンネル"
+    "subchannels": "サブチャンネル",
+    "countryHint": "国が設定されたチャンネルは、その国のページに掲載されます。",
+    "verifiedHint": "チャンネル名の横に認証マークを表示します。"
   },
   "categories": {
     "add": "カテゴリを追加",
@@ -201,7 +213,9 @@
       "media": "メディア",
       "schedule": "日程",
       "rights": "権利と表示",
-      "seo": "検索エンジン"
+      "seo": "検索エンジン",
+      "people": "人物と国",
+      "editorial": "出典と参考資料"
     },
     "actions": {
       "submit": "審査に回す",
@@ -211,8 +225,59 @@
       "archive": "アーカイブ",
       "restore": "アーカイブから復元",
       "feature": "注目にする",
-      "unfeature": "注目を解除"
-    }
+      "unfeature": "注目を解除",
+      "approve": "承認",
+      "requestChanges": "修正を依頼"
+    },
+    "libraryVideo": "動画ファイル",
+    "libraryVideoHint": "この端末から動画をアップロードするか、メディアライブラリから選んでください。どの回線でも快適に再生できるよう、複数のサイズに変換されます。",
+    "libraryAudio": "音声ファイル",
+    "libraryAudioHint": "この端末から録音をアップロードするか、メディアライブラリから選んでください。",
+    "externalMedia": "別の場所にあるメディアへのリンク",
+    "externalMediaHint": "上でファイルを選んでいない場合のみ: YouTube または Vimeo のアドレス、ストリーム (.m3u8)、またはファイルへの直接リンク。",
+    "episodeOf": "シーズン {{season}} 第 {{episode}} 話 – シリーズ:",
+    "videoProcessing": "動画を変換中: {{percent}}%",
+    "videoProcessingNotice": "この項目の動画はまだ変換中です。変換が終わり次第公開できます。このページが自動的に状況を確認します。",
+    "videoFailedNotice": "この項目の動画の変換に失敗したため、公開できません。下のファイルの詳細を開いて原因を確認し、もう一度変換するか、別のファイルを選んでください。",
+    "countryHint": "この項目が扱う国、または発信元の国です。その国のページに掲載されます。",
+    "submittedBy": "代表者 {{name}} が送信しました。",
+    "fromRepresentative": "代表者 {{name}} より",
+    "source": "配信元",
+    "sourceRepresentatives": "代表者が送信",
+    "sourceEditors": "編集部が追加",
+    "oneRepresentative": "1人の代表者が送信したものだけを表示しています。",
+    "showAll": "すべて表示",
+    "review": {
+      "approveTitle": "この項目を承認",
+      "requestChangesTitle": "修正のために差し戻す",
+      "note": "メモ",
+      "noteOptionalHint": "任意。項目の公開履歴に保存されます。",
+      "noteRequiredHint": "変更が必要な点を書いてください。作成者は公開履歴でこのメモを読みます。",
+      "approvalNeeded": "この項目を公開するには、審査担当者の承認が必要です。",
+      "history": "公開履歴",
+      "steps": {
+        "Submitted": "審査に提出",
+        "Approved": "承認済み",
+        "ChangesRequested": "修正を依頼",
+        "Published": "公開済み",
+        "Scheduled": "公開を予約",
+        "Unpublished": "公開を取り下げ",
+        "Archived": "アーカイブ済み",
+        "Restored": "アーカイブから復元",
+        "Withdrawn": "審査から取り戻し"
+      }
+    },
+    "sourceName": "配信元",
+    "sourceNameHint": "この素材の帰属先: 制作者、発行者、または元のチャンネル。",
+    "sourceUrl": "出典へのリンク",
+    "contentWarning": "視聴者への注意",
+    "contentWarningHint": "項目の上に表示されます。たとえば、子どもに適さない場面が含まれる場合など。",
+    "references": "宗教的な典拠",
+    "referencesHint": "この項目が依拠する章句、ハディース、書物を、訪問者が読む形で記載します。出典にあるとおり正確に書いてください。",
+    "surah": "スーラ",
+    "surahHint": "1つのスーラに関する朗誦、タフスィール、または講義向けです。項目はクルアーンのページでそのスーラの下に表示されます。",
+    "noSurah": "スーラなし",
+    "featuredOnly": "注目のみ"
   },
   "media": {
     "subtitle": "プラットフォームにアップロードされた画像です。アップロード、検索、差し替え、未使用の画像の削除ができます。",
@@ -258,7 +323,8 @@
       "HeroBanner": "メインバナー",
       "Podcast": "ポッドキャスト",
       "PodcastEpisode": "エピソード",
-      "LiveBroadcast": "ライブ配信"
+      "LiveBroadcast": "ライブ配信",
+      "Series": "シリーズ"
     },
     "copyUrl": "アドレスをコピー",
     "copied": "アドレスをコピーしました",
@@ -298,7 +364,17 @@
       "changeFile": "ファイルを変更",
       "removeFile": "ファイルを外す",
       "noFile": "ファイルが選択されていません",
-      "externalFile": "外部アドレス"
+      "externalFile": "外部アドレス",
+      "missing": "選択したファイルはメディアライブラリにもうありません。別のファイルを選んでください。",
+      "uploading": "アップロード中: {{percent}}%",
+      "uploadHint": "フォームの入力を続けられます。管理画面の別のページを開いてもアップロードは続きます。",
+      "emptyAudio": "録音がまだ選択されていません。この端末からアップロードするか、ここにドロップしてください。",
+      "emptyVideo": "動画がまだ選択されていません。この端末からアップロードするか、ここにドロップしてください。",
+      "emptyReadOnly": "ファイルが選択されていません。",
+      "processing": "動画を変換中です。項目は今すぐ保存でき、変換が終わると公開できます。",
+      "failed": "この動画の変換に失敗しました:",
+      "uploadOther": "別のファイルをアップロード",
+      "details": "ファイルの詳細"
     },
     "crop": {
       "title": "画像を切り抜く",
@@ -329,10 +405,75 @@
     "fileDetails": "ファイルの詳細",
     "duration": "再生時間",
     "fileUploaded": "ファイルをアップロードしました",
-    "fileDeleteInUse": "使用中のファイルは削除できません。先に、このファイルを再生するエピソードから外してください。"
+    "fileDeleteInUse": "使用中のファイルは削除できません。先に、このファイルを再生するエピソードから外してください。",
+    "uploads": {
+      "title": "アップロード",
+      "titleActive": "アップロード中: {{formatted}}",
+      "waiting": "順番を待っています",
+      "paused": "{{percent}}% で一時停止中",
+      "finishing": "ファイルを結合しています…",
+      "done": "アップロード完了",
+      "cancelled": "取り消し",
+      "sent": "{{total}} 中 {{sent}}",
+      "speed": "毎秒 {{speed}}",
+      "remaining": "残り約 {{time}}",
+      "resumed": "中断したところから再開しました",
+      "pause": "{{name}} のアップロードを一時停止",
+      "resume": "{{name}} のアップロードを再開",
+      "retry": "{{name}} のアップロードを再試行",
+      "cancel": "{{name}} のアップロードをキャンセル",
+      "dismiss": "{{name}} を一覧から外す",
+      "progressOf": "{{name}} のアップロードの進行状況",
+      "expand": "アップロードを表示",
+      "collapse": "アップロードを隠す",
+      "tooMany": "未完了のアップロードが多すぎます。どれかを完了するかキャンセルしてから、もう一度お試しください。",
+      "closed": "このアップロードは終了したか、期限が切れました。最初からやり直してください。",
+      "tooLarge": "ファイルがサーバーの受け付ける大きさを超えています。"
+    },
+    "video": {
+      "converting": "動画を変換中",
+      "convertingCount": "変換中の動画: {{formatted}}。準備ができると自動的にここに表示されます。",
+      "statusProcessing": "変換中 {{percent}}%",
+      "statusFailed": "変換に失敗しました",
+      "statusReady": "再生できます",
+      "statusOriginal": "元のファイル",
+      "conversionHint": "アップロード後、動画は最大 {{height}}p までのサイズに変換されます",
+      "noConversionHint": "動画はアップロードされたまま保存されます",
+      "requeued": "動画を変換待ちに追加しました",
+      "convert": "ストリーミング用に変換",
+      "convertAgain": "もう一度変換",
+      "processing": "変換中: {{percent}}%",
+      "progressLabel": "変換の進行状況",
+      "processingHint": "動画を複数のサイズに変換しています。このページを離れても処理は自動的に続きます。",
+      "failed": "変換に失敗しました:",
+      "ready": "次のサイズで再生できます:",
+      "original": "この動画はアップロードされたまま保存され、1 つのサイズで再生されます。変換すると、低速な回線でも快適に再生できます。",
+      "originalNoConversion": "この動画はアップロードされたまま保存されています。このサーバーでは変換が無効になっています。",
+      "poster": "ポスター画像",
+      "posterHint": "動画の開始前に表示される静止画です。動画から取り出した場面の中から選んでください。",
+      "posterChoose": "静止画 {{number}} をポスターにする",
+      "tracks": "字幕",
+      "noTracks": "字幕はまだ追加されていません。",
+      "trackKinds": {
+        "Subtitles": "翻訳",
+        "Captions": "聴覚に障害のある方向けの字幕"
+      },
+      "trackDefault": "既定で表示",
+      "trackRemove": "字幕を削除: {{name}}",
+      "trackKind": "種類",
+      "trackLabel": "プレーヤーでの名前",
+      "trackLabelHint": "空欄の場合は言語名が使われます。",
+      "trackDefaultField": "既定で表示する",
+      "trackUpload": "字幕ファイルをアップロード",
+      "trackFormats": "WebVTT (.vtt) または SubRip (.srt)、{{size}} まで。",
+      "trackUnreadable": "このファイルは読み取れる字幕ファイルではありません。",
+      "trackExists": "この動画には、この言語でこの種類の字幕がすでにあります。先に削除してください。",
+      "trackLimit": "この動画は字幕ファイルの上限数に達しました。",
+      "trackTooLarge": "字幕ファイルが {{size}} を超えています。"
+    }
   },
   "home": {
-    "subtitle": "メインバナーと、ホームページの各セクションの順序およびスケジュール。",
+    "subtitle": "メインバナー、ホームページの並び順、そしてページを構成するセクション。",
     "banners": {
       "title": "メインバナー",
       "hint": "バナーはここに表示された順にホームページの上部に表示されます。表示中のバナーがない場合は既定のヘッダーが表示されます。",
@@ -346,7 +487,27 @@
       "watchUrl": "「今すぐ観る」ボタンのリンク",
       "moreUrl": "「詳しく見る」ボタンのリンク",
       "linkHint": "このサイト内の / で始まるパス、または https で始まる完全なリンク。空欄にするとボタンは表示されません。",
-      "links": "チャンネルとボタン"
+      "links": "チャンネルとボタン",
+      "layout": "レイアウト",
+      "layouts": {
+        "Cinematic": "シネマティック：画像がページ上部いっぱいに表示されます",
+        "Split": "クラシック：枠付き画像の横にテキスト"
+      },
+      "mobileImage": "スマートフォン用の画像",
+      "mobileImageHint": "幅の狭い画面用の縦長画像。指定がない場合はメイン画像が使われます。",
+      "previewVideo": "プレビュー動画のリンク",
+      "previewVideoHint": "短い無音のクリップ。広い画面でのみ、バナーがしばらく表示された後に読み込まれ、ページを開いた時点では読み込まれません。",
+      "featured": "バナーで紹介するもの",
+      "featuredHint": "公開済みの項目またはライブ配信を関連付けます。その詳細と、お気に入り・「あとで見る」のボタンがバナーに表示され、項目が公開されていない間はバナーが非表示になります。",
+      "featuredNothing": "なし：独自のリンクを持つバナー",
+      "featuredContent": "コンテンツ項目",
+      "featuredBroadcast": "ライブ配信",
+      "chosen": "選択した項目",
+      "choose": "選択",
+      "chooseItem": "「{{title}}」を選択",
+      "clearItem": "選択した項目を外す",
+      "broadcast": "配信",
+      "itemRequired": "バナーで紹介する項目を選択してください。"
     },
     "schedule": {
       "title": "スケジュール",
@@ -369,8 +530,6 @@
     "enable": "オンにする",
     "disable": "オフにする",
     "sections": {
-      "title": "ホームページのセクション",
-      "hint": "矢印でセクションを並べ替え、表示しないものはオフにするか、スケジュールを設定します。表示する内容のないセクションは訪問者に表示されません。",
       "names": {
         "live": "ライブ配信中",
         "stations": "チャンネル",
@@ -381,35 +540,137 @@
       }
     },
     "rows": {
-      "title": "コンテンツの行",
-      "hint": "コンテンツ紹介の下に、ここに示した順で表示される追加の行です。表示するものがない行は訪問者に表示されず、コンテンツ紹介をオフにするとこれらの行も非表示になります。",
-      "add": "行を追加",
-      "edit": "行を編集",
-      "empty": "行はまだありません",
-      "content": "行の内容",
-      "selection": "行の埋め方",
+      "content": "セクションの内容",
+      "selection": "セクションの作り方",
       "selections": {
         "Manual": "手動で選択",
         "Latest": "最新のコンテンツ（自動）",
-        "Popular": "最も視聴されたコンテンツ（自動）"
+        "Popular": "最も視聴されたコンテンツ（自動）",
+        "Trending": "急上昇：ここ数日で最も視聴されたもの",
+        "Featured": "注目のコンテンツ",
+        "LiveNow": "配信中のライブ配信",
+        "UpcomingLive": "今後のライブ配信",
+        "LiveReplays": "ライブ配信の見逃し配信",
+        "Podcasts": "ポッドキャスト",
+        "PodcastEpisodes": "ポッドキャストの最新エピソード",
+        "Favorites": "パーソナル：メンバーのお気に入り",
+        "FollowedChannels": "パーソナル：メンバーがフォロー中のチャンネルの新着",
+        "WatchLater": "パーソナル：メンバーの「あとで見る」リスト",
+        "ContinueWatching": "続きを見る（会員ごと）",
+        "Series": "シリーズと番組",
+        "Recommended": "会員へのおすすめ",
+        "FromCountry": "訪問者の国から"
       },
       "contentType": "コンテンツの種類",
       "allTypes": "すべての種類",
       "allStations": "すべてのチャンネル",
       "itemCount": "項目の数",
-      "itemCountHint": "1〜50。手動で選んだ行は、その項目のうち最大でこの数まで表示します。",
-      "items": "行の項目",
+      "itemCountHint": "1〜50。手動で選択したセクションは、その項目のうち最大でこの数まで表示します。",
+      "items": "セクションの項目",
       "itemsHint": "公開済みのコンテンツを検索して表示したいものを追加し、矢印で並べ替えます。",
       "search": "公開済みのコンテンツを検索",
       "addShort": "追加",
-      "addItem": "「{{title}}」を行に追加",
+      "addItem": "「{{title}}」をセクションに追加",
       "added": "追加済み",
-      "removeItem": "「{{title}}」を行から削除",
+      "removeItem": "「{{title}}」をセクションから外す",
       "noItems": "項目はまだ選ばれていません",
       "notPublished": "未公開：訪問者には表示されません",
       "shownCount": "現在表示中の項目：{{formatted}}",
-      "emptyNow": "現在表示するものがないため、訪問者にはこの行が表示されません。",
-      "activeHint": "オフにした行は、スケジュールにかかわらず訪問者に表示されません。"
+      "emptyNow": "現在表示するものがないため、訪問者にはこのセクションが表示されません。",
+      "activeHint": "オフにしたセクションは、スケジュールにかかわらず訪問者に表示されません。",
+      "style": "カードのスタイル",
+      "styles": {
+        "Standard": "標準カード",
+        "Cinematic": "横長のシネマティック画像",
+        "Poster": "縦長のポスター",
+        "Featured": "大きな注目カード",
+        "Ranked": "番号付きリスト"
+      },
+      "filters": "リストを絞り込む",
+      "allCategories": "すべてのカテゴリ",
+      "contentLanguage": "コンテンツの言語",
+      "allLanguages": "すべての言語",
+      "age": "対象年齢",
+      "anyAge": "すべての人",
+      "children": "すべての年齢の子ども",
+      "rights": "権利",
+      "anyRights": "指定なし",
+      "minDuration": "最短の長さ（分）",
+      "maxDuration": "最長の長さ（分）",
+      "durationOrder": "最長の長さは最短の長さより短くできません。",
+      "periodDays": "集計する日数",
+      "periodHint": "直近の日数の視聴回数で順序が決まります。1〜90。",
+      "podcastCategory": "ポッドキャストと配信のカテゴリ",
+      "personalHint": "このセクションはログイン中の各メンバー自身のリストから作られ、訪問者には表示されません。",
+      "sectionTitle": "セクション"
+    },
+    "audience": {
+      "title": "表示対象",
+      "languages": "インターフェースの言語",
+      "languagesHint": "すべての言語で表示するには、どれにもチェックを入れないでください。"
+    },
+    "layout": {
+      "title": "ホームページの並び順",
+      "hint": "ブロックとセクションを、訪問者に表示される順に並べています。行をドラッグするか、矢印を使って移動します。表示するものがないセクションは自動的にページから外れ、すぐ上のリストと同じ内容になる自動リストも同様です。",
+      "block": "組み込みブロック",
+      "drag": "ドラッグして「{{name}}」を移動",
+      "addSection": "セクションを追加",
+      "editSection": "セクションを編集",
+      "addRecommended": "おすすめのセクションを追加",
+      "recommendedHint": "多くの訪問者が期待するセクション（注目、急上昇、新着、ライブ、ポッドキャスト、パーソナル）を、ほかのすべての上に追加します。すでにあるセクションはスキップされます。",
+      "recommendedAdded": "追加したセクション：{{formatted}}",
+      "recommendedNone": "おすすめのセクションはすべてページにあります",
+      "settings": "ページ設定",
+      "maxSections": "表示するセクションの上限",
+      "maxSectionsHint": "1〜40。この数を超えたセクションは表示されません。組み込みブロックとパーソナルセクションは数に含まれません。",
+      "autoFeatured": "バナーが表示されていない間、ページ上部を注目コンテンツで埋める",
+      "autoFeaturedHint": "画像のある注目項目がシネマティックバナーとして表示されます。既定の表示のままにするにはオフにしてください。",
+      "empty": "セクションはまだありません"
+    },
+    "templates": {
+      "title": "セクションを選択",
+      "hint": "テンプレートには、ルール、カードのスタイル、すべての言語のタイトルが含まれています。あとですべて変更できます。",
+      "custom": "空のセクションから始める",
+      "add": "追加",
+      "added": "ページに追加済み",
+      "recommended": "おすすめ",
+      "needs": {
+        "category": "カテゴリを選択してください",
+        "station": "チャンネルを選択してください",
+        "language": "言語を選択してください",
+        "items": "追加した後に項目を選びます。"
+      },
+      "groups": {
+        "discovery": "発見",
+        "library": "コンテンツの種類別",
+        "documentary": "ドキュメンタリー",
+        "audience": "視聴者層",
+        "seasonal": "季節と行事",
+        "live": "ライブ配信",
+        "personal": "パーソナル",
+        "custom": "ご自身のデータから"
+      }
+    },
+    "pages": {
+      "label": "ページ",
+      "names": {
+        "home": "ホームページ",
+        "quran": "クルアーン",
+        "knowledge": "イスラームの知識",
+        "hajj": "ハッジとウムラ",
+        "family": "子どもと家族",
+        "ramadan": "ラマダーン"
+      }
+    },
+    "hub": {
+      "title": "ページのセクション",
+      "hint": "テーマページは、ホームページと同じようにセクションで構成されます。いずれかのセクションにコンテンツが入ると、メニューに表示されます。",
+      "ramadanHint": "ラマダーンのページとそのセクションは、設定でラマダーン期間が有効な間だけ表示されます。期間中は、そのセクションがホームページの先頭にも表示されます。",
+      "quranHint": "クルアーンのページには、公開された項目に設定されたスーラと、一覧に登録された朗誦者も表示されます。",
+      "open": "ページを開く",
+      "empty": "このページにはまだセクションがありません",
+      "emptyHint": "セクションを追加すると、ページがサイトに表示されます。",
+      "seasonSettings": "期間の設定"
     }
   },
   "academies": {
@@ -419,7 +680,8 @@
     "courseCount": "コース数",
     "openCourses": "アカデミーのコース",
     "presentation": "表示",
-    "visibleHint": "非表示のアカデミーは公開サイトに表示されません。"
+    "visibleHint": "非表示のアカデミーは公開サイトに表示されません。",
+    "countryHint": "国が設定されたアカデミーは、その国のページに掲載されます。"
   },
   "courses": {
     "subtitle": "コースとそのモジュール、レッスン、および公開を管理します。",
@@ -545,7 +807,9 @@
       "ContentManager": "コンテンツ管理者",
       "AcademyManager": "アカデミー管理者",
       "Specialist": "専門家",
-      "Member": "メンバー"
+      "Member": "メンバー",
+      "Representative": "代表者",
+      "Reviewer": "審査担当者"
     },
     "groups": {
       "Dashboard": "ダッシュボード",
@@ -563,7 +827,12 @@
       "Media": "メディアライブラリ",
       "Podcasts": "ポッドキャスト",
       "Live": "ライブ配信",
-      "Assistant": "アシスタント"
+      "Assistant": "アシスタント",
+      "Feedback": "フィードバック",
+      "Countries": "国",
+      "People": "学者と司会者",
+      "Representatives": "代表者",
+      "Notifications": "通知"
     },
     "permissionNames": {
       "dashboard_view": "ダッシュボードの数値を閲覧",
@@ -602,7 +871,19 @@
       "live_broadcast": "スタジオから配信を開始・終了する",
       "live_moderate": "ライブコメントのモデレーション：削除、固定、利用者の制限、コメントのオン・オフ",
       "assistant_view": "アシスタントの設定、ソース、利用状況の閲覧",
-      "assistant_manage": "アシスタントの管理：設定、承認済みソース、インデックス作成"
+      "assistant_manage": "アシスタントの管理：設定、承認済みソース、インデックス作成",
+      "feedback_view": "訪問者から送られたフィードバックを読む",
+      "feedback_manage": "フィードバックを確認済みにする、アーカイブする、削除する",
+      "countries_view": "非表示の国を含むすべての国を表示",
+      "countries_manage": "国のページを編集: 名前、カバー、紹介文、お知らせ、表示設定",
+      "people_view": "すべての状態の学者と司会者を表示",
+      "people_manage": "学者と司会者のプロフィールを追加、編集、公開、削除",
+      "people_verify": "学者または司会者を認証済みにする",
+      "representatives_view": "代表者の応募とプロフィールを閲覧",
+      "representatives_manage": "応募の可否を決定し、代表者のプロフィールを編集し、国を割り当て、停止する",
+      "representatives_submit": "割り当てられた国の範囲内でコンテンツを審査に提出",
+      "content_review": "公開前にコンテンツを承認する、または修正のために差し戻す",
+      "notifications_send": "すべての会員にお知らせを送信"
     }
   },
   "settings": {
@@ -618,7 +899,10 @@
       "homepage": "トップページ",
       "live": "ライブコメント",
       "prayer": "礼拝時刻",
-      "assistant": "アシスタント"
+      "assistant": "アシスタント",
+      "player": "動画プレーヤー",
+      "editorial": "編集ワークフロー",
+      "season": "シーズン"
     },
     "labels": {
       "platform_website": "公開サイトのアドレス",
@@ -654,7 +938,14 @@
       "assistant_enabled": "アシスタントが訪問者に回答する",
       "assistant_instructions": "アシスタントが従う追加の指示",
       "assistant_dailyLimitMember": "メンバーが 1 日に質問できる回数",
-      "assistant_dailyLimitGuest": "訪問者が 1 日に質問できる回数（0 にすると訪問者はアシスタントを利用できません）"
+      "assistant_dailyLimitGuest": "訪問者が 1 日に質問できる回数（0 にすると訪問者はアシスタントを利用できません）",
+      "homepage_maxSections": "ホームページに表示するセクションの上限",
+      "homepage_autoFeaturedHero": "バナーが表示されていない間、ページ上部を注目コンテンツで埋める",
+      "player_autoplayNext": "エピソードが終わったら次のエピソードを自動的に始める",
+      "editorial_requireApproval": "公開前に審査担当者の承認を必須にする",
+      "season_ramadan_enabled": "ラマダーン期間は有効です",
+      "season_ramadan_startsAt": "ラマダーン期間の開始日",
+      "season_ramadan_endsAt": "ラマダーン期間の終了日"
     },
     "localized": {
       "title": "ほかの言語のテキスト",
@@ -662,6 +953,13 @@
       "text": "テキスト",
       "add": "追加",
       "allAdded": "このテキストは、有効なすべての言語にすでに登録されています。"
+    },
+    "dateError": "日付を入力してください。",
+    "maintenance": {
+      "title": "メンテナンス",
+      "searchHint": "検索インデックスは、管理画面で行われたすべての変更に追従します。データベースのデータを直接変更した後にのみ再構築してください。",
+      "rebuild": "検索インデックスを再構築",
+      "rebuilt": "検索インデックスを再構築しました。件数: {{formatted}}"
     }
   },
   "languages": {
@@ -714,7 +1012,8 @@
       "publishAt": "公開日時",
       "scheduleHint": "エピソードはこの日時に自動でサイトに表示されます。",
       "scheduleFuture": "未来の日時を選んでください"
-    }
+    },
+    "peopleHint": "プロフィールのある進行役です。最初の人が先頭に表示されます。"
   },
   "live": {
     "subtitle": "スタジオのカメラまたは外部ストリームからのライブ配信：予約、サイトへの表示、録画、録画のエピソード化を行います。",
@@ -910,5 +1209,447 @@
     "outputTokens": "受信トークン数",
     "noUsage": "この期間の質問はありません",
     "usageHint": "ここに保存されるのは数値だけです。質問の内容は本人にしか表示されません。"
+  },
+  "announcement": {
+    "subtitle": "サイトのメインメニューの上に、すべての言語で表示される一行。",
+    "text": "お知らせの本文",
+    "textTitle": "テキスト",
+    "appearance": "バーに表示する内容",
+    "showBadge": "「ベータ」マークを表示",
+    "showFeedback": "フィードバックボタンを表示",
+    "dismissible": "訪問者がお知らせを閉じられる",
+    "dismissibleHint": "閉じた訪問者には、下で再表示を指定するまで表示されません。",
+    "active": "お知らせを表示",
+    "activeHint": "オフにしたお知らせは、スケジュールにかかわらず表示されません。",
+    "showAgain": "閉じた訪問者にもう一度表示する",
+    "showAgainHint": "本文を変更して全員に読んでもらいたいときにチェックしてください。",
+    "preview": "表示イメージ",
+    "state": "状態",
+    "textHint": "短い一文がいちばん読みやすくなります。2 行を超える文章は省略され、押すと全文が表示されます。"
+  },
+  "feedback": {
+    "subtitle": "訪問者とメンバーがフィードバックボタンから送った内容。",
+    "message": "メッセージ",
+    "from": "送信者",
+    "visitor": "訪問者",
+    "page": "ページ",
+    "received": "受信日時",
+    "statuses": {
+      "New": "新規",
+      "Reviewed": "確認済み",
+      "Archived": "アーカイブ済み"
+    },
+    "markReviewed": "確認済みにする",
+    "markNew": "新着に戻す",
+    "archive": "アーカイブ",
+    "search": "メッセージとアドレスを検索",
+    "empty": "フィードバックはまだありません",
+    "counts": "新着：{{new}} · 確認済み：{{reviewed}} · アーカイブ済み：{{archived}}"
+  },
+  "series": {
+    "subtitle": "シリーズ、複数回のドキュメンタリー、番組: それぞれのシーズンと各シーズンのエピソード。",
+    "add": "シリーズを追加",
+    "addSubtitle": "まずシリーズの説明を入力してください。保存後にシーズンとエピソードを追加します。",
+    "edit": "シリーズを編集",
+    "backToList": "シリーズ一覧に戻る",
+    "backToSeries": "シリーズ一覧に戻る",
+    "empty": "シリーズはまだありません",
+    "emptyHint": "最初のシリーズを追加し、そのエピソードをシーズンに振り分けてください。",
+    "deleteBody": "シリーズ「{{name}}」を削除しますか？ エピソードはシリーズなしでコンテンツライブラリに残ります。",
+    "draftNotice": "新しいシリーズは下書きとして保存されます。公開後に訪問者に表示されます。",
+    "kind": "種類",
+    "types": {
+      "Series": "シリーズ",
+      "Documentary": "ドキュメンタリーシリーズ",
+      "Program": "番組"
+    },
+    "releaseYear": "公開年",
+    "yearRange": "{{from}} から {{to}} までの年を入力してください。",
+    "sections": {
+      "basics": "シリーズ",
+      "pictures": "画像と予告編",
+      "presentation": "見せ方"
+    },
+    "poster": "縦長ポスター",
+    "posterHint": "カードとタイトルの横に表示されます。幅 2 に対して高さ 3 の比率が最適です。",
+    "backdrop": "横長の背景画像",
+    "backdropHint": "シリーズのページ上部に表示されます。文字のない横長の画像が最適です。",
+    "trailer": "予告編",
+    "trailerHint": "シリーズを紹介する短い動画へのリンク: YouTube、Vimeo、ストリーム、またはファイル。",
+    "featuredHint": "注目のシリーズは、ホームページのシリーズを並べるセクションで先頭に表示されます。",
+    "seasons": {
+      "heading": "シーズン",
+      "hint": "エピソードはコンテンツライブラリの項目です。ここでシーズンと順番を設定します。エピソードの公開はそのページで行います。",
+      "none": "このシリーズにはまだシーズンがありません。エピソードを入れるにはシーズンを追加してください。",
+      "add": "シーズンを追加",
+      "edit": "シーズンを編集",
+      "editNamed": "シーズン {{number}} を編集",
+      "removeNamed": "シーズン {{number}} を削除",
+      "removeBody": "シーズン {{number}} を削除しますか？ 削除できるのはエピソードのないシーズンだけです。",
+      "name": "シーズン{{number}}",
+      "number": "シーズン番号",
+      "numberInvalid": "1 から {{max}} までの整数を入力してください。",
+      "numberTaken": "このシリーズにはこの番号のシーズンがすでにあります。",
+      "title": "シーズンの名前",
+      "titleHint": "任意。例:「マッカ期」"
+    },
+    "episodes": {
+      "heading": "エピソード",
+      "count": "エピソード：{{formatted}}",
+      "publishedOf": "{{total}} 件中 {{published}} 件を公開済み",
+      "empty": "このシーズンにはまだエピソードがありません。",
+      "addExisting": "コンテンツライブラリから追加",
+      "addNew": "新しいエピソードを作成",
+      "pickTitle": "コンテンツライブラリからエピソードを追加",
+      "addThis": "エピソードとして追加",
+      "alreadyHere": "すでにこのシリーズのエピソードです",
+      "inOther": "別のシリーズのエピソード:",
+      "moveUp": "「{{name}}」を 1 つ前に移動",
+      "moveDown": "「{{name}}」を 1 つ後ろに移動",
+      "moveTo": "「{{name}}」のシーズン",
+      "remove": "「{{name}}」をシリーズから外す",
+      "videoProcessing": "動画を変換中",
+      "newNotice": "保存すると、この項目は次のシリーズのシーズン {{number}} の最後のエピソードになります:",
+      "pickDone": "完了しました"
+    }
+  },
+  "countries": {
+    "subtitle": "すべての国にサイト上のページがあります。表示する国と注目にする国を選び、ページの内容を書いてください。",
+    "add": "地域を追加",
+    "edit": "国を編集",
+    "searchLabel": "名前またはコードで検索",
+    "continent": "大陸",
+    "usage": "使用元",
+    "unused": "まだありません",
+    "counts": {
+      "content": "項目: {{formatted}}",
+      "channels": "チャンネル: {{formatted}}",
+      "people": "プロフィール: {{formatted}}",
+      "representatives": "代表者: {{formatted}}"
+    },
+    "featuredOnly": "注目のみ",
+    "feature": "注目にする",
+    "unfeature": "注目から外す",
+    "openPage": "国のページを開く",
+    "code": "国コード",
+    "codeHint": "ISO 3166-1 と同じラテン文字2文字です。後から変更できません。",
+    "codeFixed": "コードは変更できません。コンテンツとプロフィールが参照しています。",
+    "slugHint": "ページアドレスの末尾です。空欄の場合は英語名から作成されます。",
+    "intro": "紹介文",
+    "announcement": "お知らせ",
+    "introAr": "アラビア語の紹介文",
+    "announcementAr": "アラビア語のお知らせ",
+    "announcementHint": "国のページの上部に表示される短いお知らせです。知らせることがなければ空欄にしてください。",
+    "translationsHint": "他の言語での名前、紹介文、お知らせです。英語名は必須です。独自の名前がない言語では、訪問者のブラウザーが知っている国名が表示されます。",
+    "englishNameRequired": "英語タブに国の英語名を入力してください。",
+    "visibleHint": "非表示の国にはページがなく、どの一覧にも表示されません。",
+    "featuredHint": "注目の国は先頭に並び、カバー画像付きで表示されます。",
+    "orderHint": "注目の国の中では、数字の小さいものが先に並びます。",
+    "inUseNotice": "コンテンツ、チャンネル、プロフィール、または代表者がこの国を参照しているため、非表示にはできますが削除はできません。",
+    "sections": {
+      "identity": "基本情報",
+      "page": "ページ",
+      "publishing": "表示"
+    }
+  },
+  "people": {
+    "subtitle": "コンテンツに名前が記載される学者、朗誦者、教師、司会者、ゲストです。認証バッジを付ける相手は運営だけが決めます。",
+    "add": "プロフィールを追加",
+    "edit": "プロフィールを編集",
+    "searchLabel": "名前または専門分野で検索",
+    "kind": "種類",
+    "published": "公開済み",
+    "unpublished": "未公開",
+    "publishedHint": "未公開のプロフィールは管理画面に保存され、サイトには表示されません。",
+    "featuredHint": "注目のプロフィールは一覧で先頭に並びます。",
+    "verification": "認証",
+    "notVerified": "未認証",
+    "verify": "認証する",
+    "unverify": "認証を取り消す",
+    "verifyConfirm": "「{{name}}」を認証済みにしますか？バッジは、運営が本人確認を行ったことを訪問者に伝えます。",
+    "unverifyConfirm": "「{{name}}」から認証バッジを外しますか？",
+    "verifyHint": "認証は別の判断です。プロフィールを保存しても認証されることはありません。行にあるバッジの操作を使ってください。",
+    "verifyRestricted": "認証バッジの付与と取り消しは、認証の権限を持つ管理者だけが行えます。",
+    "verificationNotice": "認証バッジはここでは設定しません。権限のある管理者が一覧から付与します。",
+    "openProfile": "公開プロフィールを開く",
+    "contentCount": "項目",
+    "followerCount": "フォロワー",
+    "bioAr": "アラビア語の経歴",
+    "languages": "話せる言語",
+    "photo": "写真",
+    "slugHint": "プロフィールアドレスの末尾です。空欄の場合は名前から作成されます。",
+    "sections": {
+      "identity": "プロフィール",
+      "publishing": "表示"
+    },
+    "picker": {
+      "search": "名前を入力してプロフィールを追加",
+      "full": "指定できるプロフィールは {{max}} 件までです",
+      "failed": "検索できませんでした。もう一度お試しください。",
+      "none": "一致するプロフィールがありません。先に「学者と司会者」で追加してください。",
+      "results": "一致するプロフィール",
+      "legend": "学者と司会者",
+      "hint": "この項目に登場する人たちです。最初の人が先頭に表示されます。"
+    }
+  },
+  "representatives": {
+    "subtitle": "Fadaa Iqraa の代表者への応募と、代表者本人の一覧です。代表者は担当国についてのみ書き、公開は運営が行います。",
+    "tabs": {
+      "applications": "応募",
+      "representatives": "代表者"
+    },
+    "reviewQueue": "審査待ちの投稿",
+    "appoint": "代表者を任命",
+    "edit": "代表者を編集",
+    "applicant": "応募者",
+    "representative": "代表者",
+    "submittedOn": "送信日",
+    "searchApplications": "名前、メール、または都市で検索",
+    "searchRepresentatives": "名前、メール、またはロールで検索",
+    "noApplications": "応募はまだありません",
+    "noRepresentatives": "代表者はまだいません",
+    "reviewApplication": "応募を審査",
+    "applicationStatus": {
+      "Pending": "待機中",
+      "UnderReview": "検討中",
+      "Approved": "承認済み",
+      "Rejected": "却下",
+      "Suspended": "停止中"
+    },
+    "status": {
+      "Active": "有効",
+      "Suspended": "停止中"
+    },
+    "submissions": "投稿",
+    "pendingCount": "審査中: {{formatted}}",
+    "publishedCount": "公開済み: {{formatted}}",
+    "alsoCovers": "ほかの担当国",
+    "countryCount": "国: {{formatted}}",
+    "openProfile": "公開プロフィールを開く",
+    "openSubmissions": "この代表者が送った投稿を開く",
+    "suspend": "停止する",
+    "reinstate": "復帰させる",
+    "remove": "代表者から外す",
+    "suspendConfirm": "「{{name}}」を停止しますか？公開プロフィールは非表示になり、復帰するまでこのアカウントはコンテンツを送信できません。",
+    "reinstateConfirm": "「{{name}}」を復帰させますか？公開プロフィールが再び表示され、アカウントはコンテンツを送信できるようになります。",
+    "removeConfirm": "「{{name}}」を代表者から外しますか？アカウントの会員資格は残り、すでに公開されたものは公開されたままです。",
+    "application": {
+      "title": "{{name}} さんの応募",
+      "submittedAt": "{{date}} に送信",
+      "privacy": "この情報は非公開です。公開ページには一切表示されません。公開プロフィールは承認後に別途作成します。",
+      "account": "アカウント",
+      "accountEmail": "アカウントのメール",
+      "contactEmail": "連絡先メールアドレス",
+      "motivation": "Fadaa Iqraa の代表者を希望する理由",
+      "background": "職歴",
+      "experience": "関連する経験",
+      "contribution": "提案する貢献",
+      "documents": "補足資料",
+      "reviewNote": "審査担当者のメモ",
+      "reviewedAt": "決定日",
+      "startReview": "審査を開始",
+      "approve": "承認…",
+      "reject": "不採用…",
+      "approveTitle": "応募を承認",
+      "approveHint": "承認すると代表者プロフィールが作成され、アカウントに限定的な代表者ロールが付与されます。下記の国についてコンテンツを送信できますが、管理画面でほかの操作はできません。",
+      "rejectTitle": "応募を不採用にする",
+      "note": "内部メモ",
+      "noteHint": "運営用に応募と一緒に保存されます。応募者には表示されません。",
+      "confirmApprove": "承認して任命",
+      "confirmReject": "応募を不採用にする"
+    },
+    "sections": {
+      "account": "アカウント",
+      "profile": "公開プロフィール",
+      "publishing": "連絡先と表示"
+    },
+    "form": {
+      "userEmail": "会員アカウントのメール",
+      "userEmailHint": "会員はすでにプラットフォームにアカウントを持っている必要があります。",
+      "roleNotice": "アカウントには限定的な代表者ロールが付与されます。管理者の権限は付与されません。",
+      "displayName": "公開名",
+      "roleTitle": "役割または肩書き",
+      "roleTitleHint": "例: Fadaa Iqraa インドネシア代表。",
+      "homeCountry": "出身国",
+      "countries": "担当する国",
+      "countriesHint": "代表者がコンテンツを送信できるのはこれらの国だけです。出身国は常に含まれます。",
+      "addCountry": "国を追加…",
+      "slugHint": "プロフィールアドレスの末尾です。空欄の場合は公開名から作成されます。",
+      "bio": "経歴",
+      "expertise": "専門分野",
+      "responsibilities": "担当業務",
+      "languages": "話せる言語",
+      "photo": "写真",
+      "publicContact": "公開連絡先",
+      "publicContactHint": "一般向けのメールアドレスまたはリンクです。応募時の個人情報は決して入力しないでください。",
+      "showContact": "公開プロフィールに連絡先を表示",
+      "showContactHint": "代表者の同意がある場合のみ。",
+      "contactHidden": "連絡先は運営用に保存され、公開プロフィールには表示されません。",
+      "verifiedHint": "代表者の名前の横に認証マークを表示します。"
+    }
+  },
+  "notifications": {
+    "title": "通知",
+    "subtitle": "すべての会員にお知らせを送り、通知が配信されているかを確認します。",
+    "delivery": "配信状況",
+    "workerOffWarning": "この環境ではバックグラウンド処理が無効のため、通知はキューに入りますが配信されません。サーバーの Jobs:Enabled 設定を有効にしてください。",
+    "worker": "バックグラウンド処理",
+    "workerOn": "稼働中",
+    "workerOff": "オフ",
+    "email": "メール",
+    "emailOn": "設定済み",
+    "emailOff": "未設定: 通知はサイト内にのみ表示されます",
+    "sentLastDay": "過去24時間の通知",
+    "waiting": "配信待ち",
+    "failed": "配信に失敗",
+    "announce": "お知らせを送信",
+    "announceHint": "お知らせは、お知らせをオフにしていないすべての有効な会員の通知センターに届きます。送信後は取り消せません。",
+    "announcementTitle": "タイトル",
+    "announcementBody": "テキスト",
+    "announcementLink": "リンク",
+    "announcementLinkHint": "任意。スラッシュで始まるこのサイト内のページ（例: /live）。",
+    "linkInvalid": "スラッシュで始まるこのサイト内のページを入力してください。",
+    "send": "すべての会員に送信",
+    "queued": "お知らせを送信中です。受け取る会員数: {{formatted}}",
+    "history": "最近のお知らせ",
+    "historyEmpty": "お知らせはまだ送信されていません",
+    "sentAt": "送信済み",
+    "recipients": "受信者",
+    "jobStatus": {
+      "Queued": "待機中",
+      "Running": "配信中",
+      "Succeeded": "配信済み",
+      "Failed": "失敗"
+    }
+  },
+  "editorial": {
+    "subtitle": "審査待ちのもの、承認済みで未公開のもの、注目に設定されたもの。",
+    "summary": "編集の概要",
+    "counts": {
+      "inReview": "審査待ち",
+      "approved": "承認済み・未公開",
+      "scheduled": "予約済み",
+      "drafts": "下書き",
+      "featured": "注目"
+    },
+    "approvalOn": "項目の公開前に、審査担当者の承認が必要です。",
+    "approvalOff": "項目の公開前に、審査担当者の承認は必要ありません。",
+    "changeSetting": "この設定を変更",
+    "queue": "審査待ち",
+    "queueEmpty": "審査待ちのものはありません",
+    "approvedQueue": "承認済みで公開待ち",
+    "approvedEmpty": "承認済みで公開待ちのものはありません"
+  },
+  "analytics": {
+    "subtitle": "選択した期間について、プラットフォームに保存されたデータから集計した数値です。",
+    "period": {
+      "label": "期間",
+      "week": "過去7日間",
+      "month": "過去30日間",
+      "quarter": "過去90日間",
+      "year": "過去365日間",
+      "custom": "日付を選択",
+      "from": "送信者",
+      "to": "終了日",
+      "apply": "表示する",
+      "reversed": "期間の終了日が開始日より前になっています。",
+      "tooLong": "期間は最長366日です。",
+      "shown": "{{from}} から {{to}} まで"
+    },
+    "members": {
+      "title": "会員",
+      "active": "期間中にアクティブ",
+      "new": "期間中に登録"
+    },
+    "views": {
+      "title": "期間中の視聴回数",
+      "allTime": "これまでに集計された全視聴回数"
+    },
+    "watch": {
+      "title": "期間中の視聴時間",
+      "hint": "プラットフォーム独自の動画プレーヤーで集計されます。音声、他サイトから埋め込まれた動画、ポッドキャスト、ライブ配信は含まれません。"
+    },
+    "library": {
+      "title": "公開済みの動画",
+      "documentaries": "ドキュメンタリー",
+      "series": "シリーズ",
+      "channels": "チャンネル",
+      "podcasts": "ポッドキャスト"
+    },
+    "live": {
+      "title": "現在ライブ視聴中",
+      "onAir": "配信中のライブ"
+    },
+    "charts": {
+      "views": "1日あたりの視聴回数",
+      "registrations": "1日あたりの新規会員",
+      "summary": "合計 {{total}}。最多の日: {{day}} の {{peak}}。",
+      "none": "この期間に集計されたものはありません。",
+      "table": "数値を表で表示",
+      "day": "日付",
+      "count": "件数"
+    },
+    "top": {
+      "content": "期間中に最も視聴されたもの",
+      "contentEmpty": "この期間に視聴されたものはありません。",
+      "channels": "フォロワーの多いチャンネル",
+      "channelsEmpty": "フォロワーや視聴回数のあるチャンネルはまだありません。"
+    },
+    "columns": {
+      "views": "視聴回数",
+      "watchTime": "視聴時間",
+      "followers": "フォロワー",
+      "items": "公開済みの項目",
+      "members": "会員",
+      "country": "国",
+      "language": "言語"
+    },
+    "countries": {
+      "title": "最もアクティブな国",
+      "hint": "項目が扱う国と、会員がプロフィールで選んだ国に基づきます。",
+      "empty": "国に関連付けられた項目や会員はまだありません。"
+    },
+    "languages": {
+      "title": "言語",
+      "hint": "項目の言語と、会員が選んだ言語に基づきます。",
+      "empty": "まだ何も公開されていません。"
+    },
+    "media": {
+      "title": "アップロードと処理",
+      "ready": "準備完了の動画",
+      "processing": "処理中",
+      "failed": "処理に失敗",
+      "openUploads": "進行中のアップロード",
+      "waitingJobs": "待機中のジョブ",
+      "failedJobs": "失敗したジョブ",
+      "empty": "動画はまだアップロードされていません。"
+    },
+    "applications": {
+      "title": "代表者への応募",
+      "new": "期間中に受け付けたもの",
+      "empty": "応募はまだ届いていません。"
+    }
+  },
+  "errorCodes": {
+    "episode_in_other_series": "この項目はすでに別のシリーズに属しています。先にそちらから外してください。",
+    "first_part_required": "ファイルの最初の部分が、ほかの部分より先に届く必要があります。アップロードをやり直してください。",
+    "live_camera_status": "カメラ配信は、スタジオから開始および停止します。",
+    "live_external_source": "この配信は外部ストリームを表示しています。先にソースをカメラに切り替えてください。",
+    "live_no_recording": "この配信には完了した録画がありません。",
+    "live_not_on_air": "この配信は現在配信されていません。",
+    "live_restart_required": "サーバーにこのセッションは残っていません。ストリームをやり直してください。",
+    "live_session_replaced": "配信は別のウィンドウまたは端末で続いています。",
+    "live_source_on_air": "この配信は現在配信中です。ソースを変更するには、ソース切り替えを使ってください。",
+    "media_not_replaceable": "音声ファイルと動画ファイルは置き換えられません。新しいファイルをアップロードし、代わりにそれを選んでください。",
+    "media_not_video": "ストリーミング用に準備できるのは動画だけです。",
+    "processing_disabled": "このサーバーでは動画の変換が無効になっています。",
+    "processing_running": "この動画はすでに準備中です。",
+    "season_not_empty": "このシーズンにはまだエピソードがあります。先に移動するか削除してください。",
+    "too_many_tracks": "この動画は、追加できる字幕ファイルの上限数に達しました。",
+    "too_many_uploads": "開いているアップロードが多すぎます。先にいずれかを完了するかキャンセルしてください。",
+    "track_exists": "この動画には、この言語のこの種類のテキストがすでにあります。先に削除してください。",
+    "upload_busy": "ファイルを結合しています。しばらくしてからもう一度お試しください。",
+    "upload_closed": "このアップロードはすでに閉じられています。最初からやり直してください。",
+    "upload_not_assembled": "ファイルを結合できませんでした。もう一度アップロードを完了してみてください。"
   }
 }

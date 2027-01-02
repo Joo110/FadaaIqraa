@@ -5,7 +5,7 @@ import { useCurrentLanguage } from '@/i18n/useLanguages';
 import { toPlatformIdentity, usePublicSettings } from '@/modules/platform/hooks/usePlatform';
 import { useStationCount } from '@/modules/stations/hooks/useStations';
 import { useFormatters } from '@/shared/hooks/useFormatters';
-import { LinkButton } from '@/shared/ui';
+import { LinkButton } from '@/shared/ui/Button';
 
 import type { HomeData } from '../types/home.types';
 

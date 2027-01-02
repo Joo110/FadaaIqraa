@@ -45,6 +45,11 @@ const SETTING_LABEL_KEYS = [
   'assistant_instructions',
   'assistant_dailyLimitMember',
   'assistant_dailyLimitGuest',
+  'player_autoplayNext',
+  'editorial_requireApproval',
+  'season_ramadan_enabled',
+  'season_ramadan_startsAt',
+  'season_ramadan_endsAt',
 ] as const;
 
 type SettingLabelKey = (typeof SETTING_LABEL_KEYS)[number];
@@ -60,7 +65,12 @@ const MULTILINE_SETTINGS: readonly string[] = ['live.chatBlockedWords', 'assista
 
 const COLOR_PATTERN = /^#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{6})$/;
 const EMAIL_PATTERN = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
-const LTR_TYPES: readonly SettingValueType[] = ['Url', 'Email', 'Number', 'Color'];
+/** A day as the API stores it: year, month and day. */
+const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
+const LTR_TYPES: readonly SettingValueType[] = ['Url', 'Email', 'Number', 'Color', 'Date'];
+
+/** The kind of field a value is typed into. A day gets the date picker of the browser. */
+const INPUT_TYPES: Readonly<Partial<Record<SettingValueType, string>>> = { Url: 'url', Email: 'email', Number: 'number', Date: 'date' };
 
 function isLabelKey(key: string): key is SettingLabelKey {
   return (SETTING_LABEL_KEYS as readonly string[]).includes(key);
@@ -74,7 +84,7 @@ function toSwatchValue(value: string): string {
   return value.length === 4 ? `#${[...value.slice(1)].map((digit) => digit + digit).join('')}` : value;
 }
 
-export type SettingProblem = 'url' | 'email' | 'number' | 'color' | 'length' | 'server';
+export type SettingProblem = 'url' | 'email' | 'number' | 'color' | 'date' | 'length' | 'server';
 
 export function validateSetting(setting: Setting, value: string): SettingProblem | null {
   const trimmed = value.trim();
@@ -96,6 +106,8 @@ export function validateSetting(setting: Setting, value: string): SettingProblem
       return /^\d+$/.test(trimmed) ? null : 'number';
     case 'Color':
       return COLOR_PATTERN.test(trimmed) ? null : 'color';
+    case 'Date':
+      return DATE_PATTERN.test(trimmed) && !Number.isNaN(Date.parse(trimmed)) ? null : 'date';
     default:
       return null;
   }
@@ -122,6 +134,19 @@ export function useSettingLabel(): (setting: Setting) => string {
   };
 }
 
+type Translate = ReturnType<typeof useTranslation<['admin', 'common']>>['t'];
+
+/** What is said under a field whose value cannot be saved. */
+const PROBLEM_TEXT: Readonly<Record<SettingProblem, (t: Translate) => string>> = {
+  url: (t) => t('common:validation.url'),
+  email: (t) => t('common:validation.email'),
+  number: (t) => t('common:validation.number'),
+  color: (t) => t('settings.colorError'),
+  date: (t) => t('settings.dateError'),
+  length: (t) => t('common:validation.maxLength', { max: FIELD_LIMITS.description }),
+  server: (t) => t('common:validation.serverRejected'),
+};
+
 export interface SettingFieldProps {
   setting: Setting;
   value: string;
@@ -136,20 +161,7 @@ export function SettingField({ setting, value, problem, disabled, onChange }: Se
   const language = settingLanguage(setting);
   const colorId = useId();
 
-  const error =
-    problem === null
-      ? undefined
-      : problem === 'url'
-        ? t('common:validation.url')
-        : problem === 'email'
-          ? t('common:validation.email')
-          : problem === 'number'
-            ? t('common:validation.number')
-            : problem === 'color'
-              ? t('settings.colorError')
-              : problem === 'length'
-                ? t('common:validation.maxLength', { max: FIELD_LIMITS.description })
-                : t('common:validation.serverRejected');
+  const error = problem === null ? undefined : PROBLEM_TEXT[problem](t);
 
   if (setting.valueType === 'Boolean') {
     return <CheckboxField label={label} checked={value === 'true'} disabled={disabled} onChange={(event) => onChange(event.target.checked ? 'true' : 'false')} />;
@@ -206,7 +218,7 @@ export function SettingField({ setting, value, problem, disabled, onChange }: Se
   return (
     <TextField
       label={label}
-      type={setting.valueType === 'Url' ? 'url' : setting.valueType === 'Email' ? 'email' : setting.valueType === 'Number' ? 'number' : 'text'}
+      type={INPUT_TYPES[setting.valueType] ?? 'text'}
       inputMode={setting.valueType === 'Number' ? 'numeric' : undefined}
       min={setting.valueType === 'Number' ? 0 : undefined}
       dir={LTR_TYPES.includes(setting.valueType) ? 'ltr' : language?.dir}

@@ -34,7 +34,8 @@
     "endedBody": "ضبطی از آن در دسترس نیست.",
     "recordingTitle": "ضبطِ پخش",
     "openEpisode": "باز کردن قسمت پادکست",
-    "noBroadcasts": "اکنون پخشی زمان‌بندی نشده است"
+    "noBroadcasts": "اکنون پخشی زمان‌بندی نشده است",
+    "backToLive": "بازگشت به پخش زنده"
   },
   "events": {
     "title": "رویدادها",
@@ -51,7 +52,49 @@
     "unavailableTitle": "رسانه در دسترس نیست",
     "unavailableBody": "هنوز منبع پخشی برای این محتوا افزوده نشده است.",
     "errorBody": "این منبع در مرورگر پخش نشد.",
-    "openSource": "باز کردن منبع"
+    "openSource": "باز کردن منبع",
+    "videoTitle": "پخش‌کنندهٔ ویدیو: {{title}}",
+    "loading": "در حال بارگیری ویدیو…",
+    "replay": "تماشای دوباره",
+    "back": "{{seconds}} ثانیه عقب",
+    "forward": "{{seconds}} ثانیه جلو",
+    "volume": "بلندی صدا",
+    "timeOf": "{{current}} از {{total}}",
+    "captions": "زیرنویس‌ها",
+    "captionsOff": "خاموش",
+    "settings": "تنظیمات",
+    "speedNormal": "عادی",
+    "quality": "کیفیت",
+    "qualityAuto": "خودکار",
+    "qualityAutoNow": "خودکار ({{quality}})",
+    "audio": "زبان صدا",
+    "autoplayNext": "پخش خودکار قسمت بعد",
+    "pictureInPicture": "تصویر در تصویر",
+    "theatre": "نمای پهن",
+    "fullscreen": "تمام‌صفحه",
+    "exitFullscreen": "خروج از تمام‌صفحه",
+    "previousEpisode": "قسمت پیشین",
+    "nextEpisode": "قسمت بعد",
+    "resumed": "ادامه از",
+    "startOver": "آغاز از ابتدا",
+    "upNext": "بعدی",
+    "nextIn": "تا {{seconds}} دیگر آغاز می‌شود",
+    "playNext": "هم‌اکنون پخش شود",
+    "stoppedTitle": "ویدیو متوقف شد",
+    "stoppedBody": "اتصال قطع شد یا پخش ویدیو ممکن نبود. برای ادامه از همان‌جا که متوقف شد دوباره تلاش کنید.",
+    "shortcuts": {
+      "title": "میان‌برهای صفحه‌کلید",
+      "playPause": "پخش یا مکث",
+      "seek": "{{seconds}} ثانیه عقب یا جلو",
+      "volume": "بلندتر یا آهسته‌تر",
+      "mute": "صدا روشن یا خاموش",
+      "fullscreen": "تمام‌صفحه",
+      "theatre": "نمای پهن",
+      "captions": "زیرنویس روشن یا خاموش",
+      "jump": "پرش به یک‌دهم ویدیو",
+      "speed": "کندتر یا تندتر",
+      "episodes": "قسمت بعد یا پیشین"
+    }
   },
   "content": {
     "searchLabel": "جست‌وجو در محتوا",
@@ -72,7 +115,16 @@
     "openFile": "باز کردن فایل",
     "fileUnavailable": "هنوز فایلی برای این مورد افزوده نشده است.",
     "latestByType": "تازه‌ترین محتوا",
-    "featured": "محتوای برگزیده"
+    "featured": "محتوای برگزیده",
+    "activeFilters": "فیلترهایی که پیوندِ دنبال‌شده تنظیم کرده است",
+    "onlyStation": "شبکه: {{name}}",
+    "people": "با حضور",
+    "submittedBy": "تهیه‌کننده",
+    "warning": "هشدار",
+    "sourcesTitle": "منبع و ارجاع‌ها",
+    "references": "منابع",
+    "source": "منبع",
+    "surah": "سورهٔ {{name}}"
   },
   "podcasts": {
     "title": "پادکست",
@@ -177,5 +229,43 @@
       "replyMissing": "نظری که به آن پاسخ می‌دهید دیگر وجود ندارد."
     },
     "notStarted": "نظرها با آغاز پخش باز می‌شود."
+  },
+  "discover": {
+    "title": "کاوش",
+    "subtitle": "همهٔ فهرست در یک‌جا: نوع، دسته یا زبان را انتخاب کنید."
+  },
+  "series": {
+    "title": "سریال‌ها و برنامه‌ها",
+    "subtitle": "سریال‌ها، مستندها و برنامه‌هایی برای دنبال کردن قسمت به قسمت.",
+    "searchLabel": "جست‌وجو در سریال‌ها",
+    "kindLabel": "نوع",
+    "allKinds": "همهٔ انواع",
+    "types": {
+      "Series": "سریال‌ها",
+      "Documentary": "مجموعهٔ مستند",
+      "Program": "برنامه"
+    },
+    "empty": "هنوز سریالی منتشر نشده است",
+    "emptyHint": "سریال‌ها به‌محض انتشار از پنل مدیریت در اینجا دیده می‌شوند.",
+    "seasonsCount": "فصل‌ها: {{formatted}}",
+    "episodesCount": "قسمت‌ها: {{formatted}}",
+    "episodes": "قسمت‌ها",
+    "season": "فصل",
+    "seasonNumber": "فصل {{number}}",
+    "seasonEpisodes": "قسمت‌های فصل {{number}}",
+    "episodeLabel": "فصل {{season}}، قسمت {{episode}}",
+    "watchFirst": "تماشای قسمت نخست",
+    "continueEpisode": "ادامه: فصل {{season}}، قسمت {{episode}}",
+    "nextEpisode": "بعدی: فصل {{season}}، قسمت {{episode}}",
+    "previousEpisode": "قسمت پیشین",
+    "nextEpisodeShort": "قسمت بعد",
+    "nowPlaying": "در حال پخش",
+    "watched": "دیده‌شده",
+    "noEpisodes": "هنوز قسمتی در این فصل منتشر نشده است",
+    "noEpisodesHint": "قسمت‌ها با انتشار در اینجا دیده می‌شوند.",
+    "about": "دربارهٔ سریال",
+    "similar": "سریال‌های مشابه",
+    "trailer": "پیش‌نمایش",
+    "trailerOf": "پیش‌نمایش: {{title}}"
   }
 }

@@ -25,10 +25,11 @@ HTMLMediaElement.prototype.load = vi.fn();
 HTMLMediaElement.prototype.pause = vi.fn();
 HTMLMediaElement.prototype.play = vi.fn(() => Promise.resolve());
 
-// The dictionary of the dashboard is loaded on demand; the tests have it from the start so that they stay
-// independent of the order in which pages are opened.
+// The dictionaries of the dashboard, of the countries and people pages, of the member's pages and of the themed
+// pages are loaded on demand; the tests have them from the start so that they stay independent of the order in
+// which pages are opened.
 beforeAll(async () => {
-  await i18n.loadNamespaces('admin');
+  await i18n.loadNamespaces(['admin', 'directory', 'member', 'hubs']);
 });
 
 beforeEach(async () => {

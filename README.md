@@ -2,14 +2,18 @@
 
 The web frontend of the FADAA IQRAA platform: the public website and the administration dashboard, both on the same .NET backend API (`/api/v1`).
 
-- **Public platform**: a home page with hero banners, sections in the order the administrators set and content rows they compose, stations (channels) grouped by category, main channels with their subchannels, Quran / Sunnah / children shortcuts, watch, listen, live broadcasts with their watch pages, podcasts and their episodes, digital library, events, academies, courses and lessons with enrollment and progress, questions and answers, search, account. Since Phase 2: favourites and followed channels, sign-in with Google and Apple, comments beside a live broadcast, a bar with the prayer times of the visitor's own place, and an assistant that answers from approved sources.
-- **Administration dashboard**: statistics and activity log, stations with their categories, subchannels and order, content with its publishing workflow, the digital library, content sections, academies, courses with modules and lessons, a list of all lessons, enrollments, questions workflow, the media library with image, audio and video upload, the home page (banners and sections), podcasts with their episodes and categories, live broadcasts with a studio that sends the camera and microphone of the browser, users, roles and permissions, platform settings, content languages. Since Phase 2: moderation of live comments, and the assistant with its settings, approved references and usage.
+- **Public platform**: a home page with hero banners, sections in the order the administrators set and content rows they compose, stations (channels) grouped by category, main channels with their subchannels, Quran / Sunnah / children shortcuts, watch, listen, live broadcasts with their watch pages, podcasts and their episodes, digital library, events, academies, courses and lessons with enrollment and progress, questions and answers, search, account. Since Phase 2: favourites and followed channels, sign-in with Google and Apple, comments beside a live broadcast, a bar with the prayer times of the visitor's own place, and an assistant that answers from approved sources. Since the expansion: a home page of sections with a Beta announcement, a Discover page, series with seasons and episodes, a video player of the platform's own that remembers where a member stopped, countries, scholars and presenters, representatives, search with filters and suggestions, playlists and a personal library, recommendations, notifications, and themed pages (Quran, knowledge, Hajj and Umrah, family, Ramadan).
+- **Administration dashboard**: statistics and activity log, stations with their categories, subchannels and order, content with its publishing workflow, the digital library, content sections, academies, courses with modules and lessons, a list of all lessons, enrollments, questions workflow, the media library with image, audio and video upload, the home page (banners and sections), podcasts with their episodes and categories, live broadcasts with a studio that sends the camera and microphone of the browser, users, roles and permissions, platform settings, content languages. Since Phase 2: moderation of live comments, and the assistant with its settings, approved references and usage. Since the expansion: the builder of the home page, upload of large videos with their conversion, series, countries, people, representatives and what they submit, editorial review, announcements, themed pages, and reports.
 
 Stack: React 19, TypeScript (strict), Vite 8, Tailwind CSS 4, React Router 7, Axios, TanStack Query 5, React Hook Form + Zod, Lucide icons, i18next + react-i18next, hls.js (loaded only when an HLS stream is played), `@microsoft/signalr` (loaded only on a broadcast page with comments), `adhan` (prayer-time astronomy, loaded with the prayer bar after the first paint). Tests: Vitest + React Testing Library.
 
 > **Read [Verification status](#verification-status) before relying on this build.** This version was built, tested and driven in a real browser against the backend of the same delivery (`FadaaIqraa.API`, Release build) on **SQL Server 2022**. The live studio sent a real stream to separate viewers, with Chrome's synthetic camera: no physical camera, no phone and no browser other than Chrome was involved. The 28 translations other than Arabic and English are machine drafts that no native speaker has read.
 
-**This version (31 December 2026, "Phase 2") adds five features and nothing else:** favourites and channel following, sign-in with Google and Apple, real-time comments on live broadcasts, the prayer-time bar, and the assistant. They are described in [Phase 2](#phase-2); the full account, including what was tested with stand-ins and what needs your own credentials, is in [docs/PHASE2_IMPLEMENTATION_REPORT.md](docs/PHASE2_IMPLEMENTATION_REPORT.md). Subscriptions, payments and donations are not part of it.
+**This version (2 January 2027, the final delivery of the platform expansion, Phases C to F) completes the expansion:** upload of large videos from the dashboard with progress, pause and continuation, and a library that shows their conversion; series with seasons and episodes; a player of the platform's own with sizes, speed, subtitles, keyboard and touch, which remembers where a member stopped; countries, scholars and presenters, representatives with an application form and a workspace; a search page with filters, suggestions and correction; a personal library with playlists, preferences and recommendations that say why; a notification bell and page; an editorial review; themed pages for the Quran, knowledge, Hajj and Umrah, family and Ramadan; reports in the dashboard; tags for search engines. They are described in [Platform expansion, Phases C to F](#platform-expansion-phases-c-to-f); the full account is in [docs/FINAL_IMPLEMENTATION_REPORT.md](docs/FINAL_IMPLEMENTATION_REPORT.md). It needs the backend of the same delivery.
+
+**The version before it (1 January 2027, "platform expansion, Phase B") was the new home page and what surrounds it:** a Beta announcement bar with a feedback form; a cinematic hero; a home page made of sections that arrive while the visitor scrolls, drawn as rails of cards in five styles; a menu of nine entries with three panels and a bottom bar on phones; a Discover page; a watch-later list; and a builder for the home page in the dashboard with drag and drop. It is described in [The home page](#the-home-page); what was tested, and what later phases still add, is in [docs/EXPANSION_PHASE_B_REPORT.md](docs/EXPANSION_PHASE_B_REPORT.md). It needs the backend of the same delivery.
+
+**Before that (31 December 2026, "Phase 2") five features were added and nothing else:** favourites and channel following, sign-in with Google and Apple, real-time comments on live broadcasts, the prayer-time bar, and the assistant. They are described in [Phase 2](#phase-2); the full account, including what was tested with stand-ins and what needs your own credentials, is in [docs/PHASE2_IMPLEMENTATION_REPORT.md](docs/PHASE2_IMPLEMENTATION_REPORT.md). Subscriptions, payments and donations are not part of it.
 
 The version before it completed Phase 1 of the platform enhancement ([docs/IMPLEMENTATION_PLAN.md](docs/IMPLEMENTATION_PLAN.md)) and added the podcast section and the live studio. The delivery of 30 December 2026 makes that module steadier on bad connections, on phones and for larger audiences, and adds podcasts to the site search (the rows marked 30 December under [What is new](#what-is-new)). It needs the backend of the same delivery. What changed is in [What is new](#what-is-new); what was measured is in [docs/PERFORMANCE.md](docs/PERFORMANCE.md); everything that was run, with its result, is in [docs/VERIFICATION_REPORT.md](docs/VERIFICATION_REPORT.md); what is done and what is left is in [docs/FEATURES.md](docs/FEATURES.md); how to try the studio with a real camera is in [docs/SETUP.md](docs/SETUP.md), section 6.
 
@@ -101,7 +105,7 @@ All variables are read at build time by Vite. Only variables prefixed with `VITE
 | --- | --- | --- |
 | `VITE_API_BASE_URL` | no | Origin of the backend, without `/api/v1` and without a trailing slash, for example `https://api.example.org`. Leave it empty when the frontend and the API are served from the same origin (a reverse proxy forwards `/api` to the backend). |
 | `VITE_API_TIMEOUT_MS` | no | Request timeout in milliseconds. Default `20000`. |
-| `VITE_SITE_URL` | no | Public address of the deployed site, used for canonical links and social sharing tags. |
+| `VITE_SITE_URL` | no | Public address of the deployed site, used for canonical links, the alternate links per language and social sharing tags, and for the line of `robots.txt` that names the sitemap (when `VITE_API_BASE_URL` is empty). The build warns when neither is set. |
 
 Files, in Vite's order of precedence (a file higher in the list wins):
 
@@ -121,7 +125,7 @@ To point the development server at another backend, create `.env.development.loc
 - Every response is read through the backend's envelope `{ success, message, data }`; errors through `{ success: false, code, message, errors, traceId }`.
 - **CORS**: the backend only accepts browser calls from the origins in `Cors:AllowedOrigins`. Its development settings allow `http://localhost:5173` (`npm run dev`) and `http://localhost:3000` (`npm run preview`). In production add your site's origin, for example with the environment variable `Cors__AllowedOrigins__0=https://www.example.org`, or serve both from one origin.
 - **HTTPS in development**: the browser must trust the ASP.NET Core development certificate (`dotnet dev-certs https --trust`). If you run the backend with the `http` launch profile instead, set `VITE_API_BASE_URL=http://localhost:5080` in `.env.development.local`. Do not call `http://localhost:5080` while the `https` profile is active: the backend redirects HTTP to HTTPS, and browsers refuse redirected CORS preflight requests.
-- The frontend calls 134 of the backend's 149 endpoints. The list of calls in `src/modules/*/services` was compared with the backend's OpenAPI document: all 134 exist there. The 15 it does not call are single-item reads whose data the lists already carry, three content lists that the home endpoint includes, and the maintenance call that updates stored image addresses after the storage has moved (see the backend README).
+- The frontend calls 365 of the backend's 390 endpoints: 363 through its HTTP client and two with `fetch` (the assistant's stream, and the watch time the player reports). Every call was compared with the backend's OpenAPI document; none is missing there. The other 25 are the files of a live stream (the player fetches them), the sitemaps and the preview page (for crawlers), and 19 endpoints the API offers without a use in this frontend.
 - Uploaded images are served by the backend under `/media` (or by the storage or CDN that the backend's `Media:PublicBaseUrl` names). The frontend uses the addresses the API returns and never builds one itself, except for the smaller copies of an uploaded image, whose names follow from the address (see [Images and the media library](#images-and-the-media-library)).
 
 ## Commands
@@ -135,6 +139,8 @@ To point the development server at another backend, create `.env.development.loc
 | `npm test` | Runs the Vitest suite once. `npm run test:watch` re-runs on change. |
 | `npm run i18n:check` | Validates every translation file against the Arabic source and checks that the translation status file is current. |
 | `npm run i18n:status` | Regenerates `src/i18n/translation-status.json` from the translation files. |
+| `npm run quran:data` | Regenerates the list of the 114 surahs (`src/modules/hubs/data/surahs.json`) from the package `quran-meta`. Needed only when that package is updated. |
+| `npm run prayer:data` | Regenerates the city list of the prayer bar. Needed only when its source is updated. |
 
 To preview a production build against a local backend:
 
@@ -266,40 +272,40 @@ At run time the registry is merged with the languages the backend reports in its
 Coverage is counted from the files by `npm run i18n:status` and stored in `src/i18n/translation-status.json`. The language menu reads that file: machine drafts carry a marker, and a language without locale files says that the interface is not translated yet.
 
 <!-- translation-status:start -->
-The interface has 1,238 strings: 552 in the public interface and 686 in the dashboard. All 30 languages have every string.
+The interface has 2,843 strings: 1,426 in the public interface and 1,417 in the dashboard. All 30 languages have every string.
 
 | Language | Native name | Code | Direction | Status | Public interface | Dashboard |
 | --- | --- | --- | --- | --- | --- | --- |
-| Arabic | العربية | `ar` | RTL | `source` | 552 / 552 | 686 / 686 |
-| English | English | `en` | LTR | `unreviewed` | 552 / 552 | 686 / 686 |
-| French | Français | `fr` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| Spanish | Español | `es` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| German | Deutsch | `de` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| Turkish | Türkçe | `tr` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| Urdu | اردو | `ur` | RTL | `machine-draft` | 552 / 552 | 686 / 686 |
-| Persian | فارسی | `fa` | RTL | `machine-draft` | 552 / 552 | 686 / 686 |
-| Indonesian | Bahasa Indonesia | `id` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| Malay | Bahasa Melayu | `ms` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| Bengali | বাংলা | `bn` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| Hindi | हिन्दी | `hi` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| Chinese (Simplified) | 简体中文 | `zh-CN` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| Chinese (Traditional) | 繁體中文 | `zh-TW` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| Japanese | 日本語 | `ja` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| Korean | 한국어 | `ko` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| Russian | Русский | `ru` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| Portuguese | Português | `pt` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| Italian | Italiano | `it` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| Dutch | Nederlands | `nl` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| Swahili | Kiswahili | `sw` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| Hausa | Hausa | `ha` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| Somali | Soomaali | `so` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| Pashto | پښتو | `ps` | RTL | `machine-draft` | 552 / 552 | 686 / 686 |
-| Kurdish (Kurmanji) | Kurdî | `ku` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| Azerbaijani | Azərbaycanca | `az` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| Uzbek | Oʻzbekcha | `uz` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| Kazakh | Қазақша | `kk` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| Albanian | Shqip | `sq` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
-| Bosnian | Bosanski | `bs` | LTR | `machine-draft` | 552 / 552 | 686 / 686 |
+| Arabic | العربية | `ar` | RTL | `source` | 1,426 / 1,426 | 1,417 / 1,417 |
+| English | English | `en` | LTR | `unreviewed` | 1,426 / 1,426 | 1,417 / 1,417 |
+| French | Français | `fr` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Spanish | Español | `es` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| German | Deutsch | `de` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Turkish | Türkçe | `tr` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Urdu | اردو | `ur` | RTL | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Persian | فارسی | `fa` | RTL | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Indonesian | Bahasa Indonesia | `id` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Malay | Bahasa Melayu | `ms` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Bengali | বাংলা | `bn` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Hindi | हिन्दी | `hi` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Chinese (Simplified) | 简体中文 | `zh-CN` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Chinese (Traditional) | 繁體中文 | `zh-TW` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Japanese | 日本語 | `ja` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Korean | 한국어 | `ko` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Russian | Русский | `ru` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Portuguese | Português | `pt` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Italian | Italiano | `it` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Dutch | Nederlands | `nl` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Swahili | Kiswahili | `sw` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Hausa | Hausa | `ha` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Somali | Soomaali | `so` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Pashto | پښتو | `ps` | RTL | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Kurdish (Kurmanji) | Kurdî | `ku` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Azerbaijani | Azərbaycanca | `az` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Uzbek | Oʻzbekcha | `uz` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Kazakh | Қазақша | `kk` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Albanian | Shqip | `sq` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
+| Bosnian | Bosanski | `bs` | LTR | `machine-draft` | 1,426 / 1,426 | 1,417 / 1,417 |
 <!-- translation-status:end -->
 
 What "machine-draft" means here: the 28 drafts were written by an AI model, one pass per language, from the Arabic and English texts with one shared glossary. That includes the 190 texts added in Phase 1 for image upload, the media library, channels, the home page, profile pictures and content rows, and the 210 texts of the podcast and live sections. They are complete and use their terms consistently, but nobody who speaks these languages natively has read them, and none should be published as an official translation before that. The drafts most in need of a reviewer are Hausa, Somali, Pashto and Kurdish, then Uzbek, Kazakh, Swahili, Azerbaijani, Albanian and Bosnian. Religious terms (Quran, Sunnah, tafsir, fatwa, waqf, the Two Holy Mosques) were rendered with the usual word of each language and deserve a reviewer who knows the usage of that community.
@@ -482,6 +488,43 @@ If the site is served with a Content-Security-Policy, Phase 2 needs these additi
 
 The page must be allowed to ask for the position: do not send `Permissions-Policy: geolocation=()` with the HTML of the site (the API sends that header with its own answers, which is harmless; it must not be copied to the site). Google's sign-in window also needs `Cross-Origin-Opener-Policy` to be absent or `same-origin-allow-popups` on the page.
 
+## Platform expansion, Phases C to F
+
+What the site and the dashboard gained with the final delivery. The server side is described in the backend README under the same heading; `docs/SETUP.md`, sections 5.6 to 5.9, walks through each part.
+
+### Video upload and the player
+
+- **Upload** (`src/modules/mediaLibrary/uploads`). `UploadManager` lives outside the pages, so an upload goes on while its owner moves through the dashboard; a tray shows every file with the share sent, the speed and the time left, and offers pause, continue, cancel and retry. A file is cut into the parts the API asks for; each part is sent with its SHA-256; a part that fails is sent again a few times with a growing pause. The same file chosen again after a reload continues with the parts the server does not have yet.
+- **The library** shows a video as being converted and as ready without a reload, plays the stream, and has the poster, the stills and the subtitles of a video in its details.
+- **The player** (`src/shared/components/media/PremiumPlayer.tsx`, `playerEngine.ts`) draws its own controls over the video element; `hls.js` is loaded only when a stream is played. Sizes of the stream (automatic or chosen), speed, subtitles, an audio menu when there are several tracks, a wide view, full screen, picture in picture where the browser has it. Keys: space or K, the arrows, J and L, M, F, T, C, Shift+N and Shift+P for the next and the previous episode, `<` and `>` for the speed. On a phone a tap shows the controls and two taps skip ten seconds. It saves the position of a member while playing, reports the seconds really played for the reports, and announces the next episode with a countdown.
+- **Series** (`src/modules/series`): a list, a page per series with seasons and episodes, and the dashboard pages to compose them.
+
+### Countries, scholars, representatives
+
+`src/modules/countries`, `people`, `representatives`. The names of countries follow the language of the interface (`Intl.DisplayNames`, with the names the API has); the flags are files of the site (`public/flags`, from the package `flag-icons`), loaded as they come into view. A preferred country is kept in the browser (`localStorage`), never taken from the position of the device. A representative has a workspace under the account menu and does not get the dashboard: the check that decides who is staff leaves out the permission that only lets someone submit.
+
+The menu row measures what fits (`src/layouts/components/menuFit.ts`) and moves the rest behind "More". The widths are read from a resize observer, after the browser has laid the page out by itself: measuring while React puts the page into the document kept the processor of a slow phone busy for about a fifth of a second on every page (see `docs/PERFORMANCE.md`).
+
+### Search, the library, notifications
+
+- `src/modules/search`: the results page keeps its filters in the address; suggestions are asked for a quarter of a second after the last key; recent searches stay in the browser and can be removed one by one.
+- `src/modules/member`: the library overview, playlists, preferences, recommendations with their reasons.
+- `src/modules/notifications`: the bell is fetched only for a signed-in member and asks for the count once a minute while the tab is in front; reminders on broadcasts.
+- `src/modules/hubs`: the themed pages and the surah browser. A page joins the menu when the public settings say it is active.
+- Editorial review is part of `src/modules/content`: the workflow panel with the history, the review page, the fields for source, warning, references and surah.
+
+### Reports and search engines
+
+The reports page (`src/modules/dashboard`) draws its charts itself, each with a table of the same figures. `src/shared/seo` sets, for every page, the title and description, the canonical address, one alternate link per language, Open Graph and Twitter tags and structured data, and marks personal pages, the dashboard and search results `noindex`. A link with `?lang=<code>` opens the site in that language and the parameter leaves the address bar. The build writes `robots.txt` with the address of the sitemap the API serves.
+
+### Texts that travel with their page
+
+The texts of the interface are grouped; Arabic ones for the public site are part of the application, the others are fetched when needed. A page names the groups it shows in the route table (`src/app/router/publicRoutes.tsx`, the third argument of `page(...)`), and they are asked for together with the page instead of after it. When you add a page that uses another group, name it there; forgetting it costs one round of requests, nothing else.
+
+### What this part of the site keeps in the browser
+
+The preferred country, the recent searches, and what a viewer set on the player (volume, mute, the subtitle language, autoplay of the next episode): all in `localStorage`, none of them sent anywhere except the country, which travels with the requests that use it.
+
 ## Channels and subchannels
 
 A station is either a **main channel** or a **subchannel** of one. There are two levels and no more.
@@ -528,17 +571,25 @@ The backend re-encodes every upload to WebP, applies the camera's rotation, drop
 
 ## The home page
 
-**Home page** in the dashboard (`/admin/home`, permission `settings.view`; changes need `settings.manage`) controls three things.
+The home page is one ordered list of **blocks** (the six built-in ones: live now, channels, the content showcase, academies and courses, the knowledge portals, questions and community) and **sections** (rails of items chosen by a rule or by hand). **Home page** in the dashboard (`/admin/home`, permission `settings.view`; changes need `settings.manage`) controls it.
 
-**Hero banners.** A banner has a title and a description (Arabic, with translations into any enabled language), a picture, an optional channel, a "Watch now" link and a "Learn more" link, a schedule (show from, show until) and an on/off switch. Banners are ordered with the arrows. On the public home page the banners that are on and within their schedule replace the default heading as a carousel: previous, next and pause buttons, a change every eight seconds that stops while the pointer or the keyboard focus is on it and for visitors who asked their device for reduced motion. A banner with a channel shows the channel's name, and a live mark only while that channel is live and has a stream. A link is a path of this site (`/learn`) or a full `http(s)` address; anything else is refused by the form and by the backend. With no banner to show, the home page has the heading it had before. A banner's picture is the largest element of the first screen and can only be requested once the API has answered: on a slow phone connection it appears about a second after the text, and Lighthouse's mobile score for the home page is lower with picture banners than without ([docs/PERFORMANCE.md](docs/PERFORMANCE.md)).
+**Hero banners.** A banner has a title and a description (Arabic, with translations), a picture, an optional upright picture for phones, a layout ("Cinematic": the picture fills the top of the page; "Classic": text beside a framed picture, which banners made before this version keep), a schedule, an on/off switch and the interface languages it is shown in. It either carries its own two links and an optional channel, as before, or it features a published item or a broadcast: then the category, language and duration of the item, a live badge, and the buttons to watch it, to add it to the favourites and to watch it later come from the item, and the banner is not shown while the item is not public. A banner may have a link to a short silent clip: it is fetched only on a screen at least 1024 px wide, after the banner has been shown for a moment, never with the page, and not for a visitor who asked for less motion or to save data. On the public page the banners are a carousel with previous, next and pause buttons that stops changing for a visitor who asked for less motion.
 
-**Sections.** The six sections of the home page (live now, stations, the content showcase, academies and courses, the knowledge portals, questions and community) can be reordered with the arrows, switched off, and given a schedule. The public page draws them in that order. A section that has nothing to show is not drawn, whatever its setting. How many items a row shows is still set under **Settings** (`homepage.*`), as before.
+**The order of the page.** One list holds blocks and sections in the order visitors see. A line moves by dragging its handle (`usePointerSort`: pointer events, no library; the window scrolls near its edges; Escape cancels), with the arrow keys while the handle has the focus, or with its two arrow buttons. Each line can be switched off and scheduled, and shows whether it is shown now, scheduled, expired, off, or has nothing to show.
 
-**Content rows.** Under the content showcase the page can show up to twelve more rows. A row has a title (Arabic, with translations), a way of filling it, a number of items from 1 to 50, an order, an on/off switch and an optional schedule. "Chosen by hand" takes the items an administrator picks from the published content, in the order set with the arrows; "latest" and "most viewed" fill the row automatically, for all content or for one type and one channel. The dashboard shows for each row how many items visitors get at this moment, and says so when a row is empty and therefore hidden. On the public page a row is one line of cards: swiped on a phone, moved with the two arrow buttons or the keyboard on wider screens; the arrows appear only when the row holds more than fits. The rows belong to the content showcase: switching that section off hides them with it.
+**Sections.** "Add section" opens a gallery of 33 templates (featured, trending, recently added, most watched, documentaries, lessons, podcasts, broadcasts, children, seasons, the personal ones and others), each with its rule, its card style and its title in 30 languages; "Start from an empty section" opens the form with every field: title and translations, one of 13 rules, one of 5 card styles (standard, wide cinematic stills, upright posters, large featured cards, a numbered list), filters (kind, channel, category, language, age, rights, duration), the number of items, the schedule and the interface languages. "Add the recommended sections" adds the fifteen recommended ones that are missing. "Page settings" holds the largest number of sections the page draws.
 
-**The first screen.** `public/boot.js`, the small script that sets language and theme before anything is drawn, also asks the API for the home data when the page being opened is the home page, and tells the browser about the first banner's picture. The application then uses that answer instead of asking again. The address of the API comes from `VITE_API_BASE_URL` at build time, written into a `<meta name="fadaa-iqraa:api">` tag of `index.html`. If the early request fails, the application asks in the usual way.
+**What visitors get.** The answer of `GET /home` carries the first part of the page: the blocks and the first four sections that have something to show. The rest is asked for (`GET /home/sections`) as the visitor comes near the end of the page, six sections at a time, and a signed-in member's personal sections (favourites, new from followed channels, watch later) are asked for separately. Every list is a rail (`shared/ui/Rail.tsx`): one line that scrolls sideways, with arrows when it holds more than fits and none on a phone, a "view all" link into the Discover page narrowed the same way, and a skeleton while it loads. A section with nothing to show is not drawn.
 
-Not built: a "premium" mark on banners (Phase 2).
+**The announcement bar** (`modules/announcement`) stands above the header. On the home page it comes inside the answer of the page; other pages ask for it once and reuse the answer for five minutes (kept in `localStorage`). Closing it is remembered per announcement and revision, so a text that the administration asks to be shown again comes back. The feedback dialog is loaded when its button is pressed. Dashboard: **Announcement bar** (`/admin/announcement`, `settings.view`) and **Visitor feedback** (`/admin/feedback`, `feedback.view`).
+
+**The menu.** Nine entries; "Discover", "Islamic Knowledge" and "My Library" open a panel with five places each. A panel opens when the pointer moves onto its entry, stays open on a press, and closes on Escape or when a place is chosen. Below 768 px a bar at the bottom of the screen holds Home, Discover, Live and My Library, and "More" opens the whole menu.
+
+**The first screen.** `public/boot.js`, the small script that sets language and theme before anything is drawn, also asks the API for the home data when the page being opened is the home page, tells the browser about the first banner's picture (the upright one on a narrow screen), and keeps the announcement of that answer for the other pages. On any other public page of a first visit it asks for the announcement itself. The address of the API comes from `VITE_API_BASE_URL` at build time, written into a `<meta name="fadaa-iqraa:api">` tag of `index.html`. If an early request fails, the application asks in the usual way.
+
+The application is drawn with those answers instead of before them. `src/main.tsx` calls `primeFirstPaint` (`src/app/firstPaint.ts`) before the first render: it waits for what `boot.js` says the first screen depends on, for 300 ms at most (`FIRST_PAINT_WAIT_MS`), and puts what has arrived into the query cache, so the first render already has the announcement and, on the home page, the banners and sections. Without this the page was drawn, and a moment later the bar pushed it down and the banners replaced the hero of a site without banners (measurements: `docs/PERFORMANCE.md`, first section). Nothing is waited for when the browser already knows what the first screen shows: it keeps the last announcement (`fadaa-iqraa.announcement.shown`) and what stood at the top of the home page (`fadaa-iqraa.home.hero`; `modules/home/services/heroMemory.ts`). A browser that saw a cinematic banner holds its height free (`CinematicHeroPlaceholder`) when the answer is late. The first render itself is a transition (`startTransition` around `root.render`), so it is done in short steps and the loading mark of `index.html` stays until the page is complete.
+
+Not built in this phase: targeting by country, cards for series, scholars and countries, watch progress on cards (phases C and D of the expansion plan).
 
 ## Design system
 
@@ -608,32 +659,52 @@ The suite runs in jsdom with the real route table, providers and pages. HTTP is 
 | Prayer times, the calculation: agreement with a second implementation for all twelve methods, the order of the times all year, the far north, Ramadan with Umm al-Qura, the method of the country, the time zone of the place whatever the device's, daylight saving, the first instant of a day, the next prayer, the countdown, the dates in the interface language | `src/modules/prayer/calculation.test.ts` |
 | Prayer times, the bar: the place from the time zone, the city search in Latin and Arabic letters, a position named by the nearest city and rounded, stored values that cannot be used; the bar under the menu with its content, the new day at midnight of the place, switched off by the platform, asking for a city, the device's position and a refusal, the visitor's method, rule and Hijri adjustment, pausing, the announcement and the sound once, a browser that refuses sound, a page opened late, the test of the sound | `src/modules/prayer/prayer-ticker.test.tsx` |
 | The assistant: reading the stream however the network cuts it, a refusal before the answer; no button while it is off, an answer piece by piece with its label, references and links, "no approved source", the model's text shown as text and never as markup, a refusal, a failure and a stopped answer, sign-in required, a member's conversations; the dashboard page: switching on, testing the provider, the references, the read-only view, no access without the permission | `src/modules/assistant/assistant.test.tsx` |
+| Upload in parts: cutting a file, the checksum of a part, retry with a pause, pause and continue, continuing an upload the server already knows, cancelling | `src/modules/mediaLibrary/uploads/uploadManager.test.ts` |
+| A video in the library and in the content form: converting, ready, failed with its reason, the poster among the stills, subtitles; an item that takes a video of the library and waits for it | `src/modules/mediaLibrary/video-asset.test.tsx`, `src/modules/content/admin-content-media.test.tsx` |
+| The player: its controls, sizes, speed, subtitles, keys, the position that is saved and offered again, the next episode with its countdown, the seconds reported | `src/shared/components/media/PremiumPlayer.test.tsx`, `src/modules/content/watch-time.test.ts` |
+| Series: the list, a series page with seasons and episodes, progress of a member; the dashboard pages | `src/modules/series/series.test.tsx`, `src/modules/series/admin-series.test.tsx` |
+| Watch history and continue watching | `src/modules/favorites/watch-history.test.tsx` |
+| Countries: the Explore page, a country page, the preferred country; the dashboard pages of countries and people | `src/modules/countries/countries.test.tsx`, `src/modules/countries/admin-directory.test.tsx` |
+| Scholars and presenters: the directory, a profile, following | `src/modules/people/people.test.tsx` |
+| Representatives: the public pages, the application form and its states, the workspace, the dashboard review | `src/modules/representatives/representatives.test.tsx` |
+| The menu row: what fits, in which order entries give way, the entry that holds the rest; the row corrected from the browser's size reports | `src/layouts/menu-fit.test.ts`, `src/layouts/public-navigation.test.tsx` |
+| Search: filters in the address, a corrected word, highlighting, suggestions, recent and trending searches | `src/modules/search/search-discovery.test.tsx` |
+| The member: the library overview, playlists and the dialog that adds to them, preferences, recommendations with their reasons | `src/modules/member/member.test.tsx` |
+| Notifications: the bell and its count, the page, marking and deleting, reminders, the dashboard page | `src/modules/notifications/notifications.test.tsx` |
+| Editorial review: the workflow panel, approval required, the history, the review page, the new fields of the form | `src/modules/content/editorial.test.tsx` |
+| Themed pages: the Quran page and its fallback, a surah page, the menu entries, the builder tabs; the 114 surahs | `src/modules/hubs/hubs.test.tsx`, `src/modules/home/admin-hubs.test.tsx` |
+| Settings of the later phases: a date, the groups, rebuilding the search index | `src/modules/platform/settings-discovery.test.tsx` |
+| Reports: totals, charts with their tables, periods in the address, who may open the page | `src/modules/dashboard/analytics.test.tsx` |
+| Search engine tags: canonical and alternate links, structured data per kind, `noindex`, `robots.txt` | `src/shared/seo/seo.test.tsx` |
+| A link that names a language, and the texts asked for at the start | `src/i18n/address-language.test.ts` |
+| A page fetched together with its texts | `src/app/router/lazy-route.test.ts` |
 
 ## Verification status
 
 What was actually run while preparing this delivery, and what was not.
 
 <!-- verification:start -->
-The full account of this version for both projects is in [docs/PHASE2_IMPLEMENTATION_REPORT.md](docs/PHASE2_IMPLEMENTATION_REPORT.md), which keeps apart what was tested, what was simulated, what needs your credentials and what was not tested. The measurements of the live studio are in [docs/VERIFICATION_REPORT.md](docs/VERIFICATION_REPORT.md), the report of the version before. This is the part that concerns the frontend.
+The full account of this version for both projects is in [docs/FINAL_IMPLEMENTATION_REPORT.md](docs/FINAL_IMPLEMENTATION_REPORT.md), which keeps apart what was tested, what was simulated, what needs configuration and what was not tested. The reports of the earlier deliveries are [docs/EXPANSION_PHASE_B_REPORT.md](docs/EXPANSION_PHASE_B_REPORT.md) and [docs/PHASE2_IMPLEMENTATION_REPORT.md](docs/PHASE2_IMPLEMENTATION_REPORT.md); the measurements of loading are in [docs/PERFORMANCE.md](docs/PERFORMANCE.md).
 
 ### Run and passing
 
-Everything below was run on this version on 30 and 31 December 2026 (UTC).
+Everything below was run on this version on 1 and 2 January 2027 (UTC), on the build that is delivered.
 
 | Check | Result |
 | --- | --- |
-| `npm run build` (TypeScript type-check, then production build) | Passes with no TypeScript errors and no build warnings. |
-| `npm test` | 592 tests in 51 files pass. |
-| `npm run i18n:check` | Passes: 30 languages, 1,606 strings each (818 of the public site, 788 of the dashboard), none missing. |
-| The archive itself | Extracted into an empty folder on 31 December: `npm ci`, `npm run i18n:check`, `npm run typecheck`, `npm run build` (no warning) and `npm test` (592 tests in 51 files) pass; `npm audit` reports 0 vulnerabilities. |
-| **The five features of Phase 2, against the backend on SQL Server.** The production build in headless Chrome, every request answered by `FadaaIqraa.API` of this delivery (Release build, Production settings) on SQL Server 2022 | 34 scripted steps, all passing, with no error in a browser console and no error line in the API's log: favourites and following (8), live comments (15: three browsers, a second API process on the same database, a restart of the API with viewers connected, a viewer who is still connecting while others write), the prayer-time bar (11: its place under the menu, places and methods, the countdown, the announcement, the sound with and without the browser's consent, eight languages at phone size, moving and standing still). |
-| **The same, with a stand-in.** The assistant with a local stand-in for the AI model; sign-in with Google and Apple with a local stand-in identity provider and stand-ins for the two provider scripts | Assistant: 14 steps pass. Sign-in: 11 steps pass. The pages, the requests and the backend are the real ones; the model, Google and Apple are not. No real provider was contacted |
-| **The workflows of the earlier versions, again on this build** | The 293 steps of the earlier versions pass (public site and core of the dashboard 63, dashboard and account in depth 111, media library 29, channels 12, home page 12, session renewal 7, early home request 15, sessions 27, pictures and content rows 17), and so do the 35 steps of the podcast and live workflow with two Chrome processes, a broadcast with sound only (5), the path Safari takes (5), YouTube and Vimeo up to the frame (12) and podcasts in the search (6). Three steps were adapted to this version, and one failed once on a race of its own script; `docs/PHASE2_IMPLEMENTATION_REPORT.md`, section 6.6, says which and why. |
-| **Every page in every language** | 80 pages as visitor, member and administrator, in headless Chrome against the backend on SQL Server: at 1440 px in all 30 languages (2,400 page loads), at 768 px in five and at 390 px in the dark theme in five (400 each), and at 390 px with less motion asked for in five (400). The screens that exist only with a provider configured (the provider buttons, the sign-in methods, the assistant's window with an answer, the settings of the prayer bar) in all 30 languages at 1440 px and at 390 px (300 screens, with the stand-ins), and the home page with the prayer bar standing still in all 30 languages at three widths (90 loads). No failed request, no error in a console, no missing text, no wrong direction, no sideways scrolling. |
-| Text contrast and automated accessibility rules | The 80 pages in the light and in the dark theme: no text below WCAG AA where the colour behind it can be measured, and no violation of the axe-core 4.14 rules for WCAG 2 A and AA. The same rules on 21 dialogs, menus and states of the new features, on the 17 states of the podcast and live forms and the studio, and on the 11 dialog and header states of the earlier versions, in both themes: no violation. A screen reader was not used. |
-| Loading performance | Lighthouse 13 on the previous build and on this one in turns, against the same API and data. Desktop: 100 and 100 for the home page (largest element after 0.58 to 0.60 s before, 0.63 to 0.67 s now), 99 and 98 for the page of a broadcast on air. Phone preset: the home page 90 to 94 before and 89 to 93 now, its largest element 0.03 to 0.19 s later; the page of a broadcast on air 81 to 84 before and 79 now, its largest element 0.36 to 0.48 s later, because the conversation now loads with the picture. The home page transfers 31 kB more, 29 kB of it scripts. Nothing was made faster in this version. See [docs/PERFORMANCE.md](docs/PERFORMANCE.md). |
+| `npm run build` (TypeScript type-check, then production build) | Passes with no TypeScript errors. The build prints one note about a module that is imported both ways (`MediaDetailsDialog`); it changes nothing in what is loaded. |
+| `npm test` | 906 tests in 85 files pass. |
+| `npm run i18n:check` | Passes: 30 languages, 2,843 strings each (1,426 of the public site, 1,417 of the dashboard), none missing. |
+| `npm audit` | No known vulnerability in the packages on 2 January 2027. |
+| The archive itself | Extracted into an empty folder: `npm ci` installs 180 packages, the translation check, the type check and the build pass, and all 906 tests in 85 files pass there. |
+| **Phases C to F, against the backend on SQL Server.** The production build in headless Chrome, every request answered by `FadaaIqraa.API` of this delivery (Release build, Production settings) on SQL Server 2022 | 70 scripted steps, all passing, with no error in a browser console and no error line in the API's log: a real video file sent in parts, converted and played; series; resume and next episode (21); countries, scholars, an application from its form to a published submission (19); search, playlists, the library, recommendations, notifications, review, themed pages (20); reports and search engine tags (10). |
+| **The earlier versions, again** | 411 scripted steps of the earlier deliveries pass on this build against this API, with no error line in the API's log: the flows of the first deliveries (63 and 111), the media library, channels, the home page, session renewal and Phase 1 (119), the five suites of Phase 2 with the stand-in providers (59), the live studio with a broadcast received by a separate viewer (35), and the suite of Phase B (24). |
+| **Every page in every language** | 132 pages (65 of the public site, 16 of a member, 50 of the dashboard, the representative's workspace) against the real API: at 1440 px in all 30 languages, at 768 px in five, and at 390 px in the dark theme in five; 5,280 loads. No failed request, no console error or warning, no horizontal overflow, no missing heading. The only report of an untranslated key was the names of three settings inside an entry of the activity log, which the server writes; they are not texts of the interface. |
+| Text contrast and automated accessibility rules | Contrast of every text on 131 pages (65 public, 16 of a member, 50 of the dashboard) in both themes: none below 4.5 to 1, or 3 to 1 for large text; the first pass found one, a marked word on the search page in the dark theme, which was corrected. axe-core (WCAG 2.0 A and AA, 2.1 AA) on the same pages and on 174 dialogs, menus and states, in both themes: no violation. No screen reader was used. |
+| Loading performance | Against the Phase B delivery, same sample data, measured in turns. Lighthouse: 98 to 100 on the desktop in both; on the phone preset 97, 97, 84, 98 and 99 against 98, 99, 85, 100 and 99 (home page twice, `/watch`, `/discover`, `/stations`). With the network and the processor really slowed, the first content of a page arrives 64 to 112 ms (3 to 5 %) later than in Phase B: the price of the new features on the first screen. The scripts every page loads first are 210.5 kB against 206.2 kB (Brotli). The record, with what the simulation shows beyond the scores, is `docs/PERFORMANCE.md`. |
+| Link previews through a web server | nginx 1.25 with the rule of `docs/SETUP.md`, section 8.3, in front of this build and the API: a browser and two search engines get the application, seven preview programs get the page of tags for the same address, in the language of the link. |
 
-Unit tests answer HTTP inside the test with `axios-mock-adapter`, as before. In the browser runs the only stand-ins are the three named above (the AI model, the identity provider with the two provider scripts, and the page that stands for YouTube and Vimeo in the frame check of the earlier versions).
+Unit tests answer HTTP inside the test with `axios-mock-adapter`, as before. In the browser runs the stand-ins are the ones named in the reports: the AI model, the identity provider with the two provider scripts, the page that stands for YouTube and Vimeo, and a mail server on the same machine.
 
 ### Not verified
 
@@ -648,10 +719,12 @@ Unit tests answer HTTP inside the test with `axios-mock-adapter`, as before. In 
 - Broadcaster, API and viewers ran on one machine: no real network. Interruptions were made by switching the browser's network off and by slowing its upload. One real browser at a time watched; the larger audiences were simulated by a program. No broadcast was longer than one hour.
 - The design relies on `color-mix()`, and the dark theme additionally on relative colours and on `ascent-override` where the browser has them, with plain values as the fallback. The rule that fits a player to a phone held sideways uses the `svh` unit; a browser without it shows the player as before. Chinese, Japanese and Korean were drawn with the fonts of the test machine.
 - The dark theme was checked with the default branding colours.
-- The interface texts are machine drafts in 28 languages, including the 190 added in Phase 1, the 210 of the podcast and live sections and the 366 of Phase 2; none was reviewed by a native speaker, and English was not reviewed by an editor.
-- Uploads were tested with files chosen and dropped in desktop Chrome, the largest of them a video of 1.8 MB. Large files (hundreds of megabytes) and a slow connection were not tried.
-- In the browser runs, files were served by the backend from its local folder. The S3 provider was exercised on 29 December by the backend's API check against an emulator, not through the browser, and no CDN was involved.
+- The interface texts are machine drafts in 28 languages, including the 190 added in Phase 1, the 210 of the podcast and live sections, the 366 of Phase 2, the 176 of Phase B and the 1,059 of Phases C to F; none was reviewed by a native speaker, and English was not reviewed by an editor.
+- Uploads were tested with files chosen and dropped in desktop Chrome. The upload in parts was driven with a video of 3.2 MB cut into parts of 256 KiB, with a pause, a dropped part and a continuation; files of hundreds of megabytes and a slow connection were not tried, and no 4K original was converted.
+- In the browser runs, files and streams were served by the backend from its local folder. The S3 provider was exercised by the backend's API check against an emulator, not through the browser, and no CDN was involved.
 - Performance figures are laboratory figures from one small machine: they compare builds, they do not predict a real visit.
+- Picture in picture of the player was not exercised: the headless browser does not offer it.
+- Web push does not exist; notifications were checked on the site and, for e-mail, against a mail server on the same machine.
 - No screen-reader pass.
 
 ### First run on your machine

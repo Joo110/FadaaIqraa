@@ -63,6 +63,38 @@
     "next": "Next banner",
     "pause": "Pause automatic rotation",
     "play": "Resume automatic rotation",
-    "more": "Learn more"
+    "more": "Learn more",
+    "choose": "Choose a banner"
+  },
+  "sections": {
+    "rank": "Number {{formatted}}",
+    "more": "Show more sections"
+  },
+  "country": {
+    "title": "From {{country}}",
+    "open": "Open the page of the country",
+    "empty": "Nothing has been published from {{country}} yet"
+  },
+  "recommended": {
+    "reasons": {
+      "followedPerson": "From a scholar you follow",
+      "followedChannel": "Because you follow {{subject}}",
+      "followedChannelPlain": "From a channel you follow",
+      "series": "From a series you are watching",
+      "interest": "Because you chose {{subject}}",
+      "interestPlain": "From a topic you chose",
+      "history": "Because you watch {{subject}}",
+      "historyPlain": "Similar to what you watched",
+      "country": "From {{country}}",
+      "countryPlain": "From your country",
+      "popular": "Popular on Fadaa Iqraa"
+    }
+  },
+  "season": {
+    "ramadan": {
+      "title": "Ramadan Mubarak",
+      "body": "Programmes and series chosen for the blessed month.",
+      "open": "The Ramadan page"
+    }
   }
 }

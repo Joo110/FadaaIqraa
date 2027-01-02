@@ -34,7 +34,8 @@
     "endedBody": "اس کی کوئی ریکارڈنگ دستیاب نہیں۔",
     "recordingTitle": "نشریات کی ریکارڈنگ",
     "openEpisode": "پوڈکاسٹ کی قسط کھولیں",
-    "noBroadcasts": "اس وقت کوئی نشریات طے شدہ نہیں"
+    "noBroadcasts": "اس وقت کوئی نشریات طے شدہ نہیں",
+    "backToLive": "براہِ راست نشریات پر واپس جائیں"
   },
   "events": {
     "title": "تقریبات",
@@ -51,7 +52,49 @@
     "unavailableTitle": "میڈیا دستیاب نہیں",
     "unavailableBody": "اس مواد کے لیے ابھی چلانے کا کوئی ماخذ شامل نہیں کیا گیا۔",
     "errorBody": "یہ ماخذ براؤزر میں نہیں چل سکا۔",
-    "openSource": "ماخذ کھولیں"
+    "openSource": "ماخذ کھولیں",
+    "videoTitle": "ویڈیو پلیئر: {{title}}",
+    "loading": "ویڈیو لوڈ ہو رہی ہے…",
+    "replay": "دوبارہ دیکھیں",
+    "back": "{{seconds}} سیکنڈ پیچھے",
+    "forward": "{{seconds}} سیکنڈ آگے",
+    "volume": "آواز",
+    "timeOf": "{{total}} میں سے {{current}}",
+    "captions": "سب ٹائٹلز",
+    "captionsOff": "بند",
+    "settings": "ترتیبات",
+    "speedNormal": "معمول کی",
+    "quality": "معیار",
+    "qualityAuto": "خودکار",
+    "qualityAutoNow": "خودکار ({{quality}})",
+    "audio": "آڈیو کی زبان",
+    "autoplayNext": "اگلی قسط خود بخود چلائیں",
+    "pictureInPicture": "تصویر میں تصویر",
+    "theatre": "چوڑا منظر",
+    "fullscreen": "پوری اسکرین",
+    "exitFullscreen": "پوری اسکرین سے نکلیں",
+    "previousEpisode": "پچھلی قسط",
+    "nextEpisode": "اگلی قسط",
+    "resumed": "یہاں سے جاری:",
+    "startOver": "شروع سے چلائیں",
+    "upNext": "اس کے بعد",
+    "nextIn": "{{seconds}} میں شروع ہوگی",
+    "playNext": "ابھی چلائیں",
+    "stoppedTitle": "ویڈیو رک گئی",
+    "stoppedBody": "کنکشن منقطع ہو گیا یا ویڈیو نہیں چل سکی۔ جہاں رکی تھی وہیں سے جاری رکھنے کے لیے دوبارہ کوشش کریں۔",
+    "shortcuts": {
+      "title": "کی بورڈ شارٹ کٹس",
+      "playPause": "چلائیں یا روکیں",
+      "seek": "{{seconds}} سیکنڈ پیچھے یا آگے",
+      "volume": "آواز بلند یا دھیمی",
+      "mute": "آواز آن یا آف",
+      "fullscreen": "پوری اسکرین",
+      "theatre": "چوڑا منظر",
+      "captions": "سب ٹائٹلز آن یا آف",
+      "jump": "ویڈیو کے دسویں حصے پر جائیں",
+      "speed": "آہستہ یا تیز",
+      "episodes": "اگلی یا پچھلی قسط"
+    }
   },
   "content": {
     "searchLabel": "مواد میں تلاش کریں",
@@ -72,7 +115,16 @@
     "openFile": "فائل کھولیں",
     "fileUnavailable": "اس چیز کے لیے ابھی کوئی فائل شامل نہیں کی گئی۔",
     "latestByType": "تازہ ترین مواد",
-    "featured": "نمایاں مواد"
+    "featured": "نمایاں مواد",
+    "activeFilters": "وہ فلٹر جو آپ کے کھولے ہوئے ربط نے مقرر کیے",
+    "onlyStation": "چینل: {{name}}",
+    "people": "شریک",
+    "submittedBy": "تیار کردہ",
+    "warning": "تنبیہ",
+    "sourcesTitle": "ماخذ اور حوالہ جات",
+    "references": "حوالہ جات",
+    "source": "ماخذ",
+    "surah": "سورۃ {{name}}"
   },
   "podcasts": {
     "title": "پوڈکاسٹ",
@@ -177,5 +229,43 @@
       "replyMissing": "جس تبصرے کا آپ جواب دے رہے ہیں وہ اب موجود نہیں۔"
     },
     "notStarted": "تبصرے نشریات شروع ہونے پر کھلیں گے۔"
+  },
+  "discover": {
+    "title": "دریافت کریں",
+    "subtitle": "پوری فہرست ایک ہی جگہ: قسم، زمرہ یا زبان منتخب کریں۔"
+  },
+  "series": {
+    "title": "سیریز اور پروگرام",
+    "subtitle": "قسط در قسط دیکھنے کے لیے سیریز، دستاویزی فلمیں اور پروگرام۔",
+    "searchLabel": "سیریز میں تلاش کریں",
+    "kindLabel": "قسم",
+    "allKinds": "تمام اقسام",
+    "types": {
+      "Series": "سیریز",
+      "Documentary": "دستاویزی سیریز",
+      "Program": "پروگرام"
+    },
+    "empty": "ابھی کوئی سیریز شائع نہیں ہوئی",
+    "emptyHint": "سیریز کنٹرول پینل سے شائع ہوتے ہی یہاں نظر آتی ہیں۔",
+    "seasonsCount": "سیزن: {{formatted}}",
+    "episodesCount": "اقساط: {{formatted}}",
+    "episodes": "اقساط",
+    "season": "سیزن",
+    "seasonNumber": "سیزن {{number}}",
+    "seasonEpisodes": "سیزن {{number}} کی اقساط",
+    "episodeLabel": "سیزن {{season}}، قسط {{episode}}",
+    "watchFirst": "پہلی قسط دیکھیں",
+    "continueEpisode": "جاری رکھیں: سیزن {{season}}، قسط {{episode}}",
+    "nextEpisode": "اگلی: سیزن {{season}}، قسط {{episode}}",
+    "previousEpisode": "پچھلی قسط",
+    "nextEpisodeShort": "اگلی قسط",
+    "nowPlaying": "ابھی چل رہی ہے",
+    "watched": "دیکھی جا چکی",
+    "noEpisodes": "اس سیزن میں ابھی کوئی قسط شائع نہیں ہوئی",
+    "noEpisodesHint": "اقساط شائع ہوتے ہی یہاں نظر آتی ہیں۔",
+    "about": "سیریز کے بارے میں",
+    "similar": "ملتی جلتی سیریز",
+    "trailer": "ٹریلر",
+    "trailerOf": "ٹریلر: {{title}}"
   }
 }

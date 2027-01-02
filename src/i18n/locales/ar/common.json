@@ -24,7 +24,8 @@
     "show": "إظهار",
     "hide": "إخفاء",
     "open": "فتح",
-    "backHome": "العودة إلى الرئيسية"
+    "backHome": "العودة إلى الرئيسية",
+    "removeNamed": "إزالة {{name}}"
   },
   "state": {
     "loading": "جارٍ التحميل…",
@@ -114,7 +115,24 @@
     "assistant_disabled": "المساعد غير متاح الآن.",
     "assistant_sign_in_required": "سجّل الدخول لاستخدام المساعد.",
     "assistant_daily_limit": "بلغت عدد الأسئلة المتاح اليوم. عُد غدًا.",
-    "knowledge_duplicate": "يوجد مصدر بالنص نفسه تمامًا."
+    "knowledge_duplicate": "يوجد مصدر بالنص نفسه تمامًا.",
+    "watch_later_limit_reached": "امتلأت قائمة المشاهدة لاحقاً. احذف بعض العناصر أولًا.",
+    "too_many_rows": "الصفحة الرئيسية بلغت أقصى عدد من الأقسام. احذف قسماً قبل إضافة آخر.",
+    "already_representative": "هذا الحساب يمثّل فضاء إقرأ بالفعل.",
+    "application_open": "يوجد طلب ما زال بانتظار الرد.",
+    "not_representative": "هذه الخدمة متاحة لممثلي فضاء إقرأ فقط.",
+    "representative_suspended": "عمل هذا الممثل موقوف، لذلك لا يمكن تغيير شيء حالياً.",
+    "country_not_assigned": "هذا البلد ليس من البلدان المكلّف بها الممثل.",
+    "submission_locked": "لا يمكن تعديل غير المسودات. اسحب المادة من المراجعة أولاً.",
+    "submission_not_in_review": "لا يمكن سحب مادة ليست قيد المراجعة.",
+    "country_in_use": "لا يمكن حذف البلد لارتباط محتوى أو قنوات أو ملفات أو ممثلين به. يمكنك إخفاؤه بدلاً من حذفه.",
+    "representative_role_missing": "دور الممثل غير موجود على الخادم. تواصل مع المسؤول التقني.",
+    "playlist_limit_reached": "بلغت الحد الأقصى من قوائم التشغيل. احذف إحداها أولاً.",
+    "playlist_full": "قائمة التشغيل ممتلئة. أزل بعض المواد أولاً.",
+    "playlist_name_taken": "لديك قائمة تشغيل بهذا الاسم.",
+    "broadcast_not_upcoming": "لا يمكن ضبط التذكير إلا لبث لم يبدأ بعد.",
+    "reminder_limit_reached": "بلغت الحد الأقصى من التذكيرات.",
+    "approval_required": "يجب أن يعتمد المراجع هذه المادة قبل نشرها."
   },
   "validation": {
     "required": "هذا الحقل مطلوب",
@@ -143,7 +161,10 @@
     "serverDuplicate": "تكرّر العنصر نفسه أكثر من مرة.",
     "link": "أدخل مساراً يبدأ بـ / أو رابطاً كاملاً يبدأ بـ http أو https",
     "streamUrl": "استخدم رابط HLS ‏(.m3u8) أو يوتيوب أو Vimeo أو رابطًا مباشرًا لملف وسائط.",
-    "mediaRequired": "أضف تسجيلًا أو رابطًا له قبل النشر."
+    "mediaRequired": "أضف تسجيلًا أو رابطًا له قبل النشر.",
+    "countryCode": "أدخل رمز البلد المكوّن من حرفين، مثل EG",
+    "serverTaken": "هذه القيمة مستخدمة بالفعل. اختر قيمة أخرى.",
+    "serverFixed": "لا يمكن تغيير هذه القيمة بعد حفظها."
   },
   "fields": {
     "name": "الاسم",
@@ -200,7 +221,11 @@
     "logo": "الشعار",
     "coverImage": "صورة الغلاف",
     "thumbnail": "الصورة المصغّرة",
-    "avatar": "الصورة الشخصية"
+    "avatar": "الصورة الشخصية",
+    "duration": "المدة",
+    "noCountry": "بلا بلد",
+    "city": "المدينة",
+    "verified": "موثّق"
   },
   "enums": {
     "contentType": {
@@ -217,7 +242,8 @@
       "Draft": "مسودة",
       "InReview": "قيد المراجعة",
       "Published": "منشور",
-      "Archived": "مؤرشف"
+      "Archived": "مؤرشف",
+      "Approved": "معتمد"
     },
     "rightsType": {
       "OriginalProduction": "إنتاج أصلي",
@@ -259,6 +285,22 @@
       "Draft": "مسودة",
       "Published": "منشورة",
       "Archived": "مؤرشفة"
+    },
+    "personType": {
+      "Scholar": "عالم",
+      "Reciter": "قارئ",
+      "Teacher": "معلّم",
+      "Presenter": "مقدّم برامج",
+      "Guest": "ضيف"
+    },
+    "continent": {
+      "Africa": "أفريقيا",
+      "Asia": "آسيا",
+      "Europe": "أوروبا",
+      "NorthAmerica": "أمريكا الشمالية",
+      "SouthAmerica": "أمريكا الجنوبية",
+      "Oceania": "أوقيانوسيا",
+      "Antarctica": "القارة القطبية الجنوبية"
     }
   },
   "pagination": {
@@ -318,7 +360,76 @@
     "questions": "الأسئلة والأجوبة",
     "emptyTitle": "لا توجد نتائج مطابقة",
     "emptyBody": "جرّب كلمات أخرى أو صيغة أقصر.",
-    "startTitle": "ابحث في المنصة"
+    "startTitle": "ابحث في المنصة",
+    "suggestions": "اقتراحات البحث",
+    "recent": "عمليات البحث الأخيرة",
+    "trending": "الأكثر بحثاً",
+    "searchFor": "ابحث عن «{{query}}»",
+    "clearRecent": "امسح عمليات البحث الأخيرة",
+    "forget": "أزل «{{query}}» من عمليات البحث الأخيرة",
+    "kinds": {
+      "Content": "مادة",
+      "Series": "سلسلة",
+      "Podcast": "بودكاست",
+      "Station": "قناة",
+      "Person": "عالم أو مقدم",
+      "Country": "بلد",
+      "Course": "دورة",
+      "Category": "موضوع",
+      "Broadcast": "بث مباشر"
+    },
+    "broadcasts": "البث المباشر",
+    "allBroadcasts": "كل البث",
+    "series": "السلاسل",
+    "categories": "الموضوعات",
+    "more": "عرض المزيد",
+    "corrected": "تُعرض نتائج «{{query}}».",
+    "searchInstead": "ابحث عن «{{query}}» كما كتبتها",
+    "filters": {
+      "scope": "مجال البحث",
+      "type": "نوع المادة",
+      "allTypes": "كل الأنواع",
+      "duration": "المدة",
+      "anyDuration": "أي مدة",
+      "period": "تاريخ النشر",
+      "anyTime": "أي وقت",
+      "quality": "جودة الفيديو",
+      "anyQuality": "أي جودة",
+      "language": "اللغة",
+      "anyLanguage": "أي لغة",
+      "country": "البلد",
+      "anyCountry": "أي بلد",
+      "sort": "الترتيب",
+      "clear": "امسح التصفية",
+      "contentOnly": "تنطبق التصفية على المرئيات والصوتيات والمقالات، وتُخفى النتائج الأخرى ما دامت التصفية مفعّلة."
+    },
+    "scopes": {
+      "All": "الكل",
+      "Recorded": "مسجّل",
+      "Live": "مباشر"
+    },
+    "durations": {
+      "Short": "أقل من 5 دقائق",
+      "Medium": "من 5 إلى 20 دقيقة",
+      "Long": "من 20 إلى 60 دقيقة",
+      "Feature": "أكثر من ساعة"
+    },
+    "periods": {
+      "1": "آخر 24 ساعة",
+      "7": "هذا الأسبوع",
+      "30": "هذا الشهر",
+      "365": "هذه السنة"
+    },
+    "qualities": {
+      "Hd": "عالية الدقة (720p) فأعلى",
+      "FullHd": "عالية الدقة الكاملة (1080p) فأعلى",
+      "UltraHd": "فائقة الدقة (4K)"
+    },
+    "sorts": {
+      "Relevance": "الأكثر صلة",
+      "Latest": "الأحدث",
+      "Popular": "الأكثر مشاهدة"
+    }
   },
   "translations": {
     "title": "الترجمات",
@@ -365,7 +476,8 @@
       "Content": "المرئيات والمحاضرات",
       "Podcast": "برامج البودكاست",
       "Episode": "الحلقات",
-      "Station": "القنوات"
+      "Station": "القنوات",
+      "Series": "السلاسل"
     },
     "followingTitle": "المتابَعات",
     "followingSubtitle": "القنوات التي تتابعها وأحدث ما نشرته.",
@@ -375,7 +487,30 @@
     "followedChannels": "القنوات التي تتابعها",
     "latestFromFollowed": "أحدث ما نشرته هذه القنوات",
     "feedEmpty": "لم تنشر هذه القنوات شيئًا بعد",
-    "followers": "المتابعون: {{formatted}}"
+    "followers": "المتابعون: {{formatted}}",
+    "watchLater": "المشاهدة لاحقاً",
+    "removeFromLater": "إزالة من المشاهدة لاحقاً",
+    "inWatchLater": "محفوظ للمشاهدة لاحقاً",
+    "savedForLater": "حُفظ للمشاهدة لاحقاً",
+    "removedFromLater": "أُزيل من قائمة المشاهدة لاحقاً",
+    "watchLaterTitle": "المشاهدة لاحقاً",
+    "watchLaterSubtitle": "ما حفظته لتشاهده حين يتسع وقتك.",
+    "watchLaterEmpty": "لم تحفظ شيئاً للمشاهدة لاحقاً بعد",
+    "watchLaterEmptyHint": "اضغط علامة الساعة على أي مقطع أو درس ليبقى هنا.",
+    "watchedShare": "شوهد: {{formatted}}٪",
+    "historyTitle": "سجل المشاهدة",
+    "historySubtitle": "ما شاهدته، الأحدث أولاً. افتح أي عنصر لتتابع من حيث توقفت.",
+    "historyEmpty": "لم تشاهد شيئاً بعد",
+    "historyEmptyHint": "تظهر هنا الفيديوهات التي تبدأ مشاهدتها لتتابعها لاحقاً.",
+    "historyRemove": "إزالة",
+    "historyRemoved": "أُزيل من سجل المشاهدة",
+    "historyClear": "مسح السجل",
+    "historyClearBody": "مسح سجل مشاهدتك كله؟ تُنسى أيضاً المواضع التي توقفت عندها.",
+    "historyCleared": "مُسح سجل مشاهدتك",
+    "watchedFully": "شوهد كاملاً في",
+    "watchedOn": "شوهد في",
+    "followedPerson": "صرت تتابع هذا الملف",
+    "unfollowedPerson": "لم تعد تتابع هذا الملف"
   },
   "prayer": {
     "title": "مواقيت الصلاة",
@@ -444,7 +579,8 @@
       "sound": {
         "blocked": "حجب المتصفح الصوت. اضغط الزر مرة أخرى.",
         "failed": "تعذّر تشغيل الصوت على هذا الجهاز."
-      }
+      },
+      "countryCities": "مدن في {{country}}"
     },
     "methods": {
       "MuslimWorldLeague": "رابطة العالم الإسلامي",
@@ -516,5 +652,82 @@
     "deleteBody": "لا يمكن استرجاع ما يُحذف.",
     "deleted": "حُذفت المحادثة",
     "deletedAll": "حُذفت كل المحادثات"
+  },
+  "announcement": {
+    "label": "إعلان",
+    "beta": "تجريبي",
+    "feedback": "أرسل ملاحظتك",
+    "dismiss": "إغلاق الإعلان",
+    "feedbackTitle": "ملاحظاتك",
+    "feedbackHint": "أخبرنا بما أعجبك، وما لم يعمل كما يجب، وما تتمنى أن تراه.",
+    "category": "نوع الملاحظة",
+    "categories": {
+      "Suggestion": "اقتراح",
+      "Problem": "مشكلة",
+      "Content": "عن المحتوى",
+      "Other": "أمر آخر"
+    },
+    "message": "رسالتك",
+    "messageTooShort": "اكتب {{formatted}} أحرف على الأقل.",
+    "email": "بريد إلكتروني للرد (اختياري)",
+    "emailHint": "يُستخدم للرد على هذه الرسالة فقط.",
+    "thanks": "شكراً لك. وصلتنا ملاحظتك.",
+    "thanksHint": "نقرأ كل رسالة ونستفيد منها في تطوير المنصة."
+  },
+  "countryNames": {
+    "PS": "فلسطين"
+  },
+  "badges": {
+    "verified": "موثّق",
+    "verifiedChannel": "قناة موثّقة",
+    "representative": "ممثل رسمي"
+  },
+  "playlists": {
+    "save": "حفظ في قائمة تشغيل",
+    "listLabel": "قوائم التشغيل",
+    "none": "ليست لديك قوائم تشغيل بعد. أنشئ أول قائمة من الأسفل.",
+    "newName": "اسم قائمة جديدة",
+    "createAndAdd": "إنشاء وإضافة",
+    "create": "قائمة تشغيل جديدة",
+    "created": "أُنشئت قائمة التشغيل",
+    "renamed": "تغيّر اسم قائمة التشغيل",
+    "deleted": "حُذفت قائمة التشغيل",
+    "added": "أضيفت إلى «{{name}}»",
+    "removed": "أزيلت من «{{name}}»",
+    "itemRemoved": "أزيلت من قائمة التشغيل",
+    "itemCount": "المواد: {{formatted}}",
+    "manage": "إدارة قوائم التشغيل"
+  },
+  "notifications": {
+    "markAllRead": "تعليم الكل كمقروء",
+    "allRead": "عُلِّمت كل الإشعارات كمقروءة",
+    "deleted": "حُذف الإشعار",
+    "readDeleted": "حُذفت الإشعارات المقروءة",
+    "empty": "لا توجد إشعارات بعد",
+    "viewAll": "عرض كل الإشعارات",
+    "unread": "غير مقروء",
+    "remind": "ذكّرني",
+    "reminderOn": "التذكير مفعّل",
+    "removeReminder": "إلغاء التذكير",
+    "reminderSet": "سيصلك إشعار عند بدء البث",
+    "reminderRemoved": "أُلغي التذكير",
+    "kinds": {
+      "NewEpisode": "حلقة جديدة",
+      "ChannelContent": "جديد قناة تتابعها",
+      "PersonContent": "جديد من عالِم تتابعه",
+      "LiveScheduled": "بث مباشر قادم",
+      "LiveStarted": "بث مباشر الآن",
+      "NewDocumentary": "وثائقي جديد",
+      "Announcement": "إعلان",
+      "ApplicationUpdate": "طلب التمثيل"
+    },
+    "application": {
+      "Pending": "استُلم طلبك",
+      "UnderReview": "طلبك قيد المراجعة",
+      "Approved": "قُبل طلبك",
+      "Rejected": "لم يُقبل طلبك",
+      "Suspended": "عُلِّق طلبك",
+      "other": "حُدِّث طلبك"
+    }
   }
 }

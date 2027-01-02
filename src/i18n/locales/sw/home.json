@@ -63,6 +63,38 @@
     "next": "Bango linalofuata",
     "pause": "Sitisha ubadilishaji wa kiotomatiki",
     "play": "Endeleza ubadilishaji wa kiotomatiki",
-    "more": "Jifunze zaidi"
+    "more": "Jifunze zaidi",
+    "choose": "Chagua bango"
+  },
+  "sections": {
+    "rank": "Nambari {{formatted}}",
+    "more": "Onyesha sehemu zaidi"
+  },
+  "country": {
+    "title": "Kutoka {{country}}",
+    "open": "Fungua ukurasa wa nchi",
+    "empty": "Bado hakuna kilichochapishwa kutoka {{country}}"
+  },
+  "recommended": {
+    "reasons": {
+      "followedPerson": "Kutoka kwa mwanazuoni unayemfuata",
+      "followedChannel": "Kwa sababu unafuata {{subject}}",
+      "followedChannelPlain": "Kutoka kwenye chaneli unayofuata",
+      "series": "Kutoka kwenye mfululizo unaotazama",
+      "interest": "Kwa sababu ulichagua {{subject}}",
+      "interestPlain": "Kutoka kwenye mada uliyochagua",
+      "history": "Kwa sababu unatazama {{subject}}",
+      "historyPlain": "Inafanana na ulichotazama",
+      "country": "Kutoka {{country}}",
+      "countryPlain": "Kutoka nchi yako",
+      "popular": "Maarufu kwenye Fadaa Iqraa"
+    }
+  },
+  "season": {
+    "ramadan": {
+      "title": "Ramadhani Mubarak",
+      "body": "Vipindi na mifululizo iliyochaguliwa kwa ajili ya mwezi mtukufu.",
+      "open": "Ukurasa wa Ramadhani"
+    }
   }
 }

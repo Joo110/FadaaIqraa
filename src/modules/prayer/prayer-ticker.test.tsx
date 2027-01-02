@@ -9,7 +9,7 @@ import { hub } from '@/test/podcastApi';
 
 import type { PlayOutcome } from './adhanPlayer';
 import { addDays, civilDate, computeDay, formatGregorian, formatHijri, formatTime, startOfDay } from './calculation';
-import { foldForSearch, guessFromTimeZone, loadCities, locationFromPosition, nearestCity, searchCities } from './locations';
+import { foldForSearch, forgetBrowserTimeZone, guessFromTimeZone, loadCities, locationFromPosition, nearestCity, searchCities } from './locations';
 import { PRAYER_STORAGE_KEYS, prayerStorage, toLocation, toPreferences } from './preferences';
 import { DEFAULT_PREFERENCES } from './prayer.types';
 import type { PrayerLocation, PrayerPreferences } from './prayer.types';
@@ -17,6 +17,12 @@ import type { PrayerLocation, PrayerPreferences } from './prayer.types';
 const P = arCommon.prayer;
 const AR = findLanguage('ar').locale;
 const originalZone = process.env.TZ;
+
+/** Gives the device another time zone. The application asks the browser for it once, so that answer is dropped too. */
+function setDeviceZone(zone: string | undefined): void {
+  process.env.TZ = zone;
+  forgetBrowserTimeZone();
+}
 
 const sound = vi.hoisted(() => ({ outcome: 'playing' as PlayOutcome, played: [] as (string | null)[], stopped: 0 }));
 
@@ -65,7 +71,7 @@ function setGeolocation(implementation: Geolocation['getCurrentPosition'] | unde
 
 describe('places of the prayer times bar', () => {
   afterEach(() => {
-    process.env.TZ = originalZone;
+    setDeviceZone(originalZone);
   });
 
   it('guesses a place from the time zone of the device, and none where the zone says nothing', () => {
@@ -81,7 +87,7 @@ describe('places of the prayer times bar', () => {
     expect(guessFromTimeZone('Etc/GMT+5')).toBeNull();
     expect(guessFromTimeZone(null)).toBeNull();
 
-    process.env.TZ = 'Europe/Istanbul';
+    setDeviceZone('Europe/Istanbul');
     expect(guessFromTimeZone()).toMatchObject({ name: 'Istanbul', country: 'TR' });
   });
 
@@ -144,7 +150,7 @@ describe('prayer times bar', () => {
 
   beforeEach(() => {
     mock = createApiMock();
-    process.env.TZ = 'Asia/Riyadh';
+    setDeviceZone('Asia/Riyadh');
     vi.useFakeTimers({ toFake: ['Date'], shouldAdvanceTime: true });
     vi.setSystemTime(new Date('2026-12-30T07:00:00Z'));
     sound.outcome = 'playing';
@@ -156,7 +162,7 @@ describe('prayer times bar', () => {
   afterEach(() => {
     mock.restore();
     vi.useRealTimers();
-    process.env.TZ = originalZone;
+    setDeviceZone(originalZone);
   });
 
   it('stands under the menu with the place, both dates, the six times and the time left, and asks nobody for their position', async () => {
@@ -230,7 +236,7 @@ describe('prayer times bar', () => {
   });
 
   it('asks for a city instead of assuming a country when the device says nothing about where it is', async () => {
-    process.env.TZ = 'UTC';
+    setDeviceZone('UTC');
     mockPage(mock);
     renderApp('/podcasts');
 
@@ -265,6 +271,29 @@ describe('prayer times bar', () => {
     expect(ticker.queryByText(P.approximate)).not.toBeInTheDocument();
     // Egypt follows its own method unless the visitor says otherwise.
     expect(dialog.getByLabelText(P.dialog.method)).toHaveDisplayValue(P.dialog.methodAuto.replace('{{method}}', P.methods.Egyptian));
+  });
+
+  it('offers the cities of the country the visitor chose on the site, without moving the place by itself', async () => {
+    window.localStorage.setItem('fadaa.country', 'EG');
+    mockPage(mock);
+
+    const { user } = renderApp('/podcasts');
+    const ticker = await bar();
+
+    // The device is in Riyadh: the country chosen for content does not change where the times are for.
+    expect(prayerStorage.location()).toBeNull();
+    await user.click(ticker.getByRole('button', { name: P.settings }));
+
+    const dialog = within(await screen.findByRole('dialog'));
+    const cities = await dialog.findByRole('list', { name: 'مدن في مصر' });
+
+    expect(within(cities).getAllByRole('button')[0]).toHaveTextContent('القاهرة');
+    expect(dialog.getByTestId('prayer-current-place')).not.toHaveTextContent('مصر');
+
+    await user.click(within(cities).getByRole('button', { name: /الإسكندرية/ }));
+
+    expect(dialog.getByTestId('prayer-current-place')).toHaveTextContent('الإسكندرية، مصر');
+    expect(prayerStorage.location()).toMatchObject({ name: 'Alexandria', country: 'EG', source: 'chosen' });
   });
 
   it('uses the position of the device when the visitor asks for it, and offers the list of cities when the browser refuses', async () => {

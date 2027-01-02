@@ -14,7 +14,8 @@
       "broadcast": "Kanallar və məzmun",
       "learning": "Tədris",
       "community": "Suallar və cavablar",
-      "administration": "İdarəetmə"
+      "administration": "İdarəetmə",
+      "directory": "Ölkələr və şəxslər"
     },
     "collapseSidebar": "Yan paneli yığ",
     "expandSidebar": "Yan paneli aç"
@@ -42,7 +43,16 @@
     "podcasts": "Podkastlar",
     "podcastCategories": "Podkast kateqoriyaları",
     "live": "Canlı yayımlar",
-    "assistant": "Köməkçi"
+    "assistant": "Köməkçi",
+    "announcement": "Elan zolağı",
+    "feedback": "Ziyarətçi rəyləri",
+    "series": "Seriallar",
+    "countries": "Ölkələr",
+    "people": "Alimlər və aparıcılar",
+    "representatives": "Nümayəndələr",
+    "editorial": "Redaksiya baxışı",
+    "notifications": "Bildirişlər",
+    "analytics": "Hesabatlar"
   },
   "dashboard": {
     "subtitle": "Platformanın məlumat bazasından canlı göstəricilər.",
@@ -144,7 +154,9 @@
     "linksHint": "Kanal səhifəsində göstərilən istəyə bağlı keçidlər.",
     "website": "Veb-sayt",
     "hidesSubchannels": "Əsas kanalı gizlətmək onun alt kanallarını və məzmununu da ziyarətçilərdən gizlədir.",
-    "subchannels": "Alt kanallar"
+    "subchannels": "Alt kanallar",
+    "countryHint": "Ölkəsi göstərilən kanal həmin ölkənin səhifəsində yer alır.",
+    "verifiedHint": "Kanalın adının yanında təsdiq işarəsini göstərir."
   },
   "categories": {
     "add": "Kateqoriya əlavə et",
@@ -201,7 +213,9 @@
       "media": "Media",
       "schedule": "Tarixlər",
       "rights": "Hüquqlar və göstərilmə",
-      "seo": "Axtarış sistemləri"
+      "seo": "Axtarış sistemləri",
+      "people": "Şəxslər və ölkə",
+      "editorial": "Mənbə və istinadlar"
     },
     "actions": {
       "submit": "Yoxlamaya göndər",
@@ -211,8 +225,59 @@
       "archive": "Arxivləşdir",
       "restore": "Arxivdən bərpa et",
       "feature": "Seçilmişlərə əlavə et",
-      "unfeature": "Seçilmişlərdən çıxar"
-    }
+      "unfeature": "Seçilmişlərdən çıxar",
+      "approve": "Təsdiqlə",
+      "requestChanges": "Dəyişiklik istə"
+    },
+    "libraryVideo": "Video faylı",
+    "libraryVideoHint": "Videonu bu cihazdan yükləyin və ya media kitabxanasından birini seçin. O, hər bağlantıda yaxşı oxudulsun deyə bir neçə ölçüyə çevrilir.",
+    "libraryAudio": "Audio faylı",
+    "libraryAudioHint": "Yazını bu cihazdan yükləyin və ya media kitabxanasından birini seçin.",
+    "externalMedia": "Başqa yerdə saxlanılan mediaya keçid",
+    "externalMediaHint": "Yalnız yuxarıda fayl seçilməyibsə: YouTube və ya Vimeo ünvanı, yayım axını (.m3u8) və ya fayla birbaşa keçid.",
+    "episodeOf": "Mövsüm {{season}}, bölüm {{episode}} — serial:",
+    "videoProcessing": "Video çevrilir: {{percent}}%",
+    "videoProcessingNotice": "Bu elementin videosu hələ çevrilir. Çevirmə bitən kimi dərc edilə bilər; bu səhifə bunu özü izləyir.",
+    "videoFailedNotice": "Bu elementin videosunun çevrilməsi alınmadı, ona görə də dərc edilə bilmir. Səbəbi görmək və yenidən çevirmək üçün aşağıda fayl təfərrüatlarını açın və ya başqa fayl seçin.",
+    "countryHint": "Bunun aid olduğu və ya gəldiyi ölkə. Element həmin ölkənin səhifəsində göstərilir.",
+    "submittedBy": "Nümayəndə {{name}} tərəfindən göndərilib.",
+    "fromRepresentative": "Nümayəndə {{name}} tərəfindən",
+    "source": "Mənbə",
+    "sourceRepresentatives": "Nümayəndələrin göndərdikləri",
+    "sourceEditors": "Redaktorların əlavə etdikləri",
+    "oneRepresentative": "Yalnız bir nümayəndənin göndərdikləri göstərilir.",
+    "showAll": "Hamısını göstər",
+    "review": {
+      "approveTitle": "Bu elementi təsdiqlə",
+      "requestChangesTitle": "Dəyişiklik üçün geri göndər",
+      "note": "Qeyd",
+      "noteOptionalHint": "İstəyə bağlı. Elementin dərc tarixçəsində saxlanılır.",
+      "noteRequiredHint": "Nəyin dəyişməli olduğunu yazın. Müəllif bu qeydi dərc tarixçəsində oxuyur.",
+      "approvalNeeded": "Bu element dərc edilməzdən əvvəl baxan şəxs onu təsdiqləməlidir.",
+      "history": "Dərc tarixçəsi",
+      "steps": {
+        "Submitted": "Baxışa göndərilib",
+        "Approved": "Təsdiqləndi",
+        "ChangesRequested": "Dəyişiklik istənilib",
+        "Published": "Dərc edilib",
+        "Scheduled": "Dərc üçün planlaşdırılıb",
+        "Unpublished": "Dərcdən çıxarılıb",
+        "Archived": "Arxivləşdirilib",
+        "Restored": "Arxivdən bərpa edilib",
+        "Withdrawn": "Baxışdan geri götürülüb"
+      }
+    },
+    "sourceName": "Mənbə",
+    "sourceNameHint": "Materialın kimə aid edildiyi: prodüser, naşir və ya ilkin kanal.",
+    "sourceUrl": "Mənbənin keçidi",
+    "contentWarning": "Tamaşaçılar üçün xəbərdarlıq",
+    "contentWarningHint": "Elementin üstündə göstərilir, məsələn uşaqlar üçün uyğun olmayan səhnələr olduqda.",
+    "references": "Dini istinadlar",
+    "referencesHint": "Elementin əsaslandığı ayələr, hədislər və kitablar, ziyarətçilərin oxuyacağı şəkildə. Onları mənbələrində olduğu kimi dəqiq yazın.",
+    "surah": "Surə",
+    "surahHint": "Bir surə haqqında tilavət, təfsir və ya dərs üçün. Element bu halda Quran səhifəsində həmin surənin altında göstərilir.",
+    "noSurah": "Surə yoxdur",
+    "featuredOnly": "Yalnız seçilmişlər"
   },
   "media": {
     "subtitle": "Platformaya yüklənmiş şəkillər: yükləyin, axtarın, əvəz edin və istifadə olunmayanları silin.",
@@ -258,7 +323,8 @@
       "HeroBanner": "Əsas banner",
       "Podcast": "Podkast",
       "PodcastEpisode": "Buraxılış",
-      "LiveBroadcast": "Canlı yayım"
+      "LiveBroadcast": "Canlı yayım",
+      "Series": "Seriallar"
     },
     "copyUrl": "Ünvanı kopyala",
     "copied": "Ünvan kopyalandı",
@@ -298,7 +364,17 @@
       "changeFile": "Faylı dəyiş",
       "removeFile": "Faylı çıxar",
       "noFile": "Fayl seçilməyib",
-      "externalFile": "Xarici ünvan"
+      "externalFile": "Xarici ünvan",
+      "missing": "Seçilmiş fayl artıq media kitabxanasında deyil. Başqasını seçin.",
+      "uploading": "Yüklənir: {{percent}}%",
+      "uploadHint": "Formu doldurmağa davam edə bilərsiniz. İdarəetmə panelinin başqa səhifəsini açsanız da, yükləmə davam edir.",
+      "emptyAudio": "Hələ yazı seçilməyib. Bu cihazdan birini yükləyin və ya buraya atın.",
+      "emptyVideo": "Hələ video seçilməyib. Bu cihazdan birini yükləyin və ya buraya atın.",
+      "emptyReadOnly": "Fayl seçilməyib.",
+      "processing": "Video çevrilir. Element indi yadda saxlanıla, çevirmə bitəndə isə dərc edilə bilər.",
+      "failed": "Bu videonun çevrilməsi alınmadı:",
+      "uploadOther": "Başqa fayl yüklə",
+      "details": "Fayl təfərrüatları"
     },
     "crop": {
       "title": "Şəkli kəs",
@@ -329,10 +405,75 @@
     "fileDetails": "Fayl təfərrüatları",
     "duration": "Müddət",
     "fileUploaded": "Fayl yükləndi",
-    "fileDeleteInUse": "İstifadədə olan fayl silinə bilməz. Əvvəlcə onu səsləndirən buraxılışlardan çıxarın."
+    "fileDeleteInUse": "İstifadədə olan fayl silinə bilməz. Əvvəlcə onu səsləndirən buraxılışlardan çıxarın.",
+    "uploads": {
+      "title": "Yükləmələr",
+      "titleActive": "Yüklənir: {{formatted}}",
+      "waiting": "Növbəsini gözləyir",
+      "paused": "{{percent}}%-də dayandırılıb",
+      "finishing": "Fayl birləşdirilir…",
+      "done": "Yükləndi",
+      "cancelled": "Ləğv edilib",
+      "sent": "{{sent}} / {{total}}",
+      "speed": "saniyədə {{speed}}",
+      "remaining": "təxminən {{time}} qalıb",
+      "resumed": "dayandığı yerdən davam etdi",
+      "pause": "{{name}} yükləməsini dayandır",
+      "resume": "{{name}} yükləməsini davam etdir",
+      "retry": "{{name}} yükləməsini yenidən sına",
+      "cancel": "{{name}} yükləməsini ləğv et",
+      "dismiss": "{{name}} faylını siyahıdan çıxar",
+      "progressOf": "{{name}} yükləməsinin gedişi",
+      "expand": "Yükləmələri göstər",
+      "collapse": "Yükləmələri gizlət",
+      "tooMany": "Tamamlanmamış yükləmələr həddən çoxdur. Birini bitirin və ya ləğv edin, sonra yenidən cəhd edin.",
+      "closed": "Bu yükləmə bağlanıb və ya vaxtı bitib. Yenidən başlayın.",
+      "tooLarge": "Fayl serverin qəbul etdiyindən böyükdür."
+    },
+    "video": {
+      "converting": "Videolar çevrilir",
+      "convertingCount": "Çevrilən videolar: {{formatted}}. Onlar burada özləri hazır kimi görünəcək.",
+      "statusProcessing": "Çevrilir {{percent}}%",
+      "statusFailed": "Çevirmə alınmadı",
+      "statusReady": "Oxutmağa hazırdır",
+      "statusOriginal": "Orijinal fayl",
+      "conversionHint": "yükləmədən sonra video {{height}}p-yə qədər ölçülərə çevrilir",
+      "noConversionHint": "videolar yükləndiyi kimi saxlanılır",
+      "requeued": "Video çevirmə növbəsinə qoyuldu",
+      "convert": "Yayım üçün çevir",
+      "convertAgain": "Yenidən çevir",
+      "processing": "Çevrilir: {{percent}}%",
+      "progressLabel": "Çevirmənin gedişi",
+      "processingHint": "Video bir neçə ölçüyə çevrilir. Bu səhifədən çıxa bilərsiniz; proses özü davam edir.",
+      "failed": "Çevirmə alınmadı:",
+      "ready": "Bu ölçülərdə oxutmağa hazırdır:",
+      "original": "Bu video yükləndiyi kimi saxlanılır və bir ölçüdə oxudulur. Onu çevirmək zəif bağlantılarda da yaxşı oxudulmasını təmin edir.",
+      "originalNoConversion": "Bu video yükləndiyi kimi saxlanılır. Bu serverdə çevirmə söndürülüb.",
+      "poster": "Afişa şəkli",
+      "posterHint": "Video başlamazdan əvvəl göstərilən kadr. Videodan götürülmüş anlardan birini seçin.",
+      "posterChoose": "{{number}} nömrəli kadrı afişa kimi istifadə et",
+      "tracks": "Altyazılar",
+      "noTracks": "Hələ altyazı əlavə edilməyib.",
+      "trackKinds": {
+        "Subtitles": "Tərcümə",
+        "Captions": "Eşitmə çətinliyi olanlar üçün altyazı"
+      },
+      "trackDefault": "Standart olaraq göstərilir",
+      "trackRemove": "Altyazıları sil: {{name}}",
+      "trackKind": "Növ",
+      "trackLabel": "Pleyerdəki ad",
+      "trackLabelHint": "Boş qalarsa, dilin adı istifadə olunur.",
+      "trackDefaultField": "Standart olaraq göstər",
+      "trackUpload": "Altyazı faylı yüklə",
+      "trackFormats": "WebVTT (.vtt) və ya SubRip (.srt), ən çoxu {{size}}.",
+      "trackUnreadable": "Fayl oxuna bilən altyazı faylı deyil.",
+      "trackExists": "Bu videonun bu dildə bu növ altyazısı artıq var. Əvvəlcə onu silin.",
+      "trackLimit": "Bu video altyazı fayllarının ən böyük sayına çatıb.",
+      "trackTooLarge": "Altyazı faylı {{size}} həddindən böyükdür."
+    }
   },
   "home": {
-    "subtitle": "Əsas bannerlər, ana səhifə bölmələrinin sırası və vaxt cədvəli.",
+    "subtitle": "Əsas bannerlər, ana səhifənin sırası və onu dolduran bölmələr.",
     "banners": {
       "title": "Əsas bannerlər",
       "hint": "Bannerlər ana səhifənin yuxarısında burada göstərilən sıra ilə görünür. Göstərilən banner yoxdursa, standart başlıq göstərilir.",
@@ -346,7 +487,27 @@
       "watchUrl": "“İndi izlə” düyməsinin keçidi",
       "moreUrl": "“Ətraflı” düyməsinin keçidi",
       "linkHint": "Bu saytda / ilə başlayan yol və ya https ilə başlayan tam keçid. Düyməni gizlətmək üçün boş saxlayın.",
-      "links": "Kanal və düymələr"
+      "links": "Kanal və düymələr",
+      "layout": "Tərtibat",
+      "layouts": {
+        "Cinematic": "Kinematoqrafik: şəkil səhifənin yuxarı hissəsini doldurur",
+        "Split": "Klassik: çərçivəli şəklin yanında mətn"
+      },
+      "mobileImage": "Telefonlar üçün şəkil",
+      "mobileImageHint": "Dar ekranlar üçün şaquli şəkil. O olmadıqda əsas şəkil istifadə olunur.",
+      "previewVideo": "Önizləmə videosunun keçidi",
+      "previewVideoHint": "Qısa səssiz klip. Yalnız geniş ekranlarda, banner bir müddət göstərildikdən sonra yüklənir və səhifə açılanda heç vaxt yüklənmir.",
+      "featured": "Bannerin önə çıxardığı",
+      "featuredHint": "Dərc edilmiş elementi və ya canlı yayımı əlaqələndirin: onun təfərrüatları, seçilmişlər və “Sonra izlə” düymələri bannerdə görünür, element açıq olmadıqda isə banner gizlədilir.",
+      "featuredNothing": "Heç nə: öz keçidləri olan banner",
+      "featuredContent": "Məzmun elementi",
+      "featuredBroadcast": "Canlı yayım",
+      "chosen": "Seçilmiş element",
+      "choose": "Seç",
+      "chooseItem": "“{{title}}” elementini seç",
+      "clearItem": "Seçilmiş elementi sil",
+      "broadcast": "Yayım",
+      "itemRequired": "Bannerin önə çıxaracağı elementi seçin."
     },
     "schedule": {
       "title": "Vaxt cədvəli",
@@ -369,8 +530,6 @@
     "enable": "Yandır",
     "disable": "Söndür",
     "sections": {
-      "title": "Ana səhifə bölmələri",
-      "hint": "Bölmələri oxlarla sıralayın, görünməməli olanları söndürün və ya vaxt təyin edin. Göstəriləsi heç nəyi olmayan bölmə ziyarətçilərə göstərilmir.",
       "names": {
         "live": "İndi canlı",
         "stations": "Kanallar",
@@ -381,35 +540,137 @@
       }
     },
     "rows": {
-      "title": "Məzmun sıraları",
-      "hint": "Məzmun vitrininin altında, burada göstərilən ardıcıllıqla görünən əlavə sıralar. Göstərəcək bir şeyi olmayan sıra ziyarətçilərə göstərilmir və məzmun vitrinini söndürmək bu sıraları da gizlədir.",
-      "add": "Sıra əlavə et",
-      "edit": "Sıranı redaktə et",
-      "empty": "Hələ sıra yoxdur",
-      "content": "Sıranın məzmunu",
-      "selection": "Sıranın necə doldurulması",
+      "content": "Bölmənin məzmunu",
+      "selection": "Bölmə necə doldurulur",
       "selections": {
         "Manual": "Əllə seçilmiş",
         "Latest": "Ən yeni məzmun, avtomatik",
-        "Popular": "Ən çox baxılan məzmun, avtomatik"
+        "Popular": "Ən çox baxılan məzmun, avtomatik",
+        "Trending": "Trenddə: son günlərdə ən çox baxılanlar",
+        "Featured": "Seçilmiş məzmun",
+        "LiveNow": "Hazırda efirdə olan canlı yayımlar",
+        "UpcomingLive": "Qarşıdakı canlı yayımlar",
+        "LiveReplays": "Canlı yayımların təkrarları",
+        "Podcasts": "Podkastlar",
+        "PodcastEpisodes": "Ən yeni podkast buraxılışları",
+        "Favorites": "Şəxsi: üzvün seçilmişləri",
+        "FollowedChannels": "Şəxsi: üzvün izlədiyi kanallardan yeniliklər",
+        "WatchLater": "Şəxsi: üzvün “Sonra izlə” siyahısı",
+        "ContinueWatching": "İzləməyə davam (üzvün öz siyahısı)",
+        "Series": "Seriallar və verilişlər",
+        "Recommended": "Üzv üçün tövsiyə olunanlar",
+        "FromCountry": "Ziyarətçinin ölkəsindən"
       },
       "contentType": "Məzmun növü",
       "allTypes": "Bütün növlər",
       "allStations": "Bütün kanallar",
       "itemCount": "Elementlərin sayı",
-      "itemCountHint": "1-dən 50-yə qədər. Əllə seçilmiş sıra elementlərindən ən çoxu bu qədərini göstərir.",
-      "items": "Sıranın elementləri",
+      "itemCountHint": "1-dən 50-yə qədər. Əllə seçilmiş bölmə elementlərindən ən çoxu bu qədərini göstərir.",
+      "items": "Bölmənin elementləri",
       "itemsHint": "Dərc olunmuş məzmunda axtarın, görünməli olanları əlavə edin, sonra oxlarla sıralayın.",
       "search": "Dərc olunmuş məzmunda axtar",
       "addShort": "Əlavə et",
-      "addItem": "«{{title}}» elementini sıraya əlavə et",
+      "addItem": "“{{title}}” elementini bölməyə əlavə et",
       "added": "Əlavə edilib",
-      "removeItem": "«{{title}}» elementini sıradan çıxar",
+      "removeItem": "“{{title}}” elementini bölmədən çıxar",
       "noItems": "Hələ element seçilməyib",
       "notPublished": "Dərc olunmayıb: ziyarətçilər görmür",
       "shownCount": "Hazırda göstərilən elementlər: {{formatted}}",
-      "emptyNow": "Hazırda göstəriləcək bir şey yoxdur, ona görə ziyarətçilər bu sıranı görmür.",
-      "activeHint": "Söndürülmüş sıra, cədvəli necə olursa olsun, ziyarətçilərə göstərilmir."
+      "emptyNow": "Hazırda göstəriləsi heç nə yoxdur, ona görə ziyarətçilər bu bölməni görmür.",
+      "activeHint": "Söndürülmüş bölmə, cədvəli necə olursa olsun, ziyarətçilərə göstərilmir.",
+      "style": "Kart üslubu",
+      "styles": {
+        "Standard": "Standart kartlar",
+        "Cinematic": "Geniş kinematoqrafik kadrlar",
+        "Poster": "Şaquli posterlər",
+        "Featured": "Böyük seçilmiş kartlar",
+        "Ranked": "Nömrələnmiş siyahı"
+      },
+      "filters": "Siyahını daralt",
+      "allCategories": "Bütün kateqoriyalar",
+      "contentLanguage": "Məzmun dili",
+      "allLanguages": "Bütün dillər",
+      "age": "Auditoriyanın yaşı",
+      "anyAge": "Hamı",
+      "children": "İstənilən yaşda uşaqlar",
+      "rights": "Hüquqlar",
+      "anyRights": "İstənilən",
+      "minDuration": "Ən qısa müddət, dəqiqə ilə",
+      "maxDuration": "Ən uzun müddət, dəqiqə ilə",
+      "durationOrder": "Ən uzun müddət ən qısa müddətdən az ola bilməz.",
+      "periodDays": "Nəzərə alınan günlər",
+      "periodHint": "Sıranı son günlərin baxışları müəyyən edir. 1-dən 90-a qədər.",
+      "podcastCategory": "Podkast və yayımların kateqoriyası",
+      "personalHint": "Bu bölmə daxil olmuş hər üzvün öz siyahılarından doldurulur və ziyarətçilərə göstərilmir.",
+      "sectionTitle": "Bölmə"
+    },
+    "audience": {
+      "title": "Kim görür",
+      "languages": "İnterfeys dilləri",
+      "languagesHint": "Bütün dillərdə göstərmək üçün heç birini işarələməyin."
+    },
+    "layout": {
+      "title": "Ana səhifənin sırası",
+      "hint": "Bloklar və bölmələr ziyarətçilərin gördüyü sıra ilə. Sətrin yerini dəyişmək üçün onu sürükləyin və ya oxlarından istifadə edin. Göstəriləsi heç nəyi olmayan bölmə səhifədən özü çıxarılır, özündən yuxarıdakı siyahını təkrarlayan avtomatik siyahı da həmçinin.",
+      "block": "Daxili blok",
+      "drag": "“{{name}}” elementinin yerini dəyişmək üçün sürükləyin",
+      "addSection": "Bölmə əlavə et",
+      "editSection": "Bölməni redaktə et",
+      "addRecommended": "Tövsiyə olunan bölmələri əlavə et",
+      "recommendedHint": "Ziyarətçilərin çoxunun gözlədiyi bölmələri (seçilmişlər, trenddə olanlar, yeni əlavə edilənlər, canlı yayım, podkastlar və şəxsi bölmələr) hər şeyin üstünə əlavə edir. Artıq mövcud olan bölmələr ötürülür.",
+      "recommendedAdded": "Əlavə edilən bölmələr: {{formatted}}",
+      "recommendedNone": "Tövsiyə olunan bütün bölmələr artıq səhifədədir",
+      "settings": "Səhifə ayarları",
+      "maxSections": "Göstərilən bölmələrin ən çox sayı",
+      "maxSectionsHint": "1-dən 40-a qədər. Bu saydan sonrakı bölmələr göstərilmir; daxili bloklar və şəxsi bölmələr sayılmır.",
+      "autoFeatured": "Heç bir banner göstərilmədikdə səhifənin yuxarı hissəsini seçilmiş məzmunla doldur",
+      "autoFeaturedHint": "Şəkli olan seçilmiş elementlər kinematoqrafik bannerlər kimi göstərilir. Standart görünüşü saxlamaq üçün bunu söndürün.",
+      "empty": "Hələ bölmə yoxdur"
+    },
+    "templates": {
+      "title": "Bölmə seçin",
+      "hint": "Şablon öz qaydası, kart üslubu və bütün dillərdəki başlığı ilə gəlir. Sonradan hər şeyi dəyişmək olar.",
+      "custom": "Boş bölmədən başla",
+      "add": "Əlavə et",
+      "added": "Səhifədədir",
+      "recommended": "Tövsiyə olunur",
+      "needs": {
+        "category": "Kateqoriyanı seçin",
+        "station": "Kanalı seçin",
+        "language": "Dili seçin",
+        "items": "Elementlərini əlavə etdikdən sonra seçirsiniz."
+      },
+      "groups": {
+        "discovery": "Kəşf",
+        "library": "Məzmunun növünə görə",
+        "documentary": "Sənədli filmlər",
+        "audience": "Auditoriyalar",
+        "seasonal": "Mövsümlər və əlamətdar günlər",
+        "live": "Canlı yayım",
+        "personal": "Şəxsi",
+        "custom": "Öz məlumatlarınızdan"
+      }
+    },
+    "pages": {
+      "label": "Səhifə",
+      "names": {
+        "home": "Ana səhifə",
+        "quran": "Quran",
+        "knowledge": "İslam elmləri",
+        "hajj": "Həcc və Ümrə",
+        "family": "Uşaqlar və ailə",
+        "ramadan": "Ramazan"
+      }
+    },
+    "hub": {
+      "title": "Səhifənin bölmələri",
+      "hint": "Tematik səhifə ana səhifə kimi bölmələrdən qurulur. Bölmələrindən birində məzmun olan kimi menyuda görünür.",
+      "ramadanHint": "Ramazan səhifəsi və onun bölmələri yalnız ayarlarda Ramazan mövsümü aktiv olduqda göstərilir. Mövsüm ərzində onun bölmələri ana səhifənin də başında dayanır.",
+      "quranHint": "Quran səhifəsi həmçinin dərc edilmiş elementlərin aid edildiyi surələri və bələdçidəki qariləri sadalayır.",
+      "open": "Səhifəni aç",
+      "empty": "Bu səhifənin hələ bölməsi yoxdur",
+      "emptyHint": "Səhifənin saytda görünməsi üçün bölmə əlavə edin.",
+      "seasonSettings": "Mövsüm ayarları"
     }
   },
   "academies": {
@@ -419,7 +680,8 @@
     "courseCount": "Kursların sayı",
     "openCourses": "Akademiyanın kursları",
     "presentation": "Göstərilmə",
-    "visibleHint": "Gizli akademiya ictimai saytda görünmür."
+    "visibleHint": "Gizli akademiya ictimai saytda görünmür.",
+    "countryHint": "Ölkəsi göstərilən akademiya həmin ölkənin səhifəsində yer alır."
   },
   "courses": {
     "subtitle": "Kursları, onların modullarını və dərslərini, eləcə də dərcini idarə edin.",
@@ -545,7 +807,9 @@
       "ContentManager": "Məzmun meneceri",
       "AcademyManager": "Akademiya meneceri",
       "Specialist": "Mütəxəssis",
-      "Member": "Üzv"
+      "Member": "Üzv",
+      "Representative": "Nümayəndə",
+      "Reviewer": "Baxan şəxs"
     },
     "groups": {
       "Dashboard": "Məlumat lövhəsi",
@@ -563,7 +827,12 @@
       "Media": "Media kitabxanası",
       "Podcasts": "Podkastlar",
       "Live": "Canlı yayımlar",
-      "Assistant": "Köməkçi"
+      "Assistant": "Köməkçi",
+      "Feedback": "Rəylər",
+      "Countries": "Ölkələr",
+      "People": "Alimlər və aparıcılar",
+      "Representatives": "Nümayəndələr",
+      "Notifications": "Bildirişlər"
     },
     "permissionNames": {
       "dashboard_view": "Məlumat lövhəsinin göstəricilərinə baxmaq",
@@ -602,7 +871,19 @@
       "live_broadcast": "Studiyadan efirə çıxmaq və yayımı bitirmək",
       "live_moderate": "Canlı şərhləri idarə etmək: silmək, sancmaq, şəxsləri məhdudlaşdırmaq və şərhləri yandırıb söndürmək",
       "assistant_view": "Köməkçinin ayarlarına, mənbələrinə və istifadəsinə baxmaq",
-      "assistant_manage": "Köməkçini idarə etmək: ayarlar, təsdiqlənmiş mənbələr və indeksləmə"
+      "assistant_manage": "Köməkçini idarə etmək: ayarlar, təsdiqlənmiş mənbələr və indeksləmə",
+      "feedback_view": "Ziyarətçilərin göndərdiyi rəyləri oxumaq",
+      "feedback_manage": "Rəyi baxılmış kimi qeyd etmək, arxivləşdirmək və silmək",
+      "countries_view": "Gizlədilənlər daxil bütün ölkələrə baxmaq",
+      "countries_manage": "Ölkə səhifələrini redaktə etmək: adlar, örtük, giriş, elan və görünmə",
+      "people_view": "Alimlərə və aparıcılara hər statusda baxmaq",
+      "people_manage": "Alim və aparıcı profillərini əlavə etmək, redaktə etmək, dərc etmək və silmək",
+      "people_verify": "Alimi və ya aparıcını təsdiqlənmiş kimi işarələmək",
+      "representatives_view": "Nümayəndə müraciətlərini və profillərini oxumaq",
+      "representatives_manage": "Müraciətlər üzrə qərar vermək, nümayəndə profillərini redaktə etmək, ölkə təyin etmək və dayandırmaq",
+      "representatives_submit": "Təyin olunmuş ölkələr daxilində məzmunu baxışa göndərmək",
+      "content_review": "Məzmunu dərcdən əvvəl təsdiqləmək və ya dəyişiklik üçün geri göndərmək",
+      "notifications_send": "Bütün üzvlərə elan göndərmək"
     }
   },
   "settings": {
@@ -618,7 +899,10 @@
       "homepage": "Ana səhifə",
       "live": "Canlı şərhlər",
       "prayer": "Namaz vaxtları",
-      "assistant": "Köməkçi"
+      "assistant": "Köməkçi",
+      "player": "Video pleyer",
+      "editorial": "Redaksiya iş axını",
+      "season": "Mövsümlər"
     },
     "labels": {
       "platform_website": "İctimai saytın ünvanı",
@@ -654,7 +938,14 @@
       "assistant_enabled": "Köməkçi ziyarətçilərə cavab verir",
       "assistant_instructions": "Köməkçinin əməl etdiyi əlavə göstərişlər",
       "assistant_dailyLimitMember": "Üzvün gündə verə biləcəyi sualların sayı",
-      "assistant_dailyLimitGuest": "Ziyarətçinin gündə verə biləcəyi sualların sayı (0 köməkçini ziyarətçilərə bağlayır)"
+      "assistant_dailyLimitGuest": "Ziyarətçinin gündə verə biləcəyi sualların sayı (0 köməkçini ziyarətçilərə bağlayır)",
+      "homepage_maxSections": "Ana səhifədə göstərilən bölmələrin ən çox sayı",
+      "homepage_autoFeaturedHero": "Heç bir banner göstərilmədikdə səhifənin yuxarı hissəsini seçilmiş məzmunla doldur",
+      "player_autoplayNext": "Bölüm bitəndə növbəti bölümü özü başlat",
+      "editorial_requireApproval": "Dərc etməzdən əvvəl baxan şəxsin təsdiqini tələb et",
+      "season_ramadan_enabled": "Ramazan mövsümü aktivdir",
+      "season_ramadan_startsAt": "Ramazan mövsümünün başlanğıcı",
+      "season_ramadan_endsAt": "Ramazan mövsümünün sonu"
     },
     "localized": {
       "title": "Başqa dillərdə mətnlər",
@@ -662,6 +953,13 @@
       "text": "Mətn",
       "add": "Əlavə et",
       "allAdded": "Bu mətn artıq hər aktiv dildə mövcuddur."
+    },
+    "dateError": "Tarix daxil edin.",
+    "maintenance": {
+      "title": "Texniki xidmət",
+      "searchHint": "Axtarış indeksi idarəetmə panelində edilən hər dəyişikliyi izləyir. Onu yalnız məlumatlar birbaşa verilənlər bazasında dəyişdirildikdən sonra yenidən qurun.",
+      "rebuild": "Axtarış indeksini yenidən qur",
+      "rebuilt": "Axtarış indeksi yenidən quruldu. Yazılar: {{formatted}}"
     }
   },
   "languages": {
@@ -714,7 +1012,8 @@
       "publishAt": "Dərc vaxtı",
       "scheduleHint": "Buraxılış bu vaxt saytda özü görünəcək.",
       "scheduleFuture": "Gələcəkdə bir vaxt seçin"
-    }
+    },
+    "peopleHint": "Profili olan aparıcılar. Birinci olan birinci göstərilir."
   },
   "live": {
     "subtitle": "Studiya kamerasından və ya xarici axından canlı yayımlar: planlaşdırmaq, saytda göstərmək, yazmaq və yazıları buraxılışlara çevirmək.",
@@ -910,5 +1209,447 @@
     "outputTokens": "Alınan tokenlər",
     "noUsage": "Bu dövrdə sual yoxdur",
     "usageHint": "Burada yalnız rəqəmlər saxlanılır. İnsanların nə soruşduğunu yalnız özləri görür."
+  },
+  "announcement": {
+    "subtitle": "Saytın əsas menyusunun üstündə göstərilən sətir, bütün dillərdə.",
+    "text": "Elanın mətni",
+    "textTitle": "Mətn",
+    "appearance": "Zolaqda nə göstərilir",
+    "showBadge": "“Beta” nişanını göstər",
+    "showFeedback": "Rəy düyməsini göstər",
+    "dismissible": "Ziyarətçilər elanı bağlaya bilər",
+    "dismissibleHint": "Onu bağlayan ziyarətçi siz aşağıda istəməyincə onu yenidən görmür.",
+    "active": "Elanı göstər",
+    "activeHint": "Söndürülmüş elan, cədvəli necə olursa olsun, göstərilmir.",
+    "showAgain": "Bağlayan ziyarətçilərə yenidən göstər",
+    "showAgainHint": "Mətn dəyişibsə və hamı onu oxumalıdırsa, bunu işarələyin.",
+    "preview": "Necə görünür",
+    "state": "Vəziyyət",
+    "textHint": "Qısa bir cümlə ən yaxşı oxunur. İki sətirdən uzun mətn kəsilir və üzərinə basıldıqda tam göstərilir."
+  },
+  "feedback": {
+    "subtitle": "Ziyarətçilərin və üzvlərin rəy düyməsi vasitəsilə yazdıqları.",
+    "message": "Mesaj",
+    "from": "Kimdən",
+    "visitor": "Ziyarətçi",
+    "page": "Səhifə",
+    "received": "Qəbul edilib",
+    "statuses": {
+      "New": "Yeni",
+      "Reviewed": "Baxılıb",
+      "Archived": "Arxivləşdirilib"
+    },
+    "markReviewed": "Baxılmış kimi qeyd et",
+    "markNew": "Yeni kimi qeyd et",
+    "archive": "Arxivləşdir",
+    "search": "Mesajlarda və ünvanlarda axtar",
+    "empty": "Hələ rəy yoxdur",
+    "counts": "Yeni: {{new}} · Baxılıb: {{reviewed}} · Arxivdə: {{archived}}"
+  },
+  "series": {
+    "subtitle": "Seriallar, hissəli sənədli filmlər və verilişlər: onların mövsümləri və hər mövsümün bölümləri.",
+    "add": "Serial əlavə et",
+    "addSubtitle": "Əvvəlcə serialı təsvir edin. Yadda saxladıqdan sonra mövsümlərini və bölümlərini əlavə edəcəksiniz.",
+    "edit": "Serialı redaktə et",
+    "backToList": "Seriallara qayıt",
+    "backToSeries": "Seriallara qayıt",
+    "empty": "Hələ serial yoxdur",
+    "emptyHint": "İlk serialı əlavə edin, sonra bölümlərini mövsümlərə yerləşdirin.",
+    "deleteBody": "“{{name}}” serialı silinsin? Bölümləri serialsız olaraq məzmun kitabxanasında qalır.",
+    "draftNotice": "Yeni serial qaralama kimi yadda saxlanılır. Ziyarətçilər onu dərc ediləndən sonra görür.",
+    "kind": "Növ",
+    "types": {
+      "Series": "Seriallar",
+      "Documentary": "Sənədli serial",
+      "Program": "Veriliş"
+    },
+    "releaseYear": "Buraxılış ili",
+    "yearRange": "{{from}} ilə {{to}} arasında bir il daxil edin.",
+    "sections": {
+      "basics": "Serial",
+      "pictures": "Şəkillər və treyler",
+      "presentation": "Təqdimat"
+    },
+    "poster": "Şaquli afişa",
+    "posterHint": "Kartlarda və başlığın yanında göstərilir. Ən uyğunu eni iki, hündürlüyü üç hissə olan nisbətdir.",
+    "backdrop": "Enli fon şəkli",
+    "backdropHint": "Serial səhifəsinin yuxarı hissəsini doldurur. Ən uyğunu üzərində mətn olmayan enli şəkildir.",
+    "trailer": "Treyler",
+    "trailerHint": "Serialı tanıdan qısa videoya keçid: YouTube, Vimeo, yayım axını və ya fayl.",
+    "featuredHint": "Seçilmiş seriallar ana səhifənin serialları sadalayan bölmələrində birinci gəlir.",
+    "seasons": {
+      "heading": "Mövsümlər",
+      "hint": "Bölümlər məzmun kitabxanasının elementləridir. Burada onlara mövsüm və sıra verilir; bölümün dərci onun öz səhifəsində edilir.",
+      "none": "Bu serialın hələ mövsümü yoxdur. Bölüm vermək üçün bir mövsüm əlavə edin.",
+      "add": "Mövsüm əlavə et",
+      "edit": "Mövsümü redaktə et",
+      "editNamed": "{{number}} nömrəli mövsümü redaktə et",
+      "removeNamed": "{{number}} nömrəli mövsümü sil",
+      "removeBody": "{{number}} nömrəli mövsüm silinsin? Yalnız bölümü olmayan mövsümü silmək olar.",
+      "name": "{{number}}-ci mövsüm",
+      "number": "Mövsüm nömrəsi",
+      "numberInvalid": "1 ilə {{max}} arasında tam ədəd daxil edin.",
+      "numberTaken": "Serialda bu nömrə ilə mövsüm artıq var.",
+      "title": "Mövsümün adı",
+      "titleHint": "İstəyə bağlı, məsələn “Məkkə dövrü”."
+    },
+    "episodes": {
+      "heading": "Buraxılışlar",
+      "count": "Buraxılışlar: {{formatted}}",
+      "publishedOf": "{{total}} bölümdən {{published}} dərc edilib",
+      "empty": "Bu mövsümün hələ bölümü yoxdur.",
+      "addExisting": "Məzmun kitabxanasından əlavə et",
+      "addNew": "Yeni bölüm yarat",
+      "pickTitle": "Məzmun kitabxanasından bölüm əlavə et",
+      "addThis": "Bölüm kimi əlavə et",
+      "alreadyHere": "Artıq bu serialın bölümüdür",
+      "inOther": "Başqa serialın bölümü:",
+      "moveUp": "“{{name}}” elementini bir yer əvvələ çək",
+      "moveDown": "“{{name}}” elementini bir yer sonraya çək",
+      "moveTo": "“{{name}}” üçün mövsüm",
+      "remove": "“{{name}}” elementini serialdan çıxar",
+      "videoProcessing": "Video çevrilir",
+      "newNotice": "Yadda saxlandıqdan sonra bu element {{number}} nömrəli mövsümün son bölümü olur, serial:",
+      "pickDone": "Əməliyyat uğurla yerinə yetirildi"
+    }
+  },
+  "countries": {
+    "subtitle": "Hər ölkənin saytda səhifəsi var. Hansıların göstəriləcəyini və seçiləcəyini təyin edin, səhifələrində nə yazılacağını yazın.",
+    "add": "Ərazi əlavə et",
+    "edit": "Ölkəni redaktə et",
+    "searchLabel": "Ada və ya koda görə axtar",
+    "continent": "Qitə",
+    "usage": "İstifadə edən",
+    "unused": "Hələ heç nə",
+    "counts": {
+      "content": "Elementlər: {{formatted}}",
+      "channels": "Kanallar: {{formatted}}",
+      "people": "Profillər: {{formatted}}",
+      "representatives": "Nümayəndələr: {{formatted}}"
+    },
+    "featuredOnly": "Yalnız seçilmişlər",
+    "feature": "Seçilmişlərə əlavə et",
+    "unfeature": "Seçilmişlərdən çıxar",
+    "openPage": "Ölkənin səhifəsini aç",
+    "code": "Ölkə kodu",
+    "codeHint": "ISO 3166-1-dəki kimi iki latın hərfi. Sonradan dəyişdirilə bilməz.",
+    "codeFixed": "Kod dəyişdirilə bilməz: məzmun və profillər ona istinad edir.",
+    "slugHint": "Səhifə ünvanının sonu. Boş qalarsa, ingiliscə addan düzəldilir.",
+    "intro": "Giriş",
+    "announcement": "Elan",
+    "introAr": "Ərəbcə giriş",
+    "announcementAr": "Ərəbcə elan",
+    "announcementHint": "Ölkə səhifəsinin yuxarısında göstərilən qısa bildiriş. Elan ediləcək bir şey yoxdursa, boş saxlayın.",
+    "translationsHint": "Başqa dillərdə ad, giriş və elan. İngiliscə ad mütləqdir. Öz adı olmayan dildə ziyarətçinin brauzerinin ölkə üçün bildiyi ad göstərilir.",
+    "englishNameRequired": "Ölkənin ingiliscə adını ingilis dili vərəqində daxil edin.",
+    "visibleHint": "Gizlədilmiş ölkənin səhifəsi olmur və heç bir siyahıda təklif edilmir.",
+    "featuredHint": "Seçilmiş ölkələr birinci gəlir və üz şəkli ilə göstərilir.",
+    "orderHint": "Seçilmiş ölkələr arasında kiçik rəqəmlər birinci gəlir.",
+    "inUseNotice": "Məzmun, kanallar, profillər və ya nümayəndələr bu ölkəyə istinad edir, ona görə o gizlədilə bilər, amma silinə bilməz.",
+    "sections": {
+      "identity": "Kimlik",
+      "page": "Səhifə",
+      "publishing": "Göstərilmə"
+    }
+  },
+  "people": {
+    "subtitle": "Məzmunda adı çəkilən alimlər, qarilər, müəllimlər, aparıcılar və qonaqlar. Təsdiq nişanını kimin daşıyacağına yalnız rəhbərlik qərar verir.",
+    "add": "Profil əlavə et",
+    "edit": "Profili redaktə et",
+    "searchLabel": "Ada və ya ixtisasa görə axtar",
+    "kind": "Növ",
+    "published": "Dərc edilib",
+    "unpublished": "Dərc edilməyib",
+    "publishedHint": "Dərc edilməmiş profil idarəetmə panelində saxlanılır və saytda göstərilmir.",
+    "featuredHint": "Seçilmiş profillər kataloqda birinci gəlir.",
+    "verification": "Təsdiqləmə",
+    "notVerified": "Təsdiqlənməyib",
+    "verify": "Təsdiqlə",
+    "unverify": "Təsdiqi götür",
+    "verifyConfirm": "“{{name}}” təsdiqlənmiş kimi işarələnsin? Nişan ziyarətçilərə rəhbərliyin bu şəxsin kimliyini təsdiqlədiyini bildirir.",
+    "unverifyConfirm": "“{{name}}” profilindən təsdiq nişanı götürülsün?",
+    "verifyHint": "Təsdiqləmə ayrıca qərardır: profili yadda saxlamaq onu heç vaxt təsdiqləmir. Sətirdəki nişan əməliyyatından istifadə edin.",
+    "verifyRestricted": "Təsdiq nişanını yalnız təsdiqləmə icazəsi olan administratorlar verə və ya götürə bilər.",
+    "verificationNotice": "Təsdiq nişanı burada təyin edilmir. Səlahiyyətli administrator onu siyahıdan verir.",
+    "openProfile": "Açıq profili aç",
+    "contentCount": "Elementlər",
+    "followerCount": "İzləyicilər",
+    "bioAr": "Ərəbcə tərcümeyi-hal",
+    "languages": "Danışdığı dillər",
+    "photo": "Foto",
+    "slugHint": "Profil ünvanının sonu. Boş qalarsa, addan düzəldilir.",
+    "sections": {
+      "identity": "Profil",
+      "publishing": "Göstərilmə"
+    },
+    "picker": {
+      "search": "Profil əlavə etmək üçün ad yazın",
+      "full": "{{max}} profildən çoxu göstərilə bilməz",
+      "failed": "Axtarış alınmadı. Yenidən cəhd edin.",
+      "none": "Uyğun profil yoxdur. Əvvəlcə onu “Alimlər və aparıcılar” bölməsində əlavə edin.",
+      "results": "Uyğun profillər",
+      "legend": "Alimlər və aparıcılar",
+      "hint": "Bu elementdə iştirak edən şəxslər. Birinci olan birinci göstərilir."
+    }
+  },
+  "representatives": {
+    "subtitle": "Fadaa Iqraa-nı təmsil etmək üçün müraciətlər və nümayəndələrin özləri. Nümayəndə yalnız öz ölkələri üçün yazır; dərc etmək rəhbərlikdə qalır.",
+    "tabs": {
+      "applications": "Müraciətlər",
+      "representatives": "Nümayəndələr"
+    },
+    "reviewQueue": "Baxış gözləyən təqdimatlar",
+    "appoint": "Nümayəndə təyin et",
+    "edit": "Nümayəndəni redaktə et",
+    "applicant": "Müraciət edən",
+    "representative": "Nümayəndə",
+    "submittedOn": "Göndərilmə tarixi",
+    "searchApplications": "Ada, e-poçta və ya şəhərə görə axtar",
+    "searchRepresentatives": "Ada, e-poçta və ya vəzifəyə görə axtar",
+    "noApplications": "Hələ müraciət yoxdur",
+    "noRepresentatives": "Hələ nümayəndə yoxdur",
+    "reviewApplication": "Müraciətə bax",
+    "applicationStatus": {
+      "Pending": "Gözləyir",
+      "UnderReview": "Baxılır",
+      "Approved": "Təsdiqləndi",
+      "Rejected": "Rədd edilib",
+      "Suspended": "Dayandırılıb"
+    },
+    "status": {
+      "Active": "Aktiv",
+      "Suspended": "Dayandırılıb"
+    },
+    "submissions": "Təqdimatlar",
+    "pendingCount": "Baxışda: {{formatted}}",
+    "publishedCount": "Dərc edilib: {{formatted}}",
+    "alsoCovers": "Həmçinin əhatə edir",
+    "countryCount": "Ölkələr: {{formatted}}",
+    "openProfile": "Açıq profili aç",
+    "openSubmissions": "Bu nümayəndənin göndərdiklərini aç",
+    "suspend": "Dayandır",
+    "reinstate": "Bərpa et",
+    "remove": "Nümayəndəni çıxar",
+    "suspendConfirm": "“{{name}}” dayandırılsın? Açıq profil gizlədilir və hesab bərpa edilənə qədər məzmun göndərə bilmir.",
+    "reinstateConfirm": "“{{name}}” bərpa edilsin? Açıq profil yenidən göstərilir və hesab məzmun göndərə bilir.",
+    "removeConfirm": "“{{name}}” nümayəndələrdən çıxarılsın? Hesab üzvlüyünü saxlayır, artıq dərc edilənlər isə dərc edilmiş qalır.",
+    "application": {
+      "title": "{{name}} adlı şəxsin müraciəti",
+      "submittedAt": "Göndərilmə tarixi: {{date}}",
+      "privacy": "Bu məlumat məxfidir. Onun heç bir hissəsi açıq səhifədə göstərilmir; açıq profil təsdiqdən sonra ayrıca yazılır.",
+      "account": "Hesab",
+      "accountEmail": "Hesabın e-poçtu",
+      "contactEmail": "Əlaqə e-poçtu",
+      "motivation": "Fadaa Iqraa-nı niyə təmsil etmək istəyir",
+      "background": "Peşə təcrübəsi",
+      "experience": "Müvafiq təcrübə",
+      "contribution": "Təklif olunan töhfə",
+      "documents": "Təsdiqedici sənədlər",
+      "reviewNote": "Baxan şəxsin qeydi",
+      "reviewedAt": "Qərar tarixi",
+      "startReview": "Baxışa başla",
+      "approve": "Təsdiqlə…",
+      "reject": "Rədd et…",
+      "approveTitle": "Müraciəti təsdiqlə",
+      "approveHint": "Təsdiq nümayəndə profilini yaradır və hesaba məhdud nümayəndə rolunu verir: hesab aşağıdakı ölkələr üçün məzmun göndərə bilər, idarəetmə panelində başqa heç nə edə bilməz.",
+      "rejectTitle": "Müraciəti rədd et",
+      "note": "Daxili qeyd",
+      "noteHint": "Rəhbərlik üçün müraciətlə birlikdə saxlanılır. Müraciət edən onu görmür.",
+      "confirmApprove": "Təsdiqlə və təyin et",
+      "confirmReject": "Müraciəti rədd et"
+    },
+    "sections": {
+      "account": "Hesab",
+      "profile": "Açıq profil",
+      "publishing": "Əlaqə və görünüş"
+    },
+    "form": {
+      "userEmail": "Üzvün hesabının e-poçtu",
+      "userEmailHint": "Üzvün platformada artıq hesabı olmalıdır.",
+      "roleNotice": "Hesab məhdud nümayəndə rolunu alır. İnzibatçı icazələri almır.",
+      "displayName": "Açıq ad",
+      "roleTitle": "Vəzifə və ya titul",
+      "roleTitleHint": "Məsələn: Fadaa Iqraa-nın İndoneziyadakı nümayəndəsi.",
+      "homeCountry": "Öz ölkəsi",
+      "countries": "Əhatə olunan ölkələr",
+      "countriesHint": "Nümayəndə yalnız bu ölkələr üçün məzmun göndərə bilər. Öz ölkəsi həmişə daxildir.",
+      "addCountry": "Ölkə əlavə et…",
+      "slugHint": "Profil ünvanının sonu. Boş qalarsa, açıq addan düzəldilir.",
+      "bio": "Tərcümeyi-hal",
+      "expertise": "İxtisas sahələri",
+      "responsibilities": "Vəzifələr",
+      "languages": "Danışdığı dillər",
+      "photo": "Foto",
+      "publicContact": "Açıq əlaqə",
+      "publicContactHint": "İctimaiyyət üçün nəzərdə tutulmuş e-poçt ünvanı və ya keçid. Heç vaxt müraciətdəki şəxsi məlumatlar deyil.",
+      "showContact": "Əlaqəni açıq profildə göstər",
+      "showContactHint": "Yalnız nümayəndənin razılığı ilə.",
+      "contactHidden": "Əlaqə məlumatı rəhbərlik üçün saxlanılır və açıq profildə göstərilmir.",
+      "verifiedHint": "Nümayəndənin adının yanında təsdiq işarəsini göstərir."
+    }
+  },
+  "notifications": {
+    "title": "Bildirişlər",
+    "subtitle": "Bütün üzvlərə elan göndərin və bildirişlərin çatdırılıb-çatdırılmadığına baxın.",
+    "delivery": "Çatdırılma",
+    "workerOffWarning": "Bu quraşdırmada arxa fon emalı söndürülüb, ona görə bildirişlər növbəyə qoyulur, lakin çatdırılmır. Serverin Jobs:Enabled ayarını aktiv edin.",
+    "worker": "Arxa fon emalı",
+    "workerOn": "İşləyir",
+    "workerOff": "Söndürülüb",
+    "email": "E-poçt",
+    "emailOn": "Sazlanıb",
+    "emailOff": "Qurulmayıb: bildirişlər saytın daxilində qalır",
+    "sentLastDay": "Son 24 saatdakı bildirişlər",
+    "waiting": "Gözləyən çatdırılmalar",
+    "failed": "Uğursuz çatdırılmalar",
+    "announce": "Elan göndər",
+    "announceHint": "Elan, elanları söndürməmiş hər aktiv üzvün bildiriş mərkəzinə çatır. Göndərildikdən sonra geri götürülə bilməz.",
+    "announcementTitle": "Başlıq",
+    "announcementBody": "Mətn",
+    "announcementLink": "Keçid",
+    "announcementLinkHint": "İstəyə bağlı. Bu saytın çəp xətlə başlayan səhifəsi, məsələn /live.",
+    "linkInvalid": "Bu saytın çəp xətlə başlayan səhifəsini daxil edin.",
+    "send": "Bütün üzvlərə göndər",
+    "queued": "Elan yoldadır. Onu alacaq üzvlər: {{formatted}}",
+    "history": "Son elanlar",
+    "historyEmpty": "Hələ heç bir elan göndərilməyib",
+    "sentAt": "Göndərilib",
+    "recipients": "Alıcılar",
+    "jobStatus": {
+      "Queued": "Gözləyir",
+      "Running": "Çatdırılır",
+      "Succeeded": "Çatdırılıb",
+      "Failed": "Uğursuz"
+    }
+  },
+  "editorial": {
+    "subtitle": "Baxış gözləyənlər, təsdiqlənib hələ dərc edilməyənlər və seçilmişlər.",
+    "summary": "Redaksiyaya ümumi baxış",
+    "counts": {
+      "inReview": "Baxılmasını gözləyir",
+      "approved": "Təsdiqlənib, hələ dərc edilməyib",
+      "scheduled": "Planlaşdırılıb",
+      "drafts": "Qaralamalar",
+      "featured": "Seçilmiş"
+    },
+    "approvalOn": "Element dərc edilməzdən əvvəl baxan şəxsin təsdiqi tələb olunur.",
+    "approvalOff": "Element dərc edilməzdən əvvəl baxan şəxsin təsdiqi tələb olunmur.",
+    "changeSetting": "Bu ayarı dəyiş",
+    "queue": "Baxılmasını gözləyir",
+    "queueEmpty": "Baxış gözləyən heç nə yoxdur",
+    "approvedQueue": "Təsdiqlənib və dərc edilməyi gözləyir",
+    "approvedEmpty": "Təsdiqlənib dərc edilməyi gözləyən heç nə yoxdur"
+  },
+  "analytics": {
+    "subtitle": "Seçdiyiniz dövr üçün platformada saxlanılan məlumatlardan hesablanmış rəqəmlər.",
+    "period": {
+      "label": "Dövr",
+      "week": "Son 7 gün",
+      "month": "Son 30 gün",
+      "quarter": "Son 90 gün",
+      "year": "Son 365 gün",
+      "custom": "Günləri seç",
+      "from": "Kimdən",
+      "to": "Son tarix",
+      "apply": "Göstər",
+      "reversed": "Dövr başlamazdan əvvəl bitir.",
+      "tooLong": "Bir dövr ən çoxu 366 günü əhatə edir.",
+      "shown": "{{from}} – {{to}}"
+    },
+    "members": {
+      "title": "Üzvlər",
+      "active": "Dövrdə aktiv olanlar",
+      "new": "Dövrdə qoşulanlar"
+    },
+    "views": {
+      "title": "Dövrdəki baxışlar",
+      "allTime": "İndiyədək sayılan bütün baxışlar"
+    },
+    "watch": {
+      "title": "Dövrdəki baxış müddəti",
+      "hint": "Platformanın öz video pleyeri tərəfindən sayılır. Audio, başqa saytlardan yerləşdirilən videolar, podkastlar və canlı yayımlar daxil deyil."
+    },
+    "library": {
+      "title": "Dərc edilmiş videolar",
+      "documentaries": "Sənədli filmlər",
+      "series": "Seriallar",
+      "channels": "Kanallar",
+      "podcasts": "Podkastlar"
+    },
+    "live": {
+      "title": "Hazırda canlı izləyənlər",
+      "onAir": "Efirdə olan yayımlar"
+    },
+    "charts": {
+      "views": "Gündəlik baxışlar",
+      "registrations": "Gündəlik yeni üzvlər",
+      "summary": "Cəmi {{total}}. Ən yüksək gün: {{day}} tarixində {{peak}}.",
+      "none": "Bu dövrdə heç nə sayılmayıb.",
+      "table": "Rəqəmləri cədvəl kimi göstər",
+      "day": "Gün",
+      "count": "Say"
+    },
+    "top": {
+      "content": "Dövrdə ən çox baxılanlar",
+      "contentEmpty": "Bu dövrdə heç nəyə baxılmayıb.",
+      "channels": "Ən çox izlənilən kanallar",
+      "channelsEmpty": "Hələ heç bir kanalın izləyicisi və ya baxışı yoxdur."
+    },
+    "columns": {
+      "views": "Baxışlar",
+      "watchTime": "Baxış müddəti",
+      "followers": "İzləyicilər",
+      "items": "Dərc olunmuş materiallar",
+      "members": "Üzvlər",
+      "country": "Ölkə",
+      "language": "Dil"
+    },
+    "countries": {
+      "title": "Ən aktiv ölkələr",
+      "hint": "Elementin aid olduğu ölkəyə və üzvlərin profilində seçdiyi ölkəyə görə.",
+      "empty": "Hələ heç bir element və ya üzv ölkə ilə əlaqələndirilməyib."
+    },
+    "languages": {
+      "title": "Dillər",
+      "hint": "Elementlərin dilinə və üzvlərin seçdiyi dilə görə.",
+      "empty": "Hələ heç nə dərc edilməyib."
+    },
+    "media": {
+      "title": "Yükləmələr və emal",
+      "ready": "Hazır videolar",
+      "processing": "Emal olunur",
+      "failed": "Emal uğursuz oldu",
+      "openUploads": "Davam edən yükləmələr",
+      "waitingJobs": "Gözləyən tapşırıqlar",
+      "failedJobs": "Uğursuz tapşırıqlar",
+      "empty": "Hələ heç bir video yüklənməyib."
+    },
+    "applications": {
+      "title": "Nümayəndəlik müraciətləri",
+      "new": "Dövrdə qəbul edilənlər",
+      "empty": "Hələ heç bir müraciət qəbul edilməyib."
+    }
+  },
+  "errorCodes": {
+    "episode_in_other_series": "Bu element artıq başqa seriala aiddir. Əvvəlcə onu oradan çıxarın.",
+    "first_part_required": "Faylın birinci hissəsi digərlərindən əvvəl çatmalıdır. Yükləməni yenidən başladın.",
+    "live_camera_status": "Kamera yayımı studiyadan başladılır və dayandırılır.",
+    "live_external_source": "Yayım xarici axını göstərir. Əvvəlcə onun mənbəyini kameraya keçirin.",
+    "live_no_recording": "Yayımın tamamlanmış yazısı yoxdur.",
+    "live_not_on_air": "Yayım efirdə deyil.",
+    "live_restart_required": "Server bu sessiyanı artıq saxlamır. Axını yenidən başladın.",
+    "live_session_replaced": "Yayım başqa pəncərədən və ya cihazdan davam edir.",
+    "live_source_on_air": "Yayım efirdədir. Mənbəyini dəyişmək üçün mənbə keçidindən istifadə edin.",
+    "media_not_replaceable": "Audio və video faylları əvəz edilə bilməz. Yeni faylı yükləyin və onun yerinə onu seçin.",
+    "media_not_video": "Yalnız video yayım üçün hazırlana bilər.",
+    "processing_disabled": "Video çevirmə bu serverdə söndürülüb.",
+    "processing_running": "Video artıq hazırlanır.",
+    "season_not_empty": "Mövsümdə hələ bölümlər var. Əvvəlcə onları köçürün və ya çıxarın.",
+    "too_many_tracks": "Video daşıya biləcəyi altyazı fayllarının sayına çatıb.",
+    "too_many_uploads": "Həddən çox yükləmə açıqdır. Əvvəlcə birini başa çatdırın və ya ləğv edin.",
+    "track_exists": "Videoda bu dildə bu növ mətn artıq var. Əvvəlcə onu silin.",
+    "upload_busy": "Fayl birləşdirilir. Bir azdan yenidən cəhd edin.",
+    "upload_closed": "Yükləmə artıq açıq deyil. Onu yenidən başladın.",
+    "upload_not_assembled": "Faylı birləşdirmək mümkün olmadı. Yükləməni yenidən başa çatdırmağa çalışın."
   }
 }

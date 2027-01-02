@@ -9,22 +9,26 @@ export type ProfileField = 'name' | 'specialization' | 'description';
 export type CategoryField = 'name' | 'description';
 export type NameField = 'name';
 export type BannerField = 'name' | 'description';
+export type AnnouncementField = 'text';
 export type ContentField = 'title' | 'summary' | 'body' | 'metaTitle' | 'metaDescription' | 'metaKeywords';
 export type CourseField = 'title' | 'summary' | 'description';
 export type ModuleField = 'title' | 'description';
 export type LessonField = 'title' | 'summary' | 'body';
 export type QuestionField = 'subject' | 'body' | 'answerBody' | 'answerReferences';
+export type CountryField = 'name' | 'intro' | 'announcement';
 
 export interface TranslationFieldSets {
   profile: readonly TranslationFieldSpec<ProfileField>[];
   category: readonly TranslationFieldSpec<CategoryField>[];
   name: readonly TranslationFieldSpec<NameField>[];
   banner: readonly TranslationFieldSpec<BannerField>[];
+  announcement: readonly TranslationFieldSpec<AnnouncementField>[];
   content: readonly TranslationFieldSpec<ContentField>[];
   course: readonly TranslationFieldSpec<CourseField>[];
   module: readonly TranslationFieldSpec<ModuleField>[];
   lesson: readonly TranslationFieldSpec<LessonField>[];
   question: readonly TranslationFieldSpec<QuestionField>[];
+  country: readonly TranslationFieldSpec<CountryField>[];
 }
 
 /**
@@ -51,6 +55,7 @@ export function useTranslationFields(): TranslationFieldSets {
         { name: 'name', label: t('common:fields.title'), maxLength: FIELD_LIMITS.name, primary: true },
         { name: 'description', label: t('common:fields.description'), maxLength: FIELD_LIMITS.summary, multiline: true, rows: 3 },
       ],
+      announcement: [{ name: 'text', label: t('admin:announcement.text'), maxLength: FIELD_LIMITS.announcement, primary: true, multiline: true, rows: 2 }],
       content: [
         { name: 'title', label: t('common:fields.title'), maxLength: FIELD_LIMITS.title, primary: true },
         { name: 'summary', label: t('common:fields.summary'), maxLength: FIELD_LIMITS.summary, multiline: true, rows: 3 },
@@ -78,6 +83,11 @@ export function useTranslationFields(): TranslationFieldSets {
         { name: 'body', label: t('admin:questions.questionBody'), maxLength: FIELD_LIMITS.description, multiline: true, rows: 5 },
         { name: 'answerBody', label: t('admin:questions.answerBody'), maxLength: TRANSLATION_BODY_LIMIT, multiline: true, rows: 8 },
         { name: 'answerReferences', label: t('common:fields.references'), maxLength: FIELD_LIMITS.description, multiline: true, rows: 3 },
+      ],
+      country: [
+        { name: 'name', label: t('common:fields.name'), maxLength: FIELD_LIMITS.countryName, primary: true },
+        { name: 'intro', label: t('admin:countries.intro'), maxLength: FIELD_LIMITS.description, multiline: true, rows: 5 },
+        { name: 'announcement', label: t('admin:countries.announcement'), maxLength: FIELD_LIMITS.announcement, multiline: true, rows: 2 },
       ],
     }),
     [t],

@@ -3,11 +3,12 @@ import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { useCurrentLanguage } from '@/i18n/useLanguages';
+import { usePreferredCountryCode } from '@/modules/countries/hooks/usePreferredCountry';
 import { Button, CheckboxField, Dialog, DialogBody, SelectField, Spinner, TextField } from '@/shared/ui';
 
 import { methodForCountry } from './calculation';
 import type { City } from './locations';
-import { loadCities, searchCities } from './locations';
+import { citiesOfCountry, loadCities, searchCities } from './locations';
 import { useCountryName, usePlaceLabel } from './placeLabel';
 import { HIJRI_ADJUSTMENTS, METHOD_IDS } from './prayer.types';
 import type { MethodId, PrayerPreferences } from './prayer.types';
@@ -28,6 +29,29 @@ function adjustmentLabel(days: number): string {
 export interface PrayerSettingsDialogProps {
   state: PrayerTimesState;
   onClose: () => void;
+}
+
+function CityChoices({ label, cities, arabic, countryName, onChoose }: { label: string; cities: City[]; arabic: boolean; countryName: (code: string) => string; onChoose: (city: City) => void }) {
+  return (
+    <ul aria-label={label} className="flex max-h-64 flex-col overflow-y-auto rounded-2xl border border-line">
+      {cities.map((city) => (
+        <li key={`${city.name}|${city.country}|${city.latitude}`} className="border-b border-line last:border-b-0">
+          <button type="button" onClick={() => onChoose(city)} className="flex w-full items-center gap-3 px-4 py-2.5 text-start hover:bg-mist">
+            <Search aria-hidden="true" className="size-4 shrink-0 text-ink-muted" />
+            <span className="min-w-0 flex-1">
+              <bdi className="font-semibold text-ink">{(arabic ? city.nameAr : null) ?? city.name}</bdi>
+              {arabic && city.nameAr ? (
+                <bdi dir="ltr" className="ms-2 text-sm text-ink-muted">
+                  {city.name}
+                </bdi>
+              ) : null}
+            </span>
+            <span className="shrink-0 text-sm text-ink-muted">{countryName(city.country)}</span>
+          </button>
+        </li>
+      ))}
+    </ul>
+  );
 }
 
 /** Where the times are for, how they are calculated, and whether a sound is played at prayer time. */
@@ -63,6 +87,9 @@ export function PrayerSettingsDialog({ state, onClose }: PrayerSettingsDialogPro
   }, []);
 
   const results = useMemo(() => (list.status === 'ready' ? searchCities(list.cities, query, { countryName, limit: 20 }) : []), [list, query, countryName]);
+  // The country the visitor chose on the site is a shortcut to its cities. The place itself is never changed for them.
+  const preferredCountry = usePreferredCountryCode();
+  const ownCities = useMemo(() => (list.status === 'ready' && preferredCountry ? citiesOfCountry(list.cities, preferredCountry) : []), [list, preferredCountry]);
   const automatic = methodForCountry(location?.country ?? '');
 
   const locate = () => {
@@ -133,29 +160,24 @@ export function PrayerSettingsDialog({ state, onClose }: PrayerSettingsDialogPro
             ) : null}
             {list.status === 'ready' && query.trim().length >= 2 ? (
               results.length > 0 ? (
-                <ul aria-label={t('prayer.dialog.results')} className="flex max-h-64 flex-col overflow-y-auto rounded-2xl border border-line">
-                  {results.map((city) => (
-                    <li key={`${city.name}|${city.country}|${city.latitude}`} className="border-b border-line last:border-b-0">
-                      <button type="button" onClick={() => choose(city)} className="flex w-full items-center gap-3 px-4 py-2.5 text-start hover:bg-mist">
-                        <Search aria-hidden="true" className="size-4 shrink-0 text-ink-muted" />
-                        <span className="min-w-0 flex-1">
-                          <bdi className="font-semibold text-ink">{(code === 'ar' ? city.nameAr : null) ?? city.name}</bdi>
-                          {code === 'ar' && city.nameAr ? (
-                            <bdi dir="ltr" className="ms-2 text-sm text-ink-muted">
-                              {city.name}
-                            </bdi>
-                          ) : null}
-                        </span>
-                        <span className="shrink-0 text-sm text-ink-muted">{countryName(city.country)}</span>
-                      </button>
-                    </li>
-                  ))}
-                </ul>
+                <CityChoices label={t('prayer.dialog.results')} cities={results} arabic={code === 'ar'} countryName={countryName} onChoose={choose} />
               ) : (
                 <p role="status" className="text-sm text-ink-muted">
                   {t('prayer.dialog.noResults')}
                 </p>
               )
+            ) : null}
+            {list.status === 'ready' && query.trim().length < 2 && preferredCountry && ownCities.length > 0 ? (
+              <div className="flex flex-col gap-2">
+                <p className="text-sm font-semibold text-ink">{t('prayer.dialog.countryCities', { country: countryName(preferredCountry) })}</p>
+                <CityChoices
+                  label={t('prayer.dialog.countryCities', { country: countryName(preferredCountry) })}
+                  cities={ownCities}
+                  arabic={code === 'ar'}
+                  countryName={countryName}
+                  onChoose={choose}
+                />
+              </div>
             ) : null}
           </div>
         </section>

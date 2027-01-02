@@ -24,7 +24,8 @@
     "show": "Nîşan bide",
     "hide": "Veşêre",
     "open": "Veke",
-    "backHome": "Vegere serûpelê"
+    "backHome": "Vegere serûpelê",
+    "removeNamed": "{{name}} rake"
   },
   "state": {
     "loading": "Tê barkirin…",
@@ -114,7 +115,24 @@
     "assistant_disabled": "Alîkar niha ne berdest e.",
     "assistant_sign_in_required": "Ji bo bikaranîna alîkar têkevin.",
     "assistant_daily_limit": "Hûn gihîştin hejmara pirsên îro. Sibê vegerin.",
-    "knowledge_duplicate": "Çavkaniyek bi tam heman nivîsê jixwe heye."
+    "knowledge_duplicate": "Çavkaniyek bi tam heman nivîsê jixwe heye.",
+    "watch_later_limit_reached": "Lîsteya we ya “Paşê temaşe bike” tije ye. Pêşî çend hêmanan rake.",
+    "too_many_rows": "Rûpela sereke jixwe bi qasî ku dikare beşan digire. Berî zêdekirina yeke din yekê jê bibe.",
+    "already_representative": "Ev hesab jixwe nûnertiya Fadaa Iqraa dike.",
+    "application_open": "Jixwe serlêdanek heye ku li benda bersivê ye.",
+    "not_representative": "Ev tenê ji bo nûnerên Fadaa Iqraa berdest e.",
+    "representative_suspended": "Xebata vî nûnerî hatiye rawestandin, loma niha tiştek nikare were guhertin.",
+    "country_not_assigned": "Ev welat ne yek ji welatên ku ji nûner re hatine destnîşankirin e.",
+    "submission_locked": "Tenê pêşnûme dikare were guhertin. Pêşî şandiyê ji nirxandinê paşve bistînin.",
+    "submission_not_in_review": "Tenê şandiyeke ku li benda nirxandinê ye dikare were paşvegirtin.",
+    "country_in_use": "Welat nikare were jêbirin ji ber ku naverok, kanal, profîl an nûner wî bi kar tînin. Li şûna wê wî veşêrin.",
+    "representative_role_missing": "Rola nûner li ser serverê tune ye. Bi rêveberê teknîkî re têkilî daynin.",
+    "playlist_limit_reached": "Hûn gihîştin hejmara herî zêde ya lîsteyên lêdanê. Pêşî yekê jê bibin.",
+    "playlist_full": "Ev lîsteya lêdanê tijî ye. Pêşî hin hêmanan rakin.",
+    "playlist_name_taken": "Jixwe lîsteyeke we ya lêdanê bi vî navî heye.",
+    "broadcast_not_upcoming": "Bîranîn tenê ji bo weşaneke ku hîn dest pê nekiriye dikare were danîn.",
+    "reminder_limit_reached": "Hûn gihîştin hejmara herî zêde ya bîranînan.",
+    "approval_required": "Divê ev hêman berî weşandinê ji aliyê nirxînerekî ve were pejirandin."
   },
   "validation": {
     "required": "Ev qad pêwîst e",
@@ -143,7 +161,10 @@
     "serverDuplicate": "Heman hêman ji carekê zêdetir xuya dike.",
     "link": "Rêyeke ku bi / dest pê dike an girêdaneke tam a ku bi http an https dest pê dike binivîse",
     "streamUrl": "Girêdaneke HLS (.m3u8), YouTube an Vimeo, an girêdaneke rasterast bo pelekî medyayê bi kar bîne.",
-    "mediaRequired": "Berî weşandinê tomarekê an girêdana wê zêde bike."
+    "mediaRequired": "Berî weşandinê tomarekê an girêdana wê zêde bike.",
+    "countryCode": "Koda du-tîpî ya welêt binivîsin, mînak EG",
+    "serverTaken": "Ev nirx jixwe tê bikaranîn. Yeke din hilbijêrin.",
+    "serverFixed": "Ev nirx piştî tomarkirinê nikare were guhertin."
   },
   "fields": {
     "name": "Nav",
@@ -200,7 +221,11 @@
     "logo": "Logo",
     "coverImage": "Wêneyê bergê",
     "thumbnail": "Wêneyê biçûk",
-    "avatar": "Wêneyê profîlê"
+    "avatar": "Wêneyê profîlê",
+    "duration": "Dem",
+    "noCountry": "Welat tune",
+    "city": "Bajar",
+    "verified": "Piştrastkirî"
   },
   "enums": {
     "contentType": {
@@ -217,7 +242,8 @@
       "Draft": "Pêşnûme",
       "InReview": "Di nirxandinê de",
       "Published": "Weşandî",
-      "Archived": "Arşîvkirî"
+      "Archived": "Arşîvkirî",
+      "Approved": "Hat pejirandin"
     },
     "rightsType": {
       "OriginalProduction": "Berhema resen",
@@ -259,6 +285,22 @@
       "Draft": "Pêşnûme",
       "Published": "Weşandî",
       "Archived": "Arşîvkirî"
+    },
+    "personType": {
+      "Scholar": "Alim",
+      "Reciter": "Qarî",
+      "Teacher": "Mamoste",
+      "Presenter": "Pêşkêşvan",
+      "Guest": "Mêvan"
+    },
+    "continent": {
+      "Africa": "Afrîka",
+      "Asia": "Asya",
+      "Europe": "Ewropa",
+      "NorthAmerica": "Amerîkaya Bakur",
+      "SouthAmerica": "Amerîkaya Başûr",
+      "Oceania": "Okyanûsya",
+      "Antarctica": "Antarktîka"
     }
   },
   "pagination": {
@@ -318,7 +360,76 @@
     "questions": "Pirs û bersiv",
     "emptyTitle": "Encamên lihevhatî tune ne",
     "emptyBody": "Peyvên din an hevokeke kurttir biceribîne.",
-    "startTitle": "Di platformê de bigere"
+    "startTitle": "Di platformê de bigere",
+    "suggestions": "Pêşniyarên lêgerînê",
+    "recent": "Lêgerînên dawî",
+    "trending": "Lêgerînên populer",
+    "searchFor": "Li “{{query}}” bigere",
+    "clearRecent": "Lêgerînên dawî paqij bike",
+    "forget": "“{{query}}” ji lêgerînên dawî rake",
+    "kinds": {
+      "Content": "Hêman",
+      "Series": "Rêzefîlm",
+      "Podcast": "Podkast",
+      "Station": "Kanal",
+      "Person": "Alim an pêşkêşvan",
+      "Country": "Welat",
+      "Course": "Kurs",
+      "Category": "Mijar",
+      "Broadcast": "Weşana zindî"
+    },
+    "broadcasts": "Weşanên zindî",
+    "allBroadcasts": "Hemû weşan",
+    "series": "Rêzefîlm",
+    "categories": "Mijar",
+    "more": "Zêdetir nîşan bide",
+    "corrected": "Encamên ji bo “{{query}}” tên nîşandan.",
+    "searchInstead": "Li şûna wê li “{{query}}” bigere",
+    "filters": {
+      "scope": "Li ku bigere",
+      "type": "Cureyê hêmanê",
+      "allTypes": "Hemû cure",
+      "duration": "Dem",
+      "anyDuration": "Her dirêjahî",
+      "period": "Weşandî",
+      "anyTime": "Her dem",
+      "quality": "Kalîteya vîdyoyê",
+      "anyQuality": "Her kalîte",
+      "language": "Ziman",
+      "anyLanguage": "Her ziman",
+      "country": "Welat",
+      "anyCountry": "Her welat",
+      "sort": "Rêz",
+      "clear": "Parzûnan paqij bike",
+      "contentOnly": "Parzûn ji bo vîdyo, deng û gotaran derbas dibin; dema parzûnek vekirî be encamên din tên veşartin."
+    },
+    "scopes": {
+      "All": "Hemû",
+      "Recorded": "Tomarkirî",
+      "Live": "Weşana zindî"
+    },
+    "durations": {
+      "Short": "Ji 5 deqîqeyan kêmtir",
+      "Medium": "5 heta 20 deqîqe",
+      "Long": "20 heta 60 deqîqe",
+      "Feature": "Ji saetekê zêdetir"
+    },
+    "periods": {
+      "1": "24 saetên dawî",
+      "7": "Vê hefteyê",
+      "30": "Vê mehê",
+      "365": "Îsal"
+    },
+    "qualities": {
+      "Hd": "HD (720p) an çêtir",
+      "FullHd": "Full HD (1080p) an çêtir",
+      "UltraHd": "4K"
+    },
+    "sorts": {
+      "Relevance": "Yên herî têkildar",
+      "Latest": "Yên herî nû",
+      "Popular": "Yên herî zêde hatine temaşekirin"
+    }
   },
   "translations": {
     "title": "Werger",
@@ -365,7 +476,8 @@
       "Content": "Vîdyo û ders",
       "Podcast": "Podkast",
       "Episode": "Beş",
-      "Station": "Kanal"
+      "Station": "Kanal",
+      "Series": "Rêzefîlm"
     },
     "followingTitle": "Tê şopandin",
     "followingSubtitle": "Kanalên ku hûn dişopînin û naveroka wan a herî nû.",
@@ -375,7 +487,30 @@
     "followedChannels": "Kanalên ku hûn dişopînin",
     "latestFromFollowed": "Yên herî nû ji van kanalan",
     "feedEmpty": "Van kanalan hê tiştek weşan nekiriye",
-    "followers": "Şopîner: {{formatted}}"
+    "followers": "Şopîner: {{formatted}}",
+    "watchLater": "Paşê temaşe bike",
+    "removeFromLater": "Ji “Paşê temaşe bike” rake",
+    "inWatchLater": "Ji bo paşê hat tomarkirin",
+    "savedForLater": "Li “Paşê temaşe bike” hat tomarkirin",
+    "removedFromLater": "Ji “Paşê temaşe bike” hat rakirin",
+    "watchLaterTitle": "Paşê temaşe bike",
+    "watchLaterSubtitle": "Tiştên ku we tomar kirine da ku dema wextê we hebe temaşe bikin.",
+    "watchLaterEmpty": "Hêj tiştek ji bo paşê nehatiye tomarkirin",
+    "watchLaterEmptyHint": "Ji bo ku li vir bimîne, li ser her vîdyo an dersekê saetê bitikîne.",
+    "watchedShare": "Hat temaşekirin: {{formatted}}%",
+    "historyTitle": "Dîroka temaşekirinê",
+    "historySubtitle": "Tiştên ku we temaşe kirine, yên herî nû pêşî. Hêmanekê vekin da ku ji cihê ku hûn lê sekinîn bidomînin.",
+    "historyEmpty": "Hîn tiştek nehatiye temaşekirin",
+    "historyEmptyHint": "Vîdyoyên ku hûn dest pê dikin li vir xuya dibin, da ku hûn paşê temaşekirina wan bidomînin.",
+    "historyRemove": "Rake",
+    "historyRemoved": "Ji dîroka temaşekirina we hat rakirin",
+    "historyClear": "Dîrokê paqij bike",
+    "historyClearBody": "Hemû dîroka temaşekirina we were paqijkirin? Cihên ku hûn lê sekinîne jî tên jibîrkirin.",
+    "historyCleared": "Dîroka temaşekirina we hat paqijkirin",
+    "watchedFully": "Heta dawiyê hat temaşekirin di",
+    "watchedOn": "Hat temaşekirin di",
+    "followedPerson": "Hûn niha vê profîlê dişopînin",
+    "unfollowedPerson": "Hûn êdî vê profîlê naşopînin"
   },
   "prayer": {
     "title": "Demên nimêjê",
@@ -444,7 +579,8 @@
       "sound": {
         "blocked": "Gerokê deng asteng kir. Dîsa bişkokê bitikînin.",
         "failed": "Deng li ser vê amûrê nehat lêdan."
-      }
+      },
+      "countryCities": "Bajarên {{country}}"
     },
     "methods": {
       "MuslimWorldLeague": "Yekîtiya Cîhana Îslamê",
@@ -516,5 +652,82 @@
     "deleteBody": "Tiştê ku tê jêbirin nayê vegerandin.",
     "deleted": "Axaftin hat jêbirin",
     "deletedAll": "Hemû axaftin hatin jêbirin"
+  },
+  "announcement": {
+    "label": "Daxuyanî",
+    "beta": "Beta",
+    "feedback": "Nêrîna xwe bişîne",
+    "dismiss": "Daxuyaniyê bigire",
+    "feedbackTitle": "Nêrîna we",
+    "feedbackHint": "Ji me re bêje ka we çi eciband, çi nexebitî û hûn dixwazin çi bibînin.",
+    "category": "Cureyê nêrînê",
+    "categories": {
+      "Suggestion": "Pêşniyar",
+      "Problem": "Pirsgirêk",
+      "Content": "Derbarê naverokê de",
+      "Other": "Tiştekî din"
+    },
+    "message": "Peyama we",
+    "messageTooShort": "Herî kêm {{formatted}} tîpan binivîse.",
+    "email": "Navnîşana e-nameyê ji bo bersivê (vebijarkî)",
+    "emailHint": "Tenê ji bo bersivdana vê peyamê tê bikaranîn.",
+    "thanks": "Spas. Nêrîna we hat wergirtin.",
+    "thanksHint": "Em her peyamê dixwînin û ji bo başkirina platformê bi kar tînin."
+  },
+  "countryNames": {
+    "PS": "Filistîn"
+  },
+  "badges": {
+    "verified": "Piştrastkirî",
+    "verifiedChannel": "Kanala piştrastkirî",
+    "representative": "Nûnerê fermî"
+  },
+  "playlists": {
+    "save": "Di lîsteyeke lêdanê de tomar bike",
+    "listLabel": "Lîsteyên min ên lêdanê",
+    "none": "Hîn lîsteyên we yên lêdanê tune ne. Ya yekem li jêr çêbikin.",
+    "newName": "Navê lîsteyeke lêdanê ya nû",
+    "createAndAdd": "Çêbike û zêde bike",
+    "create": "Lîsteya lêdanê ya nû",
+    "created": "Lîsteya lêdanê hat çêkirin",
+    "renamed": "Navê lîsteya lêdanê hat guhertin",
+    "deleted": "Lîsteya lêdanê hat jêbirin",
+    "added": "Li “{{name}}” hat zêdekirin",
+    "removed": "Ji “{{name}}” hat rakirin",
+    "itemRemoved": "Ji lîsteya lêdanê hat rakirin",
+    "itemCount": "Hêman: {{formatted}}",
+    "manage": "Lîsteyên min ên lêdanê bi rê ve bibe"
+  },
+  "notifications": {
+    "markAllRead": "Hemûyan wekî xwendî nîşan bike",
+    "allRead": "Hemû agahdarî wekî xwendî hatin nîşankirin",
+    "deleted": "Agahdarî hat jêbirin",
+    "readDeleted": "Agahdariyên ku we xwendine hatin jêbirin",
+    "empty": "Hîn agahdarî tune ne",
+    "viewAll": "Hemû agahdariyan bibîne",
+    "unread": "Nexwendî",
+    "remind": "Bi bîra min bixe",
+    "reminderOn": "Bîranîn hat danîn",
+    "removeReminder": "Bîranînê rake",
+    "reminderSet": "Dema weşan dest pê bike hûn ê werin agahdarkirin",
+    "reminderRemoved": "Bîranîn hat rakirin",
+    "kinds": {
+      "NewEpisode": "Beşa nû",
+      "ChannelContent": "Nû li kanaleke ku hûn dişopînin",
+      "PersonContent": "Nû ji alimekî ku hûn dişopînin",
+      "LiveScheduled": "Weşana zindî ya pêş",
+      "LiveStarted": "Niha zindî",
+      "NewDocumentary": "Belgefîlma nû",
+      "Announcement": "Daxuyanî",
+      "ApplicationUpdate": "Serlêdana nûnertiyê"
+    },
+    "application": {
+      "Pending": "Serlêdana we hat wergirtin",
+      "UnderReview": "Serlêdana we tê nirxandin",
+      "Approved": "Serlêdana we hat pejirandin",
+      "Rejected": "Serlêdana we nehat qebûlkirin",
+      "Suspended": "Serlêdana we hat sekinandin",
+      "other": "Serlêdana we hat nûkirin"
+    }
   }
 }

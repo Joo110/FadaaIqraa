@@ -30,6 +30,9 @@ export interface StationSummary {
   subchannelCount: number;
   /** How many members follow the channel. */
   followersCount: number;
+  countryCode?: string | null;
+  /** The channel is run or confirmed by the platform itself. */
+  isVerified?: boolean;
 }
 
 export type SocialPlatform = 'Website' | 'YouTube' | 'X' | 'Facebook' | 'Instagram' | 'Telegram' | 'WhatsApp' | 'TikTok';
@@ -90,6 +93,8 @@ export interface StationDetails {
   followersCount: number;
   /** Codes of the languages the published content is in. */
   languages: string[];
+  countryCode?: string | null;
+  isVerified?: boolean;
 }
 
 export interface StationCategory {
@@ -117,6 +122,7 @@ export interface StationListQuery extends PagedQuery {
   parentSlug?: string;
   /** Leaves subchannels out: they are reached from the page of their main channel. */
   topLevelOnly?: boolean;
+  country?: string;
 }
 
 export interface AdminStation {
@@ -151,6 +157,8 @@ export interface AdminStation {
   updatedAt: string | null;
   /** Every language other than Arabic, English included. */
   translations: ProfileTranslation[];
+  countryCode?: string | null;
+  isVerified?: boolean;
 }
 
 export interface AdminStationListQuery extends PagedQuery {
@@ -162,6 +170,7 @@ export interface AdminStationListQuery extends PagedQuery {
   topLevelOnly?: boolean;
   sortBy?: 'number' | 'name' | 'nameAr' | 'createdAt' | 'displayOrder';
   sortDirection?: SortDirection;
+  country?: string;
 }
 
 export interface SaveStationRequest {
@@ -183,6 +192,8 @@ export interface SaveStationRequest {
   parentStationId: string | null;
   /** The complete set of links: a platform that is left out is removed. */
   links: StationLink[];
+  countryCode?: string | null;
+  isVerified?: boolean;
 }
 
 export interface StationOrderItem {

@@ -1,0 +1,121 @@
+{
+  "library": {
+    "title": "Maktabaddayda",
+    "subtitle": "Wax kasta oo aad kaydisay, aad raacdo iyo kuwa aad bilowday, hal meel.",
+    "shelvesLabel": "Waxa ku jira maktabaddayda",
+    "shelves": {
+      "inProgress": "Socda",
+      "watchLater": "Daawo goor dambe",
+      "favorites": "Kuwa la jecel yahay",
+      "playlists": "Liisaska daawashada",
+      "history": "Waa la daawaday",
+      "following": "Kanaallada la raaco",
+      "people": "Culimada la raaco"
+    },
+    "empty": "Maktabaddaadu waa madhan tahay",
+    "emptyHint": "Shay kaydi, kanaal raac ama daawasho bilow, halkan ayuuna ka soo muuqan doonaa.",
+    "continueWatching": "Sii wad daawashada",
+    "recommended": "Laguu soo jeediyey",
+    "recommendedHint": "Waxaa laga doortay waxa aad raacdo, daawato iyo kuwa aad mawduuc ahaan u dooratay."
+  },
+  "playlists": {
+    "title": "Liisaskayga daawashada",
+    "subtitle": "Liisas gaar ah oo aad adigu habayso. Adiga oo keliya ayaa arki kara.",
+    "empty": "Weli liis-daawasho ma jiro",
+    "emptyHint": "Samee liis-daawasho, ka dibna ku dar muuqaallo iyo muxaadarooyin boggooda.",
+    "name": "Magaca liis-daawashada",
+    "nameHint": "Magac aadan horay ugu isticmaalin liis-daawasho kale.",
+    "rename": "Magac beddel",
+    "delete": "Tirtir liis-daawashada",
+    "deleteBody": "Ma la tirtiraa liis-daawashada “{{name}}”? Shayada laftooda lama tirtiro.",
+    "noItems": "Liis-daawashadani waa madhan tahay",
+    "noItemsHint": "Fur muuqaal ama muxaadaro oo riix “Ku kaydi liis-daawasho”.",
+    "position": "Lam. {{formatted}}",
+    "moveUp": "Kor u dhaqaaji",
+    "moveDown": "Hoos u dhaqaaji",
+    "removeItem": "Ka saar liis-daawashada"
+  },
+  "recommendations": {
+    "title": "Laguu soo jeediyey",
+    "subtitle": "Shay kastaa wuxuu sheegaa sababta loo soo jeediyey. Xeerarku waa fudud yihiin adiguna waad maamushaa.",
+    "manage": "Doorbidyada soo jeedinta",
+    "empty": "Weli wax la soo jeediyo ma jiraan",
+    "emptyHint": "Raac kanaallo ama culimo, ama mawduucyo ka dooro doorbidyadaada."
+  },
+  "preferences": {
+    "title": "Doorbidyada",
+    "subtitle": "Dooro waxa laguu soo jeediyo iyo ogeysiisyada aad hesho.",
+    "recommendations": "Soo jeedinno",
+    "recommendationsHint": "Soo jeedinnadu waxay raacaan xeerar go'an: waxa aad raacdo, mawduucyada aad doorato, luqadahaaga, dalkaaga iyo, haddii aad oggolaato, wixii aad daawatay.",
+    "languages": "Luqadaha nuxurka",
+    "languagesHint": "Soo jeedi nuxur luqadahan ku qoran. Midna ha dooran si aad u hesho luqadaha oo dhan. Ilaa {{formatted}}.",
+    "topics": "Mawduucyo",
+    "topicsHint": "Mawduucyada aad rabto inaad wax badan ka aragto. Ilaa {{formatted}}.",
+    "country": "Waddan",
+    "countryHint": "Nuxurka dalkaaga ayaa laguu soo jeediyaa. Doorashadan isla markiiba waa la kaydiyaa.",
+    "noCountry": "Dal ma leh",
+    "useHistory": "Isticmaal wixii aan daawaday",
+    "useHistoryHint": "Soo jeedi shayo la mid ah kuwii aad daawatay. Dami si taariikhdaada daawashada aan loogu isticmaalin soo jeedinnada.",
+    "saveRecommendations": "Kaydi doorbidyada soo jeedinta",
+    "seeRecommendations": "Eeg soo jeedinnadayda",
+    "notifications": "Ogeysiisyo",
+    "notificationsHint": "Waxaa lagaa ogeysiiyaa oo keliya waxa aad halkan ka shido.",
+    "kinds": "Iga ogeysii",
+    "notify": {
+      "series": {
+        "label": "Qaybo cusub",
+        "hint": "Taxaneyaasha aad kaydisay."
+      },
+      "channels": {
+        "label": "Nuxur cusub oo kanaallada ka yimid",
+        "hint": "Kanaallada aad raacdo."
+      },
+      "people": {
+        "label": "Nuxur cusub oo culimada ka yimid",
+        "hint": "Culimada iyo soo jeediyeyaasha aad raacdo."
+      },
+      "reminders": {
+        "label": "Xusuusinta baahinta",
+        "hint": "Marka baahin aad codsatay in lagu xusuusiyo bilaabato."
+      },
+      "allLive": {
+        "label": "Baahin kasta oo toos ah",
+        "hint": "Marka baahin kasta la qorsheeyo ama ay bilaabato."
+      },
+      "documentaries": {
+        "label": "Dokumentariyaal cusub",
+        "hint": "Mar kasta oo dokumentari la daabaco."
+      },
+      "announcements": {
+        "label": "Bayaannada madasha",
+        "hint": "Warar muhiim ah oo ka yimid Fadaa Iqraa."
+      },
+      "applications": {
+        "label": "Codsiga wakiilnimada",
+        "hint": "Marka laga jawaabo codsigaaga wakiilnimada Fadaa Iqraa."
+      }
+    },
+    "delivery": "Sida ay ii soo gaaraan",
+    "email": {
+      "label": "Sidoo kale iimayl",
+      "hint": "Iimayl gaaban oo ogeysiis kasta ah, loona diro cinwaanka akoonkaaga.",
+      "unavailable": "Ogeysiisyada iimaylka weli lagama heli karo madashan."
+    },
+    "inAppNote": "Ogeysiisyadu had iyo jeer waxay ka soo muuqdaan gambaleelka hoostiisa ee bogga korkiisa.",
+    "saveNotifications": "Kaydi doorbidyada ogeysiiska"
+  },
+  "notifications": {
+    "title": "Ogeysiisyo",
+    "subtitle": "Warar ku saabsan waxa aad raacdo, aad kaydisay iyo waxa aad codsatay in lagu xusuusiyo.",
+    "tabs": {
+      "all": "Dhammaan",
+      "unread": "Aan la akhrin"
+    },
+    "markRead": "Ku calaamadee in la akhriyey",
+    "deleteRead": "Tirtir ogeysiisyada la akhriyey",
+    "deleteReadBody": "Ma la tirtiraa dhammaan ogeysiisyada aad akhriday? Kuwa aan la akhrin waa la hayaa.",
+    "settings": "Doorbidyada ogeysiiska",
+    "noUnread": "Wax walba waad akhriday",
+    "emptyHint": "Raac kanaal ama caalim, kaydi taxane ama u deji xusuusin baahin si halkan lagaaga ogeysiiyo."
+  }
+}

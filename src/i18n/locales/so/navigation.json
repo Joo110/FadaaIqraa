@@ -14,7 +14,21 @@
     "children": "Carruur",
     "events": "Munaasabado",
     "search": "Raadi",
-    "podcasts": "Podkaast"
+    "podcasts": "Podkaast",
+    "discover": "Sahami",
+    "documentaries": "Dokumentariyaal",
+    "knowledge": "Aqoonta Islaamka",
+    "channels": "Kanaallo",
+    "myLibrary": "Maktabaddayda",
+    "more": "Wax dheeraad ah",
+    "series": "Taxaneyaal",
+    "countries": "Dalal",
+    "scholars": "Culimo iyo soo jeediyeyaal",
+    "representatives": "Wakiillo",
+    "world": "Adduunka oo dhan",
+    "hajj": "Xajka iyo Cumrada",
+    "family": "Carruurta iyo qoyska",
+    "ramadan": "Ramadaan"
   },
   "account": {
     "login": "Soo gal",
@@ -25,7 +39,15 @@
     "logout": "Ka bax",
     "viewSite": "Eeg degelka",
     "favorites": "Kuwa aan jeclahay",
-    "following": "Waad raacdaa"
+    "following": "Waad raacdaa",
+    "watchLater": "Daawo goor dambe",
+    "history": "Taariikhda daawashada",
+    "representative": "Goobta shaqada ee wakiilka",
+    "people": "Culimada aan raaco",
+    "library": "Dulmarka maktabadda",
+    "playlists": "Liisaskayga daawashada",
+    "notifications": "Ogeysiisyo",
+    "preferences": "Doorbidyada"
   },
   "footer": {
     "about": "Hal madal oo isu keenta baahin toos ah, daawasho markaad rabto, kanaallo maqal ah, akadeemiyado iyo maktabado dijitaal ah.",
@@ -34,5 +56,93 @@
     "contact": "Nala soo xiriir",
     "follow": "Na raac",
     "rights": "Xuquuqda oo dhan way dhawran tahay"
+  },
+  "menu": {
+    "discover": {
+      "title": "Dhammaan nuxurka",
+      "hint": "Wax walba ku baadh nooc, qayb iyo luqad"
+    },
+    "watch": {
+      "hint": "Muuqaallo iyo barnaamijyo muuqaal ah"
+    },
+    "listen": {
+      "hint": "Muxaadarooyin cod ah iyo tilaawooyin"
+    },
+    "events": {
+      "hint": "Shirar, koorsooyin iyo munaasabado"
+    },
+    "children": {
+      "hint": "Nuxur ammaan u ah daawadayaasha yaryar"
+    },
+    "sunnah": {
+      "hint": "Kanaalka Sunnada Nebiga"
+    },
+    "academies": {
+      "hint": "Akadeemiyado takhasus leh iyo barnaamijyadooda"
+    },
+    "learn": {
+      "hint": "Koorsooyin leh casharro tallaabo tallaabo loo raaco"
+    },
+    "library": {
+      "hint": "Maqaallo iyo buugaag la akhriyo"
+    },
+    "questions": {
+      "hint": "Weydii, oo akhri su’aalaha laga jawaabay"
+    },
+    "favorites": {
+      "hint": "Wax kasta oo aad kaydisay"
+    },
+    "watchLater": {
+      "hint": "Waxa aad dhinac u dhigtay goor dambe"
+    },
+    "following": {
+      "hint": "Kanaallada aad raacdo iyo waxa ku cusub"
+    },
+    "myCourses": {
+      "hint": "Koorsooyinka aad isku qortay"
+    },
+    "myQuestions": {
+      "hint": "Su’aalaha aad weydiisay"
+    },
+    "series": {
+      "hint": "Taxaneyaal iyo barnaamijyo, qayb qayb"
+    },
+    "history": {
+      "hint": "Wixii aad daawatay iyo halkii aad ku joogsatay"
+    },
+    "countries": {
+      "hint": "Bog dal kasta leeyahay: nuxurkiisa, culimadiisa iyo kanaalladiisa"
+    },
+    "scholars": {
+      "hint": "Culimo, qaariyaal, macallimiin iyo soo jeediyeyaal"
+    },
+    "representatives": {
+      "hint": "Dadka Fadaa Iqraa uga wakiilka ah dalalkooda"
+    },
+    "people": {
+      "hint": "Culimada iyo soo jeediyeyaasha aad raacdo"
+    },
+    "libraryHome": {
+      "hint": "Wax kasta oo aad haysato, hal eegmo"
+    },
+    "playlists": {
+      "hint": "Liisas gaar ah oo aad adigu habayso"
+    },
+    "hajj": {
+      "hint": "Hagid iyo tebin loogu talagalay xujayda"
+    },
+    "family": {
+      "hint": "Loo doortay carruurta iyo qoyska"
+    },
+    "ramadan": {
+      "hint": "Barnaamijyada bisha barakaysan"
+    },
+    "knowledgeHub": {
+      "title": "Muxaadarooyin iyo casharro",
+      "hint": "Aqoonta Islaamka mawduuc iyo caalim ahaan"
+    }
+  },
+  "bottomBar": {
+    "label": "Hagid degdeg ah"
   }
 }

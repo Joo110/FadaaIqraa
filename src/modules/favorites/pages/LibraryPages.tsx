@@ -1,19 +1,21 @@
-import { Heart, Rss } from 'lucide-react';
+import { Clock, Heart, History, Rss, Trash2, X } from 'lucide-react';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { ContentCard, ContentGrid } from '@/modules/content/components/ContentCard';
 import { EpisodeCard, PodcastCard } from '@/modules/podcasts/components/PodcastCards';
+import { SeriesCard } from '@/modules/series/components/SeriesCard';
 import { StationCard, StationGrid } from '@/modules/stations/components/StationCard';
 import { PageHero } from '@/shared/components/PageHero';
 import { QueryState } from '@/shared/components/QueryState';
 import { Seo } from '@/shared/components/Seo';
-import { EmptyState, LinkButton, Pagination, SectionHeading, Tabs } from '@/shared/ui';
+import { useFormatters } from '@/shared/hooks/useFormatters';
+import { Button, ConfirmDialog, EmptyState, LinkButton, Pagination, SectionHeading, Tabs } from '@/shared/ui';
 import type { TabItem } from '@/shared/ui';
 import { cardItemClasses, cardListClasses } from '@/shared/ui/cardList';
 
-import { useFavorites, useFollowing, useFollowingFeed } from '../hooks/useLibrary';
-import type { FavoriteItem, FavoriteType } from '../types/favorites.types';
+import { useFavorites, useFollowing, useFollowingFeed, useForgetWatched, useWatchHistory, useWatchLaterList } from '../hooks/useLibrary';
+import type { FavoriteItem, FavoriteType, WatchItem } from '../types/favorites.types';
 import { FAVORITE_TYPES } from '../types/favorites.types';
 
 type FavoriteTab = 'All' | FavoriteType;
@@ -31,6 +33,10 @@ function FavoriteCard({ item }: { item: FavoriteItem }) {
 
   if (item.episode) {
     return <EpisodeCard episode={item.episode} />;
+  }
+
+  if (item.series) {
+    return <SeriesCard series={item.series} shape="wide" />;
   }
 
   return item.station ? <StationCard station={item.station} tone="light" /> : null;
@@ -152,6 +158,151 @@ export function FollowingPage() {
           )}
         </QueryState>
       </div>
+    </>
+  );
+}
+
+/** What the member saved to watch later, newest first. */
+export function WatchLaterPage() {
+  const { t } = useTranslation(['common', 'navigation']);
+  const [page, setPage] = useState(1);
+  const saved = useWatchLaterList({ page, pageSize: PAGE_SIZE });
+
+  return (
+    <>
+      <Seo title={t('library.watchLaterTitle')} noIndex />
+      <PageHero
+        title={t('library.watchLaterTitle')}
+        subtitle={t('library.watchLaterSubtitle')}
+        breadcrumbs={[{ label: t('navigation:account.profile'), to: '/account' }, { label: t('library.watchLaterTitle') }]}
+      />
+      <div className="container-page py-10 sm:py-14">
+        <QueryState
+          query={saved}
+          isEmpty={(data) => data.items.length === 0}
+          empty={
+            <EmptyState
+              icon={<Clock aria-hidden="true" className="size-10" />}
+              title={t('library.watchLaterEmpty')}
+              description={t('library.watchLaterEmptyHint')}
+              action={
+                <LinkButton to="/discover" variant="primary">
+                  {t('library.browse')}
+                </LinkButton>
+              }
+            />
+          }
+        >
+          {(data) => (
+            <>
+              <ContentGrid items={data.items} />
+              <Pagination page={data.page} totalPages={data.totalPages} totalCount={data.totalCount} onPageChange={setPage} className="mt-10" />
+            </>
+          )}
+        </QueryState>
+      </div>
+    </>
+  );
+}
+
+function WatchedCard({ item, onForget, forgetting }: { item: WatchItem; onForget: () => void; forgetting: boolean }) {
+  const { t } = useTranslation('common');
+  const format = useFormatters();
+
+  return (
+    <div className="flex h-full flex-col gap-2">
+      <div className="min-h-0 flex-1">
+        <ContentCard item={item.content} progress={item.isCompleted ? null : item} />
+      </div>
+      <div className="flex items-center justify-between gap-3 px-1 text-sm font-medium text-ink-muted">
+        <span>
+          {item.isCompleted ? t('library.watchedFully') : t('library.watchedOn')} <bdi>{format.date(item.watchedAt)}</bdi>
+        </span>
+        <button
+          type="button"
+          disabled={forgetting}
+          onClick={onForget}
+          aria-label={`${t('library.historyRemove')}: ${item.content.title}`}
+          className="inline-flex items-center gap-1 rounded-full px-2 py-1 font-semibold text-ink-muted hover:bg-mist hover:text-danger disabled:opacity-60"
+        >
+          <X aria-hidden="true" className="size-4" />
+          {t('library.historyRemove')}
+        </button>
+      </div>
+    </div>
+  );
+}
+
+/** What the member watched, most recent first, with the place they stopped at. They can take items out or clear it all. */
+export function WatchHistoryPage() {
+  const { t } = useTranslation(['common', 'navigation']);
+  const [page, setPage] = useState(1);
+  const [clearing, setClearing] = useState(false);
+  const history = useWatchHistory(page);
+  const forget = useForgetWatched();
+
+  return (
+    <>
+      <Seo title={t('library.historyTitle')} noIndex />
+      <PageHero
+        title={t('library.historyTitle')}
+        subtitle={t('library.historySubtitle')}
+        breadcrumbs={[{ label: t('navigation:account.profile'), to: '/account' }, { label: t('library.historyTitle') }]}
+        actions={
+          history.data && history.data.items.length > 0 ? (
+            <Button variant="outlineLight" icon={<Trash2 aria-hidden="true" className="size-5" />} onClick={() => setClearing(true)}>
+              {t('library.historyClear')}
+            </Button>
+          ) : undefined
+        }
+      />
+      <div className="container-page py-10 sm:py-14">
+        <QueryState
+          query={history}
+          isEmpty={(data) => data.items.length === 0}
+          empty={
+            <EmptyState
+              icon={<History aria-hidden="true" className="size-10" />}
+              title={t('library.historyEmpty')}
+              description={t('library.historyEmptyHint')}
+              action={
+                <LinkButton to="/discover" variant="primary">
+                  {t('library.browse')}
+                </LinkButton>
+              }
+            />
+          }
+        >
+          {(data) => (
+            <>
+              <ul className={cardListClasses({ rail: false })}>
+                {data.items.map((item) => (
+                  <li key={item.content.id} className={cardItemClasses({ rail: false })}>
+                    <WatchedCard item={item} forgetting={forget.isPending} onForget={() => forget.mutate(item.content.id)} />
+                  </li>
+                ))}
+              </ul>
+              <Pagination page={data.page} totalPages={data.totalPages} totalCount={data.totalCount} onPageChange={setPage} className="mt-10" />
+            </>
+          )}
+        </QueryState>
+      </div>
+      <ConfirmDialog
+        open={clearing}
+        title={t('library.historyClear')}
+        body={t('library.historyClearBody')}
+        confirmLabel={t('library.historyClear')}
+        loading={forget.isPending}
+        onCancel={() => setClearing(false)}
+        onConfirm={() =>
+          forget.mutate(null, {
+            onSettled: () => {
+              setClearing(false);
+              setPage(1);
+            },
+          })
+        }
+      />
     </>
   );
 }

@@ -34,7 +34,8 @@
     "endedBody": "এর কোনো রেকর্ডিং পাওয়া যায় না।",
     "recordingTitle": "সম্প্রচারের রেকর্ডিং",
     "openEpisode": "পডকাস্টের পর্বটি খুলুন",
-    "noBroadcasts": "এই মুহূর্তে কোনো সম্প্রচার নির্ধারিত নেই"
+    "noBroadcasts": "এই মুহূর্তে কোনো সম্প্রচার নির্ধারিত নেই",
+    "backToLive": "সরাসরি সম্প্রচারে ফিরুন"
   },
   "events": {
     "title": "অনুষ্ঠান",
@@ -51,7 +52,49 @@
     "unavailableTitle": "মিডিয়া পাওয়া যাচ্ছে না",
     "unavailableBody": "এই কনটেন্টের জন্য এখনো চালানোর কোনো উৎস যোগ করা হয়নি।",
     "errorBody": "এই উৎসটি ব্রাউজারে চালানো যায়নি।",
-    "openSource": "উৎস খুলুন"
+    "openSource": "উৎস খুলুন",
+    "videoTitle": "ভিডিও প্লেয়ার: {{title}}",
+    "loading": "ভিডিও লোড হচ্ছে…",
+    "replay": "আবার দেখুন",
+    "back": "{{seconds}} সেকেন্ড পেছনে",
+    "forward": "{{seconds}} সেকেন্ড সামনে",
+    "volume": "শব্দের মাত্রা",
+    "timeOf": "{{total}}টির মধ্যে {{current}}",
+    "captions": "সাবটাইটেল",
+    "captionsOff": "বন্ধ",
+    "settings": "সেটিংস",
+    "speedNormal": "স্বাভাবিক",
+    "quality": "মান",
+    "qualityAuto": "স্বয়ংক্রিয়",
+    "qualityAutoNow": "স্বয়ংক্রিয় ({{quality}})",
+    "audio": "অডিওর ভাষা",
+    "autoplayNext": "পরের পর্ব নিজে থেকেই চালান",
+    "pictureInPicture": "ছবির ভেতরে ছবি",
+    "theatre": "চওড়া দৃশ্য",
+    "fullscreen": "পূর্ণ পর্দা",
+    "exitFullscreen": "পূর্ণ পর্দা থেকে বের হন",
+    "previousEpisode": "আগের পর্ব",
+    "nextEpisode": "পরের পর্ব",
+    "resumed": "এখান থেকে আবার শুরু:",
+    "startOver": "শুরু থেকে চালান",
+    "upNext": "এরপর",
+    "nextIn": "{{seconds}}-এ শুরু হবে",
+    "playNext": "এখনই চালান",
+    "stoppedTitle": "ভিডিও থেমে গেছে",
+    "stoppedBody": "সংযোগ বিচ্ছিন্ন হয়েছে বা ভিডিওটি চালানো যায়নি। যেখানে থেমেছিল সেখান থেকে চালিয়ে যেতে আবার চেষ্টা করুন।",
+    "shortcuts": {
+      "title": "কিবোর্ড শর্টকাট",
+      "playPause": "চালান বা থামান",
+      "seek": "{{seconds}} সেকেন্ড পেছনে বা সামনে",
+      "volume": "শব্দ বাড়ান বা কমান",
+      "mute": "শব্দ চালু বা বন্ধ",
+      "fullscreen": "পূর্ণ পর্দা",
+      "theatre": "চওড়া দৃশ্য",
+      "captions": "সাবটাইটেল চালু বা বন্ধ",
+      "jump": "ভিডিওর দশ ভাগের এক ভাগে যান",
+      "speed": "ধীরে বা দ্রুত",
+      "episodes": "পরের বা আগের পর্ব"
+    }
   },
   "content": {
     "searchLabel": "কনটেন্টে খুঁজুন",
@@ -72,7 +115,16 @@
     "openFile": "ফাইল খুলুন",
     "fileUnavailable": "এই বিষয়ের জন্য এখনো কোনো ফাইল যোগ করা হয়নি।",
     "latestByType": "সর্বশেষ কনটেন্ট",
-    "featured": "বাছাই করা কনটেন্ট"
+    "featured": "বাছাই করা কনটেন্ট",
+    "activeFilters": "আপনি যে লিংক অনুসরণ করেছেন তার ঠিক করা ফিল্টার",
+    "onlyStation": "চ্যানেল: {{name}}",
+    "people": "অংশগ্রহণে",
+    "submittedBy": "প্রস্তুত করেছেন",
+    "warning": "সতর্কবার্তা",
+    "sourcesTitle": "উৎস ও সূত্র",
+    "references": "তথ্যসূত্র",
+    "source": "উৎস",
+    "surah": "সূরা {{name}}"
   },
   "podcasts": {
     "title": "পডকাস্ট",
@@ -177,5 +229,43 @@
       "replyMissing": "আপনি যে মন্তব্যের উত্তর দিচ্ছেন সেটি আর নেই।"
     },
     "notStarted": "সম্প্রচার শুরু হলে মন্তব্য খোলা হবে।"
+  },
+  "discover": {
+    "title": "আবিষ্কার করুন",
+    "subtitle": "পুরো ক্যাটালগ এক জায়গায়: একটি ধরন, বিভাগ বা ভাষা বেছে নিন।"
+  },
+  "series": {
+    "title": "সিরিজ ও অনুষ্ঠান",
+    "subtitle": "পর্ব ধরে ধরে দেখার মতো সিরিজ, প্রামাণ্যচিত্র ও অনুষ্ঠান।",
+    "searchLabel": "সিরিজে অনুসন্ধান করুন",
+    "kindLabel": "ধরন",
+    "allKinds": "সব ধরন",
+    "types": {
+      "Series": "সিরিজ",
+      "Documentary": "প্রামাণ্য সিরিজ",
+      "Program": "অনুষ্ঠান"
+    },
+    "empty": "এখনো কোনো সিরিজ প্রকাশিত হয়নি",
+    "emptyHint": "নিয়ন্ত্রণ প্যানেল থেকে প্রকাশ করা মাত্রই সিরিজ এখানে দেখা যায়।",
+    "seasonsCount": "সিজন: {{formatted}}",
+    "episodesCount": "পর্ব: {{formatted}}",
+    "episodes": "পর্বসমূহ",
+    "season": "সিজন",
+    "seasonNumber": "সিজন {{number}}",
+    "seasonEpisodes": "সিজন {{number}}-এর পর্ব",
+    "episodeLabel": "সিজন {{season}}, পর্ব {{episode}}",
+    "watchFirst": "প্রথম পর্ব দেখুন",
+    "continueEpisode": "চালিয়ে যান: সিজন {{season}}, পর্ব {{episode}}",
+    "nextEpisode": "পরেরটি: সিজন {{season}}, পর্ব {{episode}}",
+    "previousEpisode": "আগের পর্ব",
+    "nextEpisodeShort": "পরের পর্ব",
+    "nowPlaying": "এখন চলছে",
+    "watched": "দেখা হয়েছে",
+    "noEpisodes": "এই সিজনে এখনো কোনো পর্ব প্রকাশিত হয়নি",
+    "noEpisodesHint": "পর্বগুলো প্রকাশিত হলে এখানে দেখা যায়।",
+    "about": "সিরিজ সম্পর্কে",
+    "similar": "একই ধরনের সিরিজ",
+    "trailer": "ট্রেলার",
+    "trailerOf": "ট্রেলার: {{title}}"
   }
 }

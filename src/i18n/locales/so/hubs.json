@@ -1,0 +1,45 @@
+{
+  "quran": {
+    "title": "Qur’aanka Kariimka ah",
+    "subtitle": "Akhrisyo, tafsiir iyo casharro, suurad iyo qaari ahaan.",
+    "channel": "Kanaalka Qur’aanka"
+  },
+  "knowledge": {
+    "title": "Aqoonta Islaamka",
+    "subtitle": "Muxaadarooyin, casharro iyo barnaamijyo, mawduuc iyo caalim ahaan."
+  },
+  "hajj": {
+    "title": "Xajka iyo Cumrada",
+    "subtitle": "Hagid, casharro iyo tebin loogu talagalay xujayda."
+  },
+  "family": {
+    "title": "Carruurta iyo qoyska",
+    "subtitle": "Nuxur ay tifaftirayaashu u doorteen carruurta iyo qoyska oo dhan."
+  },
+  "ramadan": {
+    "title": "Ramadaan",
+    "subtitle": "Barnaamijyo iyo taxaneyaal loogu talagalay bisha barakaysan."
+  },
+  "surahs": {
+    "title": "Ku baadh suurad ahaan",
+    "hint": "Suuradaha leh akhrisyo ama casharro ku jira madasha.",
+    "search": "Raadi suurad",
+    "count": "Shayo: {{formatted}}",
+    "none": "Suurad u dhiganta ma jirto"
+  },
+  "surah": {
+    "title": "Suuradda {{name}}",
+    "subtitle": "Akhrisyo, tafsiir iyo casharro ku saabsan suuraddan.",
+    "number": "Suuradda {{formatted}} ee {{total}}",
+    "empty": "Weli waxba lagama daabicin suuraddan",
+    "previous": "Kii hore",
+    "next": "Kan xiga",
+    "all": "Dhammaan suuradaha"
+  },
+  "reciters": {
+    "title": "Qaariyaal"
+  },
+  "scholars": {
+    "title": "Culimo"
+  }
+}

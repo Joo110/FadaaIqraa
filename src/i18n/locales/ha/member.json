@@ -1,0 +1,121 @@
+{
+  "library": {
+    "title": "Laburarena",
+    "subtitle": "Duk abin da kuka adana, kuke bi kuma kuka fara kallo, a wuri ɗaya.",
+    "shelvesLabel": "Abin da laburarena ya ƙunsa",
+    "shelves": {
+      "inProgress": "Ana ci gaba",
+      "watchLater": "Kalla daga baya",
+      "favorites": "Waɗanda aka fi so",
+      "playlists": "Jerin kunnawa",
+      "history": "An kalla",
+      "following": "Tashoshin da ake bi",
+      "people": "Malaman da ake bi"
+    },
+    "empty": "Laburarenku babu komai a ciki",
+    "emptyHint": "Adana wani abu, bi wata tasha ko fara kallo, zai bayyana a nan.",
+    "continueWatching": "Ci gaba da kallo",
+    "recommended": "An ba ku shawara",
+    "recommendedHint": "An zaɓa daga abin da kuke bi, kuke kallo kuma kuka zaɓa a matsayin maudu'ai."
+  },
+  "playlists": {
+    "title": "Jerin kunnawa nawa",
+    "subtitle": "Jerin sirri da kuke tsarawa da kanku. Ku kaɗai ne kuke iya ganin su.",
+    "empty": "Babu jerin kunnawa tukuna",
+    "emptyHint": "Ƙirƙiri jerin kunnawa, sannan ku ƙara bidiyo da laccoci daga shafukansu.",
+    "name": "Sunan jerin kunnawa",
+    "nameHint": "Sunan da ba ku riga kun yi amfani da shi ga wani jerin kunnawa ba.",
+    "rename": "Sake suna",
+    "delete": "Goge jerin kunnawa",
+    "deleteBody": "A goge jerin kunnawa “{{name}}”? Ba a goge abubuwan da kansu ba.",
+    "noItems": "Wannan jerin kunnawa babu komai a ciki",
+    "noItemsHint": "Buɗe bidiyo ko lacca sannan ku danna “Adana a jerin kunnawa”.",
+    "position": "Na {{formatted}}",
+    "moveUp": "Matsa sama",
+    "moveDown": "Matsa ƙasa",
+    "removeItem": "Cire daga jerin kunnawa"
+  },
+  "recommendations": {
+    "title": "An ba ku shawara",
+    "subtitle": "Kowane abu yana faɗin dalilin da aka ba da shawararsa. Ƙa'idojin masu sauƙi ne kuma ku ne kuke sarrafa su.",
+    "manage": "Zaɓuɓɓukan shawarwari",
+    "empty": "Babu abin da za a ba da shawara tukuna",
+    "emptyHint": "Bi tashoshi ko malamai, ko zaɓi maudu'ai a zaɓuɓɓukanku."
+  },
+  "preferences": {
+    "title": "Zaɓuɓɓuka",
+    "subtitle": "Zaɓi abin da ake ba ku shawara da sanarwar da kuke karɓa.",
+    "recommendations": "Shawarwari",
+    "recommendationsHint": "Shawarwari suna bin ƙayyadaddun ƙa'idoji: abin da kuke bi, maudu'an da kuka zaɓa, harsunanku, ƙasarku da, idan kun yarda, abin da kuka kalla.",
+    "languages": "Harsunan abun ciki",
+    "languagesHint": "Ba da shawarar abun ciki a waɗannan harsunan. Kada ku zaɓi ko ɗaya domin dukkan harsuna. Har zuwa {{formatted}}.",
+    "topics": "Maudu'ai",
+    "topicsHint": "Maudu'an da kuke son ƙara gani. Har zuwa {{formatted}}.",
+    "country": "Ƙasa",
+    "countryHint": "Ana ba ku shawarar abun ciki daga ƙasarku. Ana adana wannan zaɓin nan take.",
+    "noCountry": "Babu ƙasa",
+    "useHistory": "Yi amfani da abin da na kalla",
+    "useHistoryHint": "A ba da shawarar abubuwa masu kama da waɗanda kuka kalla. Kashe shi don kada a yi amfani da tarihin kallonku a shawarwari.",
+    "saveRecommendations": "Adana zaɓuɓɓukan shawarwari",
+    "seeRecommendations": "Duba shawarwarina",
+    "notifications": "Sanarwowi",
+    "notificationsHint": "Ana sanar da ku ne kawai game da abin da kuka kunna a nan.",
+    "kinds": "Sanar da ni game da",
+    "notify": {
+      "series": {
+        "label": "Sababbin kashi",
+        "hint": "Na jerin shirye-shiryen da kuka adana."
+      },
+      "channels": {
+        "label": "Sabon abun ciki daga tashoshi",
+        "hint": "Daga tashoshin da kuke bi."
+      },
+      "people": {
+        "label": "Sabon abun ciki daga malamai",
+        "hint": "Daga malamai da masu gabatarwa da kuke bi."
+      },
+      "reminders": {
+        "label": "Tunatarwar shirye-shiryen kai tsaye",
+        "hint": "Lokacin da shirin kai tsaye da kuka nemi a tunatar da ku ya fara."
+      },
+      "allLive": {
+        "label": "Kowane shirin kai tsaye",
+        "hint": "Lokacin da aka tsara ko aka fara kowane shirin kai tsaye."
+      },
+      "documentaries": {
+        "label": "Sababbin fina-finan gaskiya",
+        "hint": "Duk lokacin da aka wallafa fim ɗin gaskiya."
+      },
+      "announcements": {
+        "label": "Shelolin dandali",
+        "hint": "Muhimman labarai daga Fadaa Iqraa."
+      },
+      "applications": {
+        "label": "Buƙatar zama wakili",
+        "hint": "Lokacin da aka amsa buƙatarku ta wakiltar Fadaa Iqraa."
+      }
+    },
+    "delivery": "Yadda suke isa gare ni",
+    "email": {
+      "label": "Ta imel ma",
+      "hint": "Gajeren imel ga kowace sanarwa, zuwa adireshin asusunku.",
+      "unavailable": "Sanarwar imel ba ta samuwa a wannan dandalin tukuna."
+    },
+    "inAppNote": "Sanarwa tana bayyana koyaushe a ƙarƙashin ƙararrawa a saman shafin.",
+    "saveNotifications": "Adana zaɓuɓɓukan sanarwa"
+  },
+  "notifications": {
+    "title": "Sanarwowi",
+    "subtitle": "Labarai game da abin da kuke bi, kuka adana kuma kuka nemi a tunatar da ku.",
+    "tabs": {
+      "all": "Duka",
+      "unread": "Ba a karanta ba"
+    },
+    "markRead": "Yi alamar an karanta",
+    "deleteRead": "Goge sanarwar da aka karanta",
+    "deleteReadBody": "A goge dukkan sanarwar da kuka karanta? Waɗanda ba a karanta ba za su kasance.",
+    "settings": "Zaɓuɓɓukan sanarwa",
+    "noUnread": "Kun karanta komai",
+    "emptyHint": "Bi tasha ko malami, adana jerin shiri ko saita tunatarwa ga shirin kai tsaye domin a sanar da ku a nan."
+  }
+}

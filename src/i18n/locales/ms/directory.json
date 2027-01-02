@@ -1,0 +1,207 @@
+{
+  "countries": {
+    "title": "Fadaa Iqraa di setiap negara",
+    "subtitle": "Setiap negara mempunyai halamannya sendiri: kandungan, ulama, saluran dan wakilnya.",
+    "searchLabel": "Cari negara",
+    "continentLabel": "Benua",
+    "allContinents": "Semua benua",
+    "sortLabel": "Susunan",
+    "sort": {
+      "Featured": "Pilihan dahulu",
+      "Name": "Mengikut nama",
+      "Content": "Kandungan terbanyak"
+    },
+    "withContentOnly": "Hanya negara yang mempunyai kandungan",
+    "featuredTitle": "Negara pilihan",
+    "allTitle": "Semua negara",
+    "count": "Negara: {{formatted}}",
+    "empty": "Tiada negara yang sepadan",
+    "card": {
+      "content": "Item: {{formatted}}",
+      "channels": "Saluran: {{formatted}}",
+      "people": "Ulama: {{formatted}}",
+      "representatives": "Wakil: {{formatted}}"
+    },
+    "mine": {
+      "label": "Negara anda",
+      "open": "Buka halamannya",
+      "forget": "Lupakan pilihan saya",
+      "choose": "Pilih negara anda",
+      "chooseHint": "Pilihan anda mendekatkan kandungan negara anda. Pilihan ini disimpan pada peranti ini, dan dalam akaun anda apabila anda log masuk.",
+      "suggest": "Adakah anda berada di {{country}}?",
+      "suggestHint": "Dicadangkan daripada tetapan bahasa pelayar anda. Tiada apa-apa dihantar dan lokasi anda tidak diminta.",
+      "accept": "Ya, jadikan negara saya",
+      "decline": "Bukan sekarang"
+    }
+  },
+  "country": {
+    "title": "Fadaa Iqraa {{country}}",
+    "description": "Kandungan, ulama, saluran dan wakil Fadaa Iqraa di {{country}}.",
+    "makeMine": "Jadikan negara saya",
+    "isMine": "Negara anda",
+    "announcement": "Pengumuman",
+    "about": "Perihal",
+    "languages": "Bahasa kandungannya",
+    "stats": {
+      "content": "Bahan diterbitkan",
+      "channels": "Saluran",
+      "people": "Ulama dan pengacara",
+      "representatives": "Wakil"
+    },
+    "statsTitle": "Negara dalam angka",
+    "sections": {
+      "representatives": "Wakil di {{country}}",
+      "channels": "Saluran",
+      "live": "Siaran langsung",
+      "content": "Kandungan dari {{country}}",
+      "series": "Siri dan dokumentari",
+      "podcasts": "Podcast",
+      "people": "Ulama dan pengacara",
+      "academies": "Institusi dan akademi"
+    },
+    "emptyTitle": "Belum ada apa-apa diterbitkan dari {{country}}",
+    "emptyBody": "Fadaa Iqraa mencari wakil di setiap negara. Anda boleh menjadi yang pertama di sini.",
+    "becomeRepresentative": "Menjadi wakil"
+  },
+  "people": {
+    "title": "Ulama dan pengacara",
+    "subtitle": "Ulama, qari, pengajar, pengacara dan tetamu yang muncul di Fadaa Iqraa.",
+    "searchLabel": "Cari mengikut nama atau pengkhususan",
+    "kindLabel": "Jenis",
+    "allKinds": "Semua orang",
+    "allCountries": "Semua negara",
+    "languageLabel": "Bertutur",
+    "allLanguages": "Mana-mana bahasa",
+    "verifiedOnly": "Profil disahkan sahaja",
+    "sortLabel": "Susunan",
+    "sort": {
+      "Featured": "Pilihan dahulu",
+      "Name": "Mengikut nama",
+      "Latest": "Terbaharu",
+      "Followers": "Paling ramai diikuti"
+    },
+    "empty": "Belum ada profil",
+    "emptyHint": "Profil muncul di sini apabila ditambah oleh penyunting.",
+    "card": {
+      "content": "Item: {{formatted}}"
+    },
+    "verifiedHint": "Disahkan oleh pentadbiran Fadaa Iqraa",
+    "about": "Biografi",
+    "noBio": "Biografi belum ditambah.",
+    "speaks": "Bahasa",
+    "channels": "Muncul dalam",
+    "work": "Kuliah dan kandungan",
+    "series": "Siri",
+    "podcasts": "Podcast",
+    "stats": {
+      "content": "Item",
+      "series": "Siri",
+      "podcasts": "Podcast"
+    },
+    "statsTitle": "Profil dalam angka",
+    "followed": {
+      "title": "Ulama yang saya ikuti",
+      "subtitle": "Profil yang anda ikuti, yang terbaharu dahulu.",
+      "empty": "Anda belum mengikuti sesiapa",
+      "emptyHint": "Buka direktori dan ikuti ulama yang karyanya ingin anda ikuti.",
+      "browse": "Buka direktori"
+    }
+  },
+  "representatives": {
+    "title": "Wakil Global Fadaa Iqraa",
+    "subtitle": "Orang yang mewakili Fadaa Iqraa di negara mereka dan mendekatkan mesejnya kepada komuniti mereka.",
+    "searchLabel": "Cari mengikut nama, bandar atau peranan",
+    "empty": "Belum ada wakil",
+    "emptyHint": "Wakil muncul di sini setelah dilantik oleh pentadbiran.",
+    "applyCta": "Mohon menjadi wakil",
+    "applyTeaser": "Adakah anda mahu mewakili Fadaa Iqraa di negara anda?",
+    "profile": {
+      "about": "Perihal",
+      "expertise": "Bidang kepakaran",
+      "responsibilities": "Tanggungjawab",
+      "contact": "Perhubungan",
+      "countries": "Negara",
+      "languages": "Bahasa",
+      "channels": "Saluran",
+      "content": "Kandungan yang diterbitkan",
+      "noBio": "Biografi belum ditambah."
+    },
+    "apply": {
+      "title": "Mohon untuk mewakili Fadaa Iqraa",
+      "subtitle": "Ceritakan tentang diri anda. Pentadbiran membaca dan menjawab setiap permohonan.",
+      "privacy": "Apa yang anda tulis di sini hanya dibaca oleh pentadbiran. Tiada satu pun muncul di halaman awam.",
+      "email": "E-mel untuk dihubungi",
+      "languages": "Bahasa yang anda tuturkan",
+      "background": "Latar belakang profesional",
+      "experience": "Pengalaman berkaitan",
+      "motivation": "Mengapa anda mahu mewakili Fadaa Iqraa?",
+      "contribution": "Apakah sumbangan yang anda cadangkan?",
+      "documents": "Pautan ke dokumen sokongan",
+      "documentsHint": "Pilihan: pautan ke CV atau folder dokumen.",
+      "send": "Hantar permohonan",
+      "sent": "Permohonan anda telah dihantar",
+      "withdraw": "Tarik balik permohonan",
+      "withdrawn": "Permohonan anda telah ditarik balik",
+      "withdrawConfirm": "Tarik balik permohonan anda? Anda boleh memohon semula kemudian.",
+      "statusTitle": "Permohonan anda",
+      "submittedAt": "Dihantar pada {{date}}",
+      "status": {
+        "Pending": "Menunggu semakan",
+        "UnderReview": "Sedang diteliti",
+        "Approved": "Diluluskan",
+        "Rejected": "Tidak diterima",
+        "Suspended": "Digantung"
+      },
+      "statusBody": {
+        "Pending": "Pentadbiran telah menerima permohonan anda dan akan membacanya.",
+        "UnderReview": "Pentadbiran sedang menyemak permohonan anda.",
+        "Approved": "Anda mewakili Fadaa Iqraa. Buka ruang kerja anda untuk menulis bagi negara-negara anda.",
+        "Rejected": "Permohonan ini tidak diterima. Anda boleh menghantar yang baharu.",
+        "Suspended": "Tugas anda sebagai wakil digantung. Hubungi pentadbiran untuk butiran."
+      },
+      "openWorkspace": "Buka ruang kerja saya"
+    },
+    "workspace": {
+      "title": "Ruang kerja wakil",
+      "subtitle": "Tulis untuk negara-negara yang anda wakili. Pentadbiran menyemak apa yang anda hantar dan menerbitkannya.",
+      "countries": "Negara anda",
+      "publicProfile": "Profil awam saya",
+      "new": "Draf baharu",
+      "edit": "Sunting draf",
+      "empty": "Anda belum menulis apa-apa",
+      "emptyHint": "Mulakan dengan satu draf. Draf kekal milik anda sehingga anda menghantarnya untuk semakan.",
+      "status": {
+        "Draft": "Draf",
+        "InReview": "Dalam semakan",
+        "Published": "Diterbitkan",
+        "Archived": "Diarkibkan",
+        "Approved": "Diluluskan"
+      },
+      "counts": {
+        "drafts": "Draf",
+        "inReview": "Dalam semakan",
+        "published": "Diterbitkan"
+      },
+      "submit": "Hantar untuk semakan",
+      "withdraw": "Tarik balik daripada semakan",
+      "view": "Lihat di laman",
+      "statusChanged": "Status telah dikemas kini",
+      "deleteConfirm": "Padam draf “{{name}}”? Draf tidak boleh dikembalikan.",
+      "suspended": "Tugas anda sebagai wakil digantung, maka buat masa ini tiada apa yang boleh diubah.",
+      "notRepresentative": "Halaman ini untuk wakil Fadaa Iqraa.",
+      "lockedHint": "Hantaran yang sedang disemak tidak boleh diubah. Tarik balik dahulu.",
+      "listLabel": "Hantaran anda",
+      "form": {
+        "kind": "Jenis",
+        "channel": "Saluran",
+        "channelHint": "Saluran tempat item diterbitkan. Pentadbiran boleh mengubahnya.",
+        "thumbnail": "Pautan gambar",
+        "media": "Pautan video atau audio",
+        "mediaHint": "Pautan ke YouTube, Vimeo atau fail media.",
+        "minutes": "Tempoh dalam minit",
+        "notice": "Draf kekal milik anda sehingga anda menghantarnya untuk semakan. Pentadbiran memutuskan apa yang diterbitkan."
+      },
+      "approvedHint": "Seorang penyemak telah meluluskan item ini. Ia menunggu untuk diterbitkan."
+    }
+  }
+}

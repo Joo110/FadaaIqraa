@@ -1,0 +1,45 @@
+{
+  "quran": {
+    "title": "Der Heilige Koran",
+    "subtitle": "Rezitationen, Tafsir und Lektionen, nach Sure und nach Rezitator.",
+    "channel": "Der Koran-Sender"
+  },
+  "knowledge": {
+    "title": "Islamisches Wissen",
+    "subtitle": "Vorträge, Lektionen und Sendungen, nach Thema und nach Gelehrtem."
+  },
+  "hajj": {
+    "title": "Hadsch und Umra",
+    "subtitle": "Anleitung, Lektionen und Berichte für Pilger."
+  },
+  "family": {
+    "title": "Kinder und Familie",
+    "subtitle": "Inhalte, die die Redaktion für Kinder und die ganze Familie ausgewählt hat."
+  },
+  "ramadan": {
+    "title": "Ramadan",
+    "subtitle": "Sendungen und Serien für den gesegneten Monat."
+  },
+  "surahs": {
+    "title": "Nach Sure durchsuchen",
+    "hint": "Die Suren, zu denen es auf der Plattform Rezitationen oder Lektionen gibt.",
+    "search": "Sure suchen",
+    "count": "Beiträge: {{formatted}}",
+    "none": "Keine passende Sure"
+  },
+  "surah": {
+    "title": "Sure {{name}}",
+    "subtitle": "Rezitationen, Tafsir und Lektionen zu dieser Sure.",
+    "number": "Sure {{formatted}} von {{total}}",
+    "empty": "Zu dieser Sure ist noch nichts veröffentlicht",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "all": "Alle Suren"
+  },
+  "reciters": {
+    "title": "Rezitatoren"
+  },
+  "scholars": {
+    "title": "Gelehrte"
+  }
+}

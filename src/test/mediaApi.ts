@@ -34,6 +34,14 @@ export function mediaAsset(id: string, overrides: Partial<MediaAssetDetails> = {
     updatedAt: null,
     uploadedByName: 'مدير الاختبار',
     usages: [],
+    processingStatus: 'None',
+    processingProgress: 0,
+    processingError: null,
+    streamUrl: null,
+    posterUrl: null,
+    renditions: [],
+    stillUrls: [],
+    textTracks: [],
     ...overrides,
   };
 }

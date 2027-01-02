@@ -1,0 +1,207 @@
+{
+  "countries": {
+    "title": "Her ülkede Fadaa Iqraa",
+    "subtitle": "Her ülkenin kendi sayfası var: içerikleri, âlimleri, kanalları ve temsilcileri.",
+    "searchLabel": "Ülke ara",
+    "continentLabel": "Kıta",
+    "allContinents": "Tüm kıtalar",
+    "sortLabel": "Sıralama",
+    "sort": {
+      "Featured": "Önce öne çıkanlar",
+      "Name": "Ada göre",
+      "Content": "En çok içerik"
+    },
+    "withContentOnly": "Yalnızca içeriği olan ülkeler",
+    "featuredTitle": "Öne çıkan ülkeler",
+    "allTitle": "Tüm ülkeler",
+    "count": "Ülkeler: {{formatted}}",
+    "empty": "Eşleşen ülke yok",
+    "card": {
+      "content": "Öğeler: {{formatted}}",
+      "channels": "Kanallar: {{formatted}}",
+      "people": "Âlimler: {{formatted}}",
+      "representatives": "Temsilciler: {{formatted}}"
+    },
+    "mine": {
+      "label": "Ülkeniz",
+      "open": "Sayfasını aç",
+      "forget": "Seçimimi unut",
+      "choose": "Ülkenizi seçin",
+      "chooseHint": "Seçiminiz, ülkenizin içeriğini size yakınlaştırır. Bu cihazda, oturum açtığınızda da hesabınızda saklanır.",
+      "suggest": "Bu ülkede misiniz: {{country}}?",
+      "suggestHint": "Tarayıcınızın dil ayarlarına göre önerildi. Hiçbir şey gönderilmez ve konumunuz istenmez.",
+      "accept": "Evet, ülkem olarak ayarla",
+      "decline": "Şimdi değil"
+    }
+  },
+  "country": {
+    "title": "Fadaa Iqraa {{country}}",
+    "description": "Fadaa Iqraa'nın içerikleri, âlimleri, kanalları ve temsilcileri – {{country}}.",
+    "makeMine": "Ülkem olarak ayarla",
+    "isMine": "Ülkeniz",
+    "announcement": "Duyuru",
+    "about": "Hakkında",
+    "languages": "İçeriğinin dilleri",
+    "stats": {
+      "content": "Yayımlanan öğeler",
+      "channels": "Kanallar",
+      "people": "Âlimler ve sunucular",
+      "representatives": "Temsilciler"
+    },
+    "statsTitle": "Rakamlarla ülke",
+    "sections": {
+      "representatives": "Temsilciler – {{country}}",
+      "channels": "Kanallar",
+      "live": "Canlı yayınlar",
+      "content": "İçerik – {{country}}",
+      "series": "Diziler ve belgeseller",
+      "podcasts": "Podcastler",
+      "people": "Âlimler ve sunucular",
+      "academies": "Kurumlar ve akademiler"
+    },
+    "emptyTitle": "Bu ülke için henüz bir şey yayımlanmadı: {{country}}",
+    "emptyBody": "Fadaa Iqraa her ülkede temsilci arıyor. Burada ilk siz olabilirsiniz.",
+    "becomeRepresentative": "Temsilci olun"
+  },
+  "people": {
+    "title": "Âlimler ve sunucular",
+    "subtitle": "Fadaa Iqraa'da yer alan âlimler, kâriler, öğretmenler, sunucular ve konuklar.",
+    "searchLabel": "Ada veya uzmanlığa göre ara",
+    "kindLabel": "Tür",
+    "allKinds": "Herkes",
+    "allCountries": "Tüm ülkeler",
+    "languageLabel": "Konuştuğu dil",
+    "allLanguages": "Herhangi bir dil",
+    "verifiedOnly": "Yalnızca doğrulanmış profiller",
+    "sortLabel": "Sıralama",
+    "sort": {
+      "Featured": "Önce öne çıkanlar",
+      "Name": "Ada göre",
+      "Latest": "En yeniler",
+      "Followers": "En çok takip edilenler"
+    },
+    "empty": "Henüz profil yok",
+    "emptyHint": "Profiller, editörler ekledikçe burada görünür.",
+    "card": {
+      "content": "Öğeler: {{formatted}}"
+    },
+    "verifiedHint": "Fadaa Iqraa yönetimi tarafından doğrulandı",
+    "about": "Özgeçmiş",
+    "noBio": "Henüz özgeçmiş eklenmedi.",
+    "speaks": "Diller",
+    "channels": "Yer aldığı içerikler",
+    "work": "Dersler ve içerikler",
+    "series": "Diziler",
+    "podcasts": "Podcastler",
+    "stats": {
+      "content": "Öğeler",
+      "series": "Diziler",
+      "podcasts": "Podcastler"
+    },
+    "statsTitle": "Rakamlarla profil",
+    "followed": {
+      "title": "Takip ettiğim âlimler",
+      "subtitle": "Takip ettiğiniz profiller, en yenisi başta.",
+      "empty": "Henüz kimseyi takip etmiyorsunuz",
+      "emptyHint": "Rehberi açın ve çalışmalarını izlemek istediğiniz âlimleri takip edin.",
+      "browse": "Rehberi aç"
+    }
+  },
+  "representatives": {
+    "title": "Fadaa Iqraa Küresel Temsilcileri",
+    "subtitle": "Fadaa Iqraa'yı ülkelerinde temsil eden ve mesajını topluluklarına yaklaştıran kişiler.",
+    "searchLabel": "Ada, şehre veya göreve göre ara",
+    "empty": "Henüz temsilci yok",
+    "emptyHint": "Temsilciler, yönetim tarafından atandıktan sonra burada görünür.",
+    "applyCta": "Temsilci olmak için başvurun",
+    "applyTeaser": "Fadaa Iqraa'yı ülkenizde temsil etmek ister misiniz?",
+    "profile": {
+      "about": "Hakkında",
+      "expertise": "Uzmanlık alanları",
+      "responsibilities": "Sorumluluklar",
+      "contact": "İletişim",
+      "countries": "Ülkeler",
+      "languages": "Diller",
+      "channels": "Kanallar",
+      "content": "Yayımlanan içerik",
+      "noBio": "Henüz özgeçmiş eklenmedi."
+    },
+    "apply": {
+      "title": "Fadaa Iqraa'yı temsil etmek için başvurun",
+      "subtitle": "Bize kendinizden söz edin. Yönetim her başvuruyu okur ve yanıtlar.",
+      "privacy": "Buraya yazdıklarınızı yalnızca yönetim okur. Hiçbiri herkese açık bir sayfada görünmez.",
+      "email": "İletişim e-postası",
+      "languages": "Konuştuğunuz diller",
+      "background": "Mesleki geçmiş",
+      "experience": "İlgili deneyim",
+      "motivation": "Fadaa Iqraa'yı neden temsil etmek istiyorsunuz?",
+      "contribution": "Ne katkı sunmayı öneriyorsunuz?",
+      "documents": "Destekleyici belgelerin bağlantısı",
+      "documentsHint": "İsteğe bağlı: bir özgeçmişe veya belge klasörüne bağlantı.",
+      "send": "Başvuruyu gönder",
+      "sent": "Başvurunuz gönderildi",
+      "withdraw": "Başvuruyu geri çek",
+      "withdrawn": "Başvurunuz geri çekildi",
+      "withdrawConfirm": "Başvurunuz geri çekilsin mi? Daha sonra yeniden başvurabilirsiniz.",
+      "statusTitle": "Başvurunuz",
+      "submittedAt": "Gönderilme tarihi: {{date}}",
+      "status": {
+        "Pending": "İnceleme bekliyor",
+        "UnderReview": "İnceleniyor",
+        "Approved": "Onaylandı",
+        "Rejected": "Kabul edilmedi",
+        "Suspended": "Askıya alındı"
+      },
+      "statusBody": {
+        "Pending": "Yönetim başvurunuzu aldı ve okuyacak.",
+        "UnderReview": "Yönetim başvurunuzu inceliyor.",
+        "Approved": "Fadaa Iqraa'yı temsil ediyorsunuz. Ülkeleriniz için yazmak üzere çalışma alanınızı açın.",
+        "Rejected": "Bu başvuru kabul edilmedi. Yeni bir başvuru gönderebilirsiniz.",
+        "Suspended": "Temsilci olarak çalışmanız askıya alındı. Ayrıntılar için yönetimle iletişime geçin."
+      },
+      "openWorkspace": "Çalışma alanımı aç"
+    },
+    "workspace": {
+      "title": "Temsilci çalışma alanı",
+      "subtitle": "Temsil ettiğiniz ülkeler için yazın. Yönetim gönderdiklerinizi inceler ve yayımlar.",
+      "countries": "Ülkeleriniz",
+      "publicProfile": "Herkese açık profilim",
+      "new": "Yeni taslak",
+      "edit": "Taslağı düzenle",
+      "empty": "Henüz bir şey yazmadınız",
+      "emptyHint": "Bir taslakla başlayın. İncelemeye gönderene kadar sizin kalır.",
+      "status": {
+        "Draft": "Taslak",
+        "InReview": "İncelemede",
+        "Published": "Yayımlandı",
+        "Archived": "Arşivlendi",
+        "Approved": "Onaylandı"
+      },
+      "counts": {
+        "drafts": "Taslaklar",
+        "inReview": "İncelemede",
+        "published": "Yayımlandı"
+      },
+      "submit": "İncelemeye gönder",
+      "withdraw": "İncelemeden geri al",
+      "view": "Sitede görüntüle",
+      "statusChanged": "Durum güncellendi",
+      "deleteConfirm": "“{{name}}” taslağı silinsin mi? Geri getirilemez.",
+      "suspended": "Temsilci olarak çalışmanız askıya alındı, bu yüzden şimdilik hiçbir şey değiştirilemez.",
+      "notRepresentative": "Bu sayfa Fadaa Iqraa temsilcileri içindir.",
+      "lockedHint": "İncelemedeki bir gönderi değiştirilemez. Önce geri alın.",
+      "listLabel": "Gönderileriniz",
+      "form": {
+        "kind": "Tür",
+        "channel": "Kanal",
+        "channelHint": "Öğenin yayımlandığı kanal. Yönetim bunu değiştirebilir.",
+        "thumbnail": "Görsel bağlantısı",
+        "media": "Video veya ses bağlantısı",
+        "mediaHint": "YouTube, Vimeo veya bir medya dosyasına bağlantı.",
+        "minutes": "Dakika cinsinden süre",
+        "notice": "Taslak, incelemeye gönderene kadar sizin kalır. Neyin yayımlanacağına yönetim karar verir."
+      },
+      "approvedHint": "Bir inceleyici bu öğeyi onayladı. Yayımlanmayı bekliyor."
+    }
+  }
+}

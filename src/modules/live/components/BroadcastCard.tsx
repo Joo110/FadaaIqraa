@@ -2,6 +2,7 @@ import { CalendarClock, Clock, Eye, Radio } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 
+import { ReminderButton } from '@/modules/notifications/components/ReminderButton';
 import { PatternArt } from '@/shared/components/PatternArt';
 import { leadingImagePriority, RailImages, SmartImage } from '@/shared/components/SmartImage';
 import type { ImagePriority } from '@/shared/components/SmartImage';
@@ -64,11 +65,15 @@ export function BroadcastCard({ broadcast, tone = 'light', imagePriority }: Broa
         </span>
       ) : null}
       <div className="flex flex-1 flex-col gap-2 p-4">
-        <h3 dir="auto" className={cn('line-clamp-2 text-lg font-bold leading-8', dark ? 'text-white' : 'text-primary')}>
-          <Link to={`/live/${encodeURIComponent(broadcast.slug)}`} className="after:absolute after:inset-0 after:rounded-2xl">
-            {broadcast.title}
-          </Link>
-        </h3>
+        <div className="flex items-start gap-2">
+          <h3 dir="auto" className={cn('line-clamp-2 min-w-0 flex-1 text-lg font-bold leading-8', dark ? 'text-white' : 'text-primary')}>
+            <Link to={`/live/${encodeURIComponent(broadcast.slug)}`} className="after:absolute after:inset-0 after:rounded-2xl">
+              {broadcast.title}
+            </Link>
+          </h3>
+          {/* Only a broadcast that has not started can be waited for. */}
+          {broadcast.status === 'Scheduled' ? <ReminderButton broadcastId={broadcast.id} name={broadcast.title} tone={tone} /> : null}
+        </div>
         {broadcast.description ? (
           <p dir="auto" className={cn('line-clamp-2 text-base', dark ? 'text-on-deep-muted' : 'text-ink-muted')}>
             {broadcast.description}

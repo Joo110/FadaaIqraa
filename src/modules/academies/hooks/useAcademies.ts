@@ -9,11 +9,12 @@ export const academyKeys = {
   admin: ['admin', 'academies'] as const,
 };
 
-export function useAcademies() {
+export function useAcademies(enabled = true) {
   return useQuery({
     queryKey: academyKeys.list,
     queryFn: ({ signal }) => academyService.list(signal),
     staleTime: 5 * 60_000,
+    enabled,
   });
 }
 

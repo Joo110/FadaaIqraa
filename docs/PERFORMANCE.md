@@ -1,8 +1,198 @@
 # Performance report
 
-The newest measurements are in the first section: what the five features of Phase 2 added to the pages, measured on 30 and 31 December 2026. The section after it is the mobile home page before and after the stabilisation round, measured on the evening of 29 December 2026 with the API on SQL Server. The sections after it are the record of the two earlier deliveries of Phase 1 (29 December at midday and 28 December), measured with the API on SQLite; one experiment (covers uploaded through the media library) was only run on the 28th.
+The newest measurements are in the first section: the final delivery of the platform expansion (Phases C to F) against the Phase B delivery, measured on 1 and 2 January 2027. The section after it is Phase B against the Phase 2 delivery, measured on 1 January 2027; then what the five features of Phase 2 added, measured on 30 and 31 December 2026; then the mobile home page of the stabilisation round and the earlier measurements.
 
 Read the conditions before the numbers. They are laboratory figures from one small machine. They are good for comparing two builds measured in the same session. They do not predict what a visitor in a particular place will see.
+
+## Final delivery (expansion, Phases C to F): what the new features cost
+
+Phases C to F add a player, series, countries, a directory, a search page, a personal library, notifications, themed pages and reports. The question of this section is what a visitor who uses none of them pays for their presence, and what the new pages themselves cost.
+
+**The answer in short.** The scripts every page loads first are 210.5 kB against 206.2 kB in Phase B (they had reached 222.3 kB before the pass described below). On a slow phone the first content of a page arrives about a tenth of a second later than in Phase B: between 64 and 112 ms on the four pages measured, 3 to 5 %. Lighthouse gives the same scores on the desktop and 0 to 2 points less on its phone preset. Two defects of the first screen were found by the comparison and corrected. Lighthouse's simulated speed index is higher than in Phase B although the pages did not appear later in the recorded loads; that is described below and was left as it is.
+
+### The scripts of the first screen
+
+Compressed with Brotli:
+
+| | Phase B | With the features, before the pass | After the pass | Delivered |
+| --- | --- | --- | --- | --- |
+| What every page loads first | 206.2 kB | 222.3 kB | 210.1 kB | 210.5 kB |
+| Of that, the application chunk | 64.2 kB | — | 71.9 kB | 72.2 kB |
+| Added by the stations page | 20.0 kB | 39.6 kB | 24.5 kB | 24.5 kB |
+
+How the pass got there: the notification bell and the assistant's session are fetched when they are needed instead of with the application; the menu of the dashboard with its icons left the first chunk; the icons are two chunks, the ones the first screen shows and the rest; the player, the live comments, the upload manager and the sign-in pages are chunks of their own; pages import the components they use from their files instead of from a folder's index, which had pulled form controls, tables and dialogs into the first chunk. The two corrections below added 0.4 kB.
+
+What the first chunk still carries although most visits never use it: the suggestions of the header's search field, the list of the dashboard's addresses, and the table that says where the texts of every language are. Moving them out is the next step if the first screen is to be brought back to the time of Phase B.
+
+### Two defects of the first screen, found and corrected
+
+The first comparison of the finished build with the Phase B delivery (1 January), with the network and the processor really slowed (slow 4G, processor four times slower; nothing simulated), showed that `/watch` kept the main thread busy much longer before and around its first content than in Phase B: 484 ms of blocked time against 208 to 257 ms in the same sitting. It also showed that pages whose texts are not part of the application asked for their data late.
+
+1. **The menu measured itself while the page was being put into the document.** The menu row of Phase D moves what does not fit behind "More", and to know what fits it read the widths of its entries in a layout effect. Asking for a width at that moment makes the browser lay out the whole new page on the spot, in the middle of React's work, a second time on top of the layout it does anyway before it paints. A processor profile of a build that was not minified showed 67 % of a busy stretch of 341 ms (processor four times slower) inside that one function, on a phone, which does not even show the row. The widths are now read from a resize observer: it reports after the browser has laid the page out by itself and before it paints, so reading costs nothing, the row is corrected within the same frame, and where the row is not displayed nothing is reported at all.
+2. **A page was fetched, and then its texts.** The texts of countries, scholars and representatives, of the member's library and of the themed pages are not part of the application (most visits never need them), and in the 29 languages other than Arabic no group is. A page was downloaded, drawn up to its first text, asked for the texts, drawn again, and only then asked for its data: one round of requests more than needed. The item page, the series page and the podcast page were affected in Arabic too, because they name people and countries. Every address now names the groups of texts its page shows, and they are asked for together with the page. A visit that starts on the home page in another language asks for the home page's texts with the first request for texts.
+
+What the corrections changed, as far as two sittings on a machine in different states can be compared: the blocked time of `/watch` was 227 to 276 ms above Phase B's in the sitting before them and is 57 ms above it in the sitting after them (next section). On `/scholars`, a page whose texts are not part of the application, two loads before the corrections showed the first content at 2,352 and 2,580 ms and the largest content at 2,636 and 3,200 ms, and the page asked for its data at 2,536 and 3,059 ms: after the first content, because its texts had to arrive first. In five loads of this delivery the medians are 2,328 ms for the first content, 2,328 ms for the largest content and 2,331 ms for the request of the data: the page asks for its data when it shows its first content.
+
+### With the network and the processor really slowed: Phase B against this delivery
+
+Chrome with a slow 4G connection (150 ms, 1.6 Mbit/s) and a processor slowed four times, both applied, a phone-sized screen, first visit, Arabic. "Phase B" is that delivery as delivered, built from its archives, on a database of its own; "this" is the final delivery on a database of its own with the same sample data from the same scripts. The two were measured in turns on 2 January; medians of five loads, milliseconds.
+
+| Page | First content | Largest content | Main thread blocked |
+| --- | --- | --- | --- |
+| Home page | 2,192 → 2,304 | 2,192 → 2,304 | 112 → 206 |
+| `/watch` | 2,236 → 2,300 | 5,140 → 5,228 | 57 → 114 |
+| `/discover` | 2,352 → 2,464 | 2,352 → 2,464 | 111 → 257 |
+| `/stations` | 2,244 → 2,340 | 2,244 → 2,340 | 143 → 202 |
+
+**This delivery shows its first content 64 to 112 ms later than Phase B, and keeps the main thread busy 57 to 146 ms longer.** That is the price of what the first screen gained: 4.3 kB more script to fetch before anything is drawn, and more of it to run (a larger menu, the texts of more features, the tags for search engines). The largest content of `/watch` is the picture of its first card, a sample picture of 133 kB that is not one of the platform's own stored sizes; it is the same picture in both deliveries.
+
+### Lighthouse: Phase B against this delivery
+
+Lighthouse in headless Chrome, performance category, first visit, Arabic, the same two stacks and the same data, measured in turns. Desktop preset: median of three runs; phone preset (slow 4G and a processor slowed four times, **simulated** by Lighthouse from a load at full speed): median of five.
+
+**Phone preset** (Phase B → this delivery)
+
+| Page | Score | First content | Largest content | Main thread blocked | Speed index | Layout shift |
+| --- | --- | --- | --- | --- | --- | --- |
+| Home page, first sitting | 98 → 97 | 0.95 s → 0.97 s | 2.09 s → 2.11 s | 119 ms → 133 ms | 1.37 s → 1.88 s | 0.001 → 0.001 |
+| Home page, second sitting | 99 → 97 | 0.96 s → 1.48 s | 2.09 s → 2.27 s | 81 ms → 129 ms | 1.60 s → 2.73 s | 0.001 → 0.001 |
+| `/watch` | 85 → 84 | 0.96 s → 0.99 s | 4.39 s → 4.47 s | 66 ms → 67 ms | 0.97 s → 1.93 s | 0.000 → 0.000 |
+| `/discover` | 100 → 98 | 0.95 s → 1.52 s | 0.95 s → 1.52 s | 73 ms → 115 ms | 0.95 s → 2.84 s | 0.000 → 0.000 |
+| `/stations` | 99 → 99 | 1.00 s → 0.96 s | 1.00 s → 0.96 s | 124 ms → 128 ms | 1.04 s → 1.92 s | 0.000 → 0.000 |
+
+**Desktop** (Phase B → this delivery)
+
+| Page | Score | First content | Largest content | Main thread blocked | Speed index | Layout shift |
+| --- | --- | --- | --- | --- | --- | --- |
+| Home page, first sitting | 100 → 100 | 0.26 s → 0.27 s | 0.56 s → 0.58 s | 0 ms → 0 ms | 0.58 s → 0.81 s | 0.000 → 0.003 |
+| Home page, second sitting | 100 → 100 | 0.26 s → 0.28 s | 0.56 s → 0.54 s | 0 ms → 2 ms | 0.33 s → 0.69 s | 0.006 → 0.000 |
+| `/watch` | 100 → 100 | 0.26 s → 0.27 s | 0.75 s → 0.77 s | 0 ms → 0 ms | 0.33 s → 0.58 s | 0.000 → 0.000 |
+| `/discover` | 98 → 98 | 0.30 s → 0.24 s | 1.12 s → 1.07 s | 0 ms → 0 ms | 0.36 s → 0.58 s | 0.000 → 0.001 |
+| `/stations` | 98 → 98 | 0.26 s → 0.26 s | 1.12 s → 1.11 s | 2 ms → 0 ms | 0.30 s → 0.70 s | 0.000 → 0.000 |
+
+The scores are the same on the desktop and 0 to 2 points lower on the phone preset. Two of the simulated phone metrics differ by more than the scores suggest:
+
+- **First content.** In Phase B every run gives 0.90 to 1.04 s. In this delivery a run gives either that or about 1.5 s: two of five runs on the home page in the first sitting and three in the second, two of five on `/watch`, four of five on `/discover`, none on `/stations`. The median therefore jumps on two of the five rows.
+- **Speed index.** 0.5 to 1.9 s higher on the phone preset and 0.2 to 0.4 s higher on the desktop.
+
+Neither shows in what the browser really did in those runs, before Lighthouse applies its model of a slow phone. In the first run of each page the first content was observed at 320, 322, 334 and 303 ms (`/stations`, `/discover`, `/watch`, home) in this delivery against 301, 367, 346 and 376 ms in Phase B, and the observed speed index was 328, 319, 338 and 324 ms against 307, 365, 354 and 405 ms. The model builds its estimate from the requests and from the main-thread tasks of 10 ms and more that it saw, and from when those would end on a slow connection. This delivery runs more script at its start: in the recorded load of `/stations`, nine tasks reached that length before the first paint where Phase B had seven. That is the difference found in the records. It was not isolated by an experiment, and nothing more was changed for it. The measurement that does not depend on the model is the table of the previous section: a tenth of a second.
+
+The pages that are new, on the final delivery with sample data of every phase (a series with episodes, scholars, a representative, the Ramadan season switched on):
+
+| Page | Desktop: score | Desktop: largest content | Phone: score | Phone: first content | Phone: largest content | Phone: blocked | Requests (desktop) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Home page with the Ramadan season on | 100 | 0.57 s | 96 | 1.47 s | 2.26 s | 129 ms | 31 |
+| Series list | 100 | 0.26 s | 99 | 1.47 s | 1.47 s | 85 ms | 25 |
+| A series with its episodes | 98 | 1.09 s | 81 | 0.99 s | 5.13 s | 96 ms | 30 |
+| An item with the player | 100 | 0.80 s | 86 | 1.44 s | 3.86 s | 145 ms | 34 |
+| Search results | 97 | 0.26 s | 98 | 1.01 s | 1.01 s | 161 ms | 33 |
+| Countries | 100 | 0.26 s | 92 | 1.48 s | 1.48 s | 334 ms | 161 |
+| Scholars and presenters | 100 | 0.26 s | 98 | 1.48 s | 1.48 s | 148 ms | 28 |
+| The Quran page | 100 | 0.26 s | 99 | 1.00 s | 1.00 s | 93 ms | 34 |
+
+On the desktop every new page scores 97 to 100. On the phone preset the list pages score 92 to 99; their simulated first content is 1.0 s or, in most runs of five of the eight pages, the 1.5 s described above. The two pages whose largest content is a picture score lower: a series with its episodes 81 (its wide picture, a sample picture that is not one of the platform's stored sizes, arrives at 5.1 s) and an item with the player 86 (the poster of the video, 3.9 s). The countries page makes 161 requests on a wide screen, nearly all of them flags of a few hundred bytes fetched as they come into view; on a phone, where fewer are in view, 35.
+
+Two pages move a little when their fonts arrive. On the search page on a wide screen the row of filters shifts (layout shift 0.08 in the recorded run and 0.11 in the median of three; 0.01 in the sitting of 1 January): the filter for the language lists the languages by their own names, the fonts for those scripts arrive after the first paint, and the width of the field follows its longest entry. A fixed width for the filter fields would end it; it was found in the last sitting and is left as a known point. On the Quran page the block of surahs moves by 0.03 (desktop) and 0.06 (phone) for the same reason, within what is counted as good.
+
+### The API
+
+Response times on the machine of the checks (two cores shared with SQL Server and the program that measures), on SQL Server 2022 with the sample data. Read requests of the public site are answered from a cache for 30 seconds; "first after a start" is the first request of that kind after the API started, the median is of 60 requests, and the last column is requests per second with 16 at once.
+
+| Request | First after a start | Median | 95th percentile | Size (Brotli) | Requests per second, 16 at once |
+| --- | --- | --- | --- | --- | --- |
+| Search, one word | 40 ms | 0.2 ms | 0.4 ms | 1.7 kB | 17,491 |
+| Search, two words | 392 ms | 0.1 ms | 0.2 ms | 0.8 kB | 19,778 |
+| Search with filters | 77 ms | 0.1 ms | 0.3 ms | 0.7 kB | 20,512 |
+| Search suggestions | 94 ms | 0.1 ms | 0.2 ms | 0.5 kB | 29,066 |
+| Series list | 5 ms | 0.1 ms | 0.2 ms | 0.5 kB | 21,413 |
+| A series with its episodes | 11 ms | 0.1 ms | 0.2 ms | 0.9 kB | 21,371 |
+| All countries (249) | 8 ms | 0.2 ms | 0.9 ms | 12.1 kB | 4,676 |
+| A country page | 95 ms | 0.1 ms | 0.1 ms | 0.3 kB | 28,342 |
+| Scholars and presenters | 4 ms | 0.1 ms | 0.1 ms | 0.4 kB | 24,786 |
+| The Quran page | 6 ms | 0.1 ms | 0.2 ms | 0.6 kB | 21,947 |
+| Public settings | 20 ms | 0.1 ms | 0.1 ms | 2.1 kB | 21,118 |
+| Sitemap index (not cached) | 70 ms | 21.9 ms | 27.9 ms | 0.2 kB | 88 |
+| Link preview of the home page | 19 ms | 1.8 ms | 1.9 ms | 0.7 kB | 1,270 |
+| Member: library overview | 207 ms | 14.3 ms | 18.7 ms | 0.8 kB | 156 |
+| Member: personal sections of the home page | 151 ms | 21.8 ms | 26.1 ms | 2.1 kB | 94 |
+| Member: recommendations | 19 ms | 10.7 ms | 13.7 ms | 1.8 kB | 176 |
+| Member: the bell (count) | 2 ms | 1.4 ms | 2.7 ms | 0.2 kB | 1,630 |
+| Member: continue watching | 8 ms | 2.6 ms | 3.1 ms | 0.5 kB | 860 |
+| Dashboard: reports of 30 days | 192 ms | 14.0 ms | 20.9 ms | 1.0 kB | 150 |
+
+Public reads are answered from the cache in 0.1 to 0.2 ms once it is warm. The first request of a kind after a start of the API takes 4 to 95 ms, and 0.4 s for the first search with two words, while SQL Server prepares its plan. What is computed per member is not cached: the personal sections of the home page take 22 ms in the median, the library overview 14 ms, the recommendations 11 ms; the reports of 30 days take 14 ms and the sitemap index 22 ms. The home answer comes from the cache in 0.3 ms in both deliveries and is 8.6 kB compressed in Phase B and 8.8 kB in this one.
+
+These figures are about half of those of the sitting of 1 January on the same machine, which was busier then. They compare requests with each other on a small machine with sample data; they are not a statement about capacity, and no load test was run.
+
+### Measured and left as it is
+
+- **The home answer still carries the fields of the older frontend** next to the new layout (129 kB uncompressed). Leaving them out would save 0.4 kB of the 8.8 kB that travel, because the repetition compresses away; a second shape of the answer for that gain was not built.
+- **The home answer when the cache has expired** takes as long as in Phase B (70 to 84 ms against 78 ms, measured on 1 January). **The public settings** take 30 ms instead of 4 ms when the cache has expired, because they now say which themed pages have something to show; they are cached for 30 seconds like every public read.
+- **The small layout shift of the menu row on a wide screen** (up to 0.006 in some runs, in both deliveries): the row is centred, and it moves by a few pixels when the fonts arrive.
+- **The assistant** asks the search for six kinds of results instead of twelve per question. No faster answer was measured: most of the wait is the model.
+
+### What still weighs on the pages
+
+- The first screen is a tenth of a second slower than in Phase B on a slow phone (above), and the first chunk still carries three things most visits do not use.
+- The first search after a start of the API, and the first one with a given number of words, takes up to 0.4 s on this machine while SQL Server prepares its plan (up to 1.0 s on 1 January, when the machine was busier); afterwards a search that is not in the cache takes 40 to 85 ms.
+- The personal sections of the home page and the library overview are computed per member and are not cached. They are the most expensive reads of the site.
+- The countries page shows 249 flags; they are small files fetched as they come into view, one request each.
+- The poster of an uploaded video is one picture of up to 720 lines for every screen. On a slow phone it decides when a watch page shows its largest content.
+- A list page on a phone still shows its largest element, the picture of its first card, only after the list itself was fetched, as in Phase B and Phase 2.
+- No load test was run. Nothing in this document says how many visitors at once the platform serves.
+
+## Expansion, Phase B: the first screen
+
+Phase B puts an announcement bar above the menu of every public page, replaces the home page below the hero by sections that an administrator arranges, and adds a cinematic banner. Measured against the Phase 2 delivery, the first complete build of the phase was slower on a phone. The comparison found why, the build was corrected, and the figures of the corrected build are the ones in the table.
+
+**What was wrong, in the order it was found** (tools: the layout-shift and long-task entries of the browser, a CPU profile of a build that was not minified, then Lighthouse again):
+
+1. **The bar came after the page.** On every page but the home page the announcement was asked for after the first render, so the bar pushed the whole page down when the answer arrived: layout shift 0.06 on the phone preset, 0.03 on a wide screen, 0.16 on the catalogue. On the home page the same happened whenever the answer came after the application had started.
+2. **The banners came after the page.** While the home answer was on its way the page showed the hero of a site without banners; the banners then replaced it. A cinematic banner is much lower than that hero on a phone, so the row of tiles under it jumped up into the screen: layout shift 0.117, and 0.61 in the runs in which the bar was late as well.
+3. **One set of formatters per card.** `useFormatters` built three `Intl.DateTimeFormat` objects and one `Intl.NumberFormat` for every component that used it. A home page with four rows of cards did that some sixty times: 150 to 200 ms on a processor slowed four times. `browserTimeZone()` of the prayer bar asked the browser again on every call.
+4. **The first render was one task** of 140 to 200 ms on the slowed processor.
+5. **The pictures under the first banner could wait four seconds.** `useFirstPictureHold` starts a long wait for a picture that never comes and a short one when the picture arrives; when the picture arrived before the effect had run, the long wait was started over. This became the usual case once the banner was drawn with the first paint.
+
+**What was changed.**
+
+- `public/boot.js` asks for the announcement on every public page of a first visit (not in the dashboard, not on the two sign-in pages, not when the browser holds the announcement in the language of the visit), records each answer where the application can read it without waiting, remembers what stood at the top of the home page, and leaves a promise for what the first screen depends on.
+- `src/app/firstPaint.ts` waits for that promise, 300 ms at most, and fills the query cache before `src/main.tsx` renders. The home page and the bar therefore have their data in the first render. A browser that remembers a cinematic banner holds its height when the answer is late.
+- The first render is a transition, so React does it in slices of a few milliseconds.
+- One set of formatters per language, each formatter made when it is first used; the time zone is asked for once.
+- The hold of the pictures keeps the short wait when the picture was there first.
+
+**Tried and not kept**, because the measurement showed no gain: drawing the deferred sections as transitions (the time is spent by the browser laying them out, not by React); `content-visibility: auto` on the sections of the home page (more layout passes, 157 ms blocked against about 100).
+
+### Lighthouse, before and after
+
+Lighthouse in headless Chrome, performance category, first visit, Arabic. "Phase 2" is that delivery as delivered: its frontend and its backend built from its archives, on a database of its own. "This" is Phase B on a database of its own with the default settings, so with the recommended home page. Same sample data from the same scripts in both, same machine, measured in turns in one sitting. Median of 3 runs on the desktop preset and of 5 on the phone preset (slow 4G, processor slowed four times, simulated); a range gives the two rounds of the home page.
+
+| Page and preset | Build | Score | First contentful paint | Largest contentful paint | Total blocking time | Layout shift | Requests | Transferred | Of that, scripts |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Home, desktop (2 rounds) | Phase 2 | 100 | 0.27 to 0.28 s | 0.67 to 0.71 s | 25 to 40 ms | 0.024 | 35 | 1,601 to 1,602 kB | 236 kB |
+| Home, desktop (2 rounds) | this | 100 | 0.27 s | 0.57 s | 7 to 9 ms | 0.000 | 30 | 1,670 kB | 247 kB |
+| Home, phone (2 rounds) | Phase 2 | 86 to 87 | 0.97 to 1.02 s | 2.90 to 2.91 s | 360 to 382 ms | 0.000 | 32 | 1,335 kB | 236 kB |
+| Home, phone (2 rounds) | this | 90 to 92 | 0.99 to 1.02 s | 2.12 s | 303 to 347 ms | 0.001 | 30 | 1,627 kB | 247 kB |
+| `/watch`, desktop | Phase 2 | 100 | 0.27 s | 0.75 s | 6 ms | 0.001 | 25 | 899 kB | 258 kB |
+| `/watch`, desktop | this | 100 | 0.28 s | 0.73 s | 0 ms | 0.000 | 26 | 911 kB | 269 kB |
+| `/watch`, phone | Phase 2 | 83 | 0.98 s | 4.43 s | 157 ms | 0.000 | 25 | 899 kB | 258 kB |
+| `/watch`, phone | this | 83 | 1.01 s | 4.43 s | 147 ms | 0.000 | 26 | 911 kB | 269 kB |
+| `/discover` (new), desktop | this | 98 | 0.28 s | 1.05 s | 6 ms | 0.000 | 32 | 1,577 kB | 268 kB |
+| `/discover` (new), phone | this | 97 | 0.98 s | 0.98 s | 191 ms | 0.000 | 34 | 1,694 kB | 268 kB |
+
+The first complete build of the phase, for comparison, on the phone preset: home score 81, largest contentful paint 3.00 s, total blocking time 429 to 486 ms, layout shift 0.117; `/watch` layout shift 0.062; `/discover` on the desktop preset layout shift 0.09 to 0.16.
+
+**What the numbers say.** The home page shows its largest element earlier than in Phase 2 (0.57 s against 0.67 to 0.71 s on the desktop preset, 2.12 s against 2.90 s on the phone preset), blocks the main thread less, and does not move. It transfers more on a phone (1,627 kB against 1,335 kB), nearly all of it pictures of cards near the first screen, fetched after the picture of the banner. The list pages are where they were; `/watch` on the phone preset still needs 4.4 s for its largest element, the picture of the first card, which can only be asked for once the list has arrived. That is the next thing to look at (Phase F).
+
+The score of a single run moved by several points from run to run (the ten phone runs of the home page of this build: 87 to 94). These are laboratory figures from one small machine with sample data.
+
+Scripts, compressed with Brotli:
+
+| | Phase 2 | Now |
+| --- | --- | --- |
+| What every page loads first | 197.4 kB | 206.2 kB |
+| Of that, the application chunk | 56.1 kB | 64.1 kB |
+| Added by the stations page | 20.8 kB | 20.0 kB |
 
 ## Phase 2: what the five features cost
 

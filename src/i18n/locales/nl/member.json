@@ -1,0 +1,121 @@
+{
+  "library": {
+    "title": "Mijn bibliotheek",
+    "subtitle": "Alles wat u hebt opgeslagen, volgt en aan het bekijken bent, op één plek.",
+    "shelvesLabel": "Wat mijn bibliotheek bevat",
+    "shelves": {
+      "inProgress": "Bezig",
+      "watchLater": "Later bekijken",
+      "favorites": "Favorieten",
+      "playlists": "Afspeellijsten",
+      "history": "Bekeken",
+      "following": "Gevolgde kanalen",
+      "people": "Gevolgde geleerden"
+    },
+    "empty": "Uw bibliotheek is leeg",
+    "emptyHint": "Sla een item op, volg een kanaal of begin met kijken, en het verschijnt hier.",
+    "continueWatching": "Verder kijken",
+    "recommended": "Aanbevolen voor u",
+    "recommendedHint": "Gekozen op basis van wat u volgt, bekijkt en als onderwerpen hebt gekozen."
+  },
+  "playlists": {
+    "title": "Mijn afspeellijsten",
+    "subtitle": "Privélijsten die u zelf ordent. Alleen u kunt ze zien.",
+    "empty": "Nog geen afspeellijsten",
+    "emptyHint": "Maak een afspeellijst aan en voeg er daarna video's en lezingen aan toe vanaf hun pagina's.",
+    "name": "Naam van de afspeellijst",
+    "nameHint": "Een naam die u nog niet voor een andere afspeellijst gebruikt.",
+    "rename": "Naam wijzigen",
+    "delete": "Afspeellijst verwijderen",
+    "deleteBody": "De afspeellijst “{{name}}” verwijderen? De items zelf worden niet verwijderd.",
+    "noItems": "Deze afspeellijst is leeg",
+    "noItemsHint": "Open een video of een lezing en kies “Opslaan in een afspeellijst”.",
+    "position": "Nr. {{formatted}}",
+    "moveUp": "Omhoog verplaatsen",
+    "moveDown": "Omlaag verplaatsen",
+    "removeItem": "Verwijderen uit de afspeellijst"
+  },
+  "recommendations": {
+    "title": "Aanbevolen voor u",
+    "subtitle": "Bij elk item staat waarom het wordt voorgesteld. De regels zijn eenvoudig en u bepaalt ze zelf.",
+    "manage": "Voorkeuren voor aanbevelingen",
+    "empty": "Nog niets om aan te bevelen",
+    "emptyHint": "Volg kanalen of geleerden, of kies onderwerpen in uw voorkeuren."
+  },
+  "preferences": {
+    "title": "Voorkeuren",
+    "subtitle": "Kies wat u wordt aanbevolen en welke meldingen u ontvangt.",
+    "recommendations": "Aanbevelingen",
+    "recommendationsHint": "Aanbevelingen volgen vaste regels: wat u volgt, de onderwerpen die u kiest, uw talen, uw land en, als u dat toestaat, wat u hebt bekeken.",
+    "languages": "Talen van de inhoud",
+    "languagesHint": "Inhoud in deze talen aanbevelen. Kies er geen voor alle talen. Maximaal {{formatted}}.",
+    "topics": "Onderwerpen",
+    "topicsHint": "Onderwerpen waarvan u meer wilt zien. Maximaal {{formatted}}.",
+    "country": "Land",
+    "countryHint": "Inhoud uit uw land wordt aan u voorgesteld. Deze keuze wordt meteen opgeslagen.",
+    "noCountry": "Geen land",
+    "useHistory": "Gebruiken wat ik heb bekeken",
+    "useHistoryHint": "Items voorstellen die lijken op wat u hebt bekeken. Schakel dit uit om uw kijkgeschiedenis buiten de aanbevelingen te houden.",
+    "saveRecommendations": "Voorkeuren voor aanbevelingen opslaan",
+    "seeRecommendations": "Mijn aanbevelingen bekijken",
+    "notifications": "Meldingen",
+    "notificationsHint": "U krijgt alleen meldingen over wat u hier inschakelt.",
+    "kinds": "Stuur mij een melding over",
+    "notify": {
+      "series": {
+        "label": "Nieuwe afleveringen",
+        "hint": "Van series die u hebt opgeslagen."
+      },
+      "channels": {
+        "label": "Nieuwe inhoud van kanalen",
+        "hint": "Van kanalen die u volgt."
+      },
+      "people": {
+        "label": "Nieuwe inhoud van geleerden",
+        "hint": "Van geleerden en presentatoren die u volgt."
+      },
+      "reminders": {
+        "label": "Herinneringen voor uitzendingen",
+        "hint": "Wanneer een uitzending begint waarvoor u een herinnering hebt gevraagd."
+      },
+      "allLive": {
+        "label": "Elke live-uitzending",
+        "hint": "Wanneer een uitzending wordt gepland of begint."
+      },
+      "documentaries": {
+        "label": "Nieuwe documentaires",
+        "hint": "Telkens wanneer een documentaire wordt gepubliceerd."
+      },
+      "announcements": {
+        "label": "Aankondigingen van het platform",
+        "hint": "Belangrijk nieuws van Fadaa Iqraa."
+      },
+      "applications": {
+        "label": "Aanvraag als vertegenwoordiger",
+        "hint": "Wanneer uw aanvraag om Fadaa Iqraa te vertegenwoordigen wordt beantwoord."
+      }
+    },
+    "delivery": "Hoe ze mij bereiken",
+    "email": {
+      "label": "Ook per e-mail",
+      "hint": "Een korte e-mail voor elke melding, naar het adres van uw account.",
+      "unavailable": "E-mailmeldingen zijn op dit platform nog niet beschikbaar."
+    },
+    "inAppNote": "Meldingen verschijnen altijd onder de bel bovenaan de site.",
+    "saveNotifications": "Meldingsvoorkeuren opslaan"
+  },
+  "notifications": {
+    "title": "Meldingen",
+    "subtitle": "Nieuws over wat u volgt, hebt opgeslagen en waarvoor u een herinnering hebt gevraagd.",
+    "tabs": {
+      "all": "Alle",
+      "unread": "Ongelezen"
+    },
+    "markRead": "Als gelezen markeren",
+    "deleteRead": "Gelezen meldingen verwijderen",
+    "deleteReadBody": "Alle meldingen die u hebt gelezen verwijderen? Ongelezen meldingen blijven bewaard.",
+    "settings": "Meldingsvoorkeuren",
+    "noUnread": "U hebt alles gelezen",
+    "emptyHint": "Volg een kanaal of een geleerde, sla een serie op of stel een herinnering in voor een uitzending om hier meldingen te krijgen."
+  }
+}

@@ -8,7 +8,7 @@ const statusFile = path.join(root, 'src', 'i18n', 'translation-status.json');
 const registryFile = path.join(root, 'src', 'i18n', 'languages.ts');
 
 const SOURCE_LANGUAGE = 'ar';
-const PUBLIC_NAMESPACES = ['common', 'navigation', 'home', 'stations', 'academies', 'library', 'media', 'questions', 'auth'];
+const PUBLIC_NAMESPACES = ['common', 'navigation', 'home', 'stations', 'academies', 'library', 'media', 'questions', 'auth', 'directory', 'member', 'hubs'];
 const ADMIN_NAMESPACES = ['admin'];
 const NAMESPACES = [...PUBLIC_NAMESPACES, ...ADMIN_NAMESPACES];
 

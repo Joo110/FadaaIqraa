@@ -48,14 +48,28 @@ export function loadCities(): Promise<City[]> {
   return loading;
 }
 
+/** The answer of `browserTimeZone`, asked of the browser once: the question is not a cheap one. */
+let knownTimeZone: string | null | undefined;
+
 export function browserTimeZone(): string | null {
+  if (knownTimeZone !== undefined) {
+    return knownTimeZone;
+  }
+
   try {
     const zone = new Intl.DateTimeFormat().resolvedOptions().timeZone;
 
-    return isValidTimeZone(zone) ? zone : null;
+    knownTimeZone = isValidTimeZone(zone) ? zone : null;
   } catch {
-    return null;
+    knownTimeZone = null;
   }
+
+  return knownTimeZone;
+}
+
+/** For the tests, which give the browser one time zone after another. */
+export function forgetBrowserTimeZone(): void {
+  knownTimeZone = undefined;
 }
 
 /**
@@ -141,6 +155,24 @@ export function locationFromPosition(cities: readonly City[], latitude: number, 
 
 export function locationFromCity(city: City): PrayerLocation {
   return { name: city.name, nameAr: city.nameAr, country: city.country, latitude: city.latitude, longitude: city.longitude, timeZone: city.timeZone, source: 'chosen' };
+}
+
+/** The largest cities of a country, for a visitor who told the site which country is theirs. The list is ordered by size. */
+export function citiesOfCountry(cities: readonly City[], country: string, limit = 8): City[] {
+  const code = country.toUpperCase();
+  const found: City[] = [];
+
+  for (const city of cities) {
+    if (city.country === code) {
+      found.push(city);
+
+      if (found.length >= limit) {
+        break;
+      }
+    }
+  }
+
+  return found;
 }
 
 /** Folds a text for searching: no accents, no Arabic vowel signs, one spelling of the letters people type either way. */

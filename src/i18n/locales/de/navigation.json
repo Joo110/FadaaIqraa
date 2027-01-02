@@ -14,7 +14,21 @@
     "children": "Kinder",
     "events": "Veranstaltungen",
     "search": "Suchen",
-    "podcasts": "Podcast"
+    "podcasts": "Podcast",
+    "discover": "Entdecken",
+    "documentaries": "Dokumentationen",
+    "knowledge": "Islamisches Wissen",
+    "channels": "Kanäle",
+    "myLibrary": "Meine Bibliothek",
+    "more": "Mehr",
+    "series": "Serien",
+    "countries": "Länder",
+    "scholars": "Gelehrte und Moderatoren",
+    "representatives": "Vertreter",
+    "world": "Rund um die Welt",
+    "hajj": "Hadsch und Umra",
+    "family": "Kinder und Familie",
+    "ramadan": "Ramadan"
   },
   "account": {
     "login": "Anmelden",
@@ -25,7 +39,15 @@
     "logout": "Abmelden",
     "viewSite": "Website ansehen",
     "favorites": "Meine Favoriten",
-    "following": "Gefolgt"
+    "following": "Gefolgt",
+    "watchLater": "Später ansehen",
+    "history": "Wiedergabeverlauf",
+    "representative": "Arbeitsbereich für Vertreter",
+    "people": "Gelehrte, denen ich folge",
+    "library": "Übersicht der Bibliothek",
+    "playlists": "Meine Playlists",
+    "notifications": "Benachrichtigungen",
+    "preferences": "Einstellungen"
   },
   "footer": {
     "about": "Eine Plattform, die Liveübertragungen, Abruf auf Wunsch, Audiosender, Akademien und digitale Bibliotheken vereint.",
@@ -34,5 +56,93 @@
     "contact": "Kontakt",
     "follow": "Folgen Sie uns",
     "rights": "Alle Rechte vorbehalten"
+  },
+  "menu": {
+    "discover": {
+      "title": "Alle Inhalte",
+      "hint": "Alles nach Art, Kategorie und Sprache durchstöbern"
+    },
+    "watch": {
+      "hint": "Videos und Sendungen"
+    },
+    "listen": {
+      "hint": "Hörvorträge und Rezitationen"
+    },
+    "events": {
+      "hint": "Konferenzen, Kurse und Anlässe"
+    },
+    "children": {
+      "hint": "Sichere Inhalte für junge Zuschauer"
+    },
+    "sunnah": {
+      "hint": "Der Sender der prophetischen Sunna"
+    },
+    "academies": {
+      "hint": "Fachakademien und ihre Programme"
+    },
+    "learn": {
+      "hint": "Kurse mit Lektionen, denen Sie Schritt für Schritt folgen"
+    },
+    "library": {
+      "hint": "Artikel und Bücher zum Lesen"
+    },
+    "questions": {
+      "hint": "Fragen stellen und beantwortete Fragen lesen"
+    },
+    "favorites": {
+      "hint": "Alles, was Sie gespeichert haben"
+    },
+    "watchLater": {
+      "hint": "Was Sie für später zurückgelegt haben"
+    },
+    "following": {
+      "hint": "Die Kanäle, denen Sie folgen, und was es dort Neues gibt"
+    },
+    "myCourses": {
+      "hint": "Die Kurse, in die Sie eingeschrieben sind"
+    },
+    "myQuestions": {
+      "hint": "Die Fragen, die Sie gestellt haben"
+    },
+    "series": {
+      "hint": "Serien und Sendungen, Folge für Folge"
+    },
+    "history": {
+      "hint": "Was Sie angesehen und wo Sie aufgehört haben"
+    },
+    "countries": {
+      "hint": "Eine Seite für jedes Land: seine Inhalte, Gelehrten und Sender"
+    },
+    "scholars": {
+      "hint": "Gelehrte, Rezitatoren, Lehrende und Moderatoren"
+    },
+    "representatives": {
+      "hint": "Die Menschen, die Fadaa Iqraa in ihren Ländern vertreten"
+    },
+    "people": {
+      "hint": "Die Gelehrten und Moderatoren, denen Sie folgen"
+    },
+    "libraryHome": {
+      "hint": "Alles, was Sie aufbewahren, auf einen Blick"
+    },
+    "playlists": {
+      "hint": "Private Listen, die Sie selbst ordnen"
+    },
+    "hajj": {
+      "hint": "Anleitung und Berichte für Pilger"
+    },
+    "family": {
+      "hint": "Ausgewählt für Kinder und die Familie"
+    },
+    "ramadan": {
+      "hint": "Sendungen des gesegneten Monats"
+    },
+    "knowledgeHub": {
+      "title": "Vorträge und Lektionen",
+      "hint": "Islamisches Wissen nach Thema und nach Gelehrtem"
+    }
+  },
+  "bottomBar": {
+    "label": "Schnellnavigation"
   }
 }

@@ -14,7 +14,8 @@
       "broadcast": "Kanaallo iyo nuxur",
       "learning": "Waxbarasho",
       "community": "Su’aalo iyo jawaabo",
-      "administration": "Maamul"
+      "administration": "Maamul",
+      "directory": "Dalal iyo dad"
     },
     "collapseSidebar": "Laab menu-ga dhinaca",
     "expandSidebar": "Fidi menu-ga dhinaca"
@@ -42,7 +43,16 @@
     "podcasts": "Podkaastyo",
     "podcastCategories": "Qaybaha podkaastka",
     "live": "Baahinno toos ah",
-    "assistant": "Kaaliye"
+    "assistant": "Kaaliye",
+    "announcement": "Xariiqda ogeysiiska",
+    "feedback": "Ra’yiga booqdayaasha",
+    "series": "Taxaneyaal",
+    "countries": "Dalal",
+    "people": "Culimo iyo soo jeediyeyaal",
+    "representatives": "Wakiillo",
+    "editorial": "Dib-u-eegista tifaftirka",
+    "notifications": "Ogeysiisyo",
+    "analytics": "Warbixinno"
   },
   "dashboard": {
     "subtitle": "Tirooyin waqtiga dhabta ah oo ka socda keydka xogta ee madasha.",
@@ -144,7 +154,9 @@
     "linksHint": "Xiriiriyeyaal ikhtiyaari ah oo lagu muujiyo bogga kanaalka.",
     "website": "Bogga internetka",
     "hidesSubchannels": "Qarinta kanaal guud waxay sidoo kale booqdayaasha ka qarisaa kanaallo-hoosaadyadiisa iyo nuxurkooda.",
-    "subchannels": "Kanaallo-hoosaad"
+    "subchannels": "Kanaallo-hoosaad",
+    "countryHint": "Kanaal dal leh waxaa lagu taxaa bogga dalkaas.",
+    "verifiedHint": "Wuxuu muujiyaa calaamadda xaqiijinta magaca kanaalka agtiisa."
   },
   "categories": {
     "add": "Ku dar qayb",
@@ -201,7 +213,9 @@
       "media": "Maqal-muuqaal",
       "schedule": "Taariikho",
       "rights": "Xuquuqda iyo muujinta",
-      "seo": "Matoorrada raadinta"
+      "seo": "Matoorrada raadinta",
+      "people": "Dad iyo dal",
+      "editorial": "Isha iyo tixraacyada"
     },
     "actions": {
       "submit": "U dir dib-u-eegis",
@@ -211,8 +225,59 @@
       "archive": "Arshiifee",
       "restore": "Ka soo celi arshiifka",
       "feature": "Ka dhig mid la xulay",
-      "unfeature": "Ka saar kuwa la xulay"
-    }
+      "unfeature": "Ka saar kuwa la xulay",
+      "approve": "Ansixi",
+      "requestChanges": "Codso isbeddello"
+    },
+    "libraryVideo": "Fayl muuqaal",
+    "libraryVideoHint": "Ka soo geli muuqaalka qalabkan ama mid ka dooro maktabadda sawirrada. Waxaa loo beddelaa dhowr cabbir si uu si fiican ugu shaqeeyo xiriir kasta.",
+    "libraryAudio": "Fayl cod",
+    "libraryAudioHint": "Ka soo geli duubista qalabkan ama mid ka dooro maktabadda sawirrada.",
+    "externalMedia": "Xiriiriye warbaahin meel kale lagu hayo",
+    "externalMediaHint": "Kaliya marka aan fayl kor lagu dooran: cinwaan YouTube ama Vimeo, baahin (.m3u8) ama xiriiriye toos ah oo fayl ah.",
+    "episodeOf": "Qaybta {{episode}} ee xilliga {{season}} ee",
+    "videoProcessing": "Muuqaalka waa la beddelayaa: {{percent}}%",
+    "videoProcessingNotice": "Muuqaalka shaygan weli waa la beddelayaa. Waa la daabici karaa isla marka beddeliddu dhammaato; boggani isagaa la socda.",
+    "videoFailedNotice": "Beddelidda muuqaalka shaygan way fashilantay, sidaas darteed lama daabici karo. Fur faahfaahinta faylka ee hoose si aad u aragto sababta oo aad mar kale u beddesho, ama dooro fayl kale.",
+    "countryHint": "Dalka ay tani ku saabsan tahay ama ay ka timid. Shayga waxaa lagu taxaa bogga dalkaas.",
+    "submittedBy": "Waxaa soo diray wakiilka {{name}}.",
+    "fromRepresentative": "Ka yimid wakiilka {{name}}",
+    "source": "Isha",
+    "sourceRepresentatives": "Waxa ay wakiilladu soo direen",
+    "sourceEditors": "Waxa ay tifaftirayaashu ku dareen",
+    "oneRepresentative": "Waxaa la muujinayaa oo keliya waxa uu hal wakiil soo diray.",
+    "showAll": "Muuji dhammaan",
+    "review": {
+      "approveTitle": "Ansixi shaygan",
+      "requestChangesTitle": "U celi isbeddello",
+      "note": "Qoraal",
+      "noteOptionalHint": "Ikhtiyaari. Waxaa lagu hayaa taariikhda daabacaadda ee shayga.",
+      "noteRequiredHint": "Sheeg waxa ay tahay in la beddelo. Qoraagu wuxuu qoraalkan ka akhriyaa taariikhda daabacaadda.",
+      "approvalNeeded": "Dib-u-eege waa inuu ansixiyo shaygan ka hor inta aan la daabici karin.",
+      "history": "Taariikhda daabacaadda",
+      "steps": {
+        "Submitted": "Loo gudbiyey dib-u-eegis",
+        "Approved": "La ansixiyey",
+        "ChangesRequested": "Isbeddello ayaa la codsaday",
+        "Published": "La daabacay",
+        "Scheduled": "Loo qorsheeyey daabacaad",
+        "Unpublished": "Daabacaadda laga saaray",
+        "Archived": "La arshiifeeyay",
+        "Restored": "Laga soo celiyey kaydka",
+        "Withdrawn": "Laga soo celiyey dib-u-eegista"
+      }
+    },
+    "sourceName": "Isha",
+    "sourceNameHint": "Cidda agabka loo tiiriyo: soo saaraha, daabacaha ama kanaalka asalka ah.",
+    "sourceUrl": "Xiriiriyaha isha",
+    "contentWarning": "Digniin daawadayaasha",
+    "contentWarningHint": "Waxaa lagu muujiyaa shayga korkiisa, tusaale ahaan marka uu leeyahay muuqaallo aan ku habboonayn carruurta.",
+    "references": "Tixraacyo diimeed",
+    "referencesHint": "Aayadaha, xadiisyada iyo kutubta shaygu ku tiirsan yahay, sida booqdayaashu u akhrin doonaan. U qor sida saxda ah ee ay ugu yaalliin ilahooda.",
+    "surah": "Suurad",
+    "surahHint": "Akhris, tafsiir ama cashar ku saabsan hal suurad. Shayga markaa waxaa lagu taxaa suuraddaas hoosteeda bogga Qur’aanka.",
+    "noSurah": "Suurad ma leh",
+    "featuredOnly": "Kuwa la soo bandhigay oo keliya"
   },
   "media": {
     "subtitle": "Sawirrada lagu soo geliyey madasha: soo geli, raadi, beddel, oo tirtir kuwa aan la isticmaalin.",
@@ -258,7 +323,8 @@
       "HeroBanner": "Boodh weyn",
       "Podcast": "Podkaast",
       "PodcastEpisode": "Qayb",
-      "LiveBroadcast": "Baahin toos ah"
+      "LiveBroadcast": "Baahin toos ah",
+      "Series": "Taxaneyaal"
     },
     "copyUrl": "Koobbi garee cinwaanka",
     "copied": "Cinwaanka waa la koobbiyeeyey",
@@ -298,7 +364,17 @@
       "changeFile": "Beddel faylka",
       "removeFile": "Ka saar faylka",
       "noFile": "Fayl lama dooran",
-      "externalFile": "Cinwaan dibadeed"
+      "externalFile": "Cinwaan dibadeed",
+      "missing": "Faylka la doortay kuma jiro maktabadda sawirrada hadda. Mid kale dooro.",
+      "uploading": "Waa la soo gelinayaa: {{percent}}%",
+      "uploadHint": "Waad sii buuxin kartaa foomka. Soo gelintu way socotaa xitaa haddii aad furto bog kale oo guddiga xakamaynta ah.",
+      "emptyAudio": "Weli duubis lama dooran. Mid ka soo geli qalabkan ama halkan ku rid.",
+      "emptyVideo": "Weli muuqaal lama dooran. Mid ka soo geli qalabkan ama halkan ku rid.",
+      "emptyReadOnly": "Fayl lama dooran.",
+      "processing": "Muuqaalka waa la beddelayaa. Shayga hadda waa la kaydin karaa, waxaana la daabici karaa marka beddeliddu dhammaato.",
+      "failed": "Beddelidda muuqaalkan way fashilantay:",
+      "uploadOther": "Soo geli fayl kale",
+      "details": "Faahfaahinta faylka"
     },
     "crop": {
       "title": "Jar sawirka",
@@ -329,10 +405,75 @@
     "fileDetails": "Faahfaahinta faylka",
     "duration": "Muddada",
     "fileUploaded": "Faylka waa la soo geliyey",
-    "fileDeleteInUse": "Fayl la isticmaalayo lama tirtiri karo. Marka hore ka saar qaybaha ciyaaraya."
+    "fileDeleteInUse": "Fayl la isticmaalayo lama tirtiri karo. Marka hore ka saar qaybaha ciyaaraya.",
+    "uploads": {
+      "title": "Soo gelinta",
+      "titleActive": "Waa la soo gelinayaa: {{formatted}}",
+      "waiting": "Wuxuu sugayaa doorkiisa",
+      "paused": "Waxaa lagu hakiyey {{percent}}%",
+      "finishing": "Faylka waa la isku dubaridayaa…",
+      "done": "Waa la soo geliyey",
+      "cancelled": "La joojiyay",
+      "sent": "{{sent}} ee {{total}}",
+      "speed": "{{speed}} ilbiriqsikii",
+      "remaining": "qiyaastii {{time}} ayaa hadhay",
+      "resumed": "wuxuu ka sii socday halkii uu ku joogsaday",
+      "pause": "Hakii soo gelinta {{name}}",
+      "resume": "Sii wad soo gelinta {{name}}",
+      "retry": "Mar kale isku day soo gelinta {{name}}",
+      "cancel": "Jooji soo gelinta {{name}}",
+      "dismiss": "Ka saar {{name}} liiska",
+      "progressOf": "Horumarka soo gelinta {{name}}",
+      "expand": "Muuji soo gelinta",
+      "collapse": "Qari soo gelinta",
+      "tooMany": "Soo gelin badan oo aan dhammaan ayaa jira. Mid dhammee ama jooji, ka dibna isku day mar kale.",
+      "closed": "Soo gelintan waa la xiray ama wakhtigeedii wuu dhacay. Mar kale bilow.",
+      "tooLarge": "Faylku wuu ka weyn yahay inta uu serverku aqbalo."
+    },
+    "video": {
+      "converting": "Beddelidda muuqaallada",
+      "convertingCount": "Muuqaallada la beddelayo: {{formatted}}. Halkan ayay iskood uga soo muuqan doonaan iyagoo diyaar ah.",
+      "statusProcessing": "Waa la beddelayaa {{percent}}%",
+      "statusFailed": "Beddeliddu way fashilantay",
+      "statusReady": "Diyaar u ah in la daaro",
+      "statusOriginal": "Faylka asalka ah",
+      "conversionHint": "soo gelinta ka dib, muuqaalka waxaa loo beddelaa cabbirro ilaa {{height}}p",
+      "noConversionHint": "muuqaallada waxaa loo kaydiyaa sidii loo soo geliyey",
+      "requeued": "Muuqaalka waxaa la geliyey safka beddelidda",
+      "convert": "U beddel baahinta tooska ah",
+      "convertAgain": "Mar kale beddel",
+      "processing": "Waa la beddelayaa: {{percent}}%",
+      "progressLabel": "Horumarka beddelidda",
+      "processingHint": "Muuqaalka waxaa loo beddelayaa dhowr cabbir. Boggan waad ka bixi kartaa; shaqadu iskeed ayay u socotaa.",
+      "failed": "Beddeliddu way fashilantay:",
+      "ready": "Diyaar u ah in lagu daaro cabbirradan:",
+      "original": "Muuqaalkan waxaa loo kaydiyey sidii loo soo geliyey, waxaana lagu daaraa hal cabbir. Beddeliddiisu waxay ka dhigaysaa inuu si fiican ugu shaqeeyo xitaa xiriirka gaabiska ah.",
+      "originalNoConversion": "Muuqaalkan waxaa loo kaydiyey sidii loo soo geliyey. Beddelidda waa laga damiyey serverkan.",
+      "poster": "Sawirka daboolka",
+      "posterHint": "Sawirka la muujiyo ka hor inta aanu muuqaalku bilaaban. Dooro mid ka mid ah daqiiqadaha laga soo qaaday muuqaalka.",
+      "posterChoose": "U isticmaal sawirka {{number}} dabool ahaan",
+      "tracks": "Qoraal-hoosaadyo",
+      "noTracks": "Weli qoraal-hoosaad laguma darin.",
+      "trackKinds": {
+        "Subtitles": "Turjumaad",
+        "Captions": "Qoraal-hoosaad loogu talagalay dadka maqalkoodu liito"
+      },
+      "trackDefault": "Waxaa loo muujiyaa si caadi ah",
+      "trackRemove": "Ka saar qoraal-hoosaadyada: {{name}}",
+      "trackKind": "Nooc",
+      "trackLabel": "Magaca ku jira daareha",
+      "trackLabelHint": "Haddii la banneeyo, magaca luqadda ayaa la isticmaalaa.",
+      "trackDefaultField": "U muuji si caadi ah",
+      "trackUpload": "Soo geli fayl qoraal-hoosaad",
+      "trackFormats": "WebVTT (.vtt) ama SubRip (.srt), ilaa {{size}}.",
+      "trackUnreadable": "Faylku ma aha fayl qoraal-hoosaad oo la akhriyi karo.",
+      "trackExists": "Muuqaalkani mar hore ayuu leeyahay qoraal-hoosaadyo noocan ah oo luqaddan ah. Marka hore ka saar.",
+      "trackLimit": "Muuqaalkani wuxuu gaaray tirada ugu badan ee faylasha qoraal-hoosaadka.",
+      "trackTooLarge": "Faylka qoraal-hoosaadku wuu ka weyn yahay {{size}}."
+    }
   },
   "home": {
-    "subtitle": "Boodhadhka waaweyn, iyo habka iyo jadwalka qaybaha bogga hore.",
+    "subtitle": "Boodhadhka waaweyn, habka bogga hore, iyo qaybaha buuxiya.",
     "banners": {
       "title": "Boodhadhka waaweyn",
       "hint": "Boodhadhku waxay ka muuqdaan dusha bogga hore sida ay halkan ugu kala horreeyaan. Haddii aan boodh la muujin, waxaa la muujiyaa madaxa caadiga ah.",
@@ -346,7 +487,27 @@
       "watchUrl": "Xiriiriyaha badhanka “Hadda daawo”",
       "moreUrl": "Xiriiriyaha badhanka “Wax badan ka ogow”",
       "linkHint": "Waddo boggan ku taal oo ku bilaabata /, ama xiriiriye buuxa oo ku bilaabma https. Ka tag isagoo madhan si aad badhanka u qariso.",
-      "links": "Kanaalka iyo badhamada"
+      "links": "Kanaalka iyo badhamada",
+      "layout": "Qaab-dhismeed",
+      "layouts": {
+        "Cinematic": "Shineemo: sawirku wuxuu buuxiyaa qaybta sare ee bogga",
+        "Split": "Caadi: qoraal ku xiga sawir xayndaab leh"
+      },
+      "mobileImage": "Sawirka taleefannada",
+      "mobileImageHint": "Sawir taagan oo loogu talagalay shaashadaha cidhiidhiga ah. La’aantiis, sawirka weyn ayaa la isticmaalaa.",
+      "previewVideo": "Xiriiriyaha muuqaalka horudhaca",
+      "previewVideoHint": "Muuqaal gaaban oo aan cod lahayn. Waxaa la soo dejiyaa oo keliya shaashadaha ballaaran, ka dib marka boodhka la muujiyo in yar, marnabana lama soo dejiyo marka boggu furmayo.",
+      "featured": "Waxa boodhku iftiimiyo",
+      "featuredHint": "Ku xir shay la daabacay ama baahin toos ah: faahfaahintiisa iyo badhamada kuwa la jecel yahay iyo “Daawo goor dambe” ayaa ka muuqda boodhka, boodhkana waa la qariyaa inta shaygu aanu dadweynaha u furnayn.",
+      "featuredNothing": "Waxba: boodh leh xiriiriyeyaashiisa",
+      "featuredContent": "Shay nuxur ah",
+      "featuredBroadcast": "Baahin toos ah",
+      "chosen": "Shayga la doortay",
+      "choose": "Dooro",
+      "chooseItem": "Dooro “{{title}}”",
+      "clearItem": "Ka saar shayga la doortay",
+      "broadcast": "Baahin",
+      "itemRequired": "Dooro shayga uu boodhku iftiiminayo."
     },
     "schedule": {
       "title": "Jadwal",
@@ -369,8 +530,6 @@
     "enable": "Shid",
     "disable": "Dami",
     "sections": {
-      "title": "Qaybaha bogga hore",
-      "hint": "Qaybaha ku habee fallaadhaha, dami kuwa aan muuqan lahayn, ama u samee jadwal. Qayb aan lahayn wax ay muujiso looma muujiyo booqdayaasha.",
       "names": {
         "live": "Hadda toos ah",
         "stations": "Kanaallo",
@@ -381,35 +540,137 @@
       }
     },
     "rows": {
-      "title": "Safafka nuxurka",
-      "hint": "Safaf dheeraad ah oo lagu muujiyo bandhigga nuxurka hoostiisa, sida ay halkan ugu kala horreeyaan. Saf aan lahayn wax la muujiyo looma muujiyo booqdayaasha, damintii bandhigga nuxurkuna waxay qarinaysaa safafkan sidoo kale.",
-      "add": "Ku dar saf",
-      "edit": "Wax ka beddel safka",
-      "empty": "Weli safaf ma jiraan",
-      "content": "Nuxurka safka",
-      "selection": "Sida safka loo buuxiyo",
+      "content": "Nuxurka qaybta",
+      "selection": "Sida qaybta loo buuxiyo",
       "selections": {
         "Manual": "Gacan lagu doortay",
         "Latest": "Nuxurka ugu cusub, si toos ah",
-        "Popular": "Nuxurka ugu daawashada badan, si toos ah"
+        "Popular": "Nuxurka ugu daawashada badan, si toos ah",
+        "Trending": "Kuwa caan baxaya: kuwa ugu daawashada badan maalmihii u dambeeyay",
+        "Featured": "Nuxurka la xulay",
+        "LiveNow": "Baahinno toos ah oo hadda socda",
+        "UpcomingLive": "Baahinno toos ah oo soo socda",
+        "LiveReplays": "Dib-u-daawashada baahinnada tooska ah",
+        "Podcasts": "Podkaastyo",
+        "PodcastEpisodes": "Qaybaha ugu dambeeyay ee podkaastyada",
+        "Favorites": "Shakhsi: kuwa uu xubinku jecel yahay",
+        "FollowedChannels": "Shakhsi: waxa ku cusub kanaallada uu xubinku raaco",
+        "WatchLater": "Shakhsi: liiska “Daawo goor dambe” ee xubinta",
+        "ContinueWatching": "Sii wad daawashada (tan xubinta gaarka u ah)",
+        "Series": "Taxaneyaal iyo barnaamijyo",
+        "Recommended": "Loogu soo jeediyey xubinta",
+        "FromCountry": "Ka yimid dalka booqdaha"
       },
       "contentType": "Nooca nuxurka",
       "allTypes": "Dhammaan noocyada",
       "allStations": "Dhammaan kanaallada",
       "itemCount": "Tirada walxaha",
-      "itemCountHint": "Laga bilaabo 1 ilaa 50. Saf gacan lagu doortay wuxuu muujiyaa walxihiisa ugu badnaan tiradan.",
-      "items": "Walxaha safka",
+      "itemCountHint": "1 ilaa 50. Qayb gacan lagu doortay waxay muujisaa ugu badnaan intan oo walxaheeda ah.",
+      "items": "Walxaha qaybta",
       "itemsHint": "Ka raadi nuxurka la daabacay oo ku dar waxa ay tahay inay muuqdaan, ka dibna ku kala hormari fallaaraha.",
       "search": "Ka raadi nuxurka la daabacay",
       "addShort": "Ku dar",
-      "addItem": "Ku dar “{{title}}” safka",
+      "addItem": "Ku dar “{{title}}” qaybta",
       "added": "Waa lagu daray",
-      "removeItem": "Ka saar “{{title}}” safka",
+      "removeItem": "Ka saar “{{title}}” qaybta",
       "noItems": "Weli walxo lama dooran",
       "notPublished": "Lama daabicin: booqdayaashu ma arkaan",
       "shownCount": "Walxaha hadda la muujinayo: {{formatted}}",
-      "emptyNow": "Hadda wax la muujiyo ma jiraan, sidaas darteed booqdayaashu ma arkaan safkan.",
-      "activeHint": "Saf la damiyay looma muujiyo booqdayaasha, jadwalkiisu si kasta ha ahaadee."
+      "emptyNow": "Hadda wax la muujiyo ma jiraan, sidaas darteed booqdayaashu ma arkaan qaybtan.",
+      "activeHint": "Qayb la damiyey looma muujiyo booqdayaasha, jadwalkeedu si kastaba ha ahaadee.",
+      "style": "Qaabka kaararka",
+      "styles": {
+        "Standard": "Kaarar caadi ah",
+        "Cinematic": "Sawirro ballaaran oo shineemo ah",
+        "Poster": "Boostarro taagan",
+        "Featured": "Kaarar waaweyn oo la xulay",
+        "Ranked": "Liis lambaraysan"
+      },
+      "filters": "Yaree liiska",
+      "allCategories": "Dhammaan qaybaha nuxurka",
+      "contentLanguage": "Luqadda nuxurka",
+      "allLanguages": "Luqad kasta",
+      "age": "Da’da daawadayaasha",
+      "anyAge": "Qof walba",
+      "children": "Carruur da’ kasta leh",
+      "rights": "Xuquuq",
+      "anyRights": "Mid kasta",
+      "minDuration": "Muddada ugu gaaban, daqiiqado",
+      "maxDuration": "Muddada ugu dheer, daqiiqado",
+      "durationOrder": "Muddada ugu dheer waa inaanay ka gaabnaan tan ugu gaaban.",
+      "periodDays": "Maalmaha la tiriyo",
+      "periodHint": "Daawashooyinka maalmihii u dambeeyay ayaa go’aamiya habka. 1 ilaa 90.",
+      "podcastCategory": "Qaybta podkaastyada iyo baahinnada",
+      "personalHint": "Qaybtan waxaa laga buuxiyaa liisaska xubin kasta oo soo galay, booqdayaashana looma muujiyo.",
+      "sectionTitle": "Waax"
+    },
+    "audience": {
+      "title": "Yaa arka",
+      "languages": "Luqadaha bogga la isticmaalayo",
+      "languagesHint": "Dhammaan ka tag iyagoo aan la calaamadin si loogu muujiyo luqad kasta."
+    },
+    "layout": {
+      "title": "Habka bogga hore",
+      "hint": "Baloogyo iyo qaybo sida ay booqdayaashu u arkaan u kala horreeya. Jiid sadar, ama isticmaal fallaadhihiisa, si aad u dhaqaajiso. Qayb aan lahayn wax la muujiyo iskeed ayaa looga tagaa bogga, sidoo kale liis toos ah oo ku celinaya liiska ka sarreeya.",
+      "block": "Baloog ku dhex dhisan",
+      "drag": "Jiid si aad u dhaqaajiso “{{name}}”",
+      "addSection": "Ku dar qayb",
+      "editSection": "Tafatir qaybta",
+      "addRecommended": "Ku dar qaybaha lagu taliyey",
+      "recommendedHint": "Wuxuu ku daraa qaybaha ay booqdayaasha badankoodu filayaan (kuwa la xulay, kuwa caan baxaya, kuwa dhowaan lagu daray, toos, podkaastyo iyo kuwa shakhsiga ah) wax kasta oo kale dushooda. Qaybaha hore u jiray waa laga boodaa.",
+      "recommendedAdded": "Qaybaha lagu daray: {{formatted}}",
+      "recommendedNone": "Dhammaan qaybaha lagu taliyey horeba boggay ugu jiraan",
+      "settings": "Dejinta bogga",
+      "maxSections": "Tirada ugu badan ee qaybaha la muujiyo",
+      "maxSectionsHint": "1 ilaa 40. Qaybaha tiradan ka dambeeya waa laga tagaa; baloogyada ku dhex dhisan iyo qaybaha shakhsiga ah lama tiriyo.",
+      "autoFeatured": "Ku buuxi qaybta sare ee bogga nuxur la xulay inta aan boodh la muujin",
+      "autoFeaturedHint": "Walxaha la xulay ee sawir leh waxaa loo muujiyaa boodhadh shineemo ah. Dami si aad u haysato muuqaalka caadiga ah.",
+      "empty": "Weli qaybo ma jiraan"
+    },
+    "templates": {
+      "title": "Dooro qayb",
+      "hint": "Tusaale kastaa wuxuu la yimaadaa xeerkiisa, qaabka kaararkiisa iyo cinwaankiisa oo luqad kasta ku qoran. Wax walba waa la beddeli karaa ka dib.",
+      "custom": "Ka bilow qayb madhan",
+      "add": "Ku dar",
+      "added": "Bogga ayay ku jirtaa",
+      "recommended": "Lagu taliyey",
+      "needs": {
+        "category": "Dooro qaybta nuxurka",
+        "station": "Dooro kanaalka",
+        "language": "Dooro luqadda",
+        "items": "Walxaheeda waxaad dooranaysaa ka dib markaad ku darto."
+      },
+      "groups": {
+        "discovery": "Sahamin",
+        "library": "Sida nooca nuxurka",
+        "documentary": "Dokumentariyaal",
+        "audience": "Daawadayaal",
+        "seasonal": "Xilliyo iyo munaasabado",
+        "live": "Toos",
+        "personal": "Shakhsi",
+        "custom": "Xogtaada gaarka ah"
+      }
+    },
+    "pages": {
+      "label": "Bog",
+      "names": {
+        "home": "Bogga hore",
+        "quran": "Qur’aan",
+        "knowledge": "Aqoonta Islaamka",
+        "hajj": "Xajka iyo Cumrada",
+        "family": "Carruurta iyo qoyska",
+        "ramadan": "Ramadaan"
+      }
+    },
+    "hub": {
+      "title": "Waaxyaha bogga",
+      "hint": "Bog mawduuc leh wuxuu ka kooban yahay waaxyo, sida bogga hore. Wuxuu ka soo muuqdaa liiska isla marka mid ka mid ah waaxyihiisu nuxur yeesho.",
+      "ramadanHint": "Bogga Ramadaan iyo waaxyihiisa waxaa la muujiyaa oo keliya inta xilliga Ramadaan ka shidan yahay dejinnada. Xilliga dhexdiisa waaxyihiisu waxay sidoo kale hoggaamiyaan bogga hore.",
+      "quranHint": "Bogga Qur’aanka wuxuu sidoo kale taxaa suuradaha shayada la daabacay lagu calaamadeeyey iyo qaariyaasha tusaha.",
+      "open": "Fur bogga",
+      "empty": "Boggani weli waaxyo ma leh",
+      "emptyHint": "Ku dar waax si boggu uga soo muuqdo bogga.",
+      "seasonSettings": "Dejinnada xilliga"
     }
   },
   "academies": {
@@ -419,7 +680,8 @@
     "courseCount": "Tirada koorsooyinka",
     "openCourses": "Koorsooyinka akadeemiyadda",
     "presentation": "Muujinta",
-    "visibleHint": "Akadeemiyad qarsoon kama muuqato degelka dadweynaha."
+    "visibleHint": "Akadeemiyad qarsoon kama muuqato degelka dadweynaha.",
+    "countryHint": "Akadeemiyad dal leh waxaa lagu taxaa bogga dalkaas."
   },
   "courses": {
     "subtitle": "Maamul koorsooyinka, cutubyadooda iyo casharradooda, iyo daabacaaddooda.",
@@ -545,7 +807,9 @@
       "ContentManager": "Maareeyaha nuxurka",
       "AcademyManager": "Maareeyaha akadeemiyadda",
       "Specialist": "Khabiir",
-      "Member": "Xubin"
+      "Member": "Xubin",
+      "Representative": "Wakiil",
+      "Reviewer": "Dib-u-eege"
     },
     "groups": {
       "Dashboard": "Guddiga xogta",
@@ -563,7 +827,12 @@
       "Media": "Maktabadda sawirrada",
       "Podcasts": "Podkaastyo",
       "Live": "Baahinno toos ah",
-      "Assistant": "Kaaliye"
+      "Assistant": "Kaaliye",
+      "Feedback": "Ra’yi",
+      "Countries": "Dalal",
+      "People": "Culimo iyo soo jeediyeyaal",
+      "Representatives": "Wakiillo",
+      "Notifications": "Ogeysiisyo"
     },
     "permissionNames": {
       "dashboard_view": "Eeg tirooyinka guddiga xogta",
@@ -602,7 +871,19 @@
       "live_broadcast": "Hawada gelista iyo dhammaynta baahinta ee istuudiyaha",
       "live_moderate": "Dhexdhexaadinta faallooyinka tooska ah: tirtirid, dhejin, xaddididda dadka iyo shidista ama daminta faallooyinka",
       "assistant_view": "Aragtida dejinta, ilaha iyo isticmaalka kaaliyaha",
-      "assistant_manage": "Maamulka kaaliyaha: dejinta, ilaha la ansixiyay iyo tusmaynta"
+      "assistant_manage": "Maamulka kaaliyaha: dejinta, ilaha la ansixiyay iyo tusmaynta",
+      "feedback_view": "Akhrinta ra’yiga ay booqdayaashu diraan",
+      "feedback_manage": "Ra’yiga u calaamadaynta in la eegay, kaydintiisa iyo tirtiristiisa",
+      "countries_view": "Arag dal kasta, oo ay ku jiraan kuwa la qariyey",
+      "countries_manage": "Wax ka beddel bogagga dalalka: magacyada, jaldiga, hordhaca, ogeysiiska iyo muuqashada",
+      "people_view": "Arag culimada iyo soo jeediyeyaasha xaalad kasta",
+      "people_manage": "Ku dar, wax ka beddel, daabac oo tirtir bogagga shakhsi ee culimada iyo soo jeediyeyaasha",
+      "people_verify": "Ku calaamadee caalim ama soo jeediye in la xaqiijiyey",
+      "representatives_view": "Akhri codsiyada iyo bogagga shakhsi ee wakiillada",
+      "representatives_manage": "Go'aan ka gaar codsiyada, wax ka beddel bogagga wakiillada, u xilsaar dalal oo hakii",
+      "representatives_submit": "U gudbi nuxur dib-u-eegis, gudaha dalalka loo xilsaaray",
+      "content_review": "Ansixi nuxurka ka hor daabacaadda ama u celi isbeddello",
+      "notifications_send": "U dir bayaan xubin kasta"
     }
   },
   "settings": {
@@ -618,7 +899,10 @@
       "homepage": "Bogga hore",
       "live": "Faallooyinka tooska ah",
       "prayer": "Waqtiyada salaadda",
-      "assistant": "Kaaliye"
+      "assistant": "Kaaliye",
+      "player": "Daareha muuqaalka",
+      "editorial": "Habsami-u-socodka tifaftirka",
+      "season": "Xilliyo"
     },
     "labels": {
       "platform_website": "Cinwaanka degelka dadweynaha",
@@ -654,7 +938,14 @@
       "assistant_enabled": "Kaaliyuhu wuu u jawaabaa booqdayaasha",
       "assistant_instructions": "Tilmaamo dheeraad ah oo uu kaaliyuhu raaco",
       "assistant_dailyLimitMember": "Su'aalaha uu xubin weydiin karo maalintii",
-      "assistant_dailyLimitGuest": "Su'aalaha uu booqde weydiin karo maalintii (0 wuxuu kaaliyaha ka xiraa booqdayaasha)"
+      "assistant_dailyLimitGuest": "Su'aalaha uu booqde weydiin karo maalintii (0 wuxuu kaaliyaha ka xiraa booqdayaasha)",
+      "homepage_maxSections": "Tirada ugu badan ee qaybaha lagu muujiyo bogga hore",
+      "homepage_autoFeaturedHero": "Ku buuxi qaybta sare ee bogga nuxur la xulay inta aan boodh la muujin",
+      "player_autoplayNext": "Iskaa u bilow qaybta xigta marka qayb dhammaato",
+      "editorial_requireApproval": "U baahnow ansixinta dib-u-eege ka hor daabacaadda",
+      "season_ramadan_enabled": "Xilliga Ramadaan waa shidan yahay",
+      "season_ramadan_startsAt": "Xilliga Ramadaan wuxuu bilaabmayaa",
+      "season_ramadan_endsAt": "Xilliga Ramadaan wuxuu dhammaanayaa"
     },
     "localized": {
       "title": "Qoraallo luqado kale ah",
@@ -662,6 +953,13 @@
       "text": "Qoraal",
       "add": "Ku dar",
       "allAdded": "Qoraalkani hore ayuu ugu jiraa luqad kasta oo daaran."
+    },
+    "dateError": "Geli taariikh.",
+    "maintenance": {
+      "title": "Dayactir",
+      "searchHint": "Tusmada raadintu waxay raacdaa isbeddel kasta oo lagu sameeyo guddiga xakamaynta. Dib u dhis oo keliya ka dib marka xogta si toos ah looga beddelo kaydka xogta.",
+      "rebuild": "Dib u dhis tusmada raadinta",
+      "rebuilt": "Tusmada raadinta dib ayaa loo dhisay. Gelinno: {{formatted}}"
     }
   },
   "languages": {
@@ -714,7 +1012,8 @@
       "publishAt": "Waqtiga daabicidda",
       "scheduleHint": "Qaybtu iskeed ayay bogga uga soo muuqan doontaa waqtigan.",
       "scheduleFuture": "Dooro waqti mustaqbalka ah"
-    }
+    },
+    "peopleHint": "Soo bandhigayaasha leh bog shakhsi. Kan ugu horreeya ayaa marka hore la muujiyaa."
   },
   "live": {
     "subtitle": "Baahinno toos ah oo ka yimaada kamaradda istuudiyaha ama qulqul dibadda ah: jadwalayntooda, ku muujintooda bogga, duubistooda iyo u beddelidda duubisyada qaybo.",
@@ -910,5 +1209,447 @@
     "outputTokens": "Tookinnada la helay",
     "noUsage": "Muddadan su'aalo ma jiraan",
     "usageHint": "Halkan waxaa lagu hayaa tirooyin oo keliya. Waxa ay dadku weydiiyaan iyaga uun baa arka."
+  },
+  "announcement": {
+    "subtitle": "Sadarka lagu muujiyo korka liiska guud ee bogga, luqad kasta.",
+    "text": "Qoraalka ogeysiiska",
+    "textTitle": "Qoraal",
+    "appearance": "Waxa xariiqdu muujiso",
+    "showBadge": "Muuji calaamadda “Beta”",
+    "showFeedback": "Muuji badhanka ra’yiga",
+    "dismissible": "Booqdayaashu way xiri karaan ogeysiiska",
+    "dismissibleHint": "Booqdaha xiray mar dambe ma arko ilaa aad hoos ka codsato.",
+    "active": "Muuji ogeysiiska",
+    "activeHint": "Ogeysiis la damiyey lama muujiyo, jadwalkiisu si kastaba ha ahaadee.",
+    "showAgain": "Mar kale u muuji booqdayaashii xiray",
+    "showAgainHint": "Calaamadee tan marka qoraalku isbeddelo oo ay tahay in qof walba akhriyo.",
+    "preview": "Sida uu u muuqdo",
+    "state": "Xaalad",
+    "textHint": "Hal weedh oo gaaban ayaa ugu akhris fiican. Qoraal ka dheer laba sadar waa la gooyaa, waxaana la muujiyaa isagoo dhan marka la riixo."
+  },
+  "feedback": {
+    "subtitle": "Waxa ay booqdayaasha iyo xubnuhu ku qoreen badhanka ra’yiga.",
+    "message": "Fariin",
+    "from": "Ka yimid",
+    "visitor": "Booqde",
+    "page": "Bog",
+    "received": "La helay",
+    "statuses": {
+      "New": "Cusub",
+      "Reviewed": "La eegay",
+      "Archived": "La arshiifeeyay"
+    },
+    "markReviewed": "U calaamadee in la eegay",
+    "markNew": "U calaamadee mid cusub",
+    "archive": "Arshiifee",
+    "search": "Ka raadi fariimaha iyo cinwaannada",
+    "empty": "Weli ra’yi ma jiro",
+    "counts": "Cusub: {{new}} · La eegay: {{reviewed}} · La kaydiyey: {{archived}}"
+  },
+  "series": {
+    "subtitle": "Taxaneyaal, dokumentariyaal qaybo ah iyo barnaamijyo: xilliyadooda iyo qaybaha xilli kasta.",
+    "add": "Ku dar taxane",
+    "addSubtitle": "Marka hore sharrax taxanaha. Kaydinta ka dib waxaad ku dari doontaa xilliyadiisa iyo qaybihiisa.",
+    "edit": "Tafatir taxanaha",
+    "backToList": "Ku noqo taxaneyaasha",
+    "backToSeries": "Ku noqo taxaneyaasha",
+    "empty": "Weli taxane ma jiro",
+    "emptyHint": "Ku dar taxanaha koowaad, ka dibna qaybihiisa u kala saar xilliyo.",
+    "deleteBody": "Ma la tirtiraa taxanaha “{{name}}”? Qaybihiisu waxay ku hadhayaan maktabadda nuxurka, iyagoo aan taxane lahayn.",
+    "draftNotice": "Taxane cusub waxaa loo kaydiyaa qabyo ahaan. Booqdayaashu waxay arkaan ka dib marka la daabaco.",
+    "kind": "Nooc",
+    "types": {
+      "Series": "Taxaneyaal",
+      "Documentary": "Taxane dokumentari ah",
+      "Program": "Barnaamij"
+    },
+    "releaseYear": "Sannadka la soo saaray",
+    "yearRange": "Geli sannad u dhexeeya {{from}} iyo {{to}}.",
+    "sections": {
+      "basics": "Taxanaha",
+      "pictures": "Sawirro iyo hordhac muuqaal ah",
+      "presentation": "Soo bandhigid"
+    },
+    "poster": "Dabool taagan",
+    "posterHint": "Waxaa lagu muujiyaa kaararka iyo cinwaanka dhiniciisa. Waxaa ugu habboon saamiga laba qaybood oo ballac ah iyo saddex qaybood oo dherer ah.",
+    "backdrop": "Sawir gadaal oo ballaaran",
+    "backdropHint": "Wuxuu buuxiyaa korka bogga taxanaha. Waxaa ugu habboon sawir ballaaran oo aan qoraal lahayn.",
+    "trailer": "Hordhac muuqaal ah",
+    "trailerHint": "Xiriiriye muuqaal gaaban oo soo bandhigaya taxanaha: YouTube, Vimeo, baahin ama fayl.",
+    "featuredHint": "Taxaneyaasha la soo bandhigay ayaa ugu horreeya qaybaha bogga hore ee taxaneyaasha liis gareeya.",
+    "seasons": {
+      "heading": "Xilliyo",
+      "hint": "Qaybuhu waa shayada maktabadda nuxurka. Halkan waxay ka helaan xilligooda iyo kala horrayntooda; daabacaadda qayb waxaa lagu sameeyaa boggeeda.",
+      "none": "Taxanahani weli xilli ma leh. Mid ku dar si aad qaybo u siiso.",
+      "add": "Ku dar xilli",
+      "edit": "Tafatir xilliga",
+      "editNamed": "Tafatir xilliga {{number}}",
+      "removeNamed": "Tirtir xilliga {{number}}",
+      "removeBody": "Ma la tirtiraa xilliga {{number}}? Kaliya xilli aan qaybo lahayn ayaa la tirtiri karaa.",
+      "name": "Xilliga {{number}}",
+      "number": "Lambarka xilliga",
+      "numberInvalid": "Geli tiro dhan oo u dhexeysa 1 iyo {{max}}.",
+      "numberTaken": "Taxanuhu mar hore ayuu leeyahay xilli lambarkan leh.",
+      "title": "Magaca xilliga",
+      "titleHint": "Ikhtiyaari, tusaale ahaan “Xilligii Maka”."
+    },
+    "episodes": {
+      "heading": "Qaybaha",
+      "count": "Qaybo: {{formatted}}",
+      "publishedOf": "{{published}} la daabacay oo ka mid ah {{total}}",
+      "empty": "Xilligani weli qaybo ma leh.",
+      "addExisting": "Ka soo dar maktabadda nuxurka",
+      "addNew": "Samee qayb cusub",
+      "pickTitle": "Qayb ka soo dar maktabadda nuxurka",
+      "addThis": "Ku dar qayb ahaan",
+      "alreadyHere": "Mar hore ayay qayb ka tahay taxanahan",
+      "inOther": "Qayb ka mid ah taxane kale:",
+      "moveUp": "U dhaqaaji “{{name}}” hal boos hore",
+      "moveDown": "U dhaqaaji “{{name}}” hal boos dambe",
+      "moveTo": "Xilliga “{{name}}”",
+      "remove": "Ka saar “{{name}}” taxanaha",
+      "videoProcessing": "Muuqaalka waa la beddelayaa",
+      "newNotice": "Kaydinta ka dib, shaygani wuxuu noqonayaa qaybta ugu dambaysa xilliga {{number}} ee",
+      "pickDone": "Hawlgalka si guul leh ayaa loo fuliyay"
+    }
+  },
+  "countries": {
+    "subtitle": "Dal kasta wuxuu bog ku leeyahay bogga. Dooro kuwa la muujinayo iyo kuwa la soo bandhigayo, oo qor waxa boggoodu sheegayo.",
+    "add": "Ku dar dhul",
+    "edit": "Wax ka beddel dalka",
+    "searchLabel": "Ku raadi magac ama koodh",
+    "continent": "Qaarad",
+    "usage": "Waxaa isticmaala",
+    "unused": "Weli waxba ma jiraan",
+    "counts": {
+      "content": "Shayo: {{formatted}}",
+      "channels": "Kanaallo: {{formatted}}",
+      "people": "Bogag shakhsi: {{formatted}}",
+      "representatives": "Wakiillo: {{formatted}}"
+    },
+    "featuredOnly": "Kuwa la soo bandhigay oo keliya",
+    "feature": "Ka dhig mid la xulay",
+    "unfeature": "Jooji soo bandhigidda",
+    "openPage": "Fur bogga dalka",
+    "code": "Koodhka dalka",
+    "codeHint": "Laba xaraf oo Laatiin ah, sida ISO 3166-1. Mar dambe lama beddeli karo.",
+    "codeFixed": "Koodhka lama beddeli karo: nuxurka iyo bogagga shakhsi ayaa tixraaca.",
+    "slugHint": "Dhammaadka cinwaanka bogga. Haddii la banneeyo, waxaa laga sameeyaa magaca Ingiriisiga.",
+    "intro": "Hordhac",
+    "announcement": "Ogeysiis",
+    "introAr": "Hordhaca oo Carabi ah",
+    "announcementAr": "Ogeysiiska oo Carabi ah",
+    "announcementHint": "Ogeysiis gaaban oo lagu muujiyo bogga dalka xaggiisa sare. Banneey haddii aan wax lagu dhawaaqayo jirin.",
+    "translationsHint": "Magaca, hordhaca iyo ogeysiiska oo luqado kale ah. Magaca Ingiriisiga waa lagama maarmaan. Luqad aan magac u gaar ah lahayn waxay muujisaa magaca biraawsarka booqduhu u yaqaan dalka.",
+    "englishNameRequired": "Geli magaca Ingiriisiga ee dalka tabka Ingiriisiga.",
+    "visibleHint": "Dal la qariyey bog ma leh, liisna laguma soo bandhigo.",
+    "featuredHint": "Dalalka la soo bandhigay ayaa ugu horreeya waxaana lagu muujiyaa sawirkooda jaldiga.",
+    "orderHint": "Tirooyinka yaryar ayaa ugu horreeya dalalka la soo bandhigay dhexdooda.",
+    "inUseNotice": "Nuxur, kanaallo, bogag shakhsi ama wakiillo ayaa tixraaca dalkan, sidaas darteed waa la qarin karaa laakiin lama tirtiri karo.",
+    "sections": {
+      "identity": "Aqoonsi",
+      "page": "Bog",
+      "publishing": "Muujinta"
+    }
+  },
+  "people": {
+    "subtitle": "Culimada, qaariyaasha, macallimiinta, soo jeediyeyaasha iyo martida lagu magacaabay nuxurka. Maamulka oo keliya ayaa go'aamiya cidda xambaarta calaamadda xaqiijinta.",
+    "add": "Ku dar bog shakhsi",
+    "edit": "Wax ka beddel bogga shakhsi",
+    "searchLabel": "Ku raadi magac ama takhasus",
+    "kind": "Nooc",
+    "published": "La daabacay",
+    "unpublished": "Lama daabicin",
+    "publishedHint": "Bog shakhsi oo aan la daabicin waxaa lagu hayaa guddiga xakamaynta lagumana muujiyo bogga.",
+    "featuredHint": "Bogagga shakhsi ee la soo bandhigay ayaa ugu horreeya tusaha.",
+    "verification": "Xaqiijin",
+    "notVerified": "Lama xaqiijin",
+    "verify": "Xaqiiji",
+    "unverify": "Ka saar xaqiijinta",
+    "verifyConfirm": "Ma loo calaamadeeyaa “{{name}}” inuu yahay mid la xaqiijiyey? Calaamaddu waxay booqdayaasha u sheegtaa in maamulku xaqiijiyey cidda uu yahay.",
+    "unverifyConfirm": "Ma laga saaraa calaamadda xaqiijinta “{{name}}”?",
+    "verifyHint": "Xaqiijintu waa go'aan gaar ah: kaydinta bog shakhsi marnaba ma xaqiijiso. Isticmaal ficilka calaamadda ee safka ku yaal.",
+    "verifyRestricted": "Maamulayaasha haysta oggolaanshaha xaqiijinta oo keliya ayaa bixin kara ama ka saari kara calaamadda xaqiijinta.",
+    "verificationNotice": "Calaamadda xaqiijinta halkan laguma dejiyo. Maamule la idmaday ayaa ka bixiya liiska.",
+    "openProfile": "Fur bogga shakhsi ee guud",
+    "contentCount": "Shayo",
+    "followerCount": "Raacayaal",
+    "bioAr": "Taariikh nololeedka oo Carabi ah",
+    "languages": "Luqadaha uu ku hadlo",
+    "photo": "Sawir",
+    "slugHint": "Dhammaadka cinwaanka bogga shakhsi. Haddii la banneeyo, waxaa laga sameeyaa magaca.",
+    "sections": {
+      "identity": "Bog shakhsi",
+      "publishing": "Muujinta"
+    },
+    "picker": {
+      "search": "Qor magac si aad ugu darto bog shakhsi",
+      "full": "Lama magacaabi karo in ka badan {{max}} bog shakhsi",
+      "failed": "Raadintu ma shaqayn. Isku day mar kale.",
+      "none": "Bog shakhsi oo u dhigma ma jiro. Marka hore ku dar “Culimo iyo soo jeediyeyaal”.",
+      "results": "Bogagga shakhsi ee u dhigma",
+      "legend": "Culimo iyo soo jeediyeyaal",
+      "hint": "Dadka ka soo muuqda shaygan. Kan ugu horreeya ayaa marka hore la muujiyaa."
+    }
+  },
+  "representatives": {
+    "subtitle": "Codsiyada lagu doonayo wakiilnimada Fadaa Iqraa, iyo wakiillada laftooda. Wakiilku wuxuu wax u qoraa dalalkiisa oo keliya; daabacaadu waxay ku hadhaysaa maamulka.",
+    "tabs": {
+      "applications": "Codsiyo",
+      "representatives": "Wakiillo"
+    },
+    "reviewQueue": "Gudbinno sugaya dib-u-eegis",
+    "appoint": "Magacaab wakiil",
+    "edit": "Wax ka beddel wakiilka",
+    "applicant": "Codsade",
+    "representative": "Wakiil",
+    "submittedOn": "Taariikhda la diray",
+    "searchApplications": "Ku raadi magac, iimayl ama magaalo",
+    "searchRepresentatives": "Ku raadi magac, iimayl ama door",
+    "noApplications": "Weli codsiyo ma jiraan",
+    "noRepresentatives": "Weli wakiillo ma jiraan",
+    "reviewApplication": "Dib-u-eeg codsiga",
+    "applicationStatus": {
+      "Pending": "Wuu sugayaa",
+      "UnderReview": "La eegayo",
+      "Approved": "La ansixiyey",
+      "Rejected": "La diiday",
+      "Suspended": "La hakiyey"
+    },
+    "status": {
+      "Active": "Shaqaynaya",
+      "Suspended": "La hakiyey"
+    },
+    "submissions": "Gudbinno",
+    "pendingCount": "Dib-u-eegis ku jira: {{formatted}}",
+    "publishedCount": "La daabacay: {{formatted}}",
+    "alsoCovers": "Wuxuu kaloo daboolaa",
+    "countryCount": "Dalal: {{formatted}}",
+    "openProfile": "Fur bogga shakhsi ee guud",
+    "openSubmissions": "Fur waxa wakiilkani soo diray",
+    "suspend": "Hakii",
+    "reinstate": "Dib u soo celi",
+    "remove": "Ka saar wakiilka",
+    "suspendConfirm": "Ma la hakiyaa “{{name}}”? Bogga shakhsi ee guud waa la qarinayaa, akoonkuna nuxur ma diri karo ilaa dib loo soo celiyo.",
+    "reinstateConfirm": "Ma dib loo soo celiyaa “{{name}}”? Bogga shakhsi ee guud mar kale ayaa la muujinayaa, akoonkuna nuxur wuu diri karaa.",
+    "removeConfirm": "Ma laga saaraa “{{name}}” wakiillada? Akoonku xubinnimadiisa wuu sii haystaa, waxa horay loo daabacayna waa sii daabacnaanayaan.",
+    "application": {
+      "title": "Codsiga {{name}}",
+      "submittedAt": "La diray {{date}}",
+      "privacy": "Macluumaadkani waa gaar. Waxba kama muuqdaan bog guud; bogga shakhsi ee guud si gooni ah ayaa loo qoraa ansixinta ka dib.",
+      "account": "Akoon",
+      "accountEmail": "Iimaylka akoonka",
+      "contactEmail": "Iimaylka xiriirka",
+      "motivation": "Sababta uu u doonayo inuu wakiil ka noqdo Fadaa Iqraa",
+      "background": "Taariikhda xirfadeed",
+      "experience": "Khibradda la xiriirta",
+      "contribution": "Wax-ku-biirinta la soo jeediyey",
+      "documents": "Dukumentiyo taageero ah",
+      "reviewNote": "Qoraalka dib-u-eegaha",
+      "reviewedAt": "Waxaa la go'aamiyey",
+      "startReview": "Bilow dib-u-eegista",
+      "approve": "Ansixi…",
+      "reject": "Diid…",
+      "approveTitle": "Ansixi codsiga",
+      "approveHint": "Ansixintu waxay abuurtaa bogga shakhsi ee wakiilka, waxayna akoonka siisaa doorka xaddidan ee wakiilka: wuxuu nuxur u diri karaa dalalka hoose, wax kale oo guddiga xakamaynta ahna ma sameyn karo.",
+      "rejectTitle": "Diid codsiga",
+      "note": "Qoraal gudaha ah",
+      "noteHint": "Waxaa lala hayaa codsiga si maamulku u arko. Codsaduhu ma arko.",
+      "confirmApprove": "Ansixi oo magacaab",
+      "confirmReject": "Diid codsiga"
+    },
+    "sections": {
+      "account": "Akoon",
+      "profile": "Bogga shakhsi ee guud",
+      "publishing": "Xiriirka iyo muuqaalka"
+    },
+    "form": {
+      "userEmail": "Iimaylka akoonka xubinta",
+      "userEmailHint": "Xubintu waa inay horay akoon ugu lahayd madasha.",
+      "roleNotice": "Akoonku wuxuu helayaa doorka xaddidan ee wakiilka. Ma helayo oggolaanshaha maamulaha.",
+      "displayName": "Magaca guud",
+      "roleTitle": "Door ama darajo",
+      "roleTitleHint": "Tusaale ahaan: Wakiilka Fadaa Iqraa ee Indooniisiya.",
+      "homeCountry": "Dalka hooyo",
+      "countries": "Dalalka uu daboolo",
+      "countriesHint": "Wakiilku wuxuu nuxur u diri karaa dalalkan oo keliya. Dalka hooyo mar walba waa ku jiraa.",
+      "addCountry": "Ku dar dal…",
+      "slugHint": "Dhammaadka cinwaanka bogga shakhsi. Haddii la banneeyo, waxaa laga sameeyaa magaca guud.",
+      "bio": "Taariikh nololeed",
+      "expertise": "Qaybaha khibradda",
+      "responsibilities": "Mas'uuliyadaha",
+      "languages": "Luqadaha uu ku hadlo",
+      "photo": "Sawir",
+      "publicContact": "Xiriirka guud",
+      "publicContactHint": "Cinwaan iimayl ama xiriiriye loogu talagalay dadweynaha. Marnaba faahfaahinta gaarka ah ee codsiga ma aha.",
+      "showContact": "Ku muuji xiriirka bogga shakhsi ee guud",
+      "showContactHint": "Kaliya iyadoo wakiilku oggol yahay.",
+      "contactHidden": "Xiriirka waxaa loo hayaa maamulka, lagumana muujiyo bogga shakhsi ee guud.",
+      "verifiedHint": "Wuxuu muujiyaa calaamadda xaqiijinta magaca wakiilka agtiisa."
+    }
+  },
+  "notifications": {
+    "title": "Ogeysiisyo",
+    "subtitle": "U dir bayaan xubin kasta oo eeg in ogeysiisyada la gaarsiinayo.",
+    "delivery": "Gaarsiinta",
+    "workerOffWarning": "Shaqada gadaal ka socota way dansan tahay rakibaaddan, sidaas darteed ogeysiisyada saf ayaa la geliyaa laakiin lama gaarsiiyo. Shid dejinta Jobs:Enabled ee serferka.",
+    "worker": "Shaqada gadaal ka socota",
+    "workerOn": "Way shaqaynaysaa",
+    "workerOff": "Waa la damiyey",
+    "email": "Iimayl",
+    "emailOn": "La dejiyay",
+    "emailOff": "Lama habeyn: ogeysiisyadu waxay ku hadhayaan bogga gudihiisa",
+    "sentLastDay": "Ogeysiisyada 24-kii saac ee u dambeeyey",
+    "waiting": "Gaarsiinno sugaya",
+    "failed": "Gaarsiinno fashilmay",
+    "announce": "Dir bayaan",
+    "announceHint": "Bayaanku wuxuu gaaraa xarunta ogeysiisyada ee xubin kasta oo firfircoon oo aan damin bayaannada. Marka la diro dib looma soo celin karo.",
+    "announcementTitle": "Cinwaan",
+    "announcementBody": "Qoraal",
+    "announcementLink": "Xiriiriye",
+    "announcementLinkHint": "Ikhtiyaari. Bog ka mid ah boggan, kuna bilaabma xarriiq janjeedha, sida /live.",
+    "linkInvalid": "Geli bog ka mid ah boggan, kuna bilaabma xarriiq janjeedha.",
+    "send": "U dir dhammaan xubnaha",
+    "queued": "Bayaanku waa jidka ku jiraa. Xubnaha heli doona: {{formatted}}",
+    "history": "Bayaannadii ugu dambeeyey",
+    "historyEmpty": "Weli wax bayaan ah lama dirin",
+    "sentAt": "Waa la diray",
+    "recipients": "Kuwa helaya",
+    "jobStatus": {
+      "Queued": "Wuu sugayaa",
+      "Running": "Waa la gaarsiinayaa",
+      "Succeeded": "Waa la gaarsiiyey",
+      "Failed": "Way fashilmeen"
+    }
+  },
+  "editorial": {
+    "subtitle": "Waxa sugaya dib-u-eegis, waxa la ansixiyey ee weli la daabici doono, iyo waxa la soo bandhigay.",
+    "summary": "Dulmarka tifaftirka",
+    "counts": {
+      "inReview": "Sugaya dib-u-eegis",
+      "approved": "La ansixiyey, weli lama daabicin",
+      "scheduled": "Waa la jadwaleeyey",
+      "drafts": "Qabyooyin",
+      "featured": "La xulay"
+    },
+    "approvalOn": "Ansixinta dib-u-eege waa loo baahan yahay ka hor inta aan shay la daabicin.",
+    "approvalOff": "Ansixinta dib-u-eege looma baahna ka hor inta aan shay la daabicin.",
+    "changeSetting": "Beddel dejintan",
+    "queue": "Sugaya dib-u-eegis",
+    "queueEmpty": "Wax sugaya dib-u-eegis ma jiraan",
+    "approvedQueue": "La ansixiyey oo sugaya daabacaad",
+    "approvedEmpty": "Wax la ansixiyey oo sugaya daabacaad ma jiraan"
+  },
+  "analytics": {
+    "subtitle": "Tirooyin laga xisaabiyey waxa ku kaydsan madasha, muddada aad doorato.",
+    "period": {
+      "label": "Muddada",
+      "week": "7-dii maalmood ee u dambeeyey",
+      "month": "30-kii maalmood ee u dambeeyey",
+      "quarter": "90-kii maalmood ee u dambeeyey",
+      "year": "365-tii maalmood ee u dambeeyey",
+      "custom": "Dooro maalmaha",
+      "from": "Ka yimid",
+      "to": "Ilaa",
+      "apply": "Muuji",
+      "reversed": "Muddadu waxay dhammaanaysaa ka hor inta aanay bilaaban.",
+      "tooLong": "Muddo waxay ugu badnaan dabooshaa 366 maalmood.",
+      "shown": "Laga bilaabo {{from}} ilaa {{to}}"
+    },
+    "members": {
+      "title": "Xubno",
+      "active": "Firfircoonaa muddada",
+      "new": "Ku soo biiray muddada"
+    },
+    "views": {
+      "title": "Daawashooyinka muddada",
+      "allTime": "Dhammaan daawashooyinka weligood la tiriyey"
+    },
+    "watch": {
+      "title": "Waqtiga daawashada ee muddada",
+      "hint": "Waxaa tiriya ciyaaraha muuqaalka ee madasha laftiisa. Codka, muuqaallada laga soo geliyey bogag kale, boodkaastyada iyo baahinta tooska ah kuma jiraan."
+    },
+    "library": {
+      "title": "Muuqaallada la daabacay",
+      "documentaries": "Dokumentariyaal",
+      "series": "Taxaneyaal",
+      "channels": "Kanaallo",
+      "podcasts": "Podkaastyo"
+    },
+    "live": {
+      "title": "Hadda toos u daawanaya",
+      "onAir": "Baahinta hawada ku jirta"
+    },
+    "charts": {
+      "views": "Daawashooyinka maalintii",
+      "registrations": "Xubnaha cusub maalintii",
+      "summary": "Wadar {{total}}. Maalinta ugu sarreysa: {{peak}}, {{day}}.",
+      "none": "Waxba lama tirin muddadan.",
+      "table": "U muuji tirooyinka jadwal ahaan",
+      "day": "Maalin",
+      "count": "Tiro"
+    },
+    "top": {
+      "content": "Kuwa ugu daawashada badnaa muddada",
+      "contentEmpty": "Waxba lama daawan muddadan.",
+      "channels": "Kanaallada ugu raacitaanka badan",
+      "channelsEmpty": "Weli kanaal leh raacayaal ama daawashooyin ma jiro."
+    },
+    "columns": {
+      "views": "Daawashooyin",
+      "watchTime": "Waqtiga daawashada",
+      "followers": "Raacayaal",
+      "items": "Waxyaabaha la daabacay",
+      "members": "Xubno",
+      "country": "Waddan",
+      "language": "Luqad"
+    },
+    "countries": {
+      "title": "Dalalka ugu firfircoon",
+      "hint": "Iyadoo loo eegayo dalka shaygu ku saabsan yahay iyo dalka xubnuhu ka doorteen boggooda shakhsi.",
+      "empty": "Weli shay ama xubin ku xidhan dal ma jiro."
+    },
+    "languages": {
+      "title": "Luqado",
+      "hint": "Iyadoo loo eegayo luqadda shayada iyo luqadda xubnuhu doorteen.",
+      "empty": "Weli waxba lama daabicin."
+    },
+    "media": {
+      "title": "Soo gelinta iyo habaynta",
+      "ready": "Muuqaallo diyaar ah",
+      "processing": "Waa la habaynayaa",
+      "failed": "Habayntu way fashilantay",
+      "openUploads": "Soo gelinno socda",
+      "waitingJobs": "Hawlo sugaya",
+      "failedJobs": "Hawlo fashilmay",
+      "empty": "Weli muuqaal lama soo gelin."
+    },
+    "applications": {
+      "title": "Codsiyada wakiilnimada",
+      "new": "La helay muddada",
+      "empty": "Weli codsi lama helin."
+    }
+  },
+  "errorCodes": {
+    "episode_in_other_series": "Shaygani horay ayuu uga tirsanaa taxane kale. Marka hore halkaas ka saar.",
+    "first_part_required": "Qaybta koowaad ee faylka waa inay timaaddo ka hor kuwa kale. Dib u bilow soo gelinta.",
+    "live_camera_status": "Baahinta kaamirada waxaa laga bilaabaa lagana joojiyaa istuudiyaha.",
+    "live_external_source": "Baahintu waxay muujinaysaa qulqul dibadda ah. Marka hore isha u beddel kaamirada.",
+    "live_no_recording": "Baahintu ma leh duubis dhammaatay.",
+    "live_not_on_air": "Baahintu hawada kuma jirto.",
+    "live_restart_required": "Serferku ma sii hayo kulankan. Dib u bilow qulqulka.",
+    "live_session_replaced": "Baahintu waxay ka socotaa daaqad ama qalab kale.",
+    "live_source_on_air": "Baahintu hawada ayay ku jirtaa. Isticmaal beddelaha isha si aad isha u beddesho.",
+    "media_not_replaceable": "Faylasha codka iyo muuqaalka lama beddeli karo. Soo geli faylka cusub oo isaga dooro beddelkeeda.",
+    "media_not_video": "Muuqaal oo keliya ayaa loo diyaarin karaa qulqulka.",
+    "processing_disabled": "Beddelidda muuqaalka way ka dansan tahay serferkan.",
+    "processing_running": "Muuqaalka horay ayaa loo diyaarinayaa.",
+    "season_not_empty": "Xilligu weli wuxuu leeyahay qaybo. Marka hore wareeji ama ka saar.",
+    "too_many_tracks": "Muuqaalku wuxuu gaaray tirada faylasha qoraal-hoosaadka ee uu qaadi karo.",
+    "too_many_uploads": "Soo gelinno aad u badan ayaa furan. Marka hore mid dhammee ama jooji.",
+    "track_exists": "Muuqaalku horay ayuu u lahaa qoraalka noocan ah ee luqaddan. Marka hore ka saar.",
+    "upload_busy": "Faylka waa la isku geynayaa. Isku day mar kale wax yar ka dib.",
+    "upload_closed": "Soo gelintu ma sii furna. Dib u bilow.",
+    "upload_not_assembled": "Faylka lama isku geyn karin. Isku day inaad soo gelinta mar kale dhammayso."
   }
 }

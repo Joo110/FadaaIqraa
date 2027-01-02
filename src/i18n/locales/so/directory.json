@@ -1,0 +1,207 @@
+{
+  "countries": {
+    "title": "Fadaa Iqraa dal kasta",
+    "subtitle": "Dal kastaa wuxuu leeyahay boggiisa: nuxurkiisa, culimadiisa, kanaalladiisa iyo wakiilladiisa.",
+    "searchLabel": "Raadi dal",
+    "continentLabel": "Qaarad",
+    "allContinents": "Dhammaan qaaradaha",
+    "sortLabel": "Kala horrayn",
+    "sort": {
+      "Featured": "Kuwa la soo bandhigay marka hore",
+      "Name": "Magac ahaan",
+      "Content": "Nuxurka ugu badan"
+    },
+    "withContentOnly": "Kaliya dalalka nuxur leh",
+    "featuredTitle": "Dalalka la soo bandhigay",
+    "allTitle": "Dhammaan dalalka",
+    "count": "Dalal: {{formatted}}",
+    "empty": "Dal u dhigma ma jiro",
+    "card": {
+      "content": "Shayo: {{formatted}}",
+      "channels": "Kanaallo: {{formatted}}",
+      "people": "Culimo: {{formatted}}",
+      "representatives": "Wakiillo: {{formatted}}"
+    },
+    "mine": {
+      "label": "Dalkaaga",
+      "open": "Fur boggiisa",
+      "forget": "Illow doorashadayda",
+      "choose": "Dooro dalkaaga",
+      "chooseHint": "Doorashadaadu waxay kuu soo dhoweynaysaa nuxurka dalkaaga. Waxaa lagu kaydiyaa qalabkan, iyo akoonkaaga marka aad gasho.",
+      "suggest": "Ma joogtaa {{country}}?",
+      "suggestHint": "Waxaa laga soo jeediyey dejinta luqadda ee biraawsarkaaga. Waxba lama dirayo, goobtaadana lama weydiinayo.",
+      "accept": "Haa, ka dhig dalkayga",
+      "decline": "Hadda maya"
+    }
+  },
+  "country": {
+    "title": "Fadaa Iqraa {{country}}",
+    "description": "Nuxurka, culimada, kanaallada iyo wakiillada Fadaa Iqraa – {{country}}.",
+    "makeMine": "Ka dhig dalkayga",
+    "isMine": "Dalkaaga",
+    "announcement": "Ogeysiis",
+    "about": "Ku saabsan",
+    "languages": "Luqadaha nuxurkiisa",
+    "stats": {
+      "content": "Waxyaabaha la daabacay",
+      "channels": "Kanaallo",
+      "people": "Culimo iyo soo jeediyeyaal",
+      "representatives": "Wakiillo"
+    },
+    "statsTitle": "Dalka oo tirooyin ah",
+    "sections": {
+      "representatives": "Wakiillada – {{country}}",
+      "channels": "Kanaallo",
+      "live": "Baahinno toos ah",
+      "content": "Nuxurka – {{country}}",
+      "series": "Taxaneyaal iyo dokumentariyaal",
+      "podcasts": "Podkaastyo",
+      "people": "Culimo iyo soo jeediyeyaal",
+      "academies": "Hay'ado iyo akadeemiyado"
+    },
+    "emptyTitle": "Weli waxba lagama daabicin {{country}}",
+    "emptyBody": "Fadaa Iqraa waxay dal kasta ka raadinaysaa wakiillo. Waxaad noqon kartaa kan ugu horreeya halkan.",
+    "becomeRepresentative": "Noqo wakiil"
+  },
+  "people": {
+    "title": "Culimo iyo soo jeediyeyaal",
+    "subtitle": "Culimo, qaariyaal, macallimiin, soo jeediyeyaal iyo marti ka soo muuqda Fadaa Iqraa.",
+    "searchLabel": "Ku raadi magac ama takhasus",
+    "kindLabel": "Nooc",
+    "allKinds": "Qof walba",
+    "allCountries": "Dhammaan dalalka",
+    "languageLabel": "Wuxuu ku hadlaa",
+    "allLanguages": "Luqad kasta",
+    "verifiedOnly": "Kaliya bogagga la xaqiijiyey",
+    "sortLabel": "Kala horrayn",
+    "sort": {
+      "Featured": "Kuwa la soo bandhigay marka hore",
+      "Name": "Magac ahaan",
+      "Latest": "Kuwa ugu cusub",
+      "Followers": "Kuwa ugu badan ee la raaco"
+    },
+    "empty": "Weli bogag shakhsi ma jiraan",
+    "emptyHint": "Bogagga shakhsiyaadku halkan ayay ka soo muuqdaan marka tifaftirayaashu ku daraan.",
+    "card": {
+      "content": "Shayo: {{formatted}}"
+    },
+    "verifiedHint": "Waxaa xaqiijisay maamulka Fadaa Iqraa",
+    "about": "Taariikh nololeed",
+    "noBio": "Weli taariikh nololeed laguma darin.",
+    "speaks": "Luqado",
+    "channels": "Wuxuu ka muuqdaa",
+    "work": "Muxaadarooyin iyo nuxur",
+    "series": "Taxaneyaal",
+    "podcasts": "Podkaastyo",
+    "stats": {
+      "content": "Shayo",
+      "series": "Taxaneyaal",
+      "podcasts": "Podkaastyo"
+    },
+    "statsTitle": "Bogga oo tirooyin ah",
+    "followed": {
+      "title": "Culimada aan raaco",
+      "subtitle": "Bogagga aad raacdo, kuwa ugu dambeeyey ayaa horreeya.",
+      "empty": "Weli cidna ma raacdid",
+      "emptyHint": "Fur tusaha oo raac culimada aad rabto inaad la socoto shaqadooda.",
+      "browse": "Fur tusaha"
+    }
+  },
+  "representatives": {
+    "title": "Wakiillada Caalamiga ah ee Fadaa Iqraa",
+    "subtitle": "Dadka Fadaa Iqraa ku matala dalalkooda, farriinteedana u soo dhoweeya bulshooyinkooda.",
+    "searchLabel": "Ku raadi magac, magaalo ama door",
+    "empty": "Weli wakiillo ma jiraan",
+    "emptyHint": "Wakiilladu halkan ayay ka soo muuqdaan marka maamulku magacaabo.",
+    "applyCta": "Codso inaad wakiil noqoto",
+    "applyTeaser": "Ma rabtaa inaad Fadaa Iqraa ku matasho dalkaaga?",
+    "profile": {
+      "about": "Ku saabsan",
+      "expertise": "Qaybaha khibradda",
+      "responsibilities": "Mas'uuliyadaha",
+      "contact": "Xiriir",
+      "countries": "Dalal",
+      "languages": "Luqado",
+      "channels": "Kanaallo",
+      "content": "Nuxurka la daabacay",
+      "noBio": "Weli taariikh nololeed laguma darin."
+    },
+    "apply": {
+      "title": "Codso inaad matasho Fadaa Iqraa",
+      "subtitle": "Nooga warran naftaada. Maamulku wuu akhriyaa codsi kasta wuuna ka jawaabaa.",
+      "privacy": "Waxa aad halkan ku qorto waxaa akhriya maamulka oo keliya. Midna kama muuqdo bog dadweyne.",
+      "email": "Iimaylka xiriirka",
+      "languages": "Luqadaha aad ku hadasho",
+      "background": "Taariikhda xirfadeed",
+      "experience": "Khibradda la xiriirta",
+      "motivation": "Maxaad u rabtaa inaad matasho Fadaa Iqraa?",
+      "contribution": "Maxaad soo jeedinaysaa inaad ku darsato?",
+      "documents": "Xiriiriye dukumentiyada taageeraya",
+      "documentsHint": "Ikhtiyaari: xiriiriye CV ama gal dukumentiyo ah.",
+      "send": "Dir codsiga",
+      "sent": "Codsigaaga waa la diray",
+      "withdraw": "Ka noqo codsiga",
+      "withdrawn": "Codsigaaga waa laga noqday",
+      "withdrawConfirm": "Ma ka noqonaysaa codsigaaga? Mar dambe ayaad codsan kartaa.",
+      "statusTitle": "Codsigaaga",
+      "submittedAt": "La diray {{date}}",
+      "status": {
+        "Pending": "Sugaya dib-u-eegis",
+        "UnderReview": "La eegayo",
+        "Approved": "La ansixiyey",
+        "Rejected": "Lama aqbalin",
+        "Suspended": "La hakiyey"
+      },
+      "statusBody": {
+        "Pending": "Maamulku wuu helay codsigaaga wuuna akhrin doonaa.",
+        "UnderReview": "Maamulku wuxuu dib-u-eegis ku hayaa codsigaaga.",
+        "Approved": "Waxaad wakiil ka tahay Fadaa Iqraa. Fur goobtaada shaqada si aad wax ugu qorto dalalkaaga.",
+        "Rejected": "Codsigan lama aqbalin. Mid cusub waad diri kartaa.",
+        "Suspended": "Shaqadaada wakiilnimo waa la hakiyey. La xiriir maamulka si aad faahfaahin u hesho."
+      },
+      "openWorkspace": "Fur goobtayda shaqada"
+    },
+    "workspace": {
+      "title": "Goobta shaqada ee wakiilka",
+      "subtitle": "Wax u qor dalalka aad wakiilka ka tahay. Maamulku wuxuu dib-u-eegaa waxa aad dirto wuuna daabacaa.",
+      "countries": "Dalalkaaga",
+      "publicProfile": "Boggayga shakhsi ee guud",
+      "new": "Qabyo cusub",
+      "edit": "Wax ka beddel qabyada",
+      "empty": "Weli waxba maadan qorin",
+      "emptyHint": "Ku bilow qabyo. Adigaa iska leh ilaa aad u dirto dib-u-eegis.",
+      "status": {
+        "Draft": "Qabyo",
+        "InReview": "Dib-u-eegis ku jira",
+        "Published": "La daabacay",
+        "Archived": "La arshiifeeyay",
+        "Approved": "La ansixiyey"
+      },
+      "counts": {
+        "drafts": "Qabyooyin",
+        "inReview": "Dib-u-eegis ku jira",
+        "published": "La daabacay"
+      },
+      "submit": "U dir dib-u-eegis",
+      "withdraw": "Ka soo celi dib-u-eegista",
+      "view": "Ka eeg bogga",
+      "statusChanged": "Xaaladda waa la cusboonaysiiyey",
+      "deleteConfirm": "Ma la tirtiraa qabyada “{{name}}”? Dib looma soo celin karo.",
+      "suspended": "Shaqadaada wakiilnimo waa la hakiyey, sidaas darteed hadda waxba lama beddeli karo.",
+      "notRepresentative": "Boggan waxaa loogu talagalay wakiillada Fadaa Iqraa.",
+      "lockedHint": "Gudbin dib-u-eegis ku jirta lama beddeli karo. Marka hore soo celi.",
+      "listLabel": "Gudbintaada",
+      "form": {
+        "kind": "Nooc",
+        "channel": "Kanaal",
+        "channelHint": "Kanaalka shayga lagu daabaco. Maamulku wuu beddeli karaa.",
+        "thumbnail": "Xiriiriyaha sawirka",
+        "media": "Xiriiriyaha muuqaalka ama codka",
+        "mediaHint": "Xiriiriye u socda YouTube, Vimeo ama fayl warbaahineed.",
+        "minutes": "Dhererka oo daqiiqado ah",
+        "notice": "Qabyadu adigaa iska leh ilaa aad u dirto dib-u-eegis. Maamulka ayaa go'aamiya waxa la daabaco."
+      },
+      "approvedHint": "Dib-u-eege ayaa ansixiyey shaygan. Wuxuu sugayaa in la daabaco."
+    }
+  }
+}

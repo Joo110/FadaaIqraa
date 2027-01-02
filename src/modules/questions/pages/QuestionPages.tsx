@@ -8,6 +8,8 @@ import { QueryState } from '@/shared/components/QueryState';
 import { Seo } from '@/shared/components/Seo';
 import { useFormatters } from '@/shared/hooks/useFormatters';
 import { useListParams } from '@/shared/hooks/useListParams';
+import { questionData } from '@/shared/seo/structuredData';
+import { usePageIdentity } from '@/shared/seo/usePageIdentity';
 import { Badge, EmptyState, FilterSelect, LinkButton, Pagination, SearchInput, Skeleton } from '@/shared/ui';
 
 import { QuestionGrid } from '../components/QuestionCard';
@@ -85,10 +87,23 @@ function QuestionView({ question }: { question: PublishedQuestion }) {
   const category = question.categoryName ?? '';
   const shownLanguage = question.displayLanguageCode || question.languageCode;
   const text = contentTextAttributes(shownLanguage);
+  const identity = usePageIdentity();
 
   return (
     <>
-      <Seo title={question.subject} description={question.answerBody} />
+      <Seo
+        title={question.subject}
+        description={question.answerBody}
+        type="article"
+        structuredData={questionData({
+          subject: question.subject,
+          body: question.body,
+          answer: question.answerBody,
+          url: identity.url,
+          publishedAt: question.publishedAt,
+          answeredAt: question.answeredAt,
+        })}
+      />
       <PageHero
         title={question.subject}
         textLang={text.lang}

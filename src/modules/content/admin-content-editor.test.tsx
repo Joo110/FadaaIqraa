@@ -2,6 +2,7 @@ import { screen, waitFor, within } from '@testing-library/react';
 import type MockAdapter from 'axios-mock-adapter';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 
+import { adminPerson, countriesFor } from '@/test/directoryApi';
 import { createApiMock, fail, finishApiMock, ok, paged, renderApp, serverLanguages, signInAs, users } from '@/test/harness';
 import { mockAdminStations } from '@/test/stationApi';
 
@@ -33,6 +34,13 @@ function article(overrides: Partial<AdminContent> = {}): AdminContent {
     languageCode: 'ar',
     thumbnailUrl: null,
     mediaUrl: null,
+    mediaAssetId: null,
+    video: null,
+    seriesId: null,
+    seriesTitle: null,
+    seasonId: null,
+    seasonNumber: null,
+    episodeNumber: null,
     durationSeconds: null,
     authorName: null,
     startsAt: null,
@@ -144,6 +152,69 @@ describe('content editor', () => {
 
     expect(slug).toHaveAttribute('dir', 'auto');
     expect(slug).toHaveAttribute('maxlength', '200');
+  });
+
+  it('names the people of an item and its country, in the order they were chosen', async () => {
+    mockContentEditor(mock);
+    mock.onGet('/countries').reply((config) => [200, ok(countriesFor(config))]);
+    mock.onGet('/admin/people').reply((config) => [
+      200,
+      ok(paged((config.params as { search?: string }).search === 'أحمد' ? [adminPerson('ahmad', 'الشيخ أحمد', { isVerified: true }), adminPerson('ahmad-2', 'أحمد الضيف', { type: 'Guest', isPublished: false })] : [])),
+    ]);
+    finishApiMock(mock);
+    const { user } = renderApp(`/admin/content/${CONTENT_ID}`);
+    const main = within(await screen.findByRole('main'));
+
+    await main.findByRole('textbox', { name: /^العنوان( \*)?$/ });
+    const search = main.getByRole('searchbox', { name: 'اكتب اسماً لإضافة ملف' });
+
+    await user.type(search, 'أحمد');
+    const results = await main.findByRole('list', { name: 'الملفات المطابقة' });
+
+    // A profile the site does not show can still be named; the editor is told that it is not published.
+    expect(within(results).getByRole('button', { name: /أحمد الضيف/ })).toHaveTextContent('غير منشور');
+    await user.click(within(results).getByRole('button', { name: /الشيخ أحمد/ }));
+
+    const chosen = main.getByRole('list', { name: 'العلماء والمقدمون' });
+
+    expect(within(chosen).getByText('الشيخ أحمد')).toBeInTheDocument();
+    expect(search).toHaveValue('');
+
+    await waitFor(() => expect(within(main.getByRole('combobox', { name: 'البلد' })).getAllByRole('option').length).toBeGreaterThan(1));
+    await user.selectOptions(main.getByRole('combobox', { name: 'البلد' }), 'EG');
+    await user.click(main.getByRole('button', { name: 'حفظ' }));
+
+    await waitFor(() => expect(mock.history.put).toHaveLength(1));
+    const request = JSON.parse(mock.history.put[0]?.data as string) as SaveContentRequest;
+
+    expect(request.personIds).toEqual(['ahmad']);
+    expect(request.countryCode).toBe('EG');
+  });
+
+  it('leaves the people of an item alone for an editor who cannot see the profiles', async () => {
+    mock.restore();
+    mock = createApiMock();
+    signInAs(mock, { ...users.superAdmin, permissions: users.superAdmin.permissions.filter((code) => !code.startsWith('people.')) });
+    const backend = mockContentEditor(mock);
+    backend.item = article({ countryCode: 'EG', people: [{ id: 'ahmad', slug: 'ahmad', name: 'الشيخ أحمد', nameAr: 'الشيخ أحمد', type: 'Scholar', photoUrl: null, isVerified: true, isPublished: true }] });
+    mock.onGet('/countries').reply((config) => [200, ok(countriesFor(config))]);
+    finishApiMock(mock);
+    const { user } = renderApp(`/admin/content/${CONTENT_ID}`);
+    const main = within(await screen.findByRole('main'));
+
+    const title = await main.findByRole('textbox', { name: /^العنوان( \*)?$/ });
+
+    expect(main.queryByRole('searchbox', { name: 'اكتب اسماً لإضافة ملف' })).not.toBeInTheDocument();
+    await user.type(title, ' — محدّثة');
+    await user.click(main.getByRole('button', { name: 'حفظ' }));
+
+    await waitFor(() => expect(mock.history.put).toHaveLength(1));
+    const request = JSON.parse(mock.history.put[0]?.data as string) as SaveContentRequest;
+
+    // Nothing is sent about the people, so the API keeps the ones the item names; the country goes along as it was.
+    expect(request).not.toHaveProperty('personIds');
+    expect(request.countryCode).toBe('EG');
+    expect(mock.history.get.map((entry) => entry.url)).not.toContain('/admin/people');
   });
 
   it('does not ask the API again for an item it has just deleted', async () => {

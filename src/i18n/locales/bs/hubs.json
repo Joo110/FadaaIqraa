@@ -1,0 +1,45 @@
+{
+  "quran": {
+    "title": "Časni Kur’an",
+    "subtitle": "Učenja Kur’ana, tefsir i lekcije, po surama i po učačima.",
+    "channel": "Kanal Kur’ana"
+  },
+  "knowledge": {
+    "title": "Islamsko znanje",
+    "subtitle": "Predavanja, lekcije i emisije, po temama i po učenjacima."
+  },
+  "hajj": {
+    "title": "Hadž i umra",
+    "subtitle": "Upute, lekcije i izvještaji za hadžije."
+  },
+  "family": {
+    "title": "Djeca i porodica",
+    "subtitle": "Sadržaj koji je redakcija odabrala za djecu i cijelu porodicu."
+  },
+  "ramadan": {
+    "title": "Ramazan",
+    "subtitle": "Emisije i serije za mubarek mjesec."
+  },
+  "surahs": {
+    "title": "Pregledajte po surama",
+    "hint": "Sure koje imaju učenja ili lekcije na platformi.",
+    "search": "Pronađite suru",
+    "count": "Stavke: {{formatted}}",
+    "none": "Nijedna sura ne odgovara"
+  },
+  "surah": {
+    "title": "Sura {{name}}",
+    "subtitle": "Učenja Kur’ana, tefsir i lekcije o ovoj suri.",
+    "number": "Sura {{formatted}} od {{total}}",
+    "empty": "O ovoj suri još ništa nije objavljeno",
+    "previous": "Prethodna",
+    "next": "Sljedeća",
+    "all": "Sve sure"
+  },
+  "reciters": {
+    "title": "Učači"
+  },
+  "scholars": {
+    "title": "Učenjaci"
+  }
+}

@@ -34,7 +34,8 @@
     "endedBody": "Er is geen opname beschikbaar.",
     "recordingTitle": "Opname van de uitzending",
     "openEpisode": "De podcastaflevering openen",
-    "noBroadcasts": "Er zijn op dit moment geen uitzendingen gepland"
+    "noBroadcasts": "Er zijn op dit moment geen uitzendingen gepland",
+    "backToLive": "Terug naar live"
   },
   "events": {
     "title": "Evenementen",
@@ -51,7 +52,49 @@
     "unavailableTitle": "Media niet beschikbaar",
     "unavailableBody": "Voor deze inhoud is nog geen afspeelbron toegevoegd.",
     "errorBody": "Deze bron kon niet in de browser worden afgespeeld.",
-    "openSource": "Bron openen"
+    "openSource": "Bron openen",
+    "videoTitle": "Videospeler: {{title}}",
+    "loading": "De video wordt geladen…",
+    "replay": "Opnieuw bekijken",
+    "back": "{{seconds}} seconden terug",
+    "forward": "{{seconds}} seconden vooruit",
+    "volume": "Volume",
+    "timeOf": "{{current}} van {{total}}",
+    "captions": "Ondertitels",
+    "captionsOff": "Uit",
+    "settings": "Instellingen",
+    "speedNormal": "Normaal",
+    "quality": "Kwaliteit",
+    "qualityAuto": "Automatisch",
+    "qualityAutoNow": "Automatisch ({{quality}})",
+    "audio": "Audiotaal",
+    "autoplayNext": "De volgende aflevering vanzelf afspelen",
+    "pictureInPicture": "Beeld-in-beeld",
+    "theatre": "Brede weergave",
+    "fullscreen": "Volledig scherm",
+    "exitFullscreen": "Volledig scherm verlaten",
+    "previousEpisode": "Vorige aflevering",
+    "nextEpisode": "Volgende aflevering",
+    "resumed": "Hervat vanaf",
+    "startOver": "Vanaf het begin starten",
+    "upNext": "Hierna",
+    "nextIn": "Begint over {{seconds}}",
+    "playNext": "Nu afspelen",
+    "stoppedTitle": "De video is gestopt",
+    "stoppedBody": "De verbinding is verbroken of de video kon niet worden afgespeeld. Probeer het opnieuw om verder te gaan waar hij stopte.",
+    "shortcuts": {
+      "title": "Sneltoetsen",
+      "playPause": "Afspelen of pauzeren",
+      "seek": "{{seconds}} seconden terug of vooruit",
+      "volume": "Harder of zachter",
+      "mute": "Geluid aan of uit",
+      "fullscreen": "Volledig scherm",
+      "theatre": "Brede weergave",
+      "captions": "Ondertitels aan of uit",
+      "jump": "Naar een tiende van de video springen",
+      "speed": "Langzamer of sneller",
+      "episodes": "Volgende of vorige aflevering"
+    }
   },
   "content": {
     "searchLabel": "Zoeken in de inhoud",
@@ -72,7 +115,16 @@
     "openFile": "Bestand openen",
     "fileUnavailable": "Voor dit item is nog geen bestand toegevoegd.",
     "latestByType": "Nieuwste inhoud",
-    "featured": "Uitgelichte inhoud"
+    "featured": "Uitgelichte inhoud",
+    "activeFilters": "Filters ingesteld door de link die u hebt gevolgd",
+    "onlyStation": "Kanaal: {{name}}",
+    "people": "Met",
+    "submittedBy": "Voorbereid door",
+    "warning": "Mededeling",
+    "sourcesTitle": "Bron en verwijzingen",
+    "references": "Bronnen",
+    "source": "Bron",
+    "surah": "Soera {{name}}"
   },
   "podcasts": {
     "title": "Podcast",
@@ -177,5 +229,43 @@
       "replyMissing": "De reactie waarop u antwoordt, bestaat niet meer."
     },
     "notStarted": "De reacties gaan open zodra de uitzending begint."
+  },
+  "discover": {
+    "title": "Ontdekken",
+    "subtitle": "De hele catalogus op één plek: kies een soort, een categorie of een taal."
+  },
+  "series": {
+    "title": "Series en programma's",
+    "subtitle": "Series, documentaires en programma's om aflevering voor aflevering te volgen.",
+    "searchLabel": "De series doorzoeken",
+    "kindLabel": "Soort",
+    "allKinds": "Alle soorten",
+    "types": {
+      "Series": "Series",
+      "Documentary": "Documentairereeks",
+      "Program": "Programma"
+    },
+    "empty": "Er zijn nog geen series gepubliceerd",
+    "emptyHint": "Series verschijnen hier zodra ze vanuit het beheerpaneel zijn gepubliceerd.",
+    "seasonsCount": "Seizoenen: {{formatted}}",
+    "episodesCount": "Afleveringen: {{formatted}}",
+    "episodes": "Afleveringen",
+    "season": "Seizoen",
+    "seasonNumber": "Seizoen {{number}}",
+    "seasonEpisodes": "Afleveringen van seizoen {{number}}",
+    "episodeLabel": "Seizoen {{season}}, aflevering {{episode}}",
+    "watchFirst": "De eerste aflevering bekijken",
+    "continueEpisode": "Verder: seizoen {{season}}, aflevering {{episode}}",
+    "nextEpisode": "Volgende: seizoen {{season}}, aflevering {{episode}}",
+    "previousEpisode": "Vorige aflevering",
+    "nextEpisodeShort": "Volgende aflevering",
+    "nowPlaying": "Wordt nu afgespeeld",
+    "watched": "Bekeken",
+    "noEpisodes": "In dit seizoen zijn nog geen afleveringen gepubliceerd",
+    "noEpisodesHint": "Afleveringen verschijnen hier zodra ze worden gepubliceerd.",
+    "about": "Over de serie",
+    "similar": "Vergelijkbare series",
+    "trailer": "Trailer",
+    "trailerOf": "Trailer: {{title}}"
   }
 }

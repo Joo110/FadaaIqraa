@@ -14,7 +14,8 @@
       "broadcast": "Chaneli na maudhui",
       "learning": "Mafunzo",
       "community": "Maswali na majibu",
-      "administration": "Usimamizi"
+      "administration": "Usimamizi",
+      "directory": "Nchi na watu"
     },
     "collapseSidebar": "Kunja upau wa pembeni",
     "expandSidebar": "Panua upau wa pembeni"
@@ -42,7 +43,16 @@
     "podcasts": "Podikasti",
     "podcastCategories": "Kategoria za podikasti",
     "live": "Matangazo ya moja kwa moja",
-    "assistant": "Msaidizi"
+    "assistant": "Msaidizi",
+    "announcement": "Upau wa taarifa",
+    "feedback": "Maoni ya wageni",
+    "series": "Mifululizo",
+    "countries": "Nchi",
+    "people": "Wanazuoni na watangazaji",
+    "representatives": "Wawakilishi",
+    "editorial": "Ukaguzi wa uhariri",
+    "notifications": "Arifa",
+    "analytics": "Ripoti"
   },
   "dashboard": {
     "subtitle": "Takwimu za wakati halisi kutoka kwenye hifadhidata ya jukwaa.",
@@ -144,7 +154,9 @@
     "linksHint": "Viungo vya hiari vinavyoonyeshwa kwenye ukurasa wa chaneli.",
     "website": "Tovuti",
     "hidesSubchannels": "Kuficha chaneli kuu huficha pia chaneli zake ndogo na maudhui yake kwa wageni.",
-    "subchannels": "Chaneli ndogo"
+    "subchannels": "Chaneli ndogo",
+    "countryHint": "Chaneli yenye nchi huorodheshwa kwenye ukurasa wa nchi hiyo.",
+    "verifiedHint": "Huonyesha alama ya kuthibitishwa kando ya jina la chaneli."
   },
   "categories": {
     "add": "Ongeza kategoria",
@@ -201,7 +213,9 @@
       "media": "Midia",
       "schedule": "Tarehe",
       "rights": "Haki na uonyeshaji",
-      "seo": "Injini za utafutaji"
+      "seo": "Injini za utafutaji",
+      "people": "Watu na nchi",
+      "editorial": "Chanzo na marejeo"
     },
     "actions": {
       "submit": "Tuma kwa ukaguzi",
@@ -211,8 +225,59 @@
       "archive": "Weka kwenye kumbukumbu",
       "restore": "Rejesha kutoka kwenye kumbukumbu",
       "feature": "Angazia",
-      "unfeature": "Acha kuangazia"
-    }
+      "unfeature": "Acha kuangazia",
+      "approve": "Idhinisha",
+      "requestChanges": "Omba mabadiliko"
+    },
+    "libraryVideo": "Faili ya video",
+    "libraryVideoHint": "Pakia video kutoka kwenye kifaa hiki au chagua moja kutoka kwenye maktaba ya picha. Hubadilishwa kuwa ukubwa kadhaa ili ichezwe vizuri kwenye kila muunganisho.",
+    "libraryAudio": "Faili ya sauti",
+    "libraryAudioHint": "Pakia rekodi kutoka kwenye kifaa hiki au chagua moja kutoka kwenye maktaba ya picha.",
+    "externalMedia": "Kiungo cha maudhui yaliyohifadhiwa kwingine",
+    "externalMediaHint": "Ikiwa tu hakuna faili iliyochaguliwa hapo juu: anwani ya YouTube au Vimeo, mtiririko (.m3u8) au kiungo cha moja kwa moja cha faili.",
+    "episodeOf": "Kipindi cha {{episode}} cha msimu wa {{season}} wa",
+    "videoProcessing": "Video inabadilishwa: {{percent}}%",
+    "videoProcessingNotice": "Video ya kipengee hiki bado inabadilishwa. Kinaweza kuchapishwa mara ubadilishaji utakapokamilika; ukurasa huu unafuatilia wenyewe.",
+    "videoFailedNotice": "Ubadilishaji wa video ya kipengee hiki umeshindwa, kwa hiyo hakiwezi kuchapishwa. Fungua maelezo ya faili hapa chini ili kuona sababu na kuibadilisha tena, au chagua faili nyingine.",
+    "countryHint": "Nchi inayohusika au ambako kipengee kinatoka. Kinaorodheshwa kwenye ukurasa wa nchi hiyo.",
+    "submittedBy": "Kimetumwa na mwakilishi {{name}}.",
+    "fromRepresentative": "Kutoka kwa mwakilishi {{name}}",
+    "source": "Chanzo",
+    "sourceRepresentatives": "Vilivyotumwa na wawakilishi",
+    "sourceEditors": "Vilivyoongezwa na wahariri",
+    "oneRepresentative": "Kinaonyeshwa tu kile alichotuma mwakilishi mmoja.",
+    "showAll": "Onyesha vyote",
+    "review": {
+      "approveTitle": "Idhinisha kipengee hiki",
+      "requestChangesTitle": "Rudisha kwa mabadiliko",
+      "note": "Maelezo",
+      "noteOptionalHint": "Si lazima. Huhifadhiwa kwenye historia ya uchapishaji ya kipengee.",
+      "noteRequiredHint": "Eleza kinachopaswa kubadilika. Mwandishi husoma maelezo haya kwenye historia ya uchapishaji.",
+      "approvalNeeded": "Mkaguzi lazima aidhinishe kipengee hiki kabla hakijaweza kuchapishwa.",
+      "history": "Historia ya uchapishaji",
+      "steps": {
+        "Submitted": "Kimetumwa kwa ukaguzi",
+        "Approved": "Limeidhinishwa",
+        "ChangesRequested": "Mabadiliko yameombwa",
+        "Published": "Imechapishwa",
+        "Scheduled": "Kimeratibiwa kuchapishwa",
+        "Unpublished": "Kimeondolewa kwenye uchapishaji",
+        "Archived": "Imewekwa kwenye kumbukumbu",
+        "Restored": "Kimerejeshwa kutoka kwenye kumbukumbu",
+        "Withdrawn": "Kimerudishwa kutoka kwenye ukaguzi"
+      }
+    },
+    "sourceName": "Chanzo",
+    "sourceNameHint": "Maudhui yananasibishwa na nani: mtayarishaji, mchapishaji au chaneli ya asili.",
+    "sourceUrl": "Kiungo cha chanzo",
+    "contentWarning": "Tahadhari kwa watazamaji",
+    "contentWarningHint": "Huonyeshwa juu ya kipengee, kwa mfano kinapokuwa na mandhari yasiyowafaa watoto.",
+    "references": "Marejeo ya kidini",
+    "referencesHint": "Aya, hadithi na vitabu ambavyo kipengee kinategemea, kama wageni watakavyovisoma. Viandike sawasawa na vilivyo katika vyanzo vyake.",
+    "surah": "Sura",
+    "surahHint": "Kwa kisomo, tafsiri ya Qur’ani au somo kuhusu sura moja. Kipengee kisha huorodheshwa chini ya sura hiyo kwenye ukurasa wa Qur’ani.",
+    "noSurah": "Hakuna sura",
+    "featuredOnly": "Zilizoangaziwa tu"
   },
   "media": {
     "subtitle": "Picha zilizopakiwa kwenye jukwaa: pakia, tafuta, badilisha na ufute zisizotumika.",
@@ -258,7 +323,8 @@
       "HeroBanner": "Bango kuu",
       "Podcast": "Podikasti",
       "PodcastEpisode": "Kipindi",
-      "LiveBroadcast": "Matangazo ya moja kwa moja"
+      "LiveBroadcast": "Matangazo ya moja kwa moja",
+      "Series": "Mifululizo"
     },
     "copyUrl": "Nakili anwani",
     "copied": "Anwani imenakiliwa",
@@ -298,7 +364,17 @@
       "changeFile": "Badilisha faili",
       "removeFile": "Ondoa faili",
       "noFile": "Hakuna faili iliyochaguliwa",
-      "externalFile": "Anwani ya nje"
+      "externalFile": "Anwani ya nje",
+      "missing": "Faili iliyochaguliwa haipo tena kwenye maktaba ya picha. Chagua nyingine.",
+      "uploading": "Inapakiwa: {{percent}}%",
+      "uploadHint": "Unaweza kuendelea kujaza fomu. Upakiaji unaendelea pia ukifungua ukurasa mwingine wa paneli ya udhibiti.",
+      "emptyAudio": "Bado hakuna rekodi iliyochaguliwa. Pakia moja kutoka kwenye kifaa hiki au iangushe hapa.",
+      "emptyVideo": "Bado hakuna video iliyochaguliwa. Pakia moja kutoka kwenye kifaa hiki au iangushe hapa.",
+      "emptyReadOnly": "Hakuna faili iliyochaguliwa.",
+      "processing": "Video inabadilishwa. Kipengee kinaweza kuhifadhiwa sasa na kuchapishwa ubadilishaji utakapokamilika.",
+      "failed": "Ubadilishaji wa video hii umeshindwa:",
+      "uploadOther": "Pakia faili nyingine",
+      "details": "Maelezo ya faili"
     },
     "crop": {
       "title": "Punguza picha",
@@ -329,10 +405,75 @@
     "fileDetails": "Maelezo ya faili",
     "duration": "Muda",
     "fileUploaded": "Faili imepakiwa",
-    "fileDeleteInUse": "Faili inayotumika haiwezi kufutwa. Kwanza iondoe kwenye vipindi vinavyoicheza."
+    "fileDeleteInUse": "Faili inayotumika haiwezi kufutwa. Kwanza iondoe kwenye vipindi vinavyoicheza.",
+    "uploads": {
+      "title": "Upakiaji",
+      "titleActive": "Inapakiwa: {{formatted}}",
+      "waiting": "Inasubiri zamu yake",
+      "paused": "Imesitishwa kwa {{percent}}%",
+      "finishing": "Faili inaunganishwa…",
+      "done": "Imepakiwa",
+      "cancelled": "Imeghairiwa",
+      "sent": "{{sent}} kati ya {{total}}",
+      "speed": "{{speed}} kwa sekunde",
+      "remaining": "takriban {{time}} zimebaki",
+      "resumed": "imeendelea kutoka ilipoishia",
+      "pause": "Sitisha upakiaji wa {{name}}",
+      "resume": "Endelea na upakiaji wa {{name}}",
+      "retry": "Jaribu tena upakiaji wa {{name}}",
+      "cancel": "Ghairi upakiaji wa {{name}}",
+      "dismiss": "Ondoa {{name}} kwenye orodha",
+      "progressOf": "Maendeleo ya upakiaji wa {{name}}",
+      "expand": "Onyesha upakiaji",
+      "collapse": "Ficha upakiaji",
+      "tooMany": "Upakiaji ambao haujakamilika ni mwingi mno. Kamilisha au ghairi mmoja wao, kisha ujaribu tena.",
+      "closed": "Upakiaji huu umefungwa au muda wake umekwisha. Uanze tena.",
+      "tooLarge": "Faili ni kubwa kuliko inavyokubaliwa na seva."
+    },
+    "video": {
+      "converting": "Video zinabadilishwa",
+      "convertingCount": "Video zinazobadilishwa: {{formatted}}. Zitaonekana hapa kuwa tayari zenyewe.",
+      "statusProcessing": "Inabadilishwa {{percent}}%",
+      "statusFailed": "Ubadilishaji umeshindwa",
+      "statusReady": "Tayari kuchezwa",
+      "statusOriginal": "Faili asili",
+      "conversionHint": "baada ya kupakiwa, video hubadilishwa kuwa ukubwa hadi {{height}}p",
+      "noConversionHint": "video huhifadhiwa kama zilivyopakiwa",
+      "requeued": "Video imewekwa kwenye foleni ya ubadilishaji",
+      "convert": "Badilisha kwa ajili ya utiririshaji",
+      "convertAgain": "Badilisha tena",
+      "processing": "Inabadilishwa: {{percent}}%",
+      "progressLabel": "Maendeleo ya ubadilishaji",
+      "processingHint": "Video inabadilishwa kuwa ukubwa kadhaa. Unaweza kuondoka kwenye ukurasa huu; kazi inaendelea yenyewe.",
+      "failed": "Ubadilishaji umeshindwa:",
+      "ready": "Tayari kuchezwa katika ukubwa huu:",
+      "original": "Video hii imehifadhiwa kama ilivyopakiwa na huchezwa kwa ukubwa mmoja. Kuibadilisha huifanya ichezwe vizuri hata kwenye miunganisho ya polepole.",
+      "originalNoConversion": "Video hii imehifadhiwa kama ilivyopakiwa. Ubadilishaji umezimwa kwenye seva hii.",
+      "poster": "Picha ya bango",
+      "posterHint": "Picha inayoonyeshwa kabla video haijaanza. Chagua mojawapo ya nyakati zilizochukuliwa kutoka kwenye video.",
+      "posterChoose": "Tumia picha ya {{number}} kama bango",
+      "tracks": "Manukuu",
+      "noTracks": "Bado hakuna manukuu yaliyoongezwa.",
+      "trackKinds": {
+        "Subtitles": "Tafsiri",
+        "Captions": "Manukuu kwa wenye matatizo ya kusikia"
+      },
+      "trackDefault": "Huonyeshwa kwa chaguo-msingi",
+      "trackRemove": "Ondoa manukuu: {{name}}",
+      "trackKind": "Aina",
+      "trackLabel": "Jina kwenye kichezaji",
+      "trackLabelHint": "Likiachwa tupu, jina la lugha hutumika.",
+      "trackDefaultField": "Onyesha kwa chaguo-msingi",
+      "trackUpload": "Pakia faili ya manukuu",
+      "trackFormats": "WebVTT (.vtt) au SubRip (.srt), hadi {{size}}.",
+      "trackUnreadable": "Faili hii si faili ya manukuu inayosomeka.",
+      "trackExists": "Video hii tayari ina manukuu ya aina hii katika lugha hii. Yaondoe kwanza.",
+      "trackLimit": "Video hii imefikia idadi kubwa zaidi ya faili za manukuu.",
+      "trackTooLarge": "Faili ya manukuu ni kubwa kuliko {{size}}."
+    }
   },
   "home": {
-    "subtitle": "Mabango makuu, pamoja na mpangilio na ratiba ya sehemu za ukurasa wa nyumbani.",
+    "subtitle": "Mabango makuu, mpangilio wa ukurasa wa nyumbani, na sehemu zinazoujaza.",
     "banners": {
       "title": "Mabango makuu",
       "hint": "Mabango huonekana juu ya ukurasa wa nyumbani kwa mpangilio ulioonyeshwa hapa. Bango lisipoonyeshwa, kichwa cha kawaida huonyeshwa.",
@@ -346,7 +487,27 @@
       "watchUrl": "Kiungo cha kitufe cha “Tazama sasa”",
       "moreUrl": "Kiungo cha kitufe cha “Jifunze zaidi”",
       "linkHint": "Njia ya tovuti hii inayoanza na /, au kiungo kamili kinachoanza na https. Acha tupu ili kuficha kitufe.",
-      "links": "Chaneli na vitufe"
+      "links": "Chaneli na vitufe",
+      "layout": "Mpangilio",
+      "layouts": {
+        "Cinematic": "Kisinema: picha inajaza sehemu ya juu ya ukurasa",
+        "Split": "Kawaida: maandishi kando ya picha yenye fremu"
+      },
+      "mobileImage": "Picha ya simu",
+      "mobileImageHint": "Picha ya wima kwa skrini nyembamba. Bila hiyo, picha kuu hutumika.",
+      "previewVideo": "Kiungo cha video ya hakikisho",
+      "previewVideoHint": "Klipu fupi isiyo na sauti. Hupakiwa kwenye skrini pana tu, baada ya bango kuonyeshwa kwa muda mfupi, na kamwe si ukurasa unapofunguliwa.",
+      "featured": "Bango linaangazia nini",
+      "featuredHint": "Unganisha kipengee kilichochapishwa au matangazo ya moja kwa moja: maelezo yake na vitufe vya vipendwa na “Tazama baadaye” huonekana kwenye bango, na bango hufichwa wakati kipengee hicho si cha umma.",
+      "featuredNothing": "Hakuna: bango lenye viungo vyake lenyewe",
+      "featuredContent": "Kipengee cha maudhui",
+      "featuredBroadcast": "Matangazo ya moja kwa moja",
+      "chosen": "Kipengee kilichochaguliwa",
+      "choose": "Chagua",
+      "chooseItem": "Chagua “{{title}}”",
+      "clearItem": "Ondoa kipengee kilichochaguliwa",
+      "broadcast": "Matangazo",
+      "itemRequired": "Chagua kipengee ambacho bango linaangazia."
     },
     "schedule": {
       "title": "Ratiba",
@@ -369,8 +530,6 @@
     "enable": "Washa",
     "disable": "Zima",
     "sections": {
-      "title": "Sehemu za ukurasa wa nyumbani",
-      "hint": "Panga sehemu kwa mishale, zima zisizopaswa kuonekana, au ziwekee ratiba. Sehemu isiyo na cha kuonyesha haionyeshwi kwa wageni.",
       "names": {
         "live": "Mubashara sasa",
         "stations": "Chaneli",
@@ -381,35 +540,137 @@
       }
     },
     "rows": {
-      "title": "Safu za maudhui",
-      "hint": "Safu za ziada zinazoonyeshwa chini ya onyesho la maudhui, kwa mpangilio unaoonekana hapa. Safu isiyo na cha kuonyesha haionyeshwi kwa wageni, na kuzima onyesho la maudhui huficha safu hizi pia.",
-      "add": "Ongeza safu",
-      "edit": "Hariri safu",
-      "empty": "Bado hakuna safu",
-      "content": "Maudhui ya safu",
-      "selection": "Jinsi safu inavyojazwa",
+      "content": "Maudhui ya sehemu",
+      "selection": "Jinsi sehemu inavyojazwa",
       "selections": {
         "Manual": "Imechaguliwa kwa mkono",
         "Latest": "Maudhui mapya zaidi, kiotomatiki",
-        "Popular": "Maudhui yaliyotazamwa zaidi, kiotomatiki"
+        "Popular": "Maudhui yaliyotazamwa zaidi, kiotomatiki",
+        "Trending": "Zinazovuma: zilizotazamwa zaidi siku za karibuni",
+        "Featured": "Maudhui yaliyoangaziwa",
+        "LiveNow": "Matangazo ya moja kwa moja yaliyo hewani",
+        "UpcomingLive": "Matangazo ya moja kwa moja yajayo",
+        "LiveReplays": "Marudio ya matangazo ya moja kwa moja",
+        "Podcasts": "Podikasti",
+        "PodcastEpisodes": "Vipindi vipya vya podikasti",
+        "Favorites": "Binafsi: vipendwa vya mwanachama",
+        "FollowedChannels": "Binafsi: mapya kutoka chaneli anazofuata mwanachama",
+        "WatchLater": "Binafsi: orodha ya “Tazama baadaye” ya mwanachama",
+        "ContinueWatching": "Endelea kutazama (ya mwanachama mwenyewe)",
+        "Series": "Mifululizo na programu",
+        "Recommended": "Zilizopendekezwa kwa mwanachama",
+        "FromCountry": "Kutoka nchi ya mgeni"
       },
       "contentType": "Aina ya maudhui",
       "allTypes": "Aina zote",
       "allStations": "Chaneli zote",
       "itemCount": "Idadi ya vipengee",
-      "itemCountHint": "Kuanzia 1 hadi 50. Safu iliyochaguliwa kwa mkono huonyesha vipengee vyake visivyozidi idadi hii.",
-      "items": "Vipengee vya safu",
+      "itemCountHint": "Kuanzia 1 hadi 50. Sehemu iliyochaguliwa kwa mkono huonyesha visivyozidi idadi hii ya vipengee vyake.",
+      "items": "Vipengee vya sehemu",
       "itemsHint": "Tafuta katika maudhui yaliyochapishwa na uongeze kinachopaswa kuonekana, kisha kipange kwa mishale.",
       "search": "Tafuta katika maudhui yaliyochapishwa",
       "addShort": "Ongeza",
-      "addItem": "Ongeza “{{title}}” kwenye safu",
+      "addItem": "Ongeza “{{title}}” kwenye sehemu",
       "added": "Imeongezwa",
-      "removeItem": "Ondoa “{{title}}” kwenye safu",
+      "removeItem": "Ondoa “{{title}}” kwenye sehemu",
       "noItems": "Bado hakuna vipengee vilivyochaguliwa",
       "notPublished": "Haijachapishwa: wageni hawaioni",
       "shownCount": "Vipengee vinavyoonyeshwa sasa: {{formatted}}",
-      "emptyNow": "Hakuna cha kuonyesha kwa sasa, kwa hiyo wageni hawaoni safu hii.",
-      "activeHint": "Safu iliyozimwa haionyeshwi kwa wageni, bila kujali ratiba yake."
+      "emptyNow": "Hakuna cha kuonyesha kwa sasa, kwa hiyo wageni hawaioni sehemu hii.",
+      "activeHint": "Sehemu iliyozimwa haionyeshwi kwa wageni, bila kujali ratiba yake.",
+      "style": "Mtindo wa kadi",
+      "styles": {
+        "Standard": "Kadi za kawaida",
+        "Cinematic": "Picha pana za kisinema",
+        "Poster": "Posta za wima",
+        "Featured": "Kadi kubwa zilizoangaziwa",
+        "Ranked": "Orodha yenye nambari"
+      },
+      "filters": "Punguza orodha",
+      "allCategories": "Kila kategoria",
+      "contentLanguage": "Lugha ya maudhui",
+      "allLanguages": "Kila lugha",
+      "age": "Umri wa hadhira",
+      "anyAge": "Kila mtu",
+      "children": "Watoto wa umri wowote",
+      "rights": "Haki",
+      "anyRights": "Yoyote",
+      "minDuration": "Muda mfupi zaidi, kwa dakika",
+      "maxDuration": "Muda mrefu zaidi, kwa dakika",
+      "durationOrder": "Muda mrefu zaidi haupaswi kuwa mfupi kuliko ule mfupi zaidi.",
+      "periodDays": "Siku zinazohesabiwa",
+      "periodHint": "Mara za kutazamwa za siku za karibuni huamua mpangilio. Kuanzia 1 hadi 90.",
+      "podcastCategory": "Kategoria ya podikasti na matangazo",
+      "personalHint": "Sehemu hii hujazwa kutoka kwenye orodha za kila mwanachama aliyeingia na haionyeshwi kwa wageni.",
+      "sectionTitle": "Sehemu"
+    },
+    "audience": {
+      "title": "Nani anaiona",
+      "languages": "Lugha za kiolesura",
+      "languagesHint": "Acha zote bila alama ili ionyeshwe katika kila lugha."
+    },
+    "layout": {
+      "title": "Mpangilio wa ukurasa wa nyumbani",
+      "hint": "Vizuizi na sehemu kwa mpangilio ambao wageni huviona. Buruta mstari, au tumia mishale yake, ili kuuhamisha. Sehemu isiyo na cha kuonyesha huachwa yenyewe nje ya ukurasa, vivyo hivyo orodha ya kiotomatiki inayorudia orodha iliyo juu yake.",
+      "block": "Kizuizi kilichojengewa ndani",
+      "drag": "Buruta ili kuhamisha “{{name}}”",
+      "addSection": "Ongeza sehemu",
+      "editSection": "Hariri sehemu",
+      "addRecommended": "Ongeza sehemu zinazopendekezwa",
+      "recommendedHint": "Huongeza sehemu ambazo wageni wengi hutarajia (zilizoangaziwa, zinazovuma, zilizoongezwa karibuni, moja kwa moja, podikasti na zile za binafsi) juu ya kila kitu kingine. Sehemu ambazo tayari zipo zinarukwa.",
+      "recommendedAdded": "Sehemu zilizoongezwa: {{formatted}}",
+      "recommendedNone": "Sehemu zote zinazopendekezwa tayari zipo kwenye ukurasa",
+      "settings": "Mipangilio ya ukurasa",
+      "maxSections": "Idadi ya juu ya sehemu zinazoonyeshwa",
+      "maxSectionsHint": "Kuanzia 1 hadi 40. Sehemu baada ya idadi hii huachwa; vizuizi vilivyojengewa ndani na sehemu za binafsi hazihesabiwi.",
+      "autoFeatured": "Jaza sehemu ya juu ya ukurasa kwa maudhui yaliyoangaziwa wakati hakuna bango linaloonyeshwa",
+      "autoFeaturedHint": "Vipengee vilivyoangaziwa vyenye picha huonyeshwa kama mabango ya kisinema. Zima ili kubaki na mwonekano wa kawaida.",
+      "empty": "Bado hakuna sehemu"
+    },
+    "templates": {
+      "title": "Chagua sehemu",
+      "hint": "Kiolezo huja na kanuni yake, mtindo wake wa kadi na kichwa chake katika kila lugha. Kila kitu kinaweza kubadilishwa baadaye.",
+      "custom": "Anza na sehemu tupu",
+      "add": "Ongeza",
+      "added": "Ipo kwenye ukurasa",
+      "recommended": "Inapendekezwa",
+      "needs": {
+        "category": "Chagua kategoria",
+        "station": "Chagua chaneli",
+        "language": "Chagua lugha",
+        "items": "Unachagua vipengee vyake baada ya kuiongeza."
+      },
+      "groups": {
+        "discovery": "Ugunduzi",
+        "library": "Kwa aina ya maudhui",
+        "documentary": "Filamu za hali halisi",
+        "audience": "Hadhira",
+        "seasonal": "Misimu na minasaba",
+        "live": "Moja kwa moja",
+        "personal": "Binafsi",
+        "custom": "Kutoka kwenye data yako mwenyewe"
+      }
+    },
+    "pages": {
+      "label": "Ukurasa",
+      "names": {
+        "home": "Ukurasa wa nyumbani",
+        "quran": "Qur’ani",
+        "knowledge": "Elimu ya Kiislamu",
+        "hajj": "Hija na Umra",
+        "family": "Watoto na familia",
+        "ramadan": "Ramadhani"
+      }
+    },
+    "hub": {
+      "title": "Sehemu za ukurasa",
+      "hint": "Ukurasa wa mada hujengwa kwa sehemu, kama ukurasa wa nyumbani. Huonekana kwenye menyu mara sehemu yake moja inapokuwa na maudhui.",
+      "ramadanHint": "Ukurasa wa Ramadhani na sehemu zake huonyeshwa tu wakati msimu wa Ramadhani umewashwa kwenye mipangilio. Katika msimu huo sehemu zake pia hutangulia kwenye ukurasa wa nyumbani.",
+      "quranHint": "Ukurasa wa Qur’ani pia huorodhesha sura ambazo vipengee vilivyochapishwa vimewekewa alama na wasomaji wa Qurani waliomo kwenye orodha.",
+      "open": "Fungua ukurasa",
+      "empty": "Ukurasa huu bado hauna sehemu",
+      "emptyHint": "Ongeza sehemu ili ukurasa uonekane kwenye tovuti.",
+      "seasonSettings": "Mipangilio ya msimu"
     }
   },
   "academies": {
@@ -419,7 +680,8 @@
     "courseCount": "Idadi ya kozi",
     "openCourses": "Kozi za akademia",
     "presentation": "Uonyeshaji",
-    "visibleHint": "Akademia iliyofichwa haionekani kwenye tovuti ya umma."
+    "visibleHint": "Akademia iliyofichwa haionekani kwenye tovuti ya umma.",
+    "countryHint": "Akademia yenye nchi huorodheshwa kwenye ukurasa wa nchi hiyo."
   },
   "courses": {
     "subtitle": "Simamia kozi, moduli na masomo yake, pamoja na uchapishaji wake.",
@@ -545,7 +807,9 @@
       "ContentManager": "Meneja wa maudhui",
       "AcademyManager": "Meneja wa akademia",
       "Specialist": "Mtaalamu",
-      "Member": "Mwanachama"
+      "Member": "Mwanachama",
+      "Representative": "Mwakilishi",
+      "Reviewer": "Mkaguzi"
     },
     "groups": {
       "Dashboard": "Dashibodi",
@@ -563,7 +827,12 @@
       "Media": "Maktaba ya picha",
       "Podcasts": "Podikasti",
       "Live": "Matangazo ya moja kwa moja",
-      "Assistant": "Msaidizi"
+      "Assistant": "Msaidizi",
+      "Feedback": "Maoni",
+      "Countries": "Nchi",
+      "People": "Wanazuoni na watangazaji",
+      "Representatives": "Wawakilishi",
+      "Notifications": "Arifa"
     },
     "permissionNames": {
       "dashboard_view": "Kutazama takwimu za dashibodi",
@@ -602,7 +871,19 @@
       "live_broadcast": "Kwenda hewani na kumaliza tangazo kutoka studio",
       "live_moderate": "Kusimamia maoni ya moja kwa moja: kufuta, kubandika, kuzuia watu, na kuwasha au kuzima maoni",
       "assistant_view": "Kuona mipangilio, vyanzo na matumizi ya msaidizi",
-      "assistant_manage": "Kusimamia msaidizi: mipangilio, vyanzo vilivyoidhinishwa na uorodheshaji"
+      "assistant_manage": "Kusimamia msaidizi: mipangilio, vyanzo vilivyoidhinishwa na uorodheshaji",
+      "feedback_view": "Kusoma maoni yanayotumwa na wageni",
+      "feedback_manage": "Kuweka alama maoni kuwa yamepitiwa, kuyahifadhi kwenye kumbukumbu na kuyafuta",
+      "countries_view": "Kuona kila nchi, zikiwemo zilizofichwa",
+      "countries_manage": "Kuhariri kurasa za nchi: majina, jalada, utangulizi, tangazo na mwonekano",
+      "people_view": "Kuona wanazuoni na watangazaji katika kila hali",
+      "people_manage": "Kuongeza, kuhariri, kuchapisha na kufuta wasifu wa wanazuoni na watangazaji",
+      "people_verify": "Kumwekea mwanazuoni au mtangazaji alama ya kuthibitishwa",
+      "representatives_view": "Kusoma maombi na wasifu wa wawakilishi",
+      "representatives_manage": "Kuamua maombi, kuhariri wasifu wa wawakilishi, kupangia nchi na kusimamisha",
+      "representatives_submit": "Kutuma maudhui kwa ukaguzi, ndani ya nchi alizopangiwa",
+      "content_review": "Kuidhinisha maudhui kabla ya kuchapishwa au kuyarudisha kwa mabadiliko",
+      "notifications_send": "Kutuma taarifa kwa kila mwanachama"
     }
   },
   "settings": {
@@ -618,7 +899,10 @@
       "homepage": "Ukurasa wa mwanzo",
       "live": "Maoni ya moja kwa moja",
       "prayer": "Nyakati za swala",
-      "assistant": "Msaidizi"
+      "assistant": "Msaidizi",
+      "player": "Kichezaji cha video",
+      "editorial": "Mtiririko wa kazi ya uhariri",
+      "season": "Misimu"
     },
     "labels": {
       "platform_website": "Anwani ya tovuti ya umma",
@@ -654,7 +938,14 @@
       "assistant_enabled": "Msaidizi huwajibu wageni",
       "assistant_instructions": "Miongozo ya ziada ambayo msaidizi hufuata",
       "assistant_dailyLimitMember": "Maswali ambayo mwanachama anaweza kuuliza kwa siku",
-      "assistant_dailyLimitGuest": "Maswali ambayo mgeni anaweza kuuliza kwa siku (0 humfunga msaidizi kwa wageni)"
+      "assistant_dailyLimitGuest": "Maswali ambayo mgeni anaweza kuuliza kwa siku (0 humfunga msaidizi kwa wageni)",
+      "homepage_maxSections": "Idadi ya juu ya sehemu zinazoonyeshwa kwenye ukurasa wa nyumbani",
+      "homepage_autoFeaturedHero": "Jaza sehemu ya juu ya ukurasa kwa maudhui yaliyoangaziwa wakati hakuna bango linaloonyeshwa",
+      "player_autoplayNext": "Anzisha kipindi kinachofuata chenyewe kipindi kinapoisha",
+      "editorial_requireApproval": "Hitaji idhini ya mkaguzi kabla ya kuchapisha",
+      "season_ramadan_enabled": "Msimu wa Ramadhani umewashwa",
+      "season_ramadan_startsAt": "Msimu wa Ramadhani unaanza tarehe",
+      "season_ramadan_endsAt": "Msimu wa Ramadhani unaisha tarehe"
     },
     "localized": {
       "title": "Maandishi kwa lugha nyingine",
@@ -662,6 +953,13 @@
       "text": "Maandishi",
       "add": "Ongeza",
       "allAdded": "Maandishi haya tayari yapo kwa kila lugha iliyowezeshwa."
+    },
+    "dateError": "Weka tarehe.",
+    "maintenance": {
+      "title": "Matengenezo",
+      "searchHint": "Faharasa ya utafutaji hufuata kila badiliko linalofanywa kwenye paneli ya udhibiti. Ijenge upya tu baada ya data kubadilishwa moja kwa moja kwenye hifadhidata.",
+      "rebuild": "Jenga upya faharasa ya utafutaji",
+      "rebuilt": "Faharasa ya utafutaji imejengwa upya. Maingizo: {{formatted}}"
     }
   },
   "languages": {
@@ -714,7 +1012,8 @@
       "publishAt": "Chapisha saa",
       "scheduleHint": "Kipindi kitaonekana chenyewe kwenye tovuti wakati huo.",
       "scheduleFuture": "Chagua wakati ujao"
-    }
+    },
+    "peopleHint": "Waendeshaji wenye wasifu. Wa kwanza huonyeshwa kwanza."
   },
   "live": {
     "subtitle": "Matangazo ya moja kwa moja kutoka kamera ya studio au mkondo wa nje: kuyapanga, kuyaonyesha kwenye tovuti, kuyarekodi na kugeuza rekodi kuwa vipindi.",
@@ -910,5 +1209,447 @@
     "outputTokens": "Tokeni zilizopokelewa",
     "noUsage": "Hakuna maswali katika kipindi hiki",
     "usageHint": "Hapa huhifadhiwa idadi tu. Wanachouliza watu huonekana kwao wenyewe tu."
+  },
+  "announcement": {
+    "subtitle": "Mstari unaoonyeshwa juu ya menyu kuu ya tovuti, katika kila lugha.",
+    "text": "Maandishi ya taarifa",
+    "textTitle": "Maandishi",
+    "appearance": "Upau unaonyesha nini",
+    "showBadge": "Onyesha alama ya “Beta”",
+    "showFeedback": "Onyesha kitufe cha maoni",
+    "dismissible": "Wageni wanaweza kufunga taarifa",
+    "dismissibleHint": "Mgeni aliyeifunga haioni tena hadi utakapoomba hapa chini.",
+    "active": "Onyesha taarifa",
+    "activeHint": "Taarifa iliyozimwa haionyeshwi, bila kujali ratiba yake.",
+    "showAgain": "Ionyeshe tena kwa wageni walioifunga",
+    "showAgainHint": "Weka alama hapa maandishi yanapobadilika na kila mtu anapaswa kuyasoma.",
+    "preview": "Inavyoonekana",
+    "state": "Hali",
+    "textHint": "Sentensi moja fupi husomeka vizuri zaidi. Maandishi yanayozidi mistari miwili hukatwa, na huonyeshwa yote yanapobonyezwa."
+  },
+  "feedback": {
+    "subtitle": "Walichoandika wageni na wanachama kupitia kitufe cha maoni.",
+    "message": "Ujumbe",
+    "from": "Kutoka kwa",
+    "visitor": "Mgeni",
+    "page": "Ukurasa",
+    "received": "Imepokelewa",
+    "statuses": {
+      "New": "Mpya",
+      "Reviewed": "Imepitiwa",
+      "Archived": "Imewekwa kwenye kumbukumbu"
+    },
+    "markReviewed": "Weka alama kuwa imepitiwa",
+    "markNew": "Weka alama kuwa mpya",
+    "archive": "Weka kwenye kumbukumbu",
+    "search": "Tafuta katika ujumbe na anwani",
+    "empty": "Bado hakuna maoni",
+    "counts": "Mapya: {{new}} · Yaliyopitiwa: {{reviewed}} · Yaliyo kwenye kumbukumbu: {{archived}}"
+  },
+  "series": {
+    "subtitle": "Mifululizo, filamu za hali halisi za sehemu nyingi na programu: misimu yake na vipindi vya kila msimu.",
+    "add": "Ongeza mfululizo",
+    "addSubtitle": "Eleza mfululizo kwanza. Baada ya kuhifadhi utaongeza misimu na vipindi vyake.",
+    "edit": "Hariri mfululizo",
+    "backToList": "Rudi kwenye mifululizo",
+    "backToSeries": "Rudi kwenye mifululizo",
+    "empty": "Bado hakuna mifululizo",
+    "emptyHint": "Ongeza mfululizo wa kwanza, kisha upange vipindi vyake katika misimu.",
+    "deleteBody": "Futa mfululizo “{{name}}”? Vipindi vyake vinabaki kwenye maktaba ya maudhui, bila mfululizo.",
+    "draftNotice": "Mfululizo mpya huhifadhiwa kama rasimu. Wageni huuona baada ya kuchapishwa.",
+    "kind": "Aina",
+    "types": {
+      "Series": "Mifululizo",
+      "Documentary": "Mfululizo wa hali halisi",
+      "Program": "Programu"
+    },
+    "releaseYear": "Mwaka wa kutolewa",
+    "yearRange": "Weka mwaka kati ya {{from}} na {{to}}.",
+    "sections": {
+      "basics": "Mfululizo",
+      "pictures": "Picha na kionjo",
+      "presentation": "Uwasilishaji"
+    },
+    "poster": "Bango la wima",
+    "posterHint": "Huonyeshwa kwenye kadi na kando ya kichwa. Uwiano wa sehemu mbili kwa upana na tatu kwa urefu unafaa zaidi.",
+    "backdrop": "Picha pana ya mandharinyuma",
+    "backdropHint": "Hujaza sehemu ya juu ya ukurasa wa mfululizo. Picha pana isiyo na maandishi inafaa zaidi.",
+    "trailer": "Kionjo",
+    "trailerHint": "Kiungo cha video fupi inayotambulisha mfululizo: YouTube, Vimeo, mtiririko au faili.",
+    "featuredHint": "Mifululizo iliyoangaziwa hutangulia katika sehemu za ukurasa wa nyumbani zinazoorodhesha mifululizo.",
+    "seasons": {
+      "heading": "Misimu",
+      "hint": "Vipindi ni vipengee vya maktaba ya maudhui. Hapa vinapata msimu na mpangilio wake; kipindi huchapishwa kwenye ukurasa wake.",
+      "none": "Mfululizo huu bado hauna msimu. Ongeza mmoja ili uupe vipindi.",
+      "add": "Ongeza msimu",
+      "edit": "Hariri msimu",
+      "editNamed": "Hariri msimu wa {{number}}",
+      "removeNamed": "Futa msimu wa {{number}}",
+      "removeBody": "Futa msimu wa {{number}}? Ni msimu usio na vipindi tu unaoweza kufutwa.",
+      "name": "Msimu wa {{number}}",
+      "number": "Namba ya msimu",
+      "numberInvalid": "Weka namba kamili kati ya 1 na {{max}}.",
+      "numberTaken": "Mfululizo tayari una msimu wenye namba hii.",
+      "title": "Jina la msimu",
+      "titleHint": "Si lazima, kwa mfano “Kipindi cha Makka”."
+    },
+    "episodes": {
+      "heading": "Vipindi",
+      "count": "Vipindi: {{formatted}}",
+      "publishedOf": "{{published}} vimechapishwa kati ya {{total}}",
+      "empty": "Msimu huu bado hauna vipindi.",
+      "addExisting": "Ongeza kutoka maktaba ya maudhui",
+      "addNew": "Unda kipindi kipya",
+      "pickTitle": "Ongeza kipindi kutoka maktaba ya maudhui",
+      "addThis": "Ongeza kama kipindi",
+      "alreadyHere": "Tayari ni kipindi cha mfululizo huu",
+      "inOther": "Kipindi cha mfululizo mwingine:",
+      "moveUp": "Sogeza “{{name}}” nafasi moja mbele",
+      "moveDown": "Sogeza “{{name}}” nafasi moja nyuma",
+      "moveTo": "Msimu wa “{{name}}”",
+      "remove": "Ondoa “{{name}}” kwenye mfululizo",
+      "videoProcessing": "Video inabadilishwa",
+      "newNotice": "Baada ya kuhifadhi, kipengee hiki kinakuwa kipindi cha mwisho cha msimu wa {{number}} wa",
+      "pickDone": "Operesheni imefanikiwa"
+    }
+  },
+  "countries": {
+    "subtitle": "Kila nchi ina ukurasa kwenye tovuti. Chagua zipi zinaonyeshwa na kuangaziwa, na uandike kurasa zake zinasema nini.",
+    "add": "Ongeza eneo",
+    "edit": "Hariri nchi",
+    "searchLabel": "Tafuta kwa jina au msimbo",
+    "continent": "Bara",
+    "usage": "Inatumiwa na",
+    "unused": "Bado hakuna",
+    "counts": {
+      "content": "Vipengee: {{formatted}}",
+      "channels": "Chaneli: {{formatted}}",
+      "people": "Wasifu: {{formatted}}",
+      "representatives": "Wawakilishi: {{formatted}}"
+    },
+    "featuredOnly": "Zilizoangaziwa tu",
+    "feature": "Angazia",
+    "unfeature": "Acha kuangazia",
+    "openPage": "Fungua ukurasa wa nchi",
+    "code": "Msimbo wa nchi",
+    "codeHint": "Herufi mbili za Kilatini, kama katika ISO 3166-1. Hauwezi kubadilishwa baadaye.",
+    "codeFixed": "Msimbo hauwezi kubadilishwa: maudhui na wasifu vinaurejelea.",
+    "slugHint": "Mwisho wa anwani ya ukurasa. Ukiachwa tupu, hutengenezwa kutoka kwa jina la Kiingereza.",
+    "intro": "Utangulizi",
+    "announcement": "Taarifa",
+    "introAr": "Utangulizi kwa Kiarabu",
+    "announcementAr": "Tangazo kwa Kiarabu",
+    "announcementHint": "Taarifa fupi inayoonyeshwa juu ya ukurasa wa nchi. Iache tupu kama hakuna cha kutangaza.",
+    "translationsHint": "Jina, utangulizi na tangazo katika lugha nyingine. Jina la Kiingereza linahitajika. Lugha isiyo na jina lake huonyesha jina ambalo kivinjari cha mgeni kinalijua kwa nchi hiyo.",
+    "englishNameRequired": "Weka jina la Kiingereza la nchi kwenye kichupo cha Kiingereza.",
+    "visibleHint": "Nchi iliyofichwa haina ukurasa na haitolewi katika orodha yoyote.",
+    "featuredHint": "Nchi zilizoangaziwa hutangulia na huonyeshwa na picha zake za jalada.",
+    "orderHint": "Namba ndogo hutangulia miongoni mwa nchi zilizoangaziwa.",
+    "inUseNotice": "Maudhui, chaneli, wasifu au wawakilishi wanairejelea nchi hii, kwa hiyo inaweza kufichwa lakini si kufutwa.",
+    "sections": {
+      "identity": "Utambulisho",
+      "page": "Ukurasa",
+      "publishing": "Uonyeshaji"
+    }
+  },
+  "people": {
+    "subtitle": "Wanazuoni, wasomaji wa Qurani, walimu, watangazaji na wageni wanaotajwa kwenye maudhui. Ni uongozi pekee unaoamua nani anabeba beji ya kuthibitishwa.",
+    "add": "Ongeza wasifu",
+    "edit": "Hariri wasifu",
+    "searchLabel": "Tafuta kwa jina au utaalamu",
+    "kind": "Aina",
+    "published": "Imechapishwa",
+    "unpublished": "Haujachapishwa",
+    "publishedHint": "Wasifu ambao haujachapishwa huhifadhiwa kwenye paneli ya udhibiti na hauonyeshwi kwenye tovuti.",
+    "featuredHint": "Wasifu ulioangaziwa hutangulia kwenye orodha.",
+    "verification": "Uthibitisho",
+    "notVerified": "Haujathibitishwa",
+    "verify": "Thibitisha",
+    "unverify": "Ondoa uthibitisho",
+    "verifyConfirm": "Weka alama “{{name}}” kuwa amethibitishwa? Beji huwaambia wageni kwamba uongozi umethibitisha huyu ni nani.",
+    "unverifyConfirm": "Ondoa beji ya kuthibitishwa kwa “{{name}}”?",
+    "verifyHint": "Uthibitisho ni uamuzi wa pekee: kuhifadhi wasifu hakuuthibitishi kamwe. Tumia kitendo cha beji kwenye safu.",
+    "verifyRestricted": "Ni wasimamizi wenye ruhusa ya uthibitisho pekee wanaoweza kutoa au kuondoa beji ya kuthibitishwa.",
+    "verificationNotice": "Beji ya kuthibitishwa haiwekwi hapa. Msimamizi aliyeidhinishwa huitoa kutoka kwenye orodha.",
+    "openProfile": "Fungua wasifu wa umma",
+    "contentCount": "Vipengee",
+    "followerCount": "Wafuasi",
+    "bioAr": "Wasifu wa maisha kwa Kiarabu",
+    "languages": "Lugha anazozungumza",
+    "photo": "Picha",
+    "slugHint": "Mwisho wa anwani ya wasifu. Ukiachwa tupu, hutengenezwa kutoka kwa jina.",
+    "sections": {
+      "identity": "Wasifu",
+      "publishing": "Uonyeshaji"
+    },
+    "picker": {
+      "search": "Andika jina ili kuongeza wasifu",
+      "full": "Haiwezekani kutaja zaidi ya wasifu {{max}}",
+      "failed": "Utafutaji haukufanya kazi. Jaribu tena.",
+      "none": "Hakuna wasifu unaolingana. Uongeze kwanza chini ya “Wanazuoni na watangazaji”.",
+      "results": "Wasifu unaolingana",
+      "legend": "Wanazuoni na watangazaji",
+      "hint": "Watu wanaoonekana katika kipengee hiki. Wa kwanza huonyeshwa kwanza."
+    }
+  },
+  "representatives": {
+    "subtitle": "Maombi ya kuwakilisha Fadaa Iqraa, na wawakilishi wenyewe. Mwakilishi huandika kwa ajili ya nchi zake tu; uchapishaji unabaki kwa uongozi.",
+    "tabs": {
+      "applications": "Maombi",
+      "representatives": "Wawakilishi"
+    },
+    "reviewQueue": "Mawasilisho yanayosubiri ukaguzi",
+    "appoint": "Teua mwakilishi",
+    "edit": "Hariri mwakilishi",
+    "applicant": "Mwombaji",
+    "representative": "Mwakilishi",
+    "submittedOn": "Tarehe ya kutuma",
+    "searchApplications": "Tafuta kwa jina, barua pepe au jiji",
+    "searchRepresentatives": "Tafuta kwa jina, barua pepe au wadhifa",
+    "noApplications": "Bado hakuna maombi",
+    "noRepresentatives": "Bado hakuna wawakilishi",
+    "reviewApplication": "Kagua ombi",
+    "applicationStatus": {
+      "Pending": "Linasubiri",
+      "UnderReview": "Inachunguzwa",
+      "Approved": "Limeidhinishwa",
+      "Rejected": "Imekataliwa",
+      "Suspended": "Limesimamishwa"
+    },
+    "status": {
+      "Active": "Amilifu",
+      "Suspended": "Limesimamishwa"
+    },
+    "submissions": "Mawasilisho",
+    "pendingCount": "Yanakaguliwa: {{formatted}}",
+    "publishedCount": "Yamechapishwa: {{formatted}}",
+    "alsoCovers": "Pia anashughulikia",
+    "countryCount": "Nchi: {{formatted}}",
+    "openProfile": "Fungua wasifu wa umma",
+    "openSubmissions": "Fungua alichotuma mwakilishi huyu",
+    "suspend": "Simamisha",
+    "reinstate": "Rejesha kazini",
+    "remove": "Ondoa mwakilishi",
+    "suspendConfirm": "Simamisha “{{name}}”? Wasifu wa umma unafichwa na akaunti haiwezi tena kutuma maudhui hadi irejeshwe kazini.",
+    "reinstateConfirm": "Rejesha “{{name}}” kazini? Wasifu wa umma unaonyeshwa tena na akaunti inaweza kutuma maudhui.",
+    "removeConfirm": "Ondoa “{{name}}” kwenye wawakilishi? Akaunti inabaki na uanachama wake, na kilichokwisha chapishwa kinabaki kimechapishwa.",
+    "application": {
+      "title": "Ombi la {{name}}",
+      "submittedAt": "Limetumwa tarehe {{date}}",
+      "privacy": "Taarifa hizi ni za faragha. Hakuna chochote kati yake kinachoonyeshwa kwenye ukurasa wa umma; wasifu wa umma huandikwa kando baada ya kuidhinishwa.",
+      "account": "Akaunti",
+      "accountEmail": "Barua pepe ya akaunti",
+      "contactEmail": "Barua pepe ya mawasiliano",
+      "motivation": "Kwa nini anataka kuwakilisha Fadaa Iqraa",
+      "background": "Historia ya kitaaluma",
+      "experience": "Uzoefu unaohusika",
+      "contribution": "Mchango unaopendekezwa",
+      "documents": "Nyaraka za kuthibitisha",
+      "reviewNote": "Maelezo ya mkaguzi",
+      "reviewedAt": "Uamuzi ulifanywa tarehe",
+      "startReview": "Anza ukaguzi",
+      "approve": "Idhinisha…",
+      "reject": "Kataa…",
+      "approveTitle": "Idhinisha ombi",
+      "approveHint": "Kuidhinisha huunda wasifu wa mwakilishi na kuipa akaunti jukumu dogo la mwakilishi: inaweza kutuma maudhui kwa nchi zilizo hapa chini, na si kitu kingine kwenye paneli ya udhibiti.",
+      "rejectTitle": "Kataa ombi",
+      "note": "Maelezo ya ndani",
+      "noteHint": "Huhifadhiwa pamoja na ombi kwa ajili ya uongozi. Mwombaji hayaoni.",
+      "confirmApprove": "Idhinisha na uteue",
+      "confirmReject": "Kataa ombi"
+    },
+    "sections": {
+      "account": "Akaunti",
+      "profile": "Wasifu wa umma",
+      "publishing": "Mawasiliano na mwonekano"
+    },
+    "form": {
+      "userEmail": "Barua pepe ya akaunti ya mwanachama",
+      "userEmailHint": "Mwanachama lazima awe tayari ana akaunti kwenye jukwaa.",
+      "roleNotice": "Akaunti inapokea jukumu dogo la mwakilishi. Haipokei ruhusa za msimamizi.",
+      "displayName": "Jina la umma",
+      "roleTitle": "Wadhifa au cheo",
+      "roleTitleHint": "Kwa mfano: Mwakilishi wa Fadaa Iqraa nchini Indonesia.",
+      "homeCountry": "Nchi ya nyumbani",
+      "countries": "Nchi anazoshughulikia",
+      "countriesHint": "Mwakilishi anaweza kutuma maudhui kwa nchi hizi pekee. Nchi ya nyumbani imejumuishwa kila wakati.",
+      "addCountry": "Ongeza nchi…",
+      "slugHint": "Mwisho wa anwani ya wasifu. Ukiachwa tupu, hutengenezwa kutoka kwa jina la umma.",
+      "bio": "Wasifu wa maisha",
+      "expertise": "Maeneo ya utaalamu",
+      "responsibilities": "Majukumu",
+      "languages": "Lugha anazozungumza",
+      "photo": "Picha",
+      "publicContact": "Mawasiliano ya umma",
+      "publicContactHint": "Anwani ya barua pepe au kiungo kilichokusudiwa kwa umma. Kamwe si taarifa za faragha za ombi.",
+      "showContact": "Onyesha mawasiliano kwenye wasifu wa umma",
+      "showContactHint": "Kwa ridhaa ya mwakilishi pekee.",
+      "contactHidden": "Mawasiliano huhifadhiwa kwa ajili ya uongozi na hayaonyeshwi kwenye wasifu wa umma.",
+      "verifiedHint": "Huonyesha alama ya kuthibitishwa kando ya jina la mwakilishi."
+    }
+  },
+  "notifications": {
+    "title": "Arifa",
+    "subtitle": "Tuma taarifa kwa kila mwanachama na uone kama arifa zinawasilishwa.",
+    "delivery": "Uwasilishaji",
+    "workerOffWarning": "Uchakataji wa chinichini umezimwa katika usakinishaji huu, kwa hiyo arifa huwekwa kwenye foleni lakini haziwasilishwi. Washa mpangilio wa Jobs:Enabled wa seva.",
+    "worker": "Uchakataji wa chinichini",
+    "workerOn": "Unafanya kazi",
+    "workerOff": "Imezimwa",
+    "email": "Barua pepe",
+    "emailOn": "Kimesanidiwa",
+    "emailOff": "Haijasanidiwa: arifa hubaki ndani ya tovuti",
+    "sentLastDay": "Arifa katika saa 24 zilizopita",
+    "waiting": "Uwasilishaji unaosubiri",
+    "failed": "Uwasilishaji ulioshindikana",
+    "announce": "Tuma taarifa",
+    "announceHint": "Taarifa hufika kwenye kituo cha arifa cha kila mwanachama hai ambaye hajazima taarifa. Ikishatumwa haiwezi kurudishwa.",
+    "announcementTitle": "Kichwa",
+    "announcementBody": "Maandishi",
+    "announcementLink": "Kiungo",
+    "announcementLinkHint": "Si lazima. Ukurasa wa tovuti hii, unaoanza na mkwaju, kama /live.",
+    "linkInvalid": "Weka ukurasa wa tovuti hii, unaoanza na mkwaju.",
+    "send": "Tuma kwa wanachama wote",
+    "queued": "Taarifa iko njiani. Wanachama watakaoipokea: {{formatted}}",
+    "history": "Taarifa za hivi karibuni",
+    "historyEmpty": "Bado hakuna taarifa iliyotumwa",
+    "sentAt": "Imetumwa",
+    "recipients": "Wapokeaji",
+    "jobStatus": {
+      "Queued": "Linasubiri",
+      "Running": "Inawasilishwa",
+      "Succeeded": "Imewasilishwa",
+      "Failed": "Vimeshindikana"
+    }
+  },
+  "editorial": {
+    "subtitle": "Kinachosubiri ukaguzi, kilichoidhinishwa na bado hakijachapishwa, na kilichoangaziwa.",
+    "summary": "Muhtasari wa uhariri",
+    "counts": {
+      "inReview": "Linasubiri kukaguliwa",
+      "approved": "Kimeidhinishwa, bado hakijachapishwa",
+      "scheduled": "Imeratibiwa",
+      "drafts": "Rasimu",
+      "featured": "Imeangaziwa"
+    },
+    "approvalOn": "Idhini ya mkaguzi inahitajika kabla kipengee hakijachapishwa.",
+    "approvalOff": "Idhini ya mkaguzi haihitajiki kabla kipengee hakijachapishwa.",
+    "changeSetting": "Badilisha mpangilio huu",
+    "queue": "Linasubiri kukaguliwa",
+    "queueEmpty": "Hakuna kinachosubiri ukaguzi",
+    "approvedQueue": "Kimeidhinishwa na kinasubiri kuchapishwa",
+    "approvedEmpty": "Hakuna kilichoidhinishwa kinachosubiri kuchapishwa"
+  },
+  "analytics": {
+    "subtitle": "Takwimu zilizohesabiwa kutokana na kilichohifadhiwa kwenye jukwaa, kwa kipindi unachochagua.",
+    "period": {
+      "label": "Kipindi",
+      "week": "Siku 7 zilizopita",
+      "month": "Siku 30 zilizopita",
+      "quarter": "Siku 90 zilizopita",
+      "year": "Siku 365 zilizopita",
+      "custom": "Chagua siku",
+      "from": "Kutoka kwa",
+      "to": "Hadi",
+      "apply": "Onyesha",
+      "reversed": "Kipindi kinaisha kabla ya kuanza.",
+      "tooLong": "Kipindi kimoja hakizidi siku 366.",
+      "shown": "Kuanzia {{from}} hadi {{to}}"
+    },
+    "members": {
+      "title": "Wanachama",
+      "active": "Waliokuwa hai katika kipindi",
+      "new": "Waliojiunga katika kipindi"
+    },
+    "views": {
+      "title": "Mitazamo katika kipindi",
+      "allTime": "Mitazamo yote iliyowahi kuhesabiwa"
+    },
+    "watch": {
+      "title": "Muda wa kutazama katika kipindi",
+      "hint": "Huhesabiwa na kicheza video cha jukwaa lenyewe. Sauti, video zilizopachikwa kutoka tovuti nyingine, podikasti na matangazo ya moja kwa moja havijumuishwi."
+    },
+    "library": {
+      "title": "Video zilizochapishwa",
+      "documentaries": "Filamu za hali halisi",
+      "series": "Mifululizo",
+      "channels": "Chaneli",
+      "podcasts": "Podikasti"
+    },
+    "live": {
+      "title": "Wanaotazama moja kwa moja sasa",
+      "onAir": "Matangazo yaliyo hewani"
+    },
+    "charts": {
+      "views": "Mitazamo kwa siku",
+      "registrations": "Wanachama wapya kwa siku",
+      "summary": "Jumla {{total}}. Siku ya juu zaidi: {{peak}} tarehe {{day}}.",
+      "none": "Hakuna kilichohesabiwa katika kipindi hiki.",
+      "table": "Onyesha takwimu kama jedwali",
+      "day": "Siku",
+      "count": "Idadi"
+    },
+    "top": {
+      "content": "Zilizotazamwa zaidi katika kipindi",
+      "contentEmpty": "Hakuna kilichotazamwa katika kipindi hiki.",
+      "channels": "Chaneli zinazofuatwa zaidi",
+      "channelsEmpty": "Bado hakuna chaneli yenye wafuasi au mitazamo."
+    },
+    "columns": {
+      "views": "Mara za kutazamwa",
+      "watchTime": "Muda wa kutazama",
+      "followers": "Wafuasi",
+      "items": "Vipengee vilivyochapishwa",
+      "members": "Wanachama",
+      "country": "Nchi",
+      "language": "Lugha"
+    },
+    "countries": {
+      "title": "Nchi zenye shughuli nyingi zaidi",
+      "hint": "Kwa nchi ambayo kipengee kinaihusu na nchi ambayo wanachama walichagua kwenye wasifu wao.",
+      "empty": "Bado hakuna kipengee wala mwanachama aliyeunganishwa na nchi."
+    },
+    "languages": {
+      "title": "Lugha",
+      "hint": "Kwa lugha ya vipengee na lugha ambayo wanachama walichagua.",
+      "empty": "Bado hakuna kilichochapishwa."
+    },
+    "media": {
+      "title": "Upakiaji na uchakataji",
+      "ready": "Video zilizo tayari",
+      "processing": "Zinachakatwa",
+      "failed": "Uchakataji umeshindikana",
+      "openUploads": "Upakiaji unaoendelea",
+      "waitingJobs": "Kazi zinazosubiri",
+      "failedJobs": "Kazi zilizoshindikana",
+      "empty": "Bado hakuna video iliyopakiwa."
+    },
+    "applications": {
+      "title": "Maombi ya uwakilishi",
+      "new": "Yaliyopokelewa katika kipindi",
+      "empty": "Bado hakuna ombi lililopokelewa."
+    }
+  },
+  "errorCodes": {
+    "episode_in_other_series": "Kipengee hiki tayari ni sehemu ya mfululizo mwingine. Kiondoe huko kwanza.",
+    "first_part_required": "Sehemu ya kwanza ya faili lazima ifike kabla ya nyingine. Anza upakiaji tena.",
+    "live_camera_status": "Matangazo ya kamera huanzishwa na kusimamishwa kutoka studio.",
+    "live_external_source": "Matangazo yanaonyesha mtiririko wa nje. Badilisha kwanza chanzo chake kuwa kamera.",
+    "live_no_recording": "Matangazo hayana rekodi iliyokamilika.",
+    "live_not_on_air": "Matangazo hayako hewani.",
+    "live_restart_required": "Seva haihifadhi tena kipindi hiki cha kazi. Anzisha mtiririko tena.",
+    "live_session_replaced": "Tangazo linaendelea kutoka dirisha au kifaa kingine.",
+    "live_source_on_air": "Matangazo yako hewani. Tumia kibadilishi cha chanzo kubadilisha chanzo chake.",
+    "media_not_replaceable": "Faili za sauti na video haziwezi kubadilishwa. Pakia faili mpya na uichague badala yake.",
+    "media_not_video": "Ni video pekee inayoweza kuandaliwa kwa utiririshaji.",
+    "processing_disabled": "Ubadilishaji wa video umezimwa kwenye seva hii.",
+    "processing_running": "Video tayari inaandaliwa.",
+    "season_not_empty": "Msimu bado una vipindi. Vihamishe au viondoe kwanza.",
+    "too_many_tracks": "Video imefikia idadi ya faili za manukuu inazoweza kubeba.",
+    "too_many_uploads": "Upakiaji mwingi mno uko wazi. Maliza au ghairi mmojawapo kwanza.",
+    "track_exists": "Video tayari ina aina hii ya maandishi katika lugha hii. Yaondoe kwanza.",
+    "upload_busy": "Faili inaunganishwa. Jaribu tena baada ya muda mfupi.",
+    "upload_closed": "Upakiaji hauko wazi tena. Uanze tena.",
+    "upload_not_assembled": "Faili haikuweza kuunganishwa. Jaribu kumaliza upakiaji tena."
   }
 }

@@ -1,0 +1,45 @@
+{
+  "quran": {
+    "title": "Qurana Pîroz",
+    "subtitle": "Tilawet, tefsîr û ders, li gorî sûre û qarî.",
+    "channel": "Kanala Quranê"
+  },
+  "knowledge": {
+    "title": "Zanistên îslamî",
+    "subtitle": "Gotar, ders û bername, li gorî mijar û alim."
+  },
+  "hajj": {
+    "title": "Hec û Umre",
+    "subtitle": "Rêberî, ders û nûçe ji bo heciyan."
+  },
+  "family": {
+    "title": "Zarok û malbat",
+    "subtitle": "Naveroka ku edîtoran ji bo zarokan û tevahiya malbatê hilbijartiye."
+  },
+  "ramadan": {
+    "title": "Remezan",
+    "subtitle": "Bername û rêzefîlm ji bo meha pîroz."
+  },
+  "surahs": {
+    "title": "Li gorî sûreyê bigere",
+    "hint": "Sûreyên ku li ser platformê tilawet an dersên wan hene.",
+    "search": "Sûreyekê bibîne",
+    "count": "Hêman: {{formatted}}",
+    "none": "Tu sûre li hev nayê"
+  },
+  "surah": {
+    "title": "Sûreya {{name}}",
+    "subtitle": "Tilawet, tefsîr û dersên li ser vê sûreyê.",
+    "number": "Sûreya {{formatted}} ji {{total}}",
+    "empty": "Hîn li ser vê sûreyê tiştek nehatiye weşandin",
+    "previous": "Ya berê",
+    "next": "Ya piştî",
+    "all": "Hemû sûre"
+  },
+  "reciters": {
+    "title": "Qarî"
+  },
+  "scholars": {
+    "title": "Alim"
+  }
+}

@@ -12,6 +12,7 @@ export type CourseTranslation = Translation<'title' | 'summary' | 'description'>
 export type ModuleTranslation = Translation<'title' | 'description'>;
 export type LessonTranslation = Translation<'title' | 'summary' | 'body'>;
 export type QuestionTranslation = Translation<'subject' | 'body' | 'answerBody' | 'answerReferences'>;
+export type CountryTranslation = Translation<'name' | 'intro' | 'announcement'>;
 
 /** The same entry inside a form: every field is a string, empty when nothing has been typed. */
 export type TranslationFormValue<TField extends string> = { languageCode: string } & Record<TField, string>;

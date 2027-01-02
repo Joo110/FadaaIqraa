@@ -63,6 +63,38 @@
     "next": "Tuta ta gaba",
     "pause": "Dakatar da sauyawa ta atomatik",
     "play": "Ci gaba da sauyawa ta atomatik",
-    "more": "Ƙara koyo"
+    "more": "Ƙara koyo",
+    "choose": "Zaɓi tuta"
+  },
+  "sections": {
+    "rank": "Lamba {{formatted}}",
+    "more": "Nuna ƙarin sassa"
+  },
+  "country": {
+    "title": "Daga {{country}}",
+    "open": "Buɗe shafin ƙasar",
+    "empty": "Ba a wallafa komai daga {{country}} ba tukuna"
+  },
+  "recommended": {
+    "reasons": {
+      "followedPerson": "Daga malamin da kuke bi",
+      "followedChannel": "Saboda kuna bin {{subject}}",
+      "followedChannelPlain": "Daga tashar da kuke bi",
+      "series": "Daga jerin shirin da kuke kallo",
+      "interest": "Saboda kun zaɓi {{subject}}",
+      "interestPlain": "Daga maudu'in da kuka zaɓa",
+      "history": "Saboda kuna kallon {{subject}}",
+      "historyPlain": "Mai kama da abin da kuka kalla",
+      "country": "Daga {{country}}",
+      "countryPlain": "Daga ƙasarku",
+      "popular": "Sananne a Fadaa Iqraa"
+    }
+  },
+  "season": {
+    "ramadan": {
+      "title": "Ramadan Mubarak",
+      "body": "Shirye-shirye da jerin shirye-shirye da aka zaɓa don wata mai albarka.",
+      "open": "Shafin Ramadan"
+    }
   }
 }

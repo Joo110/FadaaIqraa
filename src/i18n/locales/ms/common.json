@@ -24,7 +24,8 @@
     "show": "Tunjukkan",
     "hide": "Sembunyikan",
     "open": "Buka",
-    "backHome": "Kembali ke laman utama"
+    "backHome": "Kembali ke laman utama",
+    "removeNamed": "Buang {{name}}"
   },
   "state": {
     "loading": "Sedang memuatkan…",
@@ -114,7 +115,24 @@
     "assistant_disabled": "Pembantu tidak tersedia buat masa ini.",
     "assistant_sign_in_required": "Log masuk untuk menggunakan pembantu.",
     "assistant_daily_limit": "Anda telah mencapai bilangan soalan hari ini. Kembali esok.",
-    "knowledge_duplicate": "Sumber dengan teks yang sama persis sudah wujud."
+    "knowledge_duplicate": "Sumber dengan teks yang sama persis sudah wujud.",
+    "watch_later_limit_reached": "Senarai “Tonton kemudian” anda sudah penuh. Buang beberapa item dahulu.",
+    "too_many_rows": "Halaman utama sudah memuatkan sebanyak mungkin bahagian. Padam satu sebelum menambah yang lain.",
+    "already_representative": "Akaun ini sudah mewakili Fadaa Iqraa.",
+    "application_open": "Sudah ada permohonan yang menunggu jawapan.",
+    "not_representative": "Ini hanya tersedia untuk wakil Fadaa Iqraa.",
+    "representative_suspended": "Tugas wakil ini digantung, maka buat masa ini tiada apa yang boleh diubah.",
+    "country_not_assigned": "Negara ini bukan salah satu negara yang ditugaskan kepada wakil.",
+    "submission_locked": "Hanya draf boleh diubah. Tarik balik hantaran daripada semakan dahulu.",
+    "submission_not_in_review": "Hanya hantaran yang menunggu semakan boleh ditarik balik.",
+    "country_in_use": "Negara tidak boleh dipadam kerana digunakan oleh kandungan, saluran, profil atau wakil. Sembunyikan sahaja.",
+    "representative_role_missing": "Peranan wakil tiada pada pelayan. Hubungi pentadbir teknikal.",
+    "playlist_limit_reached": "Anda telah mencapai bilangan senarai main terbanyak. Padam satu dahulu.",
+    "playlist_full": "Senarai main ini penuh. Buang beberapa item dahulu.",
+    "playlist_name_taken": "Anda sudah mempunyai senarai main dengan nama ini.",
+    "broadcast_not_upcoming": "Peringatan hanya boleh ditetapkan untuk siaran yang belum bermula.",
+    "reminder_limit_reached": "Anda telah mencapai bilangan peringatan terbanyak.",
+    "approval_required": "Item ini mesti diluluskan oleh penyemak sebelum diterbitkan."
   },
   "validation": {
     "required": "Medan ini wajib diisi",
@@ -143,7 +161,10 @@
     "serverDuplicate": "Item yang sama muncul lebih daripada sekali.",
     "link": "Masukkan laluan yang bermula dengan / atau pautan penuh yang bermula dengan http atau https",
     "streamUrl": "Gunakan pautan HLS (.m3u8), YouTube atau Vimeo, atau pautan terus ke fail media.",
-    "mediaRequired": "Tambah rakaman, atau pautannya, sebelum menerbitkan."
+    "mediaRequired": "Tambah rakaman, atau pautannya, sebelum menerbitkan.",
+    "countryCode": "Masukkan kod dua huruf negara, contohnya EG",
+    "serverTaken": "Nilai ini sudah digunakan. Pilih yang lain.",
+    "serverFixed": "Nilai ini tidak boleh diubah setelah disimpan."
   },
   "fields": {
     "name": "Nama",
@@ -200,7 +221,11 @@
     "logo": "Logo",
     "coverImage": "Imej kulit",
     "thumbnail": "Imej kecil",
-    "avatar": "Gambar profil"
+    "avatar": "Gambar profil",
+    "duration": "Tempoh",
+    "noCountry": "Tiada negara",
+    "city": "Bandar",
+    "verified": "Disahkan"
   },
   "enums": {
     "contentType": {
@@ -217,7 +242,8 @@
       "Draft": "Draf",
       "InReview": "Dalam semakan",
       "Published": "Diterbitkan",
-      "Archived": "Diarkibkan"
+      "Archived": "Diarkibkan",
+      "Approved": "Diluluskan"
     },
     "rightsType": {
       "OriginalProduction": "Terbitan asal",
@@ -259,6 +285,22 @@
       "Draft": "Draf",
       "Published": "Diterbitkan",
       "Archived": "Diarkibkan"
+    },
+    "personType": {
+      "Scholar": "Ulama",
+      "Reciter": "Qari",
+      "Teacher": "Pengajar",
+      "Presenter": "Pengacara",
+      "Guest": "Tetamu"
+    },
+    "continent": {
+      "Africa": "Afrika",
+      "Asia": "Asia",
+      "Europe": "Eropah",
+      "NorthAmerica": "Amerika Utara",
+      "SouthAmerica": "Amerika Selatan",
+      "Oceania": "Oceania",
+      "Antarctica": "Antartika"
     }
   },
   "pagination": {
@@ -318,7 +360,76 @@
     "questions": "Soal jawab",
     "emptyTitle": "Tiada hasil yang sepadan",
     "emptyBody": "Cuba perkataan lain atau frasa yang lebih pendek.",
-    "startTitle": "Cari dalam platform"
+    "startTitle": "Cari dalam platform",
+    "suggestions": "Cadangan carian",
+    "recent": "Carian terkini",
+    "trending": "Carian popular",
+    "searchFor": "Cari “{{query}}”",
+    "clearRecent": "Kosongkan carian terkini",
+    "forget": "Buang “{{query}}” daripada carian terkini",
+    "kinds": {
+      "Content": "Item",
+      "Series": "Siri",
+      "Podcast": "Podcast",
+      "Station": "Saluran",
+      "Person": "Ulama atau pengacara",
+      "Country": "Negara",
+      "Course": "Kursus",
+      "Category": "Topik",
+      "Broadcast": "Siaran langsung"
+    },
+    "broadcasts": "Siaran langsung",
+    "allBroadcasts": "Semua siaran",
+    "series": "Siri",
+    "categories": "Topik",
+    "more": "Tunjukkan lagi",
+    "corrected": "Menunjukkan hasil untuk “{{query}}”.",
+    "searchInstead": "Cari “{{query}}” sebaliknya",
+    "filters": {
+      "scope": "Tempat mencari",
+      "type": "Jenis item",
+      "allTypes": "Semua jenis",
+      "duration": "Tempoh",
+      "anyDuration": "Sebarang tempoh",
+      "period": "Diterbitkan",
+      "anyTime": "Bila-bila masa",
+      "quality": "Kualiti video",
+      "anyQuality": "Sebarang kualiti",
+      "language": "Bahasa",
+      "anyLanguage": "Mana-mana bahasa",
+      "country": "Negara",
+      "anyCountry": "Mana-mana negara",
+      "sort": "Susunan",
+      "clear": "Kosongkan penapis",
+      "contentOnly": "Penapis digunakan pada video, audio dan artikel; hasil lain disembunyikan selagi ada penapis yang aktif."
+    },
+    "scopes": {
+      "All": "Semua",
+      "Recorded": "Rakaman",
+      "Live": "Siaran langsung"
+    },
+    "durations": {
+      "Short": "Kurang daripada 5 minit",
+      "Medium": "5 hingga 20 minit",
+      "Long": "20 hingga 60 minit",
+      "Feature": "Lebih daripada sejam"
+    },
+    "periods": {
+      "1": "24 jam terakhir",
+      "7": "Minggu ini",
+      "30": "Bulan ini",
+      "365": "Tahun ini"
+    },
+    "qualities": {
+      "Hd": "HD (720p) atau lebih baik",
+      "FullHd": "Full HD (1080p) atau lebih baik",
+      "UltraHd": "4K"
+    },
+    "sorts": {
+      "Relevance": "Paling relevan",
+      "Latest": "Terbaharu",
+      "Popular": "Paling banyak ditonton"
+    }
   },
   "translations": {
     "title": "Terjemahan",
@@ -365,7 +476,8 @@
       "Content": "Video dan kuliah",
       "Podcast": "Podcast",
       "Episode": "Episod",
-      "Station": "Saluran"
+      "Station": "Saluran",
+      "Series": "Siri"
     },
     "followingTitle": "Mengikuti",
     "followingSubtitle": "Saluran yang anda ikuti dan kandungan terbaharunya.",
@@ -375,7 +487,30 @@
     "followedChannels": "Saluran yang anda ikuti",
     "latestFromFollowed": "Terbaharu daripada saluran ini",
     "feedEmpty": "Saluran ini belum menerbitkan apa-apa",
-    "followers": "Pengikut: {{formatted}}"
+    "followers": "Pengikut: {{formatted}}",
+    "watchLater": "Tonton kemudian",
+    "removeFromLater": "Buang daripada “Tonton kemudian”",
+    "inWatchLater": "Disimpan untuk kemudian",
+    "savedForLater": "Disimpan ke “Tonton kemudian”",
+    "removedFromLater": "Dibuang daripada “Tonton kemudian”",
+    "watchLaterTitle": "Tonton kemudian",
+    "watchLaterSubtitle": "Apa yang anda simpan untuk ditonton apabila ada masa.",
+    "watchLaterEmpty": "Belum ada apa-apa yang disimpan untuk kemudian",
+    "watchLaterEmptyHint": "Tekan tanda jam pada mana-mana video atau kuliah untuk menyimpannya di sini.",
+    "watchedShare": "Ditonton: {{formatted}}%",
+    "historyTitle": "Sejarah tontonan",
+    "historySubtitle": "Apa yang anda tonton, yang terbaharu dahulu. Buka satu item untuk menyambung dari tempat anda berhenti.",
+    "historyEmpty": "Belum ada yang ditonton",
+    "historyEmptyHint": "Video yang anda mulakan muncul di sini supaya anda boleh menyambung menontonnya kemudian.",
+    "historyRemove": "Buang",
+    "historyRemoved": "Dibuang daripada sejarah tontonan anda",
+    "historyClear": "Kosongkan sejarah",
+    "historyClearBody": "Kosongkan seluruh sejarah tontonan anda? Tempat anda berhenti juga dilupakan.",
+    "historyCleared": "Sejarah tontonan anda telah dikosongkan",
+    "watchedFully": "Ditonton hingga tamat pada",
+    "watchedOn": "Ditonton pada",
+    "followedPerson": "Anda kini mengikuti profil ini",
+    "unfollowedPerson": "Anda tidak lagi mengikuti profil ini"
   },
   "prayer": {
     "title": "Waktu solat",
@@ -444,7 +579,8 @@
       "sound": {
         "blocked": "Pelayar menyekat bunyi. Tekan butang sekali lagi.",
         "failed": "Bunyi tidak dapat dimainkan pada peranti ini."
-      }
+      },
+      "countryCities": "Bandar di {{country}}"
     },
     "methods": {
       "MuslimWorldLeague": "Liga Dunia Islam",
@@ -516,5 +652,82 @@
     "deleteBody": "Apa yang dipadam tidak boleh dikembalikan.",
     "deleted": "Perbualan telah dipadam",
     "deletedAll": "Semua perbualan telah dipadam"
+  },
+  "announcement": {
+    "label": "Pengumuman",
+    "beta": "Beta",
+    "feedback": "Hantar maklum balas",
+    "dismiss": "Tutup pengumuman",
+    "feedbackTitle": "Maklum balas anda",
+    "feedbackHint": "Beritahu kami apa yang anda suka, apa yang tidak berfungsi, dan apa yang anda ingin lihat.",
+    "category": "Jenis maklum balas",
+    "categories": {
+      "Suggestion": "Cadangan",
+      "Problem": "Masalah",
+      "Content": "Tentang kandungan",
+      "Other": "Perkara lain"
+    },
+    "message": "Mesej anda",
+    "messageTooShort": "Tulis sekurang-kurangnya {{formatted}} aksara.",
+    "email": "Alamat e-mel untuk balasan (pilihan)",
+    "emailHint": "Ia hanya digunakan untuk membalas mesej ini.",
+    "thanks": "Terima kasih. Maklum balas anda telah diterima.",
+    "thanksHint": "Kami membaca setiap mesej dan menggunakannya untuk menambah baik platform."
+  },
+  "countryNames": {
+    "PS": "Palestin"
+  },
+  "badges": {
+    "verified": "Disahkan",
+    "verifiedChannel": "Saluran disahkan",
+    "representative": "Wakil rasmi"
+  },
+  "playlists": {
+    "save": "Simpan ke senarai main",
+    "listLabel": "Senarai main saya",
+    "none": "Anda belum mempunyai senarai main. Cipta yang pertama di bawah.",
+    "newName": "Nama senarai main baharu",
+    "createAndAdd": "Cipta dan tambah",
+    "create": "Senarai main baharu",
+    "created": "Senarai main telah dicipta",
+    "renamed": "Nama senarai main telah ditukar",
+    "deleted": "Senarai main telah dipadam",
+    "added": "Ditambah ke “{{name}}”",
+    "removed": "Dibuang daripada “{{name}}”",
+    "itemRemoved": "Dibuang daripada senarai main",
+    "itemCount": "Item: {{formatted}}",
+    "manage": "Urus senarai main saya"
+  },
+  "notifications": {
+    "markAllRead": "Tandakan semua sebagai dibaca",
+    "allRead": "Semua pemberitahuan ditandakan sebagai dibaca",
+    "deleted": "Pemberitahuan telah dipadam",
+    "readDeleted": "Pemberitahuan yang anda baca telah dipadam",
+    "empty": "Belum ada pemberitahuan",
+    "viewAll": "Lihat semua pemberitahuan",
+    "unread": "Belum dibaca",
+    "remind": "Ingatkan saya",
+    "reminderOn": "Peringatan ditetapkan",
+    "removeReminder": "Buang peringatan",
+    "reminderSet": "Anda akan dimaklumkan apabila siaran bermula",
+    "reminderRemoved": "Peringatan telah dibuang",
+    "kinds": {
+      "NewEpisode": "Episod baharu",
+      "ChannelContent": "Baharu di saluran yang anda ikuti",
+      "PersonContent": "Baharu daripada ulama yang anda ikuti",
+      "LiveScheduled": "Siaran langsung akan datang",
+      "LiveStarted": "Siaran langsung sekarang",
+      "NewDocumentary": "Dokumentari baharu",
+      "Announcement": "Pengumuman",
+      "ApplicationUpdate": "Permohonan wakil"
+    },
+    "application": {
+      "Pending": "Permohonan anda telah diterima",
+      "UnderReview": "Permohonan anda sedang disemak",
+      "Approved": "Permohonan anda telah diluluskan",
+      "Rejected": "Permohonan anda tidak diterima",
+      "Suspended": "Permohonan anda ditangguhkan",
+      "other": "Permohonan anda telah dikemas kini"
+    }
   }
 }

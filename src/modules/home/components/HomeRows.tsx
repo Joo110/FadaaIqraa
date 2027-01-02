@@ -2,8 +2,9 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { ContentCard } from '@/modules/content';
-import { IconButton, SectionHeading } from '@/shared/ui';
+import { ContentCard } from '@/modules/content/components/ContentCard';
+import { IconButton } from '@/shared/ui/Button';
+import { SectionHeading } from '@/shared/ui/SectionHeading';
 
 import type { HomeRow } from '../types/home.types';
 

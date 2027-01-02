@@ -309,5 +309,41 @@ describe('player of a stream', () => {
       await waitFor(() => expect(video).toHaveAttribute('src', STREAM));
       expect(screen.queryByText(P.unavailableTitle)).not.toBeInTheDocument();
     });
+
+    it('offers the way back to a viewer who fell behind a live stream, and never on a recording', async () => {
+      const { video } = show(true);
+      let position = 95;
+
+      await settle();
+      Object.defineProperty(video, 'seekable', { configurable: true, get: () => ({ length: 1, start: () => 0, end: () => 100 }) });
+      Object.defineProperty(video, 'currentTime', {
+        configurable: true,
+        get: () => position,
+        set: (next: number) => {
+          position = next;
+        },
+      });
+
+      fireEvent.timeUpdate(video);
+      expect(screen.queryByRole('button', { name: arMedia.live.backToLive })).not.toBeInTheDocument();
+
+      position = 40;
+      fireEvent.timeUpdate(video);
+      fireEvent.click(screen.getByRole('button', { name: arMedia.live.backToLive }));
+
+      // The place a viewer who has just joined would get: a few seconds before the very end.
+      expect(position).toBe(96);
+      expect(screen.queryByRole('button', { name: arMedia.live.backToLive })).not.toBeInTheDocument();
+    });
+
+    it('does not offer a way back to live on a recording', async () => {
+      const { video } = show(false);
+
+      await settle();
+      Object.defineProperty(video, 'seekable', { configurable: true, get: () => ({ length: 1, start: () => 0, end: () => 100 }) });
+      fireEvent.timeUpdate(video);
+
+      expect(screen.queryByRole('button', { name: arMedia.live.backToLive })).not.toBeInTheDocument();
+    });
   });
 });

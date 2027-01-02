@@ -63,6 +63,38 @@
     "next": "下一个横幅",
     "pause": "暂停自动切换",
     "play": "继续自动切换",
-    "more": "了解更多"
+    "more": "了解更多",
+    "choose": "选择横幅"
+  },
+  "sections": {
+    "rank": "第 {{formatted}} 名",
+    "more": "显示更多版块"
+  },
+  "country": {
+    "title": "来自{{country}}",
+    "open": "打开该国家的页面",
+    "empty": "{{country}}尚未发布任何内容"
+  },
+  "recommended": {
+    "reasons": {
+      "followedPerson": "来自您关注的学者",
+      "followedChannel": "因为您关注了 {{subject}}",
+      "followedChannelPlain": "来自您关注的频道",
+      "series": "来自您正在观看的系列",
+      "interest": "因为您选择了 {{subject}}",
+      "interestPlain": "来自您选择的主题",
+      "history": "因为您观看了 {{subject}}",
+      "historyPlain": "与您看过的内容相似",
+      "country": "来自{{country}}",
+      "countryPlain": "来自您的国家",
+      "popular": "Fadaa Iqraa 热门内容"
+    }
+  },
+  "season": {
+    "ramadan": {
+      "title": "斋月吉庆",
+      "body": "为吉庆之月挑选的节目和系列。",
+      "open": "斋月页面"
+    }
   }
 }

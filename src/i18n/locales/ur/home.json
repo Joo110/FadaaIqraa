@@ -63,6 +63,38 @@
     "next": "اگلا بینر",
     "pause": "خودکار تبدیلی روکیں",
     "play": "خودکار تبدیلی دوبارہ شروع کریں",
-    "more": "مزید جانیں"
+    "more": "مزید جانیں",
+    "choose": "بینر منتخب کریں"
+  },
+  "sections": {
+    "rank": "نمبر {{formatted}}",
+    "more": "مزید حصے دکھائیں"
+  },
+  "country": {
+    "title": "ملک: {{country}}",
+    "open": "ملک کا صفحہ کھولیں",
+    "empty": "اس ملک سے ابھی تک کچھ شائع نہیں ہوا: {{country}}"
+  },
+  "recommended": {
+    "reasons": {
+      "followedPerson": "آپ کے فالو کردہ عالم کی جانب سے",
+      "followedChannel": "کیونکہ آپ {{subject}} کو فالو کرتے ہیں",
+      "followedChannelPlain": "آپ کے فالو کردہ چینل سے",
+      "series": "اس سیریز سے جو آپ دیکھ رہے ہیں",
+      "interest": "کیونکہ آپ نے {{subject}} منتخب کیا",
+      "interestPlain": "آپ کے منتخب کردہ موضوع سے",
+      "history": "کیونکہ آپ {{subject}} دیکھتے ہیں",
+      "historyPlain": "آپ کے دیکھے ہوئے سے ملتا جلتا",
+      "country": "ملک: {{country}}",
+      "countryPlain": "آپ کے ملک سے",
+      "popular": "فضاء إقرأ پر مقبول"
+    }
+  },
+  "season": {
+    "ramadan": {
+      "title": "رمضان مبارک",
+      "body": "ماہِ مبارک کے لیے منتخب پروگرام اور سیریز۔",
+      "open": "رمضان کا صفحہ"
+    }
   }
 }

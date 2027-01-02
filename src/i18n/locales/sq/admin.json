@@ -14,7 +14,8 @@
       "broadcast": "Kanale dhe përmbajtje",
       "learning": "Mësim",
       "community": "Pyetje dhe përgjigje",
-      "administration": "Administrim"
+      "administration": "Administrim",
+      "directory": "Vende dhe njerëz"
     },
     "collapseSidebar": "Palos menynë anësore",
     "expandSidebar": "Zgjero menynë anësore"
@@ -42,7 +43,16 @@
     "podcasts": "Podkaste",
     "podcastCategories": "Kategoritë e podkasteve",
     "live": "Transmetime të drejtpërdrejta",
-    "assistant": "Asistenti"
+    "assistant": "Asistenti",
+    "announcement": "Shiriti i njoftimit",
+    "feedback": "Përshtypjet e vizitorëve",
+    "series": "Seriale",
+    "countries": "Shtete",
+    "people": "Dijetarë dhe prezantues",
+    "representatives": "Përfaqësues",
+    "editorial": "Shqyrtimi redaksional",
+    "notifications": "Njoftime",
+    "analytics": "Raporte"
   },
   "dashboard": {
     "subtitle": "Shifra të çastit nga baza e të dhënave të platformës.",
@@ -144,7 +154,9 @@
     "linksHint": "Lidhje opsionale që shfaqen në faqen e kanalit.",
     "website": "Faqja e internetit",
     "hidesSubchannels": "Fshehja e një kanali kryesor ua fsheh vizitorëve edhe nënkanalet e tij dhe përmbajtjen e tyre.",
-    "subchannels": "Nënkanalet"
+    "subchannels": "Nënkanalet",
+    "countryHint": "Një kanal me vend renditet në faqen e atij vendi.",
+    "verifiedHint": "Shfaq shenjën e verifikimit pranë emrit të kanalit."
   },
   "categories": {
     "add": "Shto kategori",
@@ -201,7 +213,9 @@
       "media": "Media",
       "schedule": "Data",
       "rights": "Të drejta dhe shfaqje",
-      "seo": "Motorë kërkimi"
+      "seo": "Motorë kërkimi",
+      "people": "Njerëzit dhe vendi",
+      "editorial": "Burimi dhe referencat"
     },
     "actions": {
       "submit": "Dërgoje për shqyrtim",
@@ -211,8 +225,59 @@
       "archive": "Arkivoje",
       "restore": "Riktheje nga arkivi",
       "feature": "Veçoje",
-      "unfeature": "Hiqe nga të veçuarat"
-    }
+      "unfeature": "Hiqe nga të veçuarat",
+      "approve": "Mirato",
+      "requestChanges": "Kërko ndryshime"
+    },
+    "libraryVideo": "Skedar video",
+    "libraryVideoHint": "Ngarkoni videon nga kjo pajisje ose zgjidhni një nga biblioteka e medias. Ajo konvertohet në disa madhësi që të luhet mirë me çdo lidhje.",
+    "libraryAudio": "Skedar audio",
+    "libraryAudioHint": "Ngarkoni regjistrimin nga kjo pajisje ose zgjidhni një nga biblioteka e medias.",
+    "externalMedia": "Lidhje drejt medias së mbajtur diku tjetër",
+    "externalMediaHint": "Vetëm kur sipër nuk është zgjedhur asnjë skedar: një adresë YouTube ose Vimeo, një transmetim (.m3u8) ose një lidhje e drejtpërdrejtë drejt një skedari.",
+    "episodeOf": "Episodi {{episode}} i sezonit {{season}} të",
+    "videoProcessing": "Videoja po konvertohet: {{percent}}%",
+    "videoProcessingNotice": "Videoja e këtij elementi është ende në konvertim. Ai mund të publikohet sapo të përfundojë konvertimi; kjo faqe e ndjek vetë.",
+    "videoFailedNotice": "Konvertimi i videos së këtij elementi dështoi, prandaj ai nuk mund të publikohet. Hapni më poshtë hollësitë e skedarit për të parë arsyen dhe për ta konvertuar sërish, ose zgjidhni një skedar tjetër.",
+    "countryHint": "Vendi për të cilin bëhet fjalë ose nga vjen. Elementi renditet në faqen e atij vendi.",
+    "submittedBy": "Dërguar nga përfaqësuesi {{name}}.",
+    "fromRepresentative": "Nga përfaqësuesi {{name}}",
+    "source": "Burimi",
+    "sourceRepresentatives": "Dërguar nga përfaqësues",
+    "sourceEditors": "Shtuar nga redaksia",
+    "oneRepresentative": "Shfaqet vetëm ajo që ka dërguar një përfaqësues.",
+    "showAll": "Shfaq gjithçka",
+    "review": {
+      "approveTitle": "Mirato këtë element",
+      "requestChangesTitle": "Kthe për ndryshime",
+      "note": "Shënim",
+      "noteOptionalHint": "Opsional. Ruhet në historikun e publikimit të elementit.",
+      "noteRequiredHint": "Thoni çfarë duhet ndryshuar. Autori e lexon këtë shënim në historikun e publikimit.",
+      "approvalNeeded": "Një shqyrtues duhet ta miratojë këtë element përpara se të mund të publikohet.",
+      "history": "Historiku i publikimit",
+      "steps": {
+        "Submitted": "Dërguar për shqyrtim",
+        "Approved": "Miratuar",
+        "ChangesRequested": "Kërkohen ndryshime",
+        "Published": "I publikuar",
+        "Scheduled": "Planifikuar për publikim",
+        "Unpublished": "Hequr nga publikimi",
+        "Archived": "I arkivuar",
+        "Restored": "Rikthyer nga arkivi",
+        "Withdrawn": "Tërhequr nga shqyrtimi"
+      }
+    },
+    "sourceName": "Burimi",
+    "sourceNameHint": "Kujt i atribuohet materiali: prodhuesit, botuesit ose kanalit origjinal.",
+    "sourceUrl": "Lidhja e burimit",
+    "contentWarning": "Vërejtje për shikuesit",
+    "contentWarningHint": "Shfaqet mbi element, për shembull kur ka skena që nuk janë të përshtatshme për fëmijë.",
+    "references": "Referenca fetare",
+    "referencesHint": "Ajetet, hadithet dhe librat mbi të cilët mbështetet elementi, ashtu siç do t'i lexojnë vizitorët. Shkruajini saktësisht siç janë në burimet e tyre.",
+    "surah": "Sure",
+    "surahHint": "Për një recitim, një tefsir ose një mësim rreth një sureje. Elementi renditet pastaj nën atë sure në faqen e Kuranit.",
+    "noSurah": "Asnjë sure",
+    "featuredOnly": "Vetëm të veçuarat"
   },
   "media": {
     "subtitle": "Imazhet e ngarkuara në platformë: ngarkoni, kërkoni, zëvendësoni dhe fshini ato që nuk përdoren.",
@@ -258,7 +323,8 @@
       "HeroBanner": "Baner kryesor",
       "Podcast": "Podkast",
       "PodcastEpisode": "Episod",
-      "LiveBroadcast": "Transmetim i drejtpërdrejtë"
+      "LiveBroadcast": "Transmetim i drejtpërdrejtë",
+      "Series": "Seriale"
     },
     "copyUrl": "Kopjo adresën",
     "copied": "Adresa u kopjua",
@@ -298,7 +364,17 @@
       "changeFile": "Ndërro skedarin",
       "removeFile": "Hiq skedarin",
       "noFile": "Nuk është zgjedhur asnjë skedar",
-      "externalFile": "Adresë e jashtme"
+      "externalFile": "Adresë e jashtme",
+      "missing": "Skedari i zgjedhur nuk është më në bibliotekën e medias. Zgjidhni një tjetër.",
+      "uploading": "Po ngarkohet: {{percent}}%",
+      "uploadHint": "Mund të vazhdoni të plotësoni formularin. Ngarkimi vazhdon edhe nëse hapni një faqe tjetër të panelit të kontrollit.",
+      "emptyAudio": "Ende nuk është zgjedhur asnjë regjistrim. Ngarkoni një nga kjo pajisje ose lëshojeni këtu.",
+      "emptyVideo": "Ende nuk është zgjedhur asnjë video. Ngarkoni një nga kjo pajisje ose lëshojeni këtu.",
+      "emptyReadOnly": "Nuk është zgjedhur asnjë skedar.",
+      "processing": "Videoja po konvertohet. Elementi mund të ruhet tani dhe të publikohet kur të përfundojë konvertimi.",
+      "failed": "Konvertimi i kësaj videoje dështoi:",
+      "uploadOther": "Ngarko një skedar tjetër",
+      "details": "Hollësitë e skedarit"
     },
     "crop": {
       "title": "Prit imazhin",
@@ -329,10 +405,75 @@
     "fileDetails": "Hollësitë e skedarit",
     "duration": "Kohëzgjatja",
     "fileUploaded": "Skedari u ngarkua",
-    "fileDeleteInUse": "Një skedar në përdorim nuk mund të fshihet. Hiqeni më parë nga episodet që e luajnë."
+    "fileDeleteInUse": "Një skedar në përdorim nuk mund të fshihet. Hiqeni më parë nga episodet që e luajnë.",
+    "uploads": {
+      "title": "Ngarkime",
+      "titleActive": "Po ngarkohet: {{formatted}}",
+      "waiting": "Në pritje të radhës",
+      "paused": "Ndalur në {{percent}}%",
+      "finishing": "Skedari po bashkohet…",
+      "done": "U ngarkua",
+      "cancelled": "I anuluar",
+      "sent": "{{sent}} nga {{total}}",
+      "speed": "{{speed}} në sekondë",
+      "remaining": "edhe rreth {{time}}",
+      "resumed": "vazhdoi nga aty ku ishte ndalur",
+      "pause": "Ndalo përkohësisht ngarkimin e {{name}}",
+      "resume": "Vazhdo ngarkimin e {{name}}",
+      "retry": "Provo sërish ngarkimin e {{name}}",
+      "cancel": "Anulo ngarkimin e {{name}}",
+      "dismiss": "Hiq {{name}} nga lista",
+      "progressOf": "Ecuria e ngarkimit të {{name}}",
+      "expand": "Shfaq ngarkimet",
+      "collapse": "Fshih ngarkimet",
+      "tooMany": "Ka tepër ngarkime të papërfunduara. Përfundoni ose anuloni njërin prej tyre, pastaj provoni sërish.",
+      "closed": "Ky ngarkim u mbyll ose ka skaduar. Nisni sërish.",
+      "tooLarge": "Skedari është më i madh nga sa pranon serveri."
+    },
+    "video": {
+      "converting": "Konvertimi i videove",
+      "convertingCount": "Video në konvertim: {{formatted}}. Ato shfaqen këtu si gati vetvetiu.",
+      "statusProcessing": "Konvertim {{percent}}%",
+      "statusFailed": "Konvertimi dështoi",
+      "statusReady": "Gati për t'u luajtur",
+      "statusOriginal": "Skedari origjinal",
+      "conversionHint": "pas ngarkimit, videoja konvertohet në madhësi deri në {{height}}p",
+      "noConversionHint": "videot ruhen ashtu siç u ngarkuan",
+      "requeued": "Videoja u vu në radhë për konvertim",
+      "convert": "Konverto për transmetim",
+      "convertAgain": "Konverto sërish",
+      "processing": "Konvertim: {{percent}}%",
+      "progressLabel": "Ecuria e konvertimit",
+      "processingHint": "Videoja po konvertohet në disa madhësi. Mund ta lini këtë faqe; procesi vazhdon vetë.",
+      "failed": "Konvertimi dështoi:",
+      "ready": "Gati për t'u luajtur në këto madhësi:",
+      "original": "Kjo video ruhet ashtu siç u ngarkua dhe luhet në një madhësi të vetme. Konvertimi bën që të luhet mirë edhe me lidhje të ngadalta.",
+      "originalNoConversion": "Kjo video ruhet ashtu siç u ngarkua. Konvertimi është i çaktivizuar në këtë server.",
+      "poster": "Imazhi i posterit",
+      "posterHint": "Pamja e palëvizshme që shfaqet para se të nisë videoja. Zgjidhni një nga çastet e marra nga videoja.",
+      "posterChoose": "Përdor pamjen {{number}} si poster",
+      "tracks": "Titra",
+      "noTracks": "Ende nuk janë shtuar titra.",
+      "trackKinds": {
+        "Subtitles": "Përkthim",
+        "Captions": "Titra për personat me vështirësi në dëgjim"
+      },
+      "trackDefault": "Shfaqen si parazgjedhje",
+      "trackRemove": "Hiq titrat: {{name}}",
+      "trackKind": "Lloji",
+      "trackLabel": "Emri në luajtës",
+      "trackLabelHint": "Nëse lihet bosh, përdoret emri i gjuhës.",
+      "trackDefaultField": "Shfaq si parazgjedhje",
+      "trackUpload": "Ngarko një skedar titrash",
+      "trackFormats": "WebVTT (.vtt) ose SubRip (.srt), deri në {{size}}.",
+      "trackUnreadable": "Skedari nuk është skedar titrash i lexueshëm.",
+      "trackExists": "Kjo video ka tashmë titra të këtij lloji në këtë gjuhë. Hiqini ato së pari.",
+      "trackLimit": "Kjo video ka arritur numrin më të madh të skedarëve të titrave.",
+      "trackTooLarge": "Skedari i titrave është më i madh se {{size}}."
+    }
   },
   "home": {
-    "subtitle": "Banerët kryesorë, si dhe renditja e orari i seksioneve të faqes kryesore.",
+    "subtitle": "Banerët kryesorë, renditja e faqes kryesore dhe seksionet që e mbushin.",
     "banners": {
       "title": "Banerët kryesorë",
       "hint": "Banerët shfaqen në krye të faqes kryesore sipas radhës së treguar këtu. Kur nuk shfaqet asnjë baner, paraqitet kreu i parazgjedhur.",
@@ -346,7 +487,27 @@
       "watchUrl": "Lidhja e butonit «Shikoni tani»",
       "moreUrl": "Lidhja e butonit «Mësoni më shumë»",
       "linkHint": "Një shteg në këtë faqe që fillon me /, ose një lidhje e plotë që fillon me https. Lëreni bosh për ta fshehur butonin.",
-      "links": "Kanali dhe butonat"
+      "links": "Kanali dhe butonat",
+      "layout": "Paraqitja",
+      "layouts": {
+        "Cinematic": "Kinematografike: fotoja mbush pjesën e sipërme të faqes",
+        "Split": "Klasike: tekst pranë një fotoje me kornizë"
+      },
+      "mobileImage": "Foto për telefona",
+      "mobileImageHint": "Një foto vertikale për ekrane të ngushta. Pa të, përdoret fotoja kryesore.",
+      "previewVideo": "Lidhja e videos së parapamjes",
+      "previewVideoHint": "Një klip i shkurtër pa zë. Ngarkohet vetëm në ekrane të gjera, pasi baneri të jetë shfaqur për një çast, dhe kurrë kur hapet faqja.",
+      "featured": "Çfarë vë në pah baneri",
+      "featuredHint": "Lidhni një element të publikuar ose një transmetim të drejtpërdrejtë: hollësitë e tij dhe butonat e të preferuarave dhe «Shiko më vonë» shfaqen në baner, dhe baneri fshihet për sa kohë elementi nuk është publik.",
+      "featuredNothing": "Asgjë: një baner me lidhjet e veta",
+      "featuredContent": "Një element përmbajtjeje",
+      "featuredBroadcast": "Një transmetim i drejtpërdrejtë",
+      "chosen": "Elementi i zgjedhur",
+      "choose": "Zgjidh",
+      "chooseItem": "Zgjidh «{{title}}»",
+      "clearItem": "Hiq elementin e zgjedhur",
+      "broadcast": "Transmetim",
+      "itemRequired": "Zgjidhni elementin që vë në pah baneri."
     },
     "schedule": {
       "title": "Orari",
@@ -369,8 +530,6 @@
     "enable": "Ndiz",
     "disable": "Fik",
     "sections": {
-      "title": "Seksionet e faqes kryesore",
-      "hint": "Renditni seksionet me shigjeta, fikni ato që nuk duhet të shfaqen ose caktojuni një orar. Një seksion që nuk ka çfarë të tregojë nuk u shfaqet vizitorëve.",
       "names": {
         "live": "Drejtpërdrejt tani",
         "stations": "Kanalet",
@@ -381,35 +540,137 @@
       }
     },
     "rows": {
-      "title": "Rreshtat e përmbajtjes",
-      "hint": "Rreshta shtesë që shfaqen nën vitrinën e përmbajtjes, sipas renditjes së treguar këtu. Një rresht që nuk ka çfarë të tregojë nuk u shfaqet vizitorëve, dhe çaktivizimi i vitrinës së përmbajtjes i fsheh edhe këta rreshta.",
-      "add": "Shto rresht",
-      "edit": "Ndrysho rreshtin",
-      "empty": "Ende nuk ka rreshta",
-      "content": "Përmbajtja e rreshtit",
-      "selection": "Si mbushet rreshti",
+      "content": "Përmbajtja e seksionit",
+      "selection": "Si mbushet seksioni",
       "selections": {
         "Manual": "Zgjedhur me dorë",
         "Latest": "Përmbajtja më e re, automatikisht",
-        "Popular": "Përmbajtja më e shikuar, automatikisht"
+        "Popular": "Përmbajtja më e shikuar, automatikisht",
+        "Trending": "Në trend: më të shikuarat në ditët e fundit",
+        "Featured": "Përmbajtje e veçuar",
+        "LiveNow": "Transmetime të drejtpërdrejta që janë në transmetim",
+        "UpcomingLive": "Transmetime të drejtpërdrejta të ardhshme",
+        "LiveReplays": "Ritransmetime të transmetimeve të drejtpërdrejta",
+        "Podcasts": "Podkaste",
+        "PodcastEpisodes": "Episodet më të reja të podkasteve",
+        "Favorites": "Personale: të preferuarat e anëtarit",
+        "FollowedChannels": "Personale: të reja nga kanalet që ndjek anëtari",
+        "WatchLater": "Personale: lista «Shiko më vonë» e anëtarit",
+        "ContinueWatching": "Vazhdo shikimin (i vetë anëtarit)",
+        "Series": "Seriale dhe programe",
+        "Recommended": "Të rekomanduara për anëtarin",
+        "FromCountry": "Nga vendi i vizitorit"
       },
       "contentType": "Lloji i përmbajtjes",
       "allTypes": "Të gjitha llojet",
       "allStations": "Të gjitha kanalet",
       "itemCount": "Numri i elementeve",
-      "itemCountHint": "Nga 1 deri në 50. Një rresht i zgjedhur me dorë tregon më së shumti kaq nga elementet e tij.",
-      "items": "Elementet e rreshtit",
+      "itemCountHint": "Nga 1 deri në 50. Një seksion i zgjedhur me dorë shfaq më së shumti kaq nga elementet e tij.",
+      "items": "Elementet e seksionit",
       "itemsHint": "Kërkoni në përmbajtjen e publikuar dhe shtoni atë që duhet të shfaqet, pastaj renditeni me shigjeta.",
       "search": "Kërko në përmbajtjen e publikuar",
       "addShort": "Shto",
-      "addItem": "Shto «{{title}}» në rresht",
+      "addItem": "Shto «{{title}}» në seksion",
       "added": "U shtua",
-      "removeItem": "Hiq «{{title}}» nga rreshti",
+      "removeItem": "Hiq «{{title}}» nga seksioni",
       "noItems": "Ende nuk është zgjedhur asnjë element",
       "notPublished": "I papublikuar: vizitorët nuk e shohin",
       "shownCount": "Elementet që shfaqen tani: {{formatted}}",
-      "emptyNow": "Tani nuk ka asgjë për të treguar, prandaj vizitorët nuk e shohin këtë rresht.",
-      "activeHint": "Një rresht i çaktivizuar nuk u shfaqet vizitorëve, cilido qoftë orari i tij."
+      "emptyNow": "Nuk ka asgjë për të shfaqur tani, prandaj vizitorët nuk e shohin këtë seksion.",
+      "activeHint": "Një seksion i fikur nuk u shfaqet vizitorëve, cilido qoftë orari i tij.",
+      "style": "Stili i kartave",
+      "styles": {
+        "Standard": "Karta standarde",
+        "Cinematic": "Pamje të gjera kinematografike",
+        "Poster": "Postera vertikalë",
+        "Featured": "Karta të mëdha të veçuara",
+        "Ranked": "Listë e numëruar"
+      },
+      "filters": "Ngushto listën",
+      "allCategories": "Çdo kategori",
+      "contentLanguage": "Gjuha e përmbajtjes",
+      "allLanguages": "Çdo gjuhë",
+      "age": "Mosha e shikuesve",
+      "anyAge": "Të gjithë",
+      "children": "Fëmijë të çdo moshe",
+      "rights": "Të drejtat",
+      "anyRights": "Çfarëdo",
+      "minDuration": "Kohëzgjatja më e shkurtër, në minuta",
+      "maxDuration": "Kohëzgjatja më e gjatë, në minuta",
+      "durationOrder": "Kohëzgjatja më e gjatë nuk duhet të jetë më e shkurtër se më e shkurtra.",
+      "periodDays": "Ditët që llogariten",
+      "periodHint": "Shikimet e ditëve të fundit vendosin renditjen. Nga 1 deri në 90.",
+      "podcastCategory": "Kategoria e podkasteve dhe transmetimeve",
+      "personalHint": "Ky seksion mbushet nga listat e çdo anëtari të identifikuar dhe nuk u shfaqet vizitorëve.",
+      "sectionTitle": "Seksion"
+    },
+    "audience": {
+      "title": "Kush e sheh",
+      "languages": "Gjuhët e ndërfaqes",
+      "languagesHint": "Lërini të gjitha të pashënuara për ta shfaqur në çdo gjuhë."
+    },
+    "layout": {
+      "title": "Renditja e faqes kryesore",
+      "hint": "Blloqe dhe seksione në renditjen që i shohin vizitorët. Tërhiqni një rresht, ose përdorni shigjetat e tij, për ta lëvizur. Një seksion që nuk ka asgjë për të shfaqur lihet vetë jashtë faqes, po ashtu edhe një listë automatike që përsërit listën sipër saj.",
+      "block": "Bllok i integruar",
+      "drag": "Tërhiqni për të lëvizur «{{name}}»",
+      "addSection": "Shto seksion",
+      "editSection": "Redakto seksionin",
+      "addRecommended": "Shto seksionet e rekomanduara",
+      "recommendedHint": "Shton seksionet që presin shumica e vizitorëve (të veçuarat, në trend, të shtuarat së fundi, drejtpërdrejt, podkastet dhe ato personale) mbi gjithçka tjetër. Seksionet që janë tashmë aty anashkalohen.",
+      "recommendedAdded": "Seksione të shtuara: {{formatted}}",
+      "recommendedNone": "Të gjitha seksionet e rekomanduara janë tashmë në faqe",
+      "settings": "Cilësimet e faqes",
+      "maxSections": "Numri më i madh i seksioneve të shfaqura",
+      "maxSectionsHint": "Nga 1 deri në 40. Seksionet pas këtij numri lihen jashtë; blloqet e integruara dhe seksionet personale nuk numërohen.",
+      "autoFeatured": "Mbush pjesën e sipërme të faqes me përmbajtje të veçuar kur nuk shfaqet asnjë baner",
+      "autoFeaturedHint": "Elementet e veçuara që kanë foto shfaqen si banerë kinematografikë. Fikeni për të mbajtur pamjen e parazgjedhur.",
+      "empty": "Ende asnjë seksion"
+    },
+    "templates": {
+      "title": "Zgjidhni një seksion",
+      "hint": "Një shabllon vjen me rregullin e vet, stilin e kartave dhe titullin në çdo gjuhë. Gjithçka mund të ndryshohet më pas.",
+      "custom": "Fillo nga një seksion bosh",
+      "add": "Shto",
+      "added": "Në faqe",
+      "recommended": "I rekomanduar",
+      "needs": {
+        "category": "Zgjidhni kategorinë",
+        "station": "Zgjidhni kanalin",
+        "language": "Zgjidhni gjuhën",
+        "items": "Elementet e tij i zgjidhni pasi ta shtoni."
+      },
+      "groups": {
+        "discovery": "Zbulim",
+        "library": "Sipas llojit të përmbajtjes",
+        "documentary": "Dokumentarë",
+        "audience": "Audienca",
+        "seasonal": "Stinë dhe raste të veçanta",
+        "live": "Drejtpërdrejt",
+        "personal": "Personale",
+        "custom": "Nga të dhënat tuaja"
+      }
+    },
+    "pages": {
+      "label": "Faqja",
+      "names": {
+        "home": "Faqja kryesore",
+        "quran": "Kuran",
+        "knowledge": "Dija islame",
+        "hajj": "Haxhi dhe Umreja",
+        "family": "Fëmijët dhe familja",
+        "ramadan": "Ramazani"
+      }
+    },
+    "hub": {
+      "title": "Seksionet e faqes",
+      "hint": "Një faqe tematike ndërtohet nga seksione, si faqja kryesore. Ajo shfaqet në meny sapo njëri nga seksionet e saj të ketë përmbajtje.",
+      "ramadanHint": "Faqja e Ramazanit dhe seksionet e saj shfaqen vetëm sa kohë që sezoni i Ramazanit është i aktivizuar te cilësimet. Gjatë sezonit, seksionet e saj prijnë edhe faqen kryesore.",
+      "quranHint": "Faqja e Kuranit rendit edhe suret me të cilat janë etiketuar elementet e publikuara dhe recituesit e drejtorisë.",
+      "open": "Hap faqen",
+      "empty": "Kjo faqe nuk ka ende seksione",
+      "emptyHint": "Shtoni një seksion që faqja të shfaqet në sit.",
+      "seasonSettings": "Cilësimet e sezonit"
     }
   },
   "academies": {
@@ -419,7 +680,8 @@
     "courseCount": "Numri i kurseve",
     "openCourses": "Kurset e akademisë",
     "presentation": "Shfaqje",
-    "visibleHint": "Një akademi e fshehur s’shfaqet në sajtin publik."
+    "visibleHint": "Një akademi e fshehur s’shfaqet në sajtin publik.",
+    "countryHint": "Një akademi me vend renditet në faqen e atij vendi."
   },
   "courses": {
     "subtitle": "Administroni kurset, modulet dhe mësimet e tyre, si dhe publikimin e tyre.",
@@ -545,7 +807,9 @@
       "ContentManager": "Përgjegjës i përmbajtjes",
       "AcademyManager": "Përgjegjës i akademisë",
       "Specialist": "Specialist",
-      "Member": "Anëtar"
+      "Member": "Anëtar",
+      "Representative": "Përfaqësuesi",
+      "Reviewer": "Shqyrtues"
     },
     "groups": {
       "Dashboard": "Paneli i të dhënave",
@@ -563,7 +827,12 @@
       "Media": "Biblioteka e medias",
       "Podcasts": "Podkaste",
       "Live": "Transmetime të drejtpërdrejta",
-      "Assistant": "Asistenti"
+      "Assistant": "Asistenti",
+      "Feedback": "Përshtypje",
+      "Countries": "Shtete",
+      "People": "Dijetarë dhe prezantues",
+      "Representatives": "Përfaqësues",
+      "Notifications": "Njoftime"
     },
     "permissionNames": {
       "dashboard_view": "Parje e shifrave të panelit të të dhënave",
@@ -602,7 +871,19 @@
       "live_broadcast": "Dalja në eter dhe përfundimi i një transmetimi nga studioja",
       "live_moderate": "Moderimi i komenteve drejtpërdrejt: fshirja, fiksimi, kufizimi i personave dhe aktivizimi ose çaktivizimi i komenteve",
       "assistant_view": "Shikimi i cilësimeve, burimeve dhe përdorimit të asistentit",
-      "assistant_manage": "Menaxhimi i asistentit: cilësimet, burimet e miratuara dhe indeksimi"
+      "assistant_manage": "Menaxhimi i asistentit: cilësimet, burimet e miratuara dhe indeksimi",
+      "feedback_view": "Leximi i përshtypjeve që dërgojnë vizitorët",
+      "feedback_manage": "Shënimi i përshtypjeve si të shqyrtuara, arkivimi dhe fshirja e tyre",
+      "countries_view": "Shiko çdo vend, përfshirë të fshehurit",
+      "countries_manage": "Ndrysho faqet e vendeve: emrat, kopertinën, hyrjen, lajmërimin dhe dukshmërinë",
+      "people_view": "Shiko dijetarët dhe prezantuesit në çdo status",
+      "people_manage": "Shto, ndrysho, publiko dhe fshi profile dijetarësh dhe prezantuesish",
+      "people_verify": "Shëno një dijetar ose prezantues si të verifikuar",
+      "representatives_view": "Lexo aplikimet dhe profilet e përfaqësuesve",
+      "representatives_manage": "Vendos për aplikimet, ndrysho profilet e përfaqësuesve, cakto vende dhe pezullo",
+      "representatives_submit": "Dërgo përmbajtje për shqyrtim, brenda vendeve të caktuara",
+      "content_review": "Mirato përmbajtjen përpara publikimit ose ktheje për ndryshime",
+      "notifications_send": "Dërgo një lajmërim te çdo anëtar"
     }
   },
   "settings": {
@@ -618,7 +899,10 @@
       "homepage": "Faqja kryesore",
       "live": "Komentet drejtpërdrejt",
       "prayer": "Kohët e namazit",
-      "assistant": "Asistenti"
+      "assistant": "Asistenti",
+      "player": "Luajtësi i videos",
+      "editorial": "Rrjedha redaksionale",
+      "season": "Sezone"
     },
     "labels": {
       "platform_website": "Adresa e sajtit publik",
@@ -654,7 +938,14 @@
       "assistant_enabled": "Asistenti u përgjigjet vizitorëve",
       "assistant_instructions": "Udhëzime shtesë që ndjek asistenti",
       "assistant_dailyLimitMember": "Pyetjet që një anëtar mund të bëjë në ditë",
-      "assistant_dailyLimitGuest": "Pyetjet që një vizitor mund të bëjë në ditë (0 e mbyll asistentin për vizitorët)"
+      "assistant_dailyLimitGuest": "Pyetjet që një vizitor mund të bëjë në ditë (0 e mbyll asistentin për vizitorët)",
+      "homepage_maxSections": "Numri më i madh i seksioneve të shfaqura në faqen kryesore",
+      "homepage_autoFeaturedHero": "Mbush pjesën e sipërme të faqes me përmbajtje të veçuar kur nuk shfaqet asnjë baner",
+      "player_autoplayNext": "Nis vetë episodin tjetër kur përfundon një episod",
+      "editorial_requireApproval": "Kërko miratimin e një shqyrtuesi përpara publikimit",
+      "season_ramadan_enabled": "Sezoni i Ramazanit është i aktivizuar",
+      "season_ramadan_startsAt": "Sezoni i Ramazanit fillon më",
+      "season_ramadan_endsAt": "Sezoni i Ramazanit mbaron më"
     },
     "localized": {
       "title": "Tekste në gjuhë të tjera",
@@ -662,6 +953,13 @@
       "text": "Tekst",
       "add": "Shtoje",
       "allAdded": "Ky tekst ekziston tashmë në çdo gjuhë të aktivizuar."
+    },
+    "dateError": "Vendosni një datë.",
+    "maintenance": {
+      "title": "Mirëmbajtje",
+      "searchHint": "Indeksi i kërkimit ndjek çdo ndryshim të bërë në panelin e kontrollit. Rindërtojeni vetëm pasi të dhënat të jenë ndryshuar drejtpërdrejt në bazën e të dhënave.",
+      "rebuild": "Rindërto indeksin e kërkimit",
+      "rebuilt": "Indeksi i kërkimit u rindërtua. Hyrje: {{formatted}}"
     }
   },
   "languages": {
@@ -714,7 +1012,8 @@
       "publishAt": "Koha e publikimit",
       "scheduleHint": "Episodi shfaqet vetvetiu në sajt në këtë kohë.",
       "scheduleFuture": "Zgjidhni një kohë në të ardhmen"
-    }
+    },
+    "peopleHint": "Prezantuesit që kanë profil. I pari shfaqet i pari."
   },
   "live": {
     "subtitle": "Transmetime të drejtpërdrejta nga kamera e studios ose nga një rrjedhë e jashtme: planifikimi, shfaqja në sajt, regjistrimi dhe kthimi i regjistrimeve në episode.",
@@ -910,5 +1209,447 @@
     "outputTokens": "Tokenë të marrë",
     "noUsage": "Asnjë pyetje në këtë periudhë",
     "usageHint": "Këtu mbahen vetëm numra. Atë që pyesin njerëzit e shohin vetëm ata vetë."
+  },
+  "announcement": {
+    "subtitle": "Rreshti që shfaqet mbi menynë kryesore të faqes, në çdo gjuhë.",
+    "text": "Teksti i njoftimit",
+    "textTitle": "Tekst",
+    "appearance": "Çfarë shfaq shiriti",
+    "showBadge": "Shfaq shenjën «Beta»",
+    "showFeedback": "Shfaq butonin e përshtypjeve",
+    "dismissible": "Vizitorët mund ta mbyllin njoftimin",
+    "dismissibleHint": "Një vizitor që e ka mbyllur nuk e sheh më derisa ta kërkoni më poshtë.",
+    "active": "Shfaq njoftimin",
+    "activeHint": "Një njoftim i fikur nuk shfaqet, cilido qoftë orari i tij.",
+    "showAgain": "Shfaqjani sërish vizitorëve që e kanë mbyllur",
+    "showAgainHint": "Shënojeni këtë kur teksti ka ndryshuar dhe të gjithë duhet ta lexojnë.",
+    "preview": "Si duket",
+    "state": "Gjendja",
+    "textHint": "Një fjali e shkurtër lexohet më mirë. Një tekst më i gjatë se dy rreshta shkurtohet dhe shfaqet i plotë kur shtypet."
+  },
+  "feedback": {
+    "subtitle": "Çfarë kanë shkruar vizitorët dhe anëtarët përmes butonit të përshtypjeve.",
+    "message": "Mesazhi",
+    "from": "Nga",
+    "visitor": "Vizitor",
+    "page": "Faqja",
+    "received": "Marrë",
+    "statuses": {
+      "New": "E re",
+      "Reviewed": "Shqyrtuar",
+      "Archived": "I arkivuar"
+    },
+    "markReviewed": "Shëno si të shqyrtuar",
+    "markNew": "Shëno si të re",
+    "archive": "Arkivoje",
+    "search": "Kërkoni në mesazhe dhe adresa",
+    "empty": "Ende asnjë përshtypje",
+    "counts": "Të reja: {{new}} · Të shqyrtuara: {{reviewed}} · Të arkivuara: {{archived}}"
+  },
+  "series": {
+    "subtitle": "Seriale, dokumentarë me pjesë dhe programe: sezonet e tyre dhe episodet e secilit.",
+    "add": "Shto një serial",
+    "addSubtitle": "Përshkruani së pari serialin. Pas ruajtjes shtoni sezonet dhe episodet e tij.",
+    "edit": "Redakto serialin",
+    "backToList": "Kthehu te serialet",
+    "backToSeries": "Kthehu te serialet",
+    "empty": "Ende nuk ka seriale",
+    "emptyHint": "Shtoni serialin e parë, pastaj vendosini episodet e tij në sezone.",
+    "deleteBody": "Të fshihet seriali “{{name}}”? Episodet e tij mbeten në bibliotekën e përmbajtjes, pa serial.",
+    "draftNotice": "Një serial i ri ruhet si skicë. Vizitorët e shohin pasi të publikohet.",
+    "kind": "Lloji",
+    "types": {
+      "Series": "Seriale",
+      "Documentary": "Serial dokumentar",
+      "Program": "Program"
+    },
+    "releaseYear": "Viti i daljes",
+    "yearRange": "Shkruani një vit ndërmjet {{from}} dhe {{to}}.",
+    "sections": {
+      "basics": "Seriali",
+      "pictures": "Imazhet dhe traileri",
+      "presentation": "Paraqitja"
+    },
+    "poster": "Poster vertikal",
+    "posterHint": "Shfaqet në karta dhe pranë titullit. Më së miri përshtatet raporti dy pjesë gjerësi me tri pjesë lartësi.",
+    "backdrop": "Imazh i gjerë i sfondit",
+    "backdropHint": "Mbush pjesën e sipërme të faqes së serialit. Më së miri përshtatet një imazh i gjerë pa tekst.",
+    "trailer": "Trailer",
+    "trailerHint": "Një lidhje drejt një videoje të shkurtër që prezanton serialin: YouTube, Vimeo, një transmetim ose një skedar.",
+    "featuredHint": "Serialet e veçuara dalin të parat në seksionet e faqes kryesore që listojnë seriale.",
+    "seasons": {
+      "heading": "Sezone",
+      "hint": "Episodet janë elemente të bibliotekës së përmbajtjes. Këtu marrin sezonin dhe radhën e tyre; publikimi i një episodi bëhet në faqen e vet.",
+      "none": "Ky serial nuk ka ende sezon. Shtoni një për t'i dhënë episode.",
+      "add": "Shto një sezon",
+      "edit": "Redakto sezonin",
+      "editNamed": "Redakto sezonin {{number}}",
+      "removeNamed": "Fshi sezonin {{number}}",
+      "removeBody": "Të fshihet sezoni {{number}}? Mund të fshihet vetëm një sezon pa episode.",
+      "name": "Sezoni {{number}}",
+      "number": "Numri i sezonit",
+      "numberInvalid": "Shkruani një numër të plotë ndërmjet 1 dhe {{max}}.",
+      "numberTaken": "Seriali ka tashmë një sezon me këtë numër.",
+      "title": "Emri i sezonit",
+      "titleHint": "Opsionale, për shembull “Periudha mekase”."
+    },
+    "episodes": {
+      "heading": "Episode",
+      "count": "Episode: {{formatted}}",
+      "publishedOf": "{{published}} të publikuara nga {{total}}",
+      "empty": "Ky sezon nuk ka ende episode.",
+      "addExisting": "Shto nga biblioteka e përmbajtjes",
+      "addNew": "Krijo një episod të ri",
+      "pickTitle": "Shto një episod nga biblioteka e përmbajtjes",
+      "addThis": "Shto si episod",
+      "alreadyHere": "Tashmë episod i këtij seriali",
+      "inOther": "Episod i një seriali tjetër:",
+      "moveUp": "Zhvendos “{{name}}” një vend më përpara",
+      "moveDown": "Zhvendos “{{name}}” një vend më pas",
+      "moveTo": "Sezoni i “{{name}}”",
+      "remove": "Hiq “{{name}}” nga seriali",
+      "videoProcessing": "Videoja po konvertohet",
+      "newNotice": "Pas ruajtjes, ky element bëhet episodi i fundit i sezonit {{number}} të",
+      "pickDone": "Veprimi u krye me sukses"
+    }
+  },
+  "countries": {
+    "subtitle": "Çdo shtet ka një faqe në sajt. Zgjidhni cilat shfaqen dhe veçohen, dhe shkruani çfarë thonë faqet e tyre.",
+    "add": "Shto një territor",
+    "edit": "Redakto shtetin",
+    "searchLabel": "Kërko sipas emrit ose kodit",
+    "continent": "Kontinenti",
+    "usage": "Në përdorim nga",
+    "unused": "Ende asgjë",
+    "counts": {
+      "content": "Elemente: {{formatted}}",
+      "channels": "Kanale: {{formatted}}",
+      "people": "Profile: {{formatted}}",
+      "representatives": "Përfaqësues: {{formatted}}"
+    },
+    "featuredOnly": "Vetëm të veçuarat",
+    "feature": "Veçoje",
+    "unfeature": "Mos e veço më",
+    "openPage": "Hap faqen e shtetit",
+    "code": "Kodi i shtetit",
+    "codeHint": "Dy shkronja latine, si në ISO 3166-1. Nuk mund të ndryshohet më vonë.",
+    "codeFixed": "Kodi nuk mund të ndryshohet: përmbajtje dhe profile i referohen.",
+    "slugHint": "Fundi i adresës së faqes. Nëse lihet bosh, formohet nga emri anglisht.",
+    "intro": "Hyrje",
+    "announcement": "Njoftim",
+    "introAr": "Hyrja në arabisht",
+    "announcementAr": "Njoftimi në arabisht",
+    "announcementHint": "Një njoftim i shkurtër që shfaqet në krye të faqes së shtetit. Lëreni bosh kur nuk ka asgjë për të njoftuar.",
+    "translationsHint": "Emri, hyrja dhe njoftimi në gjuhë të tjera. Emri anglisht është i detyrueshëm. Një gjuhë pa emër të vetin shfaq emrin që shfletuesi i vizitorit njeh për shtetin.",
+    "englishNameRequired": "Shkruani emrin anglisht të shtetit në skedën e anglishtes.",
+    "visibleHint": "Një shtet i fshehur nuk ka faqe dhe nuk ofrohet në asnjë listë.",
+    "featuredHint": "Shtetet e veçuara dalin të parat dhe shfaqen me figurën e tyre të kopertinës.",
+    "orderHint": "Numrat më të vegjël dalin të parët mes shteteve të veçuara.",
+    "inUseNotice": "Përmbajtje, kanale, profile ose përfaqësues i referohen këtij shteti, prandaj mund të fshihet nga pamja por jo të fshihet përfundimisht.",
+    "sections": {
+      "identity": "Identitet",
+      "page": "Faqja",
+      "publishing": "Shfaqje"
+    }
+  },
+  "people": {
+    "subtitle": "Dijetarët, recituesit, mësuesit, prezantuesit dhe të ftuarit e përmendur te përmbajtjet. Vetëm administrata vendos kush e mban shenjën e verifikimit.",
+    "add": "Shto një profil",
+    "edit": "Redakto profilin",
+    "searchLabel": "Kërko sipas emrit ose specializimit",
+    "kind": "Lloji",
+    "published": "I publikuar",
+    "unpublished": "I papublikuar",
+    "publishedHint": "Një profil i papublikuar mbahet në panelin e kontrollit dhe nuk shfaqet në sajt.",
+    "featuredHint": "Profilet e veçuara dalin të parat në drejtori.",
+    "verification": "Verifikimi",
+    "notVerified": "I paverifikuar",
+    "verify": "Verifiko",
+    "unverify": "Hiq verifikimin",
+    "verifyConfirm": "Të shënohet “{{name}}” si i verifikuar? Shenja u tregon vizitorëve se administrata ka konfirmuar kush është ky person.",
+    "unverifyConfirm": "Të hiqet shenja e verifikimit nga “{{name}}”?",
+    "verifyHint": "Verifikimi është vendim më vete: ruajtja e një profili nuk e verifikon kurrë. Përdorni veprimin e shenjës në një rresht.",
+    "verifyRestricted": "Vetëm administratorët që kanë lejen e verifikimit mund ta japin ose ta heqin shenjën e verifikimit.",
+    "verificationNotice": "Shenja e verifikimit nuk vendoset këtu. Një administrator i autorizuar e jep nga lista.",
+    "openProfile": "Hap profilin publik",
+    "contentCount": "Elemente",
+    "followerCount": "Ndjekës",
+    "bioAr": "Biografia në arabisht",
+    "languages": "Gjuhët që flet",
+    "photo": "Foto",
+    "slugHint": "Fundi i adresës së profilit. Nëse lihet bosh, formohet nga emri.",
+    "sections": {
+      "identity": "Profili",
+      "publishing": "Shfaqje"
+    },
+    "picker": {
+      "search": "Shkruani një emër për të shtuar një profil",
+      "full": "Nuk mund të përmenden më shumë se {{max}} profile",
+      "failed": "Kërkimi nuk funksionoi. Provoni sërish.",
+      "none": "Asnjë profil nuk përputhet. Shtojeni së pari te “Dijetarë dhe prezantues”.",
+      "results": "Profile që përputhen",
+      "legend": "Dijetarë dhe prezantues",
+      "hint": "Personat që shfaqen në këtë element. I pari shfaqet i pari."
+    }
+  },
+  "representatives": {
+    "subtitle": "Aplikimet për të përfaqësuar Fadaa Iqraa dhe vetë përfaqësuesit. Një përfaqësues shkruan vetëm për shtetet e veta; publikimi mbetet te administrata.",
+    "tabs": {
+      "applications": "Aplikime",
+      "representatives": "Përfaqësues"
+    },
+    "reviewQueue": "Dorëzime që presin shqyrtim",
+    "appoint": "Emëro një përfaqësues",
+    "edit": "Redakto përfaqësuesin",
+    "applicant": "Aplikanti",
+    "representative": "Përfaqësuesi",
+    "submittedOn": "Dërguar më",
+    "searchApplications": "Kërko sipas emrit, e-mailit ose qytetit",
+    "searchRepresentatives": "Kërko sipas emrit, e-mailit ose rolit",
+    "noApplications": "Ende nuk ka aplikime",
+    "noRepresentatives": "Ende nuk ka përfaqësues",
+    "reviewApplication": "Shqyrto aplikimin",
+    "applicationStatus": {
+      "Pending": "Në pritje",
+      "UnderReview": "Nën shqyrtim",
+      "Approved": "Miratuar",
+      "Rejected": "E hedhur poshtë",
+      "Suspended": "Pezulluar"
+    },
+    "status": {
+      "Active": "Aktiv",
+      "Suspended": "Pezulluar"
+    },
+    "submissions": "Dërgesat",
+    "pendingCount": "Në shqyrtim: {{formatted}}",
+    "publishedCount": "Të publikuara: {{formatted}}",
+    "alsoCovers": "Mbulon edhe",
+    "countryCount": "Shtete: {{formatted}}",
+    "openProfile": "Hap profilin publik",
+    "openSubmissions": "Hap atë që ka dërguar ky përfaqësues",
+    "suspend": "Pezullo",
+    "reinstate": "Rikthe",
+    "remove": "Hiq përfaqësuesin",
+    "suspendConfirm": "Të pezullohet “{{name}}”? Profili publik fshihet dhe llogaria nuk mund të dërgojë më përmbajtje derisa të rikthehet.",
+    "reinstateConfirm": "Të rikthehet “{{name}}”? Profili publik shfaqet përsëri dhe llogaria mund të dërgojë përmbajtje.",
+    "removeConfirm": "Të hiqet “{{name}}” nga përfaqësuesit? Llogaria e ruan anëtarësinë, dhe ajo që është publikuar mbetet e publikuar.",
+    "application": {
+      "title": "Aplikimi i {{name}}",
+      "submittedAt": "Dërguar më {{date}}",
+      "privacy": "Këto të dhëna janë private. Asgjë prej tyre nuk shfaqet në një faqe publike; profili publik shkruhet veçmas pas miratimit.",
+      "account": "Llogaria",
+      "accountEmail": "Email-i i llogarisë",
+      "contactEmail": "E-mail kontakti",
+      "motivation": "Pse dëshiron të përfaqësojë Fadaa Iqraa",
+      "background": "Formimi profesional",
+      "experience": "Përvoja përkatëse",
+      "contribution": "Kontributi i propozuar",
+      "documents": "Dokumente mbështetëse",
+      "reviewNote": "Shënim i shqyrtuesit",
+      "reviewedAt": "Vendosur më",
+      "startReview": "Fillo shqyrtimin",
+      "approve": "Mirato…",
+      "reject": "Refuzo…",
+      "approveTitle": "Mirato aplikimin",
+      "approveHint": "Miratimi krijon profilin e përfaqësuesit dhe i jep llogarisë rolin e kufizuar të përfaqësuesit: ajo mund të dërgojë përmbajtje për vendet më poshtë, dhe asgjë tjetër në panelin e kontrollit.",
+      "rejectTitle": "Refuzo aplikimin",
+      "note": "Shënim i brendshëm",
+      "noteHint": "Ruhet me aplikimin për administratën. Aplikuesi nuk e sheh.",
+      "confirmApprove": "Mirato dhe emëro",
+      "confirmReject": "Refuzo aplikimin"
+    },
+    "sections": {
+      "account": "Llogaria",
+      "profile": "Profili publik",
+      "publishing": "Kontakti dhe shfaqja"
+    },
+    "form": {
+      "userEmail": "Email-i i llogarisë së anëtarit",
+      "userEmailHint": "Anëtari duhet të ketë tashmë një llogari në platformë.",
+      "roleNotice": "Llogaria merr rolin e kufizuar të përfaqësuesit. Ajo nuk merr leje administratori.",
+      "displayName": "Emri publik",
+      "roleTitle": "Roli ose titulli",
+      "roleTitleHint": "Për shembull: Përfaqësues i Fadaa Iqraa në Indonezi.",
+      "homeCountry": "Vendi i origjinës",
+      "countries": "Vendet e mbuluara",
+      "countriesHint": "Përfaqësuesi mund të dërgojë përmbajtje vetëm për këto vende. Vendi i origjinës përfshihet gjithmonë.",
+      "addCountry": "Shto një vend…",
+      "slugHint": "Fundi i adresës së profilit. Nëse lihet bosh, formohet nga emri publik.",
+      "bio": "Biografia",
+      "expertise": "Fushat e ekspertizës",
+      "responsibilities": "Përgjegjësitë",
+      "languages": "Gjuhët që flet",
+      "photo": "Foto",
+      "publicContact": "Kontakti publik",
+      "publicContactHint": "Një adresë email-i ose një lidhje e destinuar për publikun. Asnjëherë të dhënat private të aplikimit.",
+      "showContact": "Shfaq kontaktin në profilin publik",
+      "showContactHint": "Vetëm me pëlqimin e përfaqësuesit.",
+      "contactHidden": "Kontakti ruhet për administratën dhe nuk shfaqet në profilin publik.",
+      "verifiedHint": "Shfaq shenjën e verifikimit pranë emrit të përfaqësuesit."
+    }
+  },
+  "notifications": {
+    "title": "Njoftime",
+    "subtitle": "Dërgoni një lajmërim te çdo anëtar dhe shihni nëse njoftimet po dorëzohen.",
+    "delivery": "Dorëzimi",
+    "workerOffWarning": "Përpunimi në sfond është i çaktivizuar në këtë instalim, prandaj njoftimet vihen në radhë por nuk dorëzohen. Aktivizoni cilësimin Jobs:Enabled të serverit.",
+    "worker": "Përpunimi në sfond",
+    "workerOn": "Në punë",
+    "workerOff": "I fikur",
+    "email": "Email",
+    "emailOn": "I konfiguruar",
+    "emailOff": "I pakonfiguruar: njoftimet mbeten brenda faqes",
+    "sentLastDay": "Njoftime në 24 orët e fundit",
+    "waiting": "Dorëzime në pritje",
+    "failed": "Dorëzime të dështuara",
+    "announce": "Dërgo një lajmërim",
+    "announceHint": "Lajmërimi arrin në qendrën e njoftimeve të çdo anëtari aktiv që nuk i ka çaktivizuar lajmërimet. Pasi dërgohet, nuk mund të tërhiqet.",
+    "announcementTitle": "Titull",
+    "announcementBody": "Tekst",
+    "announcementLink": "Lidhje",
+    "announcementLinkHint": "Opsionale. Një faqe e këtij siti, që fillon me një vijë të pjerrët, si p.sh. /live.",
+    "linkInvalid": "Vendosni një faqe të këtij siti, që fillon me një vijë të pjerrët.",
+    "send": "Dërgo te të gjithë anëtarët",
+    "queued": "Lajmërimi është rrugës. Anëtarë që do ta marrin: {{formatted}}",
+    "history": "Lajmërimet e fundit",
+    "historyEmpty": "Ende nuk është dërguar asnjë lajmërim",
+    "sentAt": "Dërguar",
+    "recipients": "Marrës",
+    "jobStatus": {
+      "Queued": "Në pritje",
+      "Running": "Po dorëzohet",
+      "Succeeded": "Dorëzuar",
+      "Failed": "Të dështuara"
+    }
+  },
+  "editorial": {
+    "subtitle": "Çfarë pret shqyrtim, çfarë është miratuar dhe pret të publikohet, dhe çfarë është e veçuar.",
+    "summary": "Pamje e përgjithshme redaksionale",
+    "counts": {
+      "inReview": "Në pritje të shqyrtimit",
+      "approved": "Miratuar, ende i papublikuar",
+      "scheduled": "I planifikuar",
+      "drafts": "Skica",
+      "featured": "I veçuar"
+    },
+    "approvalOn": "Kërkohet miratimi i një shqyrtuesi përpara se një element të publikohet.",
+    "approvalOff": "Nuk kërkohet miratimi i një shqyrtuesi përpara se një element të publikohet.",
+    "changeSetting": "Ndrysho këtë cilësim",
+    "queue": "Në pritje të shqyrtimit",
+    "queueEmpty": "Asgjë nuk pret shqyrtim",
+    "approvedQueue": "Miratuar dhe në pritje të publikimit",
+    "approvedEmpty": "Asgjë e miratuar nuk pret të publikohet"
+  },
+  "analytics": {
+    "subtitle": "Shifra të numëruara nga ajo që ruhet në platformë, për periudhën që zgjidhni.",
+    "period": {
+      "label": "Periudha",
+      "week": "7 ditët e fundit",
+      "month": "30 ditët e fundit",
+      "quarter": "90 ditët e fundit",
+      "year": "365 ditët e fundit",
+      "custom": "Zgjidh ditët",
+      "from": "Nga",
+      "to": "Deri më",
+      "apply": "Shfaq",
+      "reversed": "Periudha mbaron përpara se të fillojë.",
+      "tooLong": "Një periudhë mbulon më së shumti 366 ditë.",
+      "shown": "Nga {{from}} deri më {{to}}"
+    },
+    "members": {
+      "title": "Anëtarë",
+      "active": "Aktivë në periudhë",
+      "new": "U bashkuan në periudhë"
+    },
+    "views": {
+      "title": "Shikime në periudhë",
+      "allTime": "Të gjitha shikimet e numëruara ndonjëherë"
+    },
+    "watch": {
+      "title": "Koha e shikimit në periudhë",
+      "hint": "Numëruar nga luajtësi i videove i vetë platformës. Audioja, videot e ngulitura nga sajte të tjera, podkastet dhe transmetimet e drejtpërdrejta nuk përfshihen."
+    },
+    "library": {
+      "title": "Video të publikuara",
+      "documentaries": "Dokumentarë",
+      "series": "Seriale",
+      "channels": "Kanale",
+      "podcasts": "Podkaste"
+    },
+    "live": {
+      "title": "Po shikojnë drejtpërdrejt tani",
+      "onAir": "Transmetime në eter"
+    },
+    "charts": {
+      "views": "Shikime në ditë",
+      "registrations": "Anëtarë të rinj në ditë",
+      "summary": "{{total}} gjithsej. Dita më e lartë: {{peak}} më {{day}}.",
+      "none": "Asgjë nuk u numërua në këtë periudhë.",
+      "table": "Shfaq shifrat si tabelë",
+      "day": "Dita",
+      "count": "Numri"
+    },
+    "top": {
+      "content": "Më të shikuarat në periudhë",
+      "contentEmpty": "Asgjë nuk u shikua në këtë periudhë.",
+      "channels": "Kanalet më të ndjekura",
+      "channelsEmpty": "Asnjë kanal nuk ka ende ndjekës ose shikime."
+    },
+    "columns": {
+      "views": "Shikime",
+      "watchTime": "Koha e shikimit",
+      "followers": "Ndjekës",
+      "items": "Materiale të botuara",
+      "members": "Anëtarë",
+      "country": "Vend",
+      "language": "Gjuhë"
+    },
+    "countries": {
+      "title": "Vendet më aktive",
+      "hint": "Sipas vendit për të cilin flet një element dhe vendit që anëtarët kanë zgjedhur në profilin e tyre.",
+      "empty": "Asnjë element ose anëtar nuk është ende i lidhur me një vend."
+    },
+    "languages": {
+      "title": "Gjuhë",
+      "hint": "Sipas gjuhës së elementeve dhe gjuhës që kanë zgjedhur anëtarët.",
+      "empty": "Ende nuk është publikuar asgjë."
+    },
+    "media": {
+      "title": "Ngarkimet dhe përpunimi",
+      "ready": "Video gati",
+      "processing": "Në përpunim",
+      "failed": "Përpunimi dështoi",
+      "openUploads": "Ngarkime në vazhdim",
+      "waitingJobs": "Punë në pritje",
+      "failedJobs": "Punë të dështuara",
+      "empty": "Ende nuk është ngarkuar asnjë video."
+    },
+    "applications": {
+      "title": "Aplikime për përfaqësues",
+      "new": "Të marra në periudhë",
+      "empty": "Ende nuk është marrë asnjë aplikim."
+    }
+  },
+  "errorCodes": {
+    "episode_in_other_series": "Ky element i përket tashmë një seriali tjetër. Hiqeni më parë prej andej.",
+    "first_part_required": "Pjesa e parë e skedarit duhet të mbërrijë përpara të tjerave. Nisni ngarkimin nga e para.",
+    "live_camera_status": "Një transmetim me kamerë niset dhe ndalet nga studioja.",
+    "live_external_source": "Transmetimi shfaq një transmetim të jashtëm. Kaloni më parë burimin e tij te kamera.",
+    "live_no_recording": "Transmetimi nuk ka regjistrim të përfunduar.",
+    "live_not_on_air": "Transmetimi nuk është në eter.",
+    "live_restart_required": "Serveri nuk e mban më këtë seancë. Nisni transmetimin përsëri.",
+    "live_session_replaced": "Transmetimi vazhdon nga një dritare ose pajisje tjetër.",
+    "live_source_on_air": "Transmetimi është në eter. Përdorni ndërruesin e burimit për të ndryshuar burimin e tij.",
+    "media_not_replaceable": "Skedarët audio dhe video nuk mund të zëvendësohen. Ngarkoni skedarin e ri dhe zgjidhni atë.",
+    "media_not_video": "Vetëm një video mund të përgatitet për transmetim.",
+    "processing_disabled": "Konvertimi i videove është i çaktivizuar në këtë server.",
+    "processing_running": "Videoja tashmë po përgatitet.",
+    "season_not_empty": "Sezoni ka ende episode. Zhvendosini ose hiqini më parë.",
+    "too_many_tracks": "Videoja ka arritur numrin e skedarëve të titrave që mund të mbajë.",
+    "too_many_uploads": "Janë të hapura tepër shumë ngarkime. Përfundoni ose anuloni njërin më parë.",
+    "track_exists": "Videoja e ka tashmë këtë lloj teksti në këtë gjuhë. Hiqeni më parë.",
+    "upload_busy": "Skedari po bashkohet. Provoni përsëri pas pak.",
+    "upload_closed": "Ngarkimi nuk është më i hapur. Niseni përsëri.",
+    "upload_not_assembled": "Skedari nuk mund të bashkohej. Provoni ta përfundoni ngarkimin përsëri."
   }
 }

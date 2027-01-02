@@ -113,6 +113,9 @@ describe('channel management', () => {
       isVisible: true,
       displayOrder: 32,
       parentStationId: null,
+      // A channel starts without a country and without the verified mark; both are the administrator's to set.
+      countryCode: null,
+      isVerified: false,
       links: [],
     });
 

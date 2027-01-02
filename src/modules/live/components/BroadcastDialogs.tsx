@@ -5,6 +5,7 @@ import { useTranslation } from 'react-i18next';
 import { useNavigate } from 'react-router-dom';
 import { z } from 'zod';
 
+import { CountrySelect } from '@/modules/countries';
 import { ImageUploadField } from '@/modules/mediaLibrary';
 import { useAdminPodcastCategories, usePodcastOptions } from '@/modules/podcasts/hooks/useAdminPodcasts';
 import { FormNotice, FormSection } from '@/shared/components/admin/FormSection';
@@ -88,6 +89,7 @@ export function BroadcastDialog({ broadcast, onClose, onSaved }: { broadcast: Ad
           recordingEnabled: z.boolean(),
           chatEnabled: z.boolean(),
           slug: rules.optionalSlug(),
+          countryCode: z.string(),
         })
         .refine((values) => values.source !== 'External' || detectProvider(values.externalUrl) !== null, { path: ['externalUrl'], message: t('common:validation.streamUrl') })
         .refine((values) => endsAfterStart(values.scheduledStartAt, values.scheduledEndAt), { path: ['scheduledEndAt'], message: t('common:validation.endBeforeStart') }),
@@ -117,6 +119,7 @@ export function BroadcastDialog({ broadcast, onClose, onSaved }: { broadcast: Ad
       recordingEnabled: broadcast?.recordingEnabled ?? true,
       chatEnabled: broadcast?.chatEnabled ?? true,
       slug: broadcast?.slug ?? '',
+      countryCode: broadcast?.countryCode ?? '',
     },
   });
 
@@ -139,6 +142,7 @@ export function BroadcastDialog({ broadcast, onClose, onSaved }: { broadcast: Ad
           recordingEnabled: values.recordingEnabled,
           chatEnabled: values.chatEnabled,
           translations: toTranslationPayload(values.translations, TEXT_KEYS),
+          countryCode: emptyToNull(values.countryCode),
         },
       },
       {
@@ -173,6 +177,13 @@ export function BroadcastDialog({ broadcast, onClose, onSaved }: { broadcast: Ad
               {...register('categoryId')}
             />
             <TextField label={t('common:fields.slug')} dir="ltr" maxLength={FIELD_LIMITS.slug} hint={t('content.slugHint')} error={errors.slug?.message} {...register('slug')} />
+            <CountrySelect
+              label={t('common:fields.country')}
+              emptyLabel={t('common:fields.noCountry')}
+              hint={t('content.countryHint')}
+              error={errors.countryCode?.message}
+              {...register('countryCode')}
+            />
             <Controller
               control={control}
               name="thumbnailUrl"

@@ -24,7 +24,8 @@
     "show": "Shfaq",
     "hide": "Fshih",
     "open": "Hap",
-    "backHome": "Kthehu te kreu"
+    "backHome": "Kthehu te kreu",
+    "removeNamed": "Hiq {{name}}"
   },
   "state": {
     "loading": "Po ngarkohet…",
@@ -114,7 +115,24 @@
     "assistant_disabled": "Asistenti nuk është i disponueshëm për momentin.",
     "assistant_sign_in_required": "Hyni për të përdorur asistentin.",
     "assistant_daily_limit": "Keni arritur numrin e pyetjeve për sot. Kthehuni nesër.",
-    "knowledge_duplicate": "Një burim me saktësisht të njëjtin tekst ekziston tashmë."
+    "knowledge_duplicate": "Një burim me saktësisht të njëjtin tekst ekziston tashmë.",
+    "watch_later_limit_reached": "Lista juaj «Shiko më vonë» është plot. Hiqni fillimisht disa elemente.",
+    "too_many_rows": "Faqja kryesore ka tashmë aq seksione sa mund të mbajë. Fshini një para se të shtoni një tjetër.",
+    "already_representative": "Kjo llogari tashmë përfaqëson Fadaa Iqraa.",
+    "application_open": "Ka tashmë një aplikim që pret përgjigje.",
+    "not_representative": "Kjo është e disponueshme vetëm për përfaqësuesit e Fadaa Iqraa.",
+    "representative_suspended": "Puna e këtij përfaqësuesi është pezulluar, prandaj për momentin asgjë nuk mund të ndryshohet.",
+    "country_not_assigned": "Ky shtet nuk është ndër shtetet e caktuara për përfaqësuesin.",
+    "submission_locked": "Vetëm një skicë mund të ndryshohet. Tërhiqeni së pari dorëzimin nga shqyrtimi.",
+    "submission_not_in_review": "Mund të tërhiqet vetëm një dorëzim që pret shqyrtim.",
+    "country_in_use": "Shteti nuk mund të fshihet sepse e përdorin përmbajtje, kanale, profile ose përfaqësues. Në vend të kësaj, fshiheni nga pamja.",
+    "representative_role_missing": "Roli i përfaqësuesit mungon në server. Kontaktoni administratorin teknik.",
+    "playlist_limit_reached": "Keni arritur numrin më të madh të listave. Fshini njërën më parë.",
+    "playlist_full": "Kjo listë është plot. Hiqni më parë disa elemente.",
+    "playlist_name_taken": "Keni tashmë një listë me këtë emër.",
+    "broadcast_not_upcoming": "Një kujtesë mund të vendoset vetëm për një transmetim që nuk ka filluar ende.",
+    "reminder_limit_reached": "Keni arritur numrin më të madh të kujtesave.",
+    "approval_required": "Ky element duhet të miratohet nga një shqyrtues përpara se të publikohet."
   },
   "validation": {
     "required": "Kjo fushë është e domosdoshme",
@@ -143,7 +161,10 @@
     "serverDuplicate": "I njëjti element shfaqet më shumë se një herë.",
     "link": "Shkruani një shteg që fillon me / ose një lidhje të plotë që fillon me http ose https",
     "streamUrl": "Përdorni një lidhje HLS (.m3u8), YouTube ose Vimeo, ose një lidhje të drejtpërdrejtë te një skedar mediash.",
-    "mediaRequired": "Shtoni një regjistrim, ose lidhjen e tij, përpara publikimit."
+    "mediaRequired": "Shtoni një regjistrim, ose lidhjen e tij, përpara publikimit.",
+    "countryCode": "Shkruani kodin dyshkronjësh të shtetit, për shembull EG",
+    "serverTaken": "Kjo vlerë është tashmë në përdorim. Zgjidhni një tjetër.",
+    "serverFixed": "Kjo vlerë nuk mund të ndryshohet pasi të jetë ruajtur."
   },
   "fields": {
     "name": "Emër",
@@ -200,7 +221,11 @@
     "logo": "Logo",
     "coverImage": "Imazhi i kopertinës",
     "thumbnail": "Miniaturë",
-    "avatar": "Foto e profilit"
+    "avatar": "Foto e profilit",
+    "duration": "Kohëzgjatja",
+    "noCountry": "Pa shtet",
+    "city": "Qyteti",
+    "verified": "I verifikuar"
   },
   "enums": {
     "contentType": {
@@ -217,7 +242,8 @@
       "Draft": "Skicë",
       "InReview": "Në shqyrtim",
       "Published": "I publikuar",
-      "Archived": "I arkivuar"
+      "Archived": "I arkivuar",
+      "Approved": "Miratuar"
     },
     "rightsType": {
       "OriginalProduction": "Prodhim origjinal",
@@ -259,6 +285,22 @@
       "Draft": "Skicë",
       "Published": "I publikuar",
       "Archived": "I arkivuar"
+    },
+    "personType": {
+      "Scholar": "Dijetar",
+      "Reciter": "Recitues",
+      "Teacher": "Mësues",
+      "Presenter": "Prezantues",
+      "Guest": "I ftuar"
+    },
+    "continent": {
+      "Africa": "Afrika",
+      "Asia": "Azia",
+      "Europe": "Evropa",
+      "NorthAmerica": "Amerika e Veriut",
+      "SouthAmerica": "Amerika e Jugut",
+      "Oceania": "Oqeania",
+      "Antarctica": "Antarktida"
     }
   },
   "pagination": {
@@ -318,7 +360,76 @@
     "questions": "Pyetje dhe përgjigje",
     "emptyTitle": "S’ka përfundime që përputhen",
     "emptyBody": "Provoni fjalë të tjera ose një frazë më të shkurtër.",
-    "startTitle": "Kërkoni në platformë"
+    "startTitle": "Kërkoni në platformë",
+    "suggestions": "Sugjerime kërkimi",
+    "recent": "Kërkimet e fundit",
+    "trending": "Kërkimet më të shpeshta",
+    "searchFor": "Kërko për “{{query}}”",
+    "clearRecent": "Pastro kërkimet e fundit",
+    "forget": "Hiq “{{query}}” nga kërkimet e fundit",
+    "kinds": {
+      "Content": "Element",
+      "Series": "Seriale",
+      "Podcast": "Podkast",
+      "Station": "Kanal",
+      "Person": "Dijetar ose prezantues",
+      "Country": "Vend",
+      "Course": "Kurs",
+      "Category": "Temë",
+      "Broadcast": "Transmetim i drejtpërdrejtë"
+    },
+    "broadcasts": "Transmetime të drejtpërdrejta",
+    "allBroadcasts": "Të gjitha transmetimet",
+    "series": "Seriale",
+    "categories": "Tema",
+    "more": "Shfaq më shumë",
+    "corrected": "Po shfaqen rezultatet për “{{query}}”.",
+    "searchInstead": "Kërko më mirë për “{{query}}”",
+    "filters": {
+      "scope": "Ku të kërkohet",
+      "type": "Lloji i elementit",
+      "allTypes": "Të gjitha llojet",
+      "duration": "Kohëzgjatja",
+      "anyDuration": "Çdo kohëzgjatje",
+      "period": "I publikuar",
+      "anyTime": "Çdo kohë",
+      "quality": "Cilësia e videos",
+      "anyQuality": "Çdo cilësi",
+      "language": "Gjuhë",
+      "anyLanguage": "Çdo gjuhë",
+      "country": "Vend",
+      "anyCountry": "Çdo vend",
+      "sort": "Renditja",
+      "clear": "Pastro filtrat",
+      "contentOnly": "Filtrat vlejnë për videot, audiot dhe artikujt; rezultatet e tjera fshihen sa kohë që një filtër është aktiv."
+    },
+    "scopes": {
+      "All": "Gjithçka",
+      "Recorded": "Të regjistruara",
+      "Live": "Drejtpërdrejt"
+    },
+    "durations": {
+      "Short": "Nën 5 minuta",
+      "Medium": "5 deri në 20 minuta",
+      "Long": "20 deri në 60 minuta",
+      "Feature": "Mbi një orë"
+    },
+    "periods": {
+      "1": "24 orët e fundit",
+      "7": "Këtë javë",
+      "30": "Këtë muaj",
+      "365": "Këtë vit"
+    },
+    "qualities": {
+      "Hd": "HD (720p) ose më mirë",
+      "FullHd": "Full HD (1080p) ose më mirë",
+      "UltraHd": "4K"
+    },
+    "sorts": {
+      "Relevance": "Më të përshtatshmet",
+      "Latest": "Më të rejat",
+      "Popular": "Më të shikuarat"
+    }
   },
   "translations": {
     "title": "Përkthime",
@@ -365,7 +476,8 @@
       "Content": "Video dhe ligjërata",
       "Podcast": "Podkaste",
       "Episode": "Episode",
-      "Station": "Kanale"
+      "Station": "Kanale",
+      "Series": "Seriale"
     },
     "followingTitle": "Po e ndiqni",
     "followingSubtitle": "Kanalet që ndiqni dhe përmbajtja e tyre më e re.",
@@ -375,7 +487,30 @@
     "followedChannels": "Kanalet që ndiqni",
     "latestFromFollowed": "Më të rejat nga këto kanale",
     "feedEmpty": "Këto kanale ende nuk kanë publikuar asgjë",
-    "followers": "Ndjekës: {{formatted}}"
+    "followers": "Ndjekës: {{formatted}}",
+    "watchLater": "Shiko më vonë",
+    "removeFromLater": "Hiqe nga «Shiko më vonë»",
+    "inWatchLater": "Ruajtur për më vonë",
+    "savedForLater": "U ruajt te «Shiko më vonë»",
+    "removedFromLater": "U hoq nga «Shiko më vonë»",
+    "watchLaterTitle": "Shiko më vonë",
+    "watchLaterSubtitle": "Ajo që keni ruajtur për ta parë kur të keni kohë.",
+    "watchLaterEmpty": "Ende asgjë e ruajtur për më vonë",
+    "watchLaterEmptyHint": "Prekni orën në çdo video ose ligjëratë për ta mbajtur këtu.",
+    "watchedShare": "Parë: {{formatted}}%",
+    "historyTitle": "Historiku i shikimeve",
+    "historySubtitle": "Çfarë keni parë, më të rejat së pari. Hapni një element për të vazhduar nga aty ku keni ndalur.",
+    "historyEmpty": "Ende asgjë e parë",
+    "historyEmptyHint": "Videot që nisni shfaqen këtu, që të mund t'i vazhdoni më vonë.",
+    "historyRemove": "Hiq",
+    "historyRemoved": "U hoq nga historiku juaj i shikimeve",
+    "historyClear": "Pastro historikun",
+    "historyClearBody": "Të pastrohet i gjithë historiku juaj i shikimeve? Harrohen edhe vendet ku keni ndalur.",
+    "historyCleared": "Historiku juaj i shikimeve u pastrua",
+    "watchedFully": "Parë deri në fund më",
+    "watchedOn": "Parë më",
+    "followedPerson": "Tani e ndiqni këtë profil",
+    "unfollowedPerson": "Nuk e ndiqni më këtë profil"
   },
   "prayer": {
     "title": "Kohët e namazit",
@@ -444,7 +579,8 @@
       "sound": {
         "blocked": "Shfletuesi e bllokoi zërin. Shtypni butonin edhe një herë.",
         "failed": "Zëri nuk u lëshua dot në këtë pajisje."
-      }
+      },
+      "countryCities": "Qytete në {{country}}"
     },
     "methods": {
       "MuslimWorldLeague": "Liga Botërore Myslimane",
@@ -516,5 +652,82 @@
     "deleteBody": "Ajo që fshihet nuk mund të rikthehet.",
     "deleted": "Biseda u fshi",
     "deletedAll": "Të gjitha bisedat u fshinë"
+  },
+  "announcement": {
+    "label": "Njoftim",
+    "beta": "Beta",
+    "feedback": "Dërgo përshtypje",
+    "dismiss": "Mbyll njoftimin",
+    "feedbackTitle": "Përshtypjet tuaja",
+    "feedbackHint": "Na tregoni çfarë ju pëlqeu, çfarë nuk funksionoi dhe çfarë do të donit të shihnit.",
+    "category": "Lloji i përshtypjes",
+    "categories": {
+      "Suggestion": "Sugjerim",
+      "Problem": "Problem",
+      "Content": "Rreth përmbajtjes",
+      "Other": "Diçka tjetër"
+    },
+    "message": "Mesazhi juaj",
+    "messageTooShort": "Shkruani të paktën {{formatted}} shkronja.",
+    "email": "Adresë email për përgjigje (opsionale)",
+    "emailHint": "Përdoret vetëm për t’iu përgjigjur këtij mesazhi.",
+    "thanks": "Faleminderit. Përshtypjet tuaja u morën.",
+    "thanksHint": "Lexojmë çdo mesazh dhe e përdorim për të përmirësuar platformën."
+  },
+  "countryNames": {
+    "PS": "Palestina"
+  },
+  "badges": {
+    "verified": "I verifikuar",
+    "verifiedChannel": "Kanal i verifikuar",
+    "representative": "Përfaqësues zyrtar"
+  },
+  "playlists": {
+    "save": "Ruaj në një listë",
+    "listLabel": "Listat e mia",
+    "none": "Nuk keni ende lista. Krijoni të parën më poshtë.",
+    "newName": "Emri i një liste të re",
+    "createAndAdd": "Krijo dhe shto",
+    "create": "Listë e re",
+    "created": "Lista u krijua",
+    "renamed": "Lista u riemërtua",
+    "deleted": "Lista u fshi",
+    "added": "U shtua te “{{name}}”",
+    "removed": "U hoq nga “{{name}}”",
+    "itemRemoved": "U hoq nga lista",
+    "itemCount": "Elemente: {{formatted}}",
+    "manage": "Menaxho listat e mia"
+  },
+  "notifications": {
+    "markAllRead": "Shëno të gjitha si të lexuara",
+    "allRead": "Të gjitha njoftimet u shënuan si të lexuara",
+    "deleted": "Njoftimi u fshi",
+    "readDeleted": "Njoftimet që keni lexuar u fshinë",
+    "empty": "Ende asnjë njoftim",
+    "viewAll": "Shiko të gjitha njoftimet",
+    "unread": "Të palexuara",
+    "remind": "Më kujto",
+    "reminderOn": "Kujtesa u vendos",
+    "removeReminder": "Hiq kujtesën",
+    "reminderSet": "Do të njoftoheni kur të fillojë transmetimi",
+    "reminderRemoved": "Kujtesa u hoq",
+    "kinds": {
+      "NewEpisode": "Episod i ri",
+      "ChannelContent": "E re në një kanal që ndiqni",
+      "PersonContent": "E re nga një dijetar që ndiqni",
+      "LiveScheduled": "Transmetim i drejtpërdrejtë i ardhshëm",
+      "LiveStarted": "Drejtpërdrejt tani",
+      "NewDocumentary": "Dokumentar i ri",
+      "Announcement": "Njoftim",
+      "ApplicationUpdate": "Aplikim për përfaqësues"
+    },
+    "application": {
+      "Pending": "Aplikimi juaj u mor",
+      "UnderReview": "Aplikimi juaj po shqyrtohet",
+      "Approved": "Aplikimi juaj u miratua",
+      "Rejected": "Aplikimi juaj nuk u pranua",
+      "Suspended": "Aplikimi juaj u la në pritje",
+      "other": "Aplikimi juaj u përditësua"
+    }
   }
 }

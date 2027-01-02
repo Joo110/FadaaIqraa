@@ -34,7 +34,8 @@
     "endedBody": "没有可用的回放。",
     "recordingTitle": "直播回放",
     "openEpisode": "打开播客单集",
-    "noBroadcasts": "目前没有已安排的直播"
+    "noBroadcasts": "目前没有已安排的直播",
+    "backToLive": "回到直播"
   },
   "events": {
     "title": "活动",
@@ -51,7 +52,49 @@
     "unavailableTitle": "媒体不可用",
     "unavailableBody": "尚未为此内容添加播放源。",
     "errorBody": "无法在浏览器中播放此播放源。",
-    "openSource": "打开播放源"
+    "openSource": "打开播放源",
+    "videoTitle": "视频播放器：{{title}}",
+    "loading": "正在加载视频…",
+    "replay": "重新观看",
+    "back": "后退 {{seconds}} 秒",
+    "forward": "前进 {{seconds}} 秒",
+    "volume": "音量",
+    "timeOf": "{{current}} / {{total}}",
+    "captions": "字幕",
+    "captionsOff": "关闭",
+    "settings": "设置",
+    "speedNormal": "正常",
+    "quality": "画质",
+    "qualityAuto": "自动",
+    "qualityAutoNow": "自动（{{quality}}）",
+    "audio": "音频语言",
+    "autoplayNext": "自动播放下一集",
+    "pictureInPicture": "画中画",
+    "theatre": "宽屏视图",
+    "fullscreen": "全屏",
+    "exitFullscreen": "退出全屏",
+    "previousEpisode": "上一集",
+    "nextEpisode": "下一集",
+    "resumed": "续播位置：",
+    "startOver": "从头开始",
+    "upNext": "接下来播放",
+    "nextIn": "{{seconds}} 后开始",
+    "playNext": "立即播放",
+    "stoppedTitle": "视频已停止",
+    "stoppedBody": "连接已断开或视频无法播放。请重试，以便从停止处继续。",
+    "shortcuts": {
+      "title": "键盘快捷键",
+      "playPause": "播放或暂停",
+      "seek": "后退或前进 {{seconds}} 秒",
+      "volume": "调高或调低音量",
+      "mute": "开启或关闭声音",
+      "fullscreen": "全屏",
+      "theatre": "宽屏视图",
+      "captions": "开启或关闭字幕",
+      "jump": "跳到视频的十分之一处",
+      "speed": "减速或加速",
+      "episodes": "下一集或上一集"
+    }
   },
   "content": {
     "searchLabel": "在内容中搜索",
@@ -72,7 +115,16 @@
     "openFile": "打开文件",
     "fileUnavailable": "尚未为此项添加文件。",
     "latestByType": "最新内容",
-    "featured": "精选内容"
+    "featured": "精选内容",
+    "activeFilters": "由您打开的链接设定的筛选条件",
+    "onlyStation": "频道：{{name}}",
+    "people": "出场",
+    "submittedBy": "制作",
+    "warning": "提示",
+    "sourcesTitle": "来源与参考",
+    "references": "参考资料",
+    "source": "来源",
+    "surah": "《{{name}}》章"
   },
   "podcasts": {
     "title": "播客",
@@ -177,5 +229,43 @@
       "replyMissing": "您回复的评论已不存在。"
     },
     "notStarted": "直播开始后开放评论。"
+  },
+  "discover": {
+    "title": "发现",
+    "subtitle": "全部目录集中在一处：选择类型、分类或语言。"
+  },
+  "series": {
+    "title": "系列和节目",
+    "subtitle": "可以一集一集追看的系列、纪录片和节目。",
+    "searchLabel": "搜索系列",
+    "kindLabel": "类型",
+    "allKinds": "所有类型",
+    "types": {
+      "Series": "系列",
+      "Documentary": "纪录片系列",
+      "Program": "节目"
+    },
+    "empty": "还没有已发布的系列",
+    "emptyHint": "系列从管理后台发布后会立即显示在这里。",
+    "seasonsCount": "季数：{{formatted}}",
+    "episodesCount": "单集：{{formatted}}",
+    "episodes": "单集",
+    "season": "季",
+    "seasonNumber": "第 {{number}} 季",
+    "seasonEpisodes": "第 {{number}} 季的单集",
+    "episodeLabel": "第 {{season}} 季第 {{episode}} 集",
+    "watchFirst": "观看第一集",
+    "continueEpisode": "继续：第 {{season}} 季第 {{episode}} 集",
+    "nextEpisode": "下一集：第 {{season}} 季第 {{episode}} 集",
+    "previousEpisode": "上一集",
+    "nextEpisodeShort": "下一集",
+    "nowPlaying": "正在播放",
+    "watched": "已观看",
+    "noEpisodes": "这一季还没有已发布的单集",
+    "noEpisodesHint": "单集发布后会显示在这里。",
+    "about": "关于该系列",
+    "similar": "相似系列",
+    "trailer": "预告片",
+    "trailerOf": "预告片：{{title}}"
   }
 }

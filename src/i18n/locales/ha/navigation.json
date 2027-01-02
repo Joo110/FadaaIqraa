@@ -14,7 +14,21 @@
     "children": "Yara",
     "events": "Taruka",
     "search": "Bincika",
-    "podcasts": "Fodkas"
+    "podcasts": "Fodkas",
+    "discover": "Gano",
+    "documentaries": "Fina-finan gaskiya",
+    "knowledge": "Ilimin Musulunci",
+    "channels": "Tashoshi",
+    "myLibrary": "Ɗakin karatuna",
+    "more": "Ƙari",
+    "series": "Jerin shirye-shirye",
+    "countries": "Ƙasashe",
+    "scholars": "Malamai da masu gabatarwa",
+    "representatives": "Wakilai",
+    "world": "A faɗin duniya",
+    "hajj": "Hajji da Umara",
+    "family": "Yara da iyali",
+    "ramadan": "Ramadan"
   },
   "account": {
     "login": "Shiga",
@@ -25,7 +39,15 @@
     "logout": "Fita",
     "viewSite": "Duba gidan yanar gizo",
     "favorites": "Waɗanda na fi so",
-    "following": "Kuna bi"
+    "following": "Kuna bi",
+    "watchLater": "Kalla daga baya",
+    "history": "Tarihin kallo",
+    "representative": "Wurin aikin wakili",
+    "people": "Malaman da nake bi",
+    "library": "Taƙaitaccen bayanin laburare",
+    "playlists": "Jerin kunnawa nawa",
+    "notifications": "Sanarwowi",
+    "preferences": "Zaɓuɓɓuka"
   },
   "footer": {
     "about": "Dandali ɗaya da ya haɗa watsa shirye-shirye kai tsaye, kallo a lokacin da ake so, tashoshin sauti, akademiyyoyi da ɗakunan karatu na dijital.",
@@ -34,5 +56,93 @@
     "contact": "Tuntuɓe mu",
     "follow": "Ku biyo mu",
     "rights": "An kiyaye dukkan haƙƙoƙi"
+  },
+  "menu": {
+    "discover": {
+      "title": "Duk abun ciki",
+      "hint": "Duba komai bisa nau’i, rukuni da harshe"
+    },
+    "watch": {
+      "hint": "Bidiyoyi da shirye-shiryen gani"
+    },
+    "listen": {
+      "hint": "Laccocin sauti da karatun Alƙur’ani"
+    },
+    "events": {
+      "hint": "Taruka, kwasa-kwasai da bukukuwa"
+    },
+    "children": {
+      "hint": "Abun ciki mai aminci ga ƙananan masu kallo"
+    },
+    "sunnah": {
+      "hint": "Tashar Sunnar Annabi"
+    },
+    "academies": {
+      "hint": "Akademiyyoyi na musamman da shirye-shiryensu"
+    },
+    "learn": {
+      "hint": "Kwasa-kwasai masu darussa da ake bi mataki-mataki"
+    },
+    "library": {
+      "hint": "Maƙaloli da littattafai don karantawa"
+    },
+    "questions": {
+      "hint": "Yi tambaya, kuma karanta tambayoyin da aka amsa"
+    },
+    "favorites": {
+      "hint": "Duk abin da kuka adana"
+    },
+    "watchLater": {
+      "hint": "Abin da kuka ajiye don daga baya"
+    },
+    "following": {
+      "hint": "Tashoshin da kuke bi da sababbin abubuwan da ke cikinsu"
+    },
+    "myCourses": {
+      "hint": "Kwasa-kwasan da kuka yi rajista"
+    },
+    "myQuestions": {
+      "hint": "Tambayoyin da kuka yi"
+    },
+    "series": {
+      "hint": "Jerin shirye-shirye da shirye-shirye, kashi-kashi"
+    },
+    "history": {
+      "hint": "Abin da kuka kalla da inda kuka tsaya"
+    },
+    "countries": {
+      "hint": "Shafi ga kowace ƙasa: abun cikinta, malamanta da tashoshinta"
+    },
+    "scholars": {
+      "hint": "Malamai, makaranta, masu koyarwa da masu gabatarwa"
+    },
+    "representatives": {
+      "hint": "Mutanen da ke wakiltar Fadaa Iqraa a ƙasashensu"
+    },
+    "people": {
+      "hint": "Malamai da masu gabatarwa da kuke bi"
+    },
+    "libraryHome": {
+      "hint": "Duk abin da kuke ajiyewa, a kallo ɗaya"
+    },
+    "playlists": {
+      "hint": "Jerin sirri da kuke tsarawa da kanku"
+    },
+    "hajj": {
+      "hint": "Jagora da rahotanni ga alhazai"
+    },
+    "family": {
+      "hint": "An zaɓa wa yara da iyali"
+    },
+    "ramadan": {
+      "hint": "Shirye-shiryen wata mai albarka"
+    },
+    "knowledgeHub": {
+      "title": "Laccoci da darussa",
+      "hint": "Ilimin Musulunci bisa maudu'i da bisa malami"
+    }
+  },
+  "bottomBar": {
+    "label": "Kewayawa cikin sauri"
   }
 }

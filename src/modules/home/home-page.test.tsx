@@ -134,13 +134,16 @@ describe('home page', () => {
     mock.onGet('/home').reply(200, ok(homeData()));
     mockPublicStations(mock);
     finishApiMock(mock);
-    renderApp('/');
+    const { user } = renderApp('/');
 
     await screen.findByText('المحطات', { selector: 'dt' });
     const navigation = screen.getAllByRole('navigation', { name: 'التنقل الرئيسي' })[0] as HTMLElement;
 
     expect(within(navigation).getByRole('link', { name: 'القرآن' })).toHaveAttribute('href', '/quran');
-    expect(within(navigation).getByRole('link', { name: 'السنة' })).toHaveAttribute('href', '/sunnah');
+
+    // The Sunnah channel is one of the pages of its group, whose panel opens on a press.
+    await user.click(within(navigation).getByRole('button', { name: 'العلوم الإسلامية' }));
+    expect(within(navigation).getByRole('link', { name: /^السنة/ })).toHaveAttribute('href', '/sunnah');
   });
 
   it('asks for the full list only when a portal points at a station the home page did not receive', async () => {

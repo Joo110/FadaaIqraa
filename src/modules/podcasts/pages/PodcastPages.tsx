@@ -4,8 +4,10 @@ import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useParams } from 'react-router-dom';
 
+import { CountryLabel } from '@/modules/countries';
 import { FavoriteButton } from '@/modules/favorites/components/LibraryButtons';
 import { BroadcastGrid } from '@/modules/live/components/BroadcastCard';
+import { PersonChips } from '@/modules/people/components/PersonCard';
 import { AudioPlayer } from '@/shared/components/media/AudioPlayer';
 import { VideoPlayer } from '@/shared/components/media/VideoPlayer';
 import { PageHero } from '@/shared/components/PageHero';
@@ -15,6 +17,8 @@ import { Seo } from '@/shared/components/Seo';
 import { SmartImage } from '@/shared/components/SmartImage';
 import { useFormatters } from '@/shared/hooks/useFormatters';
 import { useListParams } from '@/shared/hooks/useListParams';
+import { episodeData, podcastData } from '@/shared/seo/structuredData';
+import { usePageIdentity } from '@/shared/seo/usePageIdentity';
 import { Badge, CardGridSkeleton, EmptyState, FilterSelect, Pagination, SearchInput, SectionHeading } from '@/shared/ui';
 import { formatDuration } from '@/shared/utils/format';
 
@@ -243,10 +247,16 @@ function PodcastView({ podcast }: { podcast: Podcast }) {
   const { filters, page, setFilter, setPage } = useListParams(['sort'] as const);
   const sort: EpisodeSort = isEpisodeSort(filters.sort) ? filters.sort : 'Order';
   const episodes = useEpisodes({ podcast: podcast.slug, sort, page, pageSize: PAGE_SIZE });
+  const identity = usePageIdentity();
 
   return (
     <>
-      <Seo title={podcast.title} description={podcast.description} image={podcast.coverImageUrl} />
+      <Seo
+        title={podcast.title}
+        description={podcast.description}
+        image={podcast.coverImageUrl}
+        structuredData={podcastData(identity.site, { title: podcast.title, description: podcast.description, url: identity.url, imageUrl: podcast.coverImageUrl })}
+      />
       <PageHero
         title={podcast.title}
         subtitle={podcast.description}
@@ -281,7 +291,9 @@ function PodcastView({ podcast }: { podcast: Podcast }) {
             </MetaItem>
           ) : null}
           <MetaItem icon={<ListMusic aria-hidden="true" className="size-5" />}>{t('podcasts.episodeCount', { formatted: format.number(podcast.episodeCount) })}</MetaItem>
+          {podcast.countryCode ? <CountryLabel code={podcast.countryCode} linked flagClassName="w-6" className="text-base text-on-deep-muted hover:text-gold" /> : null}
         </div>
+        <PersonChips people={podcast.people} label={t('content.people')} tone="dark" className="mt-4" />
       </PageHero>
 
       <section aria-label={t('podcasts.episodes')} aria-busy={episodes.isFetching} className="container-page flex flex-col gap-6 py-10 sm:py-14">
@@ -337,10 +349,24 @@ function EpisodeView({ episode }: { episode: Episode }) {
   const image = episode.coverImageUrl ?? episode.podcastCoverImageUrl;
   // A play is counted when the visitor starts the recording, once for every visit to the page.
   const countPlay = () => void podcastService.countPlay(episode.id).catch(() => undefined);
+  const identity = usePageIdentity();
 
   return (
     <>
-      <Seo title={episode.title} description={episode.description} image={image} />
+      <Seo
+        title={episode.title}
+        description={episode.description}
+        image={image}
+        type="article"
+        structuredData={episodeData(identity.site, {
+          title: episode.title,
+          description: episode.description,
+          url: identity.url,
+          imageUrl: image,
+          publishedAt: episode.publishAt,
+          durationSeconds: episode.durationSeconds,
+        })}
+      />
       <PageHero
         title={episode.title}
         breadcrumbs={[

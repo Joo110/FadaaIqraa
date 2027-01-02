@@ -14,7 +14,21 @@
     "children": "Enfants",
     "events": "Événements",
     "search": "Rechercher",
-    "podcasts": "Podcast"
+    "podcasts": "Podcast",
+    "discover": "Découvrir",
+    "documentaries": "Documentaires",
+    "knowledge": "Savoir islamique",
+    "channels": "Chaînes",
+    "myLibrary": "Ma bibliothèque",
+    "more": "Plus",
+    "series": "Séries",
+    "countries": "Pays",
+    "scholars": "Savants et présentateurs",
+    "representatives": "Représentants",
+    "world": "Dans le monde",
+    "hajj": "Hajj et Omra",
+    "family": "Enfants et famille",
+    "ramadan": "Ramadan"
   },
   "account": {
     "login": "Se connecter",
@@ -25,7 +39,15 @@
     "logout": "Se déconnecter",
     "viewSite": "Voir le site",
     "favorites": "Mes favoris",
-    "following": "Suivi"
+    "following": "Suivi",
+    "watchLater": "À regarder plus tard",
+    "history": "Historique de visionnage",
+    "representative": "Espace du représentant",
+    "people": "Savants que je suis",
+    "library": "Aperçu de la bibliothèque",
+    "playlists": "Mes listes de lecture",
+    "notifications": "Notifications",
+    "preferences": "Préférences"
   },
   "footer": {
     "about": "Une seule plateforme qui réunit la diffusion en direct, le visionnage à la demande, les chaînes audio, les académies et les bibliothèques numériques.",
@@ -34,5 +56,93 @@
     "contact": "Nous contacter",
     "follow": "Suivez-nous",
     "rights": "Tous droits réservés"
+  },
+  "menu": {
+    "discover": {
+      "title": "Tout le contenu",
+      "hint": "Parcourez tout par type, catégorie et langue"
+    },
+    "watch": {
+      "hint": "Vidéos et programmes visuels"
+    },
+    "listen": {
+      "hint": "Conférences audio et récitations"
+    },
+    "events": {
+      "hint": "Conférences, cours et occasions"
+    },
+    "children": {
+      "hint": "Du contenu sûr pour les jeunes spectateurs"
+    },
+    "sunnah": {
+      "hint": "La chaîne de la Sunna prophétique"
+    },
+    "academies": {
+      "hint": "Académies spécialisées et leurs programmes"
+    },
+    "learn": {
+      "hint": "Des cours avec des leçons à suivre pas à pas"
+    },
+    "library": {
+      "hint": "Articles et livres à lire"
+    },
+    "questions": {
+      "hint": "Posez une question et lisez celles qui ont reçu une réponse"
+    },
+    "favorites": {
+      "hint": "Tout ce que vous avez enregistré"
+    },
+    "watchLater": {
+      "hint": "Ce que vous avez mis de côté pour plus tard"
+    },
+    "following": {
+      "hint": "Les chaînes que vous suivez et leurs nouveautés"
+    },
+    "myCourses": {
+      "hint": "Les cours auxquels vous êtes inscrit"
+    },
+    "myQuestions": {
+      "hint": "Les questions que vous avez posées"
+    },
+    "series": {
+      "hint": "Séries et émissions, épisode par épisode"
+    },
+    "history": {
+      "hint": "Ce que vous avez regardé et où vous vous êtes arrêté"
+    },
+    "countries": {
+      "hint": "Une page pour chaque pays : son contenu, ses savants et ses chaînes"
+    },
+    "scholars": {
+      "hint": "Savants, récitateurs, enseignants et présentateurs"
+    },
+    "representatives": {
+      "hint": "Les personnes qui représentent Fadaa Iqraa dans leur pays"
+    },
+    "people": {
+      "hint": "Les savants et présentateurs que vous suivez"
+    },
+    "libraryHome": {
+      "hint": "Tout ce que vous conservez, en un coup d'œil"
+    },
+    "playlists": {
+      "hint": "Des listes privées que vous organisez vous-même"
+    },
+    "hajj": {
+      "hint": "Conseils et reportages pour les pèlerins"
+    },
+    "family": {
+      "hint": "Choisi pour les enfants et la famille"
+    },
+    "ramadan": {
+      "hint": "Émissions du mois béni"
+    },
+    "knowledgeHub": {
+      "title": "Conférences et leçons",
+      "hint": "Le savoir islamique par thème et par savant"
+    }
+  },
+  "bottomBar": {
+    "label": "Navigation rapide"
   }
 }

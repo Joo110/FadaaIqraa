@@ -282,6 +282,11 @@ export function createApiMock(): MockAdapter {
   // A server without Google or Apple credentials, and a member who saved nothing: what most tests start from.
   mock.onGet('/auth/external/options').reply(200, ok({ providers: [] }));
   mock.onGet('/me/library/state').reply(200, ok({ content: [], podcasts: [], episodes: [], stations: [], following: [], favoritesLimit: 2000 }));
+  // A member without notifications or reminders: the bell of the header asks on every page once someone is signed in.
+  mock.onGet('/me/notifications/summary').reply(200, ok({ unread: 0, latest: [] }));
+  mock.onGet('/me/reminders').reply(200, ok([]));
+  // No video is being converted: the dashboard asks on every page, and only a test about conversion answers otherwise.
+  mock.onGet('/admin/media/processing').reply(200, ok({ enabled: true, processing: 0, failed: 0, items: [] }));
 
   return mock;
 }
@@ -295,11 +300,16 @@ export function signInAs(mock: MockAdapter, currentUser: CurrentUser): void {
   mock.onPost('/auth/refresh').reply(200, ok(authResponse(currentUser)));
 }
 
-export function renderApp(path: string) {
-  const router = createMemoryRouter(routes, { initialEntries: [path] });
-  const queryClient = new QueryClient({
+/** The cache of a test: nothing is retried and nothing counts as fresh unless a query says so itself. */
+export function createTestQueryClient(): QueryClient {
+  return new QueryClient({
     defaultOptions: { queries: { retry: false, gcTime: Infinity, staleTime: 0, refetchOnWindowFocus: false }, mutations: { retry: false } },
   });
+}
+
+/** Renders the application at `path`; `queryClient` is for a test that fills the cache before the first render. */
+export function renderApp(path: string, queryClient: QueryClient = createTestQueryClient()) {
+  const router = createMemoryRouter(routes, { initialEntries: [path] });
 
   const view = render(
     <Suspense fallback={<p>loading</p>}>

@@ -63,6 +63,38 @@
     "next": "अगला बैनर",
     "pause": "स्वचालित बदलाव रोकें",
     "play": "स्वचालित बदलाव फिर शुरू करें",
-    "more": "और जानें"
+    "more": "और जानें",
+    "choose": "बैनर चुनें"
+  },
+  "sections": {
+    "rank": "क्रमांक {{formatted}}",
+    "more": "और अनुभाग दिखाएँ"
+  },
+  "country": {
+    "title": "देश: {{country}}",
+    "open": "देश का पृष्ठ खोलें",
+    "empty": "इस देश से अभी तक कुछ प्रकाशित नहीं हुआ: {{country}}"
+  },
+  "recommended": {
+    "reasons": {
+      "followedPerson": "आपके फ़ॉलो किए विद्वान की ओर से",
+      "followedChannel": "क्योंकि आप {{subject}} को फ़ॉलो करते हैं",
+      "followedChannelPlain": "आपके फ़ॉलो किए चैनल से",
+      "series": "उस सीरीज़ से जिसे आप देख रहे हैं",
+      "interest": "क्योंकि आपने {{subject}} चुना",
+      "interestPlain": "आपके चुने हुए विषय से",
+      "history": "क्योंकि आप {{subject}} देखते हैं",
+      "historyPlain": "आपके देखे हुए से मिलता-जुलता",
+      "country": "देश: {{country}}",
+      "countryPlain": "आपके देश से",
+      "popular": "Fadaa Iqraa पर लोकप्रिय"
+    }
+  },
+  "season": {
+    "ramadan": {
+      "title": "रमज़ान मुबारक",
+      "body": "मुबारक महीने के लिए चुने गए कार्यक्रम और सीरीज़।",
+      "open": "रमज़ान पृष्ठ"
+    }
   }
 }

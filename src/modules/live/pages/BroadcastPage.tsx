@@ -6,11 +6,15 @@ import { useTranslation } from 'react-i18next';
 import { useParams } from 'react-router-dom';
 
 import { PERMISSIONS, usePermissions } from '@/modules/authentication';
+import { CountryLabel } from '@/modules/countries';
+import { ReminderButton } from '@/modules/notifications/components/ReminderButton';
 import { VideoPlayer } from '@/shared/components/media/VideoPlayer';
 import { PageHero } from '@/shared/components/PageHero';
 import { QueryState } from '@/shared/components/QueryState';
 import { Seo } from '@/shared/components/Seo';
 import { useFormatters } from '@/shared/hooks/useFormatters';
+import { broadcastData } from '@/shared/seo/structuredData';
+import { usePageIdentity } from '@/shared/seo/usePageIdentity';
 import { Badge, LinkButton } from '@/shared/ui';
 import { formatDuration } from '@/shared/utils/format';
 
@@ -46,6 +50,7 @@ function BroadcastNotice({ icon, title, children }: { icon: ReactNode; title: st
 
 function BroadcastView({ broadcast }: { broadcast: LiveBroadcast }) {
   const { t } = useTranslation(['media', 'navigation', 'common']);
+  const identity = usePageIdentity();
   const format = useFormatters();
   const queryClient = useQueryClient();
   const permissions = usePermissions();
@@ -133,11 +138,24 @@ function BroadcastView({ broadcast }: { broadcast: LiveBroadcast }) {
 
   return (
     <>
-      <Seo title={broadcast.title} description={broadcast.description} image={broadcast.thumbnailUrl} />
+      <Seo
+        title={broadcast.title}
+        description={broadcast.description}
+        image={broadcast.thumbnailUrl}
+        structuredData={broadcastData(identity.site, {
+          title: broadcast.title,
+          description: broadcast.description,
+          url: identity.url,
+          imageUrl: broadcast.thumbnailUrl,
+          startsAt: broadcast.startedAt ?? broadcast.scheduledStartAt,
+        })}
+      />
       <PageHero
         title={broadcast.title}
         subtitle={broadcast.description}
         breadcrumbs={[{ label: t('navigation:main.home'), to: '/' }, { label: t('live.title'), to: '/live' }, { label: broadcast.title }]}
+        // A broadcast that has not started can be waited for: the member is told the moment it goes on air.
+        actions={status === 'Scheduled' ? <ReminderButton variant="full" tone="dark" broadcastId={broadcast.id} name={broadcast.title} /> : undefined}
         eyebrow={
           <>
             <BroadcastStatusBadge status={status} />
@@ -145,6 +163,11 @@ function BroadcastView({ broadcast }: { broadcast: LiveBroadcast }) {
               {t('common:enums.contentType.LiveBroadcast')}
             </Badge>
             {broadcast.categoryName ? <Badge tone="onDeep">{broadcast.categoryName}</Badge> : null}
+            {broadcast.countryCode ? (
+              <Badge tone="onDeep">
+                <CountryLabel code={broadcast.countryCode} linked flagClassName="w-5" />
+              </Badge>
+            ) : null}
           </>
         }
       >

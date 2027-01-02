@@ -70,6 +70,9 @@ type FieldErrorKind =
   | 'serverTooLong'
   | 'serverTooMany'
   | 'serverDuplicate'
+  | 'serverTaken'
+  | 'serverFixed'
+  | 'countryCode'
   | 'required'
   | 'url'
   | 'link'
@@ -127,6 +130,20 @@ const FIELD_ERROR_CODES: Readonly<Record<string, FieldErrorKind>> = {
   language_tag_invalid: 'languageCode',
   stream_url_unsupported: 'streamUrl',
   media_required: 'mediaRequired',
+  country_unknown: 'serverReference',
+  country_code_invalid: 'countryCode',
+  country_code_taken: 'serverTaken',
+  country_code_fixed: 'serverFixed',
+  person_unknown: 'serverReference',
+  people_too_many: 'serverTooMany',
+  languages_invalid: 'serverLanguage',
+  submission_type_not_allowed: 'serverReference',
+  note_required: 'required',
+  link_not_internal: 'link',
+  page_unknown: 'serverReference',
+  category_unknown: 'serverReference',
+  languages_too_many: 'serverTooMany',
+  interests_too_many: 'serverTooMany',
 };
 
 /**

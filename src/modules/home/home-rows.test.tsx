@@ -21,13 +21,36 @@ function lastBody(mock: MockAdapter, method: 'post' | 'put', pattern: RegExp): u
   return request ? JSON.parse(request.data as string) : null;
 }
 
-async function rowsCard(): Promise<HTMLElement> {
-  const list = await screen.findByRole('list', { name: 'صفوف المحتوى' });
+const LIST = 'ترتيب الصفحة الرئيسية';
 
-  return list.closest('section') ?? (list.parentElement as HTMLElement);
+async function line(title: string): Promise<HTMLElement> {
+  const list = await screen.findByRole('list', { name: LIST });
+
+  return (await within(list).findByText(title)).closest('li') as HTMLElement;
 }
 
-describe('rows of the home page in the dashboard', () => {
+/** Opens the editor of a new section: the list of templates comes first, and offers an empty section. */
+async function openNewSection(user: ReturnType<typeof renderApp>['user']): Promise<HTMLElement> {
+  await user.click(await screen.findByRole('button', { name: 'إضافة قسم' }));
+  await user.click(within(await screen.findByRole('dialog', { name: 'اختر قسماً' })).getByRole('button', { name: 'ابدأ من قسم فارغ' }));
+
+  return screen.findByRole('dialog', { name: 'إضافة قسم' });
+}
+
+const NO_FILTERS = {
+  categoryId: null,
+  contentLanguage: null,
+  ageGroup: null,
+  childrenOnly: false,
+  rightsType: null,
+  minDurationSeconds: null,
+  maxDurationSeconds: null,
+  periodDays: null,
+  podcastCategoryId: null,
+  targetLanguages: [],
+};
+
+describe('sections of the home page in the dashboard', () => {
   let mock: MockAdapter;
   let home: HomeBackend;
 
@@ -57,46 +80,48 @@ describe('rows of the home page in the dashboard', () => {
     mock.restore();
   });
 
-  it('lists every row with how it is filled, its state and what visitors see of it', async () => {
+  it('lists every section after the blocks with how it is filled, its state and what visitors see of it', async () => {
     signInAs(mock, users.superAdmin);
     finishApiMock(mock);
     renderApp('/admin/home');
 
-    const list = await screen.findByRole('list', { name: 'صفوف المحتوى' });
-    const [videos, ramadan, empty, off] = Array.from(list.children) as HTMLElement[];
+    const list = await screen.findByRole('list', { name: LIST });
+    const videos = await line('أحدث المرئيات');
+    const [ramadan, empty, off] = [await line('مختارات رمضان'), await line('صف فارغ'), await line('صف موقوف')];
 
-    expect(within(videos as HTMLElement).getByText('أحدث المرئيات')).toBeInTheDocument();
-    expect(within(videos as HTMLElement).getByText('أحدث المحتوى تلقائياً')).toBeInTheDocument();
-    expect(within(videos as HTMLElement).getByText('فيديو')).toBeInTheDocument();
-    expect(within(videos as HTMLElement).getByText('ظاهرة الآن')).toBeInTheDocument();
-    expect(within(videos as HTMLElement).getByText(/العناصر الظاهرة الآن: 6/)).toBeInTheDocument();
-    expect(within(ramadan as HTMLElement).getByText('اختيار يدوي')).toBeInTheDocument();
-    expect(within(empty as HTMLElement).getByText('الأكثر مشاهدة تلقائياً')).toBeInTheDocument();
-    expect(within(empty as HTMLElement).getByText('إقرأ للقرآن الكريم')).toBeInTheDocument();
-    expect(within(empty as HTMLElement).getByText('لا شيء يُعرض الآن، فلا يظهر هذا الصف للزوار.')).toBeInTheDocument();
-    expect(within(videos as HTMLElement).queryByText('لا شيء يُعرض الآن، فلا يظهر هذا الصف للزوار.')).not.toBeInTheDocument();
-    expect(within(off as HTMLElement).getByText('موقوفة')).toBeInTheDocument();
+    // Six blocks, then the four sections in their own order.
+    expect(Array.from(list.children).slice(6)).toEqual([videos, ramadan, empty, off]);
+    expect(within(videos).getByText('أحدث المحتوى تلقائياً')).toBeInTheDocument();
+    expect(within(videos).getByText('فيديو')).toBeInTheDocument();
+    expect(within(videos).getByText('ظاهرة الآن')).toBeInTheDocument();
+    expect(within(videos).getByText(/العناصر الظاهرة الآن: 6/)).toBeInTheDocument();
+    expect(within(ramadan).getByText('اختيار يدوي')).toBeInTheDocument();
+    expect(within(empty).getByText('الأكثر مشاهدة تلقائياً')).toBeInTheDocument();
+    expect(within(empty).getByText('إقرأ للقرآن الكريم')).toBeInTheDocument();
+    expect(within(empty).getByText('لا شيء يُعرض الآن، فلا يظهر هذا القسم للزوار.')).toBeInTheDocument();
+    expect(within(videos).queryByText('لا شيء يُعرض الآن، فلا يظهر هذا القسم للزوار.')).not.toBeInTheDocument();
+    expect(within(off).getByText('موقوفة')).toBeInTheDocument();
   });
 
-  it('adds a row that follows the latest content of one type and one channel', async () => {
+  it('adds a section that follows the most viewed content of one type and one channel', async () => {
     signInAs(mock, users.superAdmin);
     finishApiMock(mock);
     const { user } = renderApp('/admin/home');
 
-    const card = await rowsCard();
-    await user.click(within(card).getByRole('button', { name: 'إضافة صف' }));
-
-    const dialog = await screen.findByRole('dialog', { name: 'إضافة صف' });
+    const dialog = await openNewSection(user);
 
     await user.type(within(dialog).getByLabelText(/^العنوان/), 'الأكثر مشاهدة في القرآن');
-    await user.selectOptions(within(dialog).getByLabelText('طريقة ملء الصف'), 'Popular');
+    await user.selectOptions(within(dialog).getByLabelText('طريقة ملء القسم'), 'Popular');
     await user.selectOptions(within(dialog).getByLabelText('نوع المحتوى'), 'Audio');
+    await waitFor(() => expect(within(within(dialog).getByLabelText('المحطة')).getAllByRole('option').length).toBeGreaterThan(1));
     await user.selectOptions(within(dialog).getByLabelText('المحطة'), 'station-2');
     const count = within(dialog).getByLabelText(/عدد العناصر/);
     await user.clear(count);
     await user.type(count, '6');
 
-    expect(within(dialog).queryByRole('list', { name: 'عناصر الصف' })).not.toBeInTheDocument();
+    expect(within(dialog).queryByRole('list', { name: 'عناصر القسم' })).not.toBeInTheDocument();
+    // Only the trending rule counts days.
+    expect(within(dialog).queryByLabelText(/عدد الأيام المحتسبة/)).not.toBeInTheDocument();
 
     await user.click(within(dialog).getByRole('button', { name: 'حفظ' }));
 
@@ -106,6 +131,8 @@ describe('rows of the home page in the dashboard', () => {
       selection: 'Popular',
       contentType: 'Audio',
       stationId: 'station-2',
+      style: 'Standard',
+      ...NO_FILTERS,
       itemCount: 6,
       contentItemIds: [],
       startsAt: null,
@@ -116,35 +143,117 @@ describe('rows of the home page in the dashboard', () => {
     expect(await screen.findByText('الأكثر مشاهدة في القرآن')).toBeInTheDocument();
   });
 
-  it('composes a row by hand: searches the published content, adds, orders and removes', async () => {
+  it('adds a trending section narrowed by category, language, audience, duration and the days that count', async () => {
     signInAs(mock, users.superAdmin);
     finishApiMock(mock);
     const { user } = renderApp('/admin/home');
 
-    const card = await rowsCard();
-    await user.click(within(card).getByRole('button', { name: 'إضافة صف' }));
+    const dialog = await openNewSection(user);
 
-    const dialog = await screen.findByRole('dialog', { name: 'إضافة صف' });
+    await user.type(within(dialog).getByLabelText(/^العنوان/), 'رائج للأطفال');
+    await user.selectOptions(within(dialog).getByLabelText('طريقة ملء القسم'), 'Trending');
+    await user.selectOptions(within(dialog).getByLabelText('شكل البطاقات'), 'Cinematic');
+    await waitFor(() => expect(within(within(dialog).getByLabelText('التصنيف')).getAllByRole('option').length).toBeGreaterThan(1));
+    await user.selectOptions(within(dialog).getByLabelText('التصنيف'), 'category-quran');
+    await user.selectOptions(within(dialog).getByLabelText('لغة المحتوى'), 'en');
+    await user.selectOptions(within(dialog).getByLabelText('عمر الجمهور'), 'children');
+    await user.selectOptions(within(dialog).getByLabelText('الحقوق'), 'OriginalProduction');
+    await user.type(within(dialog).getByLabelText('أقصر مدة بالدقائق'), '20');
+    await user.type(within(dialog).getByLabelText('أطول مدة بالدقائق'), '5');
+    const days = within(dialog).getByLabelText(/عدد الأيام المحتسبة/);
+    await user.clear(days);
+    await user.type(days, '3');
+    await user.click(within(within(dialog).getByRole('group', { name: 'لغات الواجهة' })).getByRole('checkbox', { name: 'English' }));
+    await user.click(within(dialog).getByRole('button', { name: 'حفظ' }));
+
+    expect(await within(dialog).findByText('أطول مدة يجب ألا تقل عن أقصر مدة.')).toBeInTheDocument();
+    expect(mock.history.post.filter((request) => request.url === '/admin/home/rows')).toHaveLength(0);
+
+    await user.clear(within(dialog).getByLabelText('أطول مدة بالدقائق'));
+    await user.type(within(dialog).getByLabelText('أطول مدة بالدقائق'), '45');
+    await user.click(within(dialog).getByRole('button', { name: 'حفظ' }));
+
+    await waitFor(() => expect(home.rows).toHaveLength(5));
+    expect(lastBody(mock, 'post', /\/admin\/home\/rows$/)).toMatchObject({
+      selection: 'Trending',
+      style: 'Cinematic',
+      contentType: null,
+      stationId: null,
+      categoryId: 'category-quran',
+      contentLanguage: 'en',
+      ageGroup: null,
+      childrenOnly: true,
+      rightsType: 'OriginalProduction',
+      minDurationSeconds: 1200,
+      maxDurationSeconds: 2700,
+      periodDays: 3,
+      podcastCategoryId: null,
+      targetLanguages: ['en'],
+    });
+  });
+
+  it('adds a section of podcasts or broadcasts by category, and a personal one with nothing to narrow', async () => {
+    signInAs(mock, users.superAdmin);
+    finishApiMock(mock);
+    const { user } = renderApp('/admin/home');
+
+    const dialog = await openNewSection(user);
+
+    await user.type(within(dialog).getByLabelText(/^العنوان/), 'حوارات');
+    await user.selectOptions(within(dialog).getByLabelText('طريقة ملء القسم'), 'PodcastEpisodes');
+
+    // What narrows a list of content has nothing to say about episodes.
+    expect(within(dialog).queryByLabelText('نوع المحتوى')).not.toBeInTheDocument();
+    expect(within(dialog).queryByLabelText('شكل البطاقات')).not.toBeInTheDocument();
+    await waitFor(() => expect(within(within(dialog).getByLabelText('تصنيف البودكاست والبث')).getAllByRole('option').length).toBeGreaterThan(1));
+    await user.selectOptions(within(dialog).getByLabelText('تصنيف البودكاست والبث'), 'podcast-category-1');
+    await user.click(within(dialog).getByRole('button', { name: 'حفظ' }));
+
+    await waitFor(() => expect(home.rows).toHaveLength(5));
+    expect(lastBody(mock, 'post', /\/admin\/home\/rows$/)).toMatchObject({ selection: 'PodcastEpisodes', style: 'Standard', podcastCategoryId: 'podcast-category-1', contentType: null, categoryId: null, periodDays: null });
+
+    const personal = await openNewSection(user);
+
+    await user.type(within(personal).getByLabelText(/^العنوان/), 'قائمتي');
+    await user.selectOptions(within(personal).getByLabelText('طريقة ملء القسم'), 'WatchLater');
+
+    expect(within(personal).getByText('يُملأ هذا القسم من قوائم كل عضو مسجّل ولا يظهر للزوار.')).toBeInTheDocument();
+    expect(within(personal).queryByLabelText('نوع المحتوى')).not.toBeInTheDocument();
+    expect(within(personal).queryByLabelText('تصنيف البودكاست والبث')).not.toBeInTheDocument();
+    await user.selectOptions(within(personal).getByLabelText('شكل البطاقات'), 'Poster');
+    await user.click(within(personal).getByRole('button', { name: 'حفظ' }));
+
+    await waitFor(() => expect(home.rows).toHaveLength(6));
+    expect(lastBody(mock, 'post', /\/admin\/home\/rows$/)).toMatchObject({ selection: 'WatchLater', style: 'Poster', ...NO_FILTERS, contentType: null, stationId: null });
+    expect(within(await line('قائمتي')).getByText('شخصي: قائمة المشاهدة لاحقاً للعضو')).toBeInTheDocument();
+  });
+
+  it('composes a section by hand: searches the published content, adds, orders and removes', async () => {
+    signInAs(mock, users.superAdmin);
+    finishApiMock(mock);
+    const { user } = renderApp('/admin/home');
+
+    const dialog = await openNewSection(user);
 
     await user.type(within(dialog).getByLabelText(/^العنوان/), 'مختارات العيد');
-    await user.selectOptions(within(dialog).getByLabelText('طريقة ملء الصف'), 'Manual');
+    await user.selectOptions(within(dialog).getByLabelText('طريقة ملء القسم'), 'Manual');
 
     expect(within(dialog).getByText('لم تُختر عناصر بعد')).toBeInTheDocument();
     expect(within(dialog).queryByLabelText('نوع المحتوى')).not.toBeInTheDocument();
 
     const results = await within(dialog).findByRole('list', { name: 'ابحث في المحتوى المنشور' });
 
-    await user.click(await within(results).findByRole('button', { name: 'إضافة «تلاوة خاشعة من الحرم» إلى الصف' }));
-    await user.click(within(results).getByRole('button', { name: 'إضافة «مقال عن آداب الصيام» إلى الصف' }));
-    await user.click(within(results).getByRole('button', { name: 'إضافة «شرح الأربعين النووية» إلى الصف' }));
+    await user.click(await within(results).findByRole('button', { name: 'إضافة «تلاوة خاشعة من الحرم» إلى القسم' }));
+    await user.click(within(results).getByRole('button', { name: 'إضافة «مقال عن آداب الصيام» إلى القسم' }));
+    await user.click(within(results).getByRole('button', { name: 'إضافة «شرح الأربعين النووية» إلى القسم' }));
 
-    // What is already in the row cannot be added a second time.
+    // What is already in the section cannot be added a second time.
     expect(within(results).getByRole('button', { name: 'مضاف: تلاوة خاشعة من الحرم' })).toBeDisabled();
 
-    const chosen = within(dialog).getByRole('list', { name: 'عناصر الصف' });
+    const chosen = within(dialog).getByRole('list', { name: 'عناصر القسم' });
 
     await user.click(within(chosen).getByRole('button', { name: 'تحريك لأسفل: تلاوة خاشعة من الحرم' }));
-    await user.click(within(chosen).getByRole('button', { name: 'إزالة «شرح الأربعين النووية» من الصف' }));
+    await user.click(within(chosen).getByRole('button', { name: 'إزالة «شرح الأربعين النووية» من القسم' }));
 
     expect(Array.from(chosen.children).map((item) => item.querySelector('.font-semibold.text-ink')?.textContent)).toEqual(['مقال عن آداب الصيام', 'تلاوة خاشعة من الحرم']);
 
@@ -164,21 +273,20 @@ describe('rows of the home page in the dashboard', () => {
     });
   });
 
-  it('edits a row chosen by hand and shows which of its items visitors do not see', async () => {
+  it('edits a section chosen by hand and shows which of its items visitors do not see', async () => {
     signInAs(mock, users.superAdmin);
     finishApiMock(mock);
     const { user } = renderApp('/admin/home');
 
-    const list = await screen.findByRole('list', { name: 'صفوف المحتوى' });
-    await user.click(within(list.children[1] as HTMLElement).getByRole('button', { name: 'تعديل' }));
+    await user.click(within(await line('مختارات رمضان')).getByRole('button', { name: 'تعديل' }));
 
-    const dialog = await screen.findByRole('dialog', { name: 'تعديل الصف' });
-    const chosen = within(dialog).getByRole('list', { name: 'عناصر الصف' });
+    const dialog = await screen.findByRole('dialog', { name: 'تعديل القسم' });
+    const chosen = within(dialog).getByRole('list', { name: 'عناصر القسم' });
 
     expect(within(chosen).getByText('غير منشور: لا يراه الزوار')).toBeInTheDocument();
-    expect(within(dialog).getByLabelText('طريقة ملء الصف')).toHaveValue('Manual');
+    expect(within(dialog).getByLabelText('طريقة ملء القسم')).toHaveValue('Manual');
 
-    await user.click(within(chosen).getByRole('button', { name: 'إزالة «مسودة لم تُنشر» من الصف' }));
+    await user.click(within(chosen).getByRole('button', { name: 'إزالة «مسودة لم تُنشر» من القسم' }));
     await user.click(within(dialog).getByRole('checkbox', { name: /مفعّلة/ }));
     await user.click(within(dialog).getByRole('button', { name: 'حفظ' }));
 
@@ -186,16 +294,15 @@ describe('rows of the home page in the dashboard', () => {
     expect(lastBody(mock, 'put', /\/admin\/home\/rows\/ramadan$/)).toMatchObject({ selection: 'Manual', contentItemIds: ['content-1'], isActive: false });
   });
 
-  it('turns a row chosen by hand into an automatic one without sending its old items', async () => {
+  it('turns a section chosen by hand into an automatic one without sending its old items', async () => {
     signInAs(mock, users.superAdmin);
     finishApiMock(mock);
     const { user } = renderApp('/admin/home');
 
-    const list = await screen.findByRole('list', { name: 'صفوف المحتوى' });
-    await user.click(within(list.children[1] as HTMLElement).getByRole('button', { name: 'تعديل' }));
+    await user.click(within(await line('مختارات رمضان')).getByRole('button', { name: 'تعديل' }));
 
-    const dialog = await screen.findByRole('dialog', { name: 'تعديل الصف' });
-    await user.selectOptions(within(dialog).getByLabelText('طريقة ملء الصف'), 'Latest');
+    const dialog = await screen.findByRole('dialog', { name: 'تعديل القسم' });
+    await user.selectOptions(within(dialog).getByLabelText('طريقة ملء القسم'), 'Latest');
     await user.click(within(dialog).getByRole('button', { name: 'حفظ' }));
 
     await waitFor(() => expect(home.rows.find((row) => row.id === 'ramadan')?.selection).toBe('Latest'));
@@ -207,10 +314,7 @@ describe('rows of the home page in the dashboard', () => {
     finishApiMock(mock);
     const { user } = renderApp('/admin/home');
 
-    const card = await rowsCard();
-    await user.click(within(card).getByRole('button', { name: 'إضافة صف' }));
-
-    const dialog = await screen.findByRole('dialog', { name: 'إضافة صف' });
+    const dialog = await openNewSection(user);
     await user.type(within(dialog).getByLabelText(/^العنوان/), 'صف');
     const count = within(dialog).getByLabelText(/عدد العناصر/);
     await user.clear(count);
@@ -221,22 +325,54 @@ describe('rows of the home page in the dashboard', () => {
     expect(mock.history.post.filter((request) => request.url === '/admin/home/rows')).toHaveLength(0);
   });
 
-  it('reorders the rows and deletes one after asking', async () => {
+  it('switches a section off without opening it, keeping everything else about it', async () => {
     signInAs(mock, users.superAdmin);
     finishApiMock(mock);
     const { user } = renderApp('/admin/home');
 
-    const list = await screen.findByRole('list', { name: 'صفوف المحتوى' });
+    await user.click(within(await line('مختارات رمضان')).getByRole('button', { name: 'إيقاف' }));
 
-    await user.click(within(list.children[0] as HTMLElement).getByRole('button', { name: 'تحريك لأسفل' }));
-    await waitFor(() => expect(lastBody(mock, 'put', /\/admin\/home\/rows\/order$/)).toEqual({ ids: ['ramadan', 'latest-videos', 'empty', 'off'] }));
+    await waitFor(() => expect(home.rows.find((row) => row.id === 'ramadan')?.isActive).toBe(false));
+    expect(lastBody(mock, 'put', /\/admin\/home\/rows\/ramadan$/)).toMatchObject({
+      titleAr: 'مختارات رمضان',
+      selection: 'Manual',
+      style: 'Standard',
+      contentItemIds: ['content-1', 'content-9'],
+      itemCount: 12,
+      isActive: false,
+      translations: [],
+    });
+    expect(await within(await line('مختارات رمضان')).findByText('موقوفة')).toBeInTheDocument();
+  });
 
-    await user.click(within(await screen.findByRole('list', { name: 'صفوف المحتوى' })).getAllByRole('button', { name: 'حذف' })[3] as HTMLElement);
+  it('moves a section among the blocks and deletes one after asking', async () => {
+    signInAs(mock, users.superAdmin);
+    finishApiMock(mock);
+    const { user } = renderApp('/admin/home');
+
+    const list = await screen.findByRole('list', { name: LIST });
+
+    // Up from the first place among the sections is the place above the last block.
+    await user.click(within(await line('أحدث المرئيات')).getByRole('button', { name: 'تحريك لأعلى' }));
+    await waitFor(() =>
+      expect(lastBody(mock, 'put', /\/admin\/home\/layout\/order$/)).toEqual({
+        entries: [
+          ...['live', 'stations', 'content', 'learning', 'portals'].map((key) => ({ kind: 'block', key })),
+          { kind: 'section', id: 'latest-videos' },
+          { kind: 'block', key: 'community' },
+          ...['ramadan', 'empty', 'off'].map((id) => ({ kind: 'section', id })),
+        ],
+      }),
+    );
+    await waitFor(() => expect(list.children[5]).toHaveTextContent('أحدث المرئيات'));
+
+    await user.click(within(await line('صف موقوف')).getByRole('button', { name: 'حذف' }));
     const confirm = await screen.findByRole('dialog', { name: 'تأكيد الحذف' });
     await user.click(within(confirm).getByRole('button', { name: 'حذف' }));
 
     await waitFor(() => expect(home.rows.map((row) => row.id)).not.toContain('off'));
     expect(mock.history.delete.map((request) => request.url)).toEqual(['/admin/home/rows/off']);
+    await waitFor(() => expect(list.children).toHaveLength(9));
   });
 
   it('lets a viewer look without changing anything', async () => {
@@ -244,11 +380,12 @@ describe('rows of the home page in the dashboard', () => {
     finishApiMock(mock);
     renderApp('/admin/home');
 
-    const list = await screen.findByRole('list', { name: 'صفوف المحتوى' });
+    const list = await screen.findByRole('list', { name: LIST });
+    await line('صف موقوف');
 
-    expect(list.children).toHaveLength(4);
+    expect(list.children).toHaveLength(10);
     expect(within(list).queryByRole('button', { name: 'تعديل' })).not.toBeInTheDocument();
-    expect(screen.queryByRole('button', { name: 'إضافة صف' })).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'إضافة قسم' })).not.toBeInTheDocument();
   });
 });
 

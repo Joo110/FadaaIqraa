@@ -14,7 +14,8 @@
       "broadcast": "Chaînes et contenu",
       "learning": "Apprentissage",
       "community": "Questions et réponses",
-      "administration": "Administration"
+      "administration": "Administration",
+      "directory": "Pays et personnes"
     },
     "collapseSidebar": "Réduire le menu latéral",
     "expandSidebar": "Développer le menu latéral"
@@ -42,7 +43,16 @@
     "podcasts": "Podcasts",
     "podcastCategories": "Catégories de podcasts",
     "live": "Diffusions en direct",
-    "assistant": "Assistant"
+    "assistant": "Assistant",
+    "announcement": "Barre d’annonce",
+    "feedback": "Avis des visiteurs",
+    "series": "Séries",
+    "countries": "Pays",
+    "people": "Savants et présentateurs",
+    "representatives": "Représentants",
+    "editorial": "Relecture éditoriale",
+    "notifications": "Notifications",
+    "analytics": "Rapports"
   },
   "dashboard": {
     "subtitle": "Chiffres en temps réel issus de la base de données de la plateforme.",
@@ -144,7 +154,9 @@
     "linksHint": "Liens facultatifs affichés sur la page de la chaîne.",
     "website": "Site web",
     "hidesSubchannels": "Masquer une chaîne principale masque ses sous-chaînes et leur contenu aux visiteurs.",
-    "subchannels": "Sous-chaînes"
+    "subchannels": "Sous-chaînes",
+    "countryHint": "Une chaîne associée à un pays figure sur la page de ce pays.",
+    "verifiedHint": "Affiche la marque de vérification à côté du nom de la chaîne."
   },
   "categories": {
     "add": "Ajouter une catégorie",
@@ -201,7 +213,9 @@
       "media": "Médias",
       "schedule": "Dates",
       "rights": "Droits et affichage",
-      "seo": "Moteurs de recherche"
+      "seo": "Moteurs de recherche",
+      "people": "Personnes et pays",
+      "editorial": "Source et références"
     },
     "actions": {
       "submit": "Envoyer en révision",
@@ -211,8 +225,59 @@
       "archive": "Archiver",
       "restore": "Restaurer depuis les archives",
       "feature": "Mettre à la une",
-      "unfeature": "Retirer de la une"
-    }
+      "unfeature": "Retirer de la une",
+      "approve": "Approuver",
+      "requestChanges": "Demander des modifications"
+    },
+    "libraryVideo": "Fichier vidéo",
+    "libraryVideoHint": "Téléversez la vidéo depuis cet appareil ou choisissez-en une dans la médiathèque. Elle est convertie en plusieurs tailles afin d'être bien lue sur toutes les connexions.",
+    "libraryAudio": "Fichier audio",
+    "libraryAudioHint": "Téléversez l'enregistrement depuis cet appareil ou choisissez-en un dans la médiathèque.",
+    "externalMedia": "Lien vers un média hébergé ailleurs",
+    "externalMediaHint": "Uniquement si aucun fichier n'est choisi ci-dessus : une adresse YouTube ou Vimeo, un flux (.m3u8) ou un lien direct vers un fichier.",
+    "episodeOf": "Épisode {{episode}} de la saison {{season}} de",
+    "videoProcessing": "Conversion de la vidéo : {{percent}} %",
+    "videoProcessingNotice": "La vidéo de cet élément est encore en cours de conversion. Il pourra être publié dès la fin de la conversion ; cette page la suit d'elle-même.",
+    "videoFailedNotice": "La conversion de la vidéo de cet élément a échoué, il ne peut donc pas être publié. Ouvrez les détails du fichier ci-dessous pour voir la raison et la convertir à nouveau, ou choisissez un autre fichier.",
+    "countryHint": "Le pays dont il est question ou d'où cela provient. L'élément figure sur la page de ce pays.",
+    "submittedBy": "Envoyé par le représentant {{name}}.",
+    "fromRepresentative": "Du représentant {{name}}",
+    "source": "Source",
+    "sourceRepresentatives": "Envoyé par des représentants",
+    "sourceEditors": "Ajouté par la rédaction",
+    "oneRepresentative": "Seul ce qu'un représentant a envoyé est affiché.",
+    "showAll": "Tout afficher",
+    "review": {
+      "approveTitle": "Approuver cet élément",
+      "requestChangesTitle": "Renvoyer pour modifications",
+      "note": "Note",
+      "noteOptionalHint": "Facultatif. Elle est conservée dans l'historique de publication de l'élément.",
+      "noteRequiredHint": "Indiquez ce qui doit changer. L'auteur lit cette note dans l'historique de publication.",
+      "approvalNeeded": "Un relecteur doit approuver cet élément avant qu'il puisse être publié.",
+      "history": "Historique de publication",
+      "steps": {
+        "Submitted": "Soumis pour relecture",
+        "Approved": "Approuvée",
+        "ChangesRequested": "Modifications demandées",
+        "Published": "Publié",
+        "Scheduled": "Publication programmée",
+        "Unpublished": "Dépublié",
+        "Archived": "Archivé",
+        "Restored": "Restauré depuis les archives",
+        "Withdrawn": "Retiré de la relecture"
+      }
+    },
+    "sourceName": "Source",
+    "sourceNameHint": "À qui le contenu est attribué : le producteur, l'éditeur ou la chaîne d'origine.",
+    "sourceUrl": "Lien vers la source",
+    "contentWarning": "Avertissement aux spectateurs",
+    "contentWarningHint": "Affiché au-dessus de l'élément, par exemple lorsqu'il comporte des scènes qui ne conviennent pas aux enfants.",
+    "references": "Références religieuses",
+    "referencesHint": "Les versets, hadiths et livres sur lesquels repose l'élément, tels que les visiteurs les liront. Écrivez-les exactement comme ils figurent dans leurs sources.",
+    "surah": "Sourate",
+    "surahHint": "Pour une récitation, un tafsir ou une leçon portant sur une sourate. L'élément figure alors sous cette sourate sur la page Coran.",
+    "noSurah": "Aucune sourate",
+    "featuredOnly": "Mis en avant uniquement"
   },
   "media": {
     "subtitle": "Images envoyées sur la plateforme : envoyez, recherchez, remplacez et supprimez celles qui ne servent plus.",
@@ -258,7 +323,8 @@
       "HeroBanner": "Bannière principale",
       "Podcast": "Podcast",
       "PodcastEpisode": "Épisode",
-      "LiveBroadcast": "Diffusion en direct"
+      "LiveBroadcast": "Diffusion en direct",
+      "Series": "Séries"
     },
     "copyUrl": "Copier l’adresse",
     "copied": "Adresse copiée",
@@ -298,7 +364,17 @@
       "changeFile": "Changer de fichier",
       "removeFile": "Retirer le fichier",
       "noFile": "Aucun fichier sélectionné",
-      "externalFile": "Adresse externe"
+      "externalFile": "Adresse externe",
+      "missing": "Le fichier choisi n'est plus dans la médiathèque. Choisissez-en un autre.",
+      "uploading": "Téléversement : {{percent}} %",
+      "uploadHint": "Vous pouvez continuer à remplir le formulaire. Le téléversement se poursuit aussi si vous ouvrez une autre page du tableau de bord.",
+      "emptyAudio": "Aucun enregistrement choisi pour l'instant. Téléversez-en un depuis cet appareil ou déposez-le ici.",
+      "emptyVideo": "Aucune vidéo choisie pour l'instant. Téléversez-en une depuis cet appareil ou déposez-la ici.",
+      "emptyReadOnly": "Aucun fichier choisi.",
+      "processing": "La vidéo est en cours de conversion. L'élément peut être enregistré maintenant et publié une fois la conversion terminée.",
+      "failed": "La conversion de cette vidéo a échoué :",
+      "uploadOther": "Téléverser un autre fichier",
+      "details": "Détails du fichier"
     },
     "crop": {
       "title": "Recadrer l’image",
@@ -329,10 +405,75 @@
     "fileDetails": "Détails du fichier",
     "duration": "Durée",
     "fileUploaded": "Fichier téléversé",
-    "fileDeleteInUse": "Un fichier utilisé ne peut pas être supprimé. Retirez-le d’abord des épisodes qui le lisent."
+    "fileDeleteInUse": "Un fichier utilisé ne peut pas être supprimé. Retirez-le d’abord des épisodes qui le lisent.",
+    "uploads": {
+      "title": "Téléversements",
+      "titleActive": "Téléversement : {{formatted}}",
+      "waiting": "En attente de son tour",
+      "paused": "En pause à {{percent}} %",
+      "finishing": "Assemblage du fichier…",
+      "done": "Téléversé",
+      "cancelled": "Annulée",
+      "sent": "{{sent}} sur {{total}}",
+      "speed": "{{speed}} par seconde",
+      "remaining": "environ {{time}} restant",
+      "resumed": "repris là où il s'était arrêté",
+      "pause": "Mettre en pause le téléversement de {{name}}",
+      "resume": "Reprendre le téléversement de {{name}}",
+      "retry": "Réessayer le téléversement de {{name}}",
+      "cancel": "Annuler le téléversement de {{name}}",
+      "dismiss": "Retirer {{name}} de la liste",
+      "progressOf": "Progression du téléversement de {{name}}",
+      "expand": "Afficher les téléversements",
+      "collapse": "Masquer les téléversements",
+      "tooMany": "Trop de téléversements inachevés. Terminez-en un ou annulez-le, puis réessayez.",
+      "closed": "Ce téléversement a été fermé ou a expiré. Recommencez-le.",
+      "tooLarge": "Le fichier est plus volumineux que ce que le serveur accepte."
+    },
+    "video": {
+      "converting": "Conversion des vidéos",
+      "convertingCount": "Vidéos en cours de conversion : {{formatted}}. Elles apparaissent ici comme prêtes d'elles-mêmes.",
+      "statusProcessing": "Conversion {{percent}} %",
+      "statusFailed": "Échec de la conversion",
+      "statusReady": "Prête à être lue",
+      "statusOriginal": "Fichier d'origine",
+      "conversionHint": "après le téléversement, une vidéo est convertie en tailles allant jusqu'à {{height}}p",
+      "noConversionHint": "les vidéos sont conservées telles qu'elles ont été téléversées",
+      "requeued": "La vidéo a été mise en file d'attente pour la conversion",
+      "convert": "Convertir pour la diffusion en continu",
+      "convertAgain": "Convertir à nouveau",
+      "processing": "Conversion : {{percent}} %",
+      "progressLabel": "Progression de la conversion",
+      "processingHint": "La vidéo est en cours de conversion en plusieurs tailles. Vous pouvez quitter cette page ; l'opération se poursuit d'elle-même.",
+      "failed": "La conversion a échoué :",
+      "ready": "Prête à être lue dans ces tailles :",
+      "original": "Cette vidéo est conservée telle qu'elle a été téléversée et se lit dans une seule taille. La convertir permet de bien la lire aussi sur les connexions lentes.",
+      "originalNoConversion": "Cette vidéo est conservée telle qu'elle a été téléversée. La conversion est désactivée sur ce serveur.",
+      "poster": "Image d'affiche",
+      "posterHint": "L'image fixe affichée avant le début de la vidéo. Choisissez l'un des instants tirés de la vidéo.",
+      "posterChoose": "Utiliser l'image {{number}} comme affiche",
+      "tracks": "Sous-titres",
+      "noTracks": "Aucun sous-titre n'a encore été ajouté.",
+      "trackKinds": {
+        "Subtitles": "Traduction",
+        "Captions": "Sous-titres pour malentendants"
+      },
+      "trackDefault": "Affichés par défaut",
+      "trackRemove": "Supprimer les sous-titres : {{name}}",
+      "trackKind": "Type",
+      "trackLabel": "Nom dans le lecteur",
+      "trackLabelHint": "Laissé vide, le nom de la langue est utilisé.",
+      "trackDefaultField": "Afficher par défaut",
+      "trackUpload": "Téléverser un fichier de sous-titres",
+      "trackFormats": "WebVTT (.vtt) ou SubRip (.srt), jusqu'à {{size}}.",
+      "trackUnreadable": "Le fichier n'est pas un fichier de sous-titres lisible.",
+      "trackExists": "Cette vidéo a déjà des sous-titres de ce type dans cette langue. Supprimez-les d'abord.",
+      "trackLimit": "Cette vidéo a atteint le nombre maximal de fichiers de sous-titres.",
+      "trackTooLarge": "Le fichier de sous-titres dépasse {{size}}."
+    }
   },
   "home": {
-    "subtitle": "Bannières principales, ordre et programmation des sections de la page d’accueil.",
+    "subtitle": "Bannières principales, ordre de la page d’accueil et sections qui la remplissent.",
     "banners": {
       "title": "Bannières principales",
       "hint": "Les bannières apparaissent en haut de la page d’accueil dans l’ordre indiqué ici. Sans bannière affichée, l’en-tête par défaut est présenté.",
@@ -346,7 +487,27 @@
       "watchUrl": "Lien du bouton « Regarder maintenant »",
       "moreUrl": "Lien du bouton « En savoir plus »",
       "linkHint": "Un chemin du site commençant par /, ou un lien complet commençant par https. Laissez vide pour masquer le bouton.",
-      "links": "Chaîne et boutons"
+      "links": "Chaîne et boutons",
+      "layout": "Disposition",
+      "layouts": {
+        "Cinematic": "Cinéma : l’image remplit le haut de la page",
+        "Split": "Classique : texte à côté d’une image encadrée"
+      },
+      "mobileImage": "Image pour téléphones",
+      "mobileImageHint": "Une image verticale pour les écrans étroits. Sans elle, l’image principale est utilisée.",
+      "previewVideo": "Lien de la vidéo d’aperçu",
+      "previewVideoHint": "Un court extrait muet. Il n’est chargé que sur les écrans larges, après que la bannière a été affichée un instant, et jamais à l’ouverture de la page.",
+      "featured": "Ce que la bannière met en avant",
+      "featuredHint": "Associez un élément publié ou une diffusion en direct : ses informations et les boutons de favoris et « À regarder plus tard » apparaissent sur la bannière, et la bannière est masquée tant qu’il n’est pas public.",
+      "featuredNothing": "Rien : une bannière avec ses propres liens",
+      "featuredContent": "Un élément de contenu",
+      "featuredBroadcast": "Une diffusion en direct",
+      "chosen": "Élément choisi",
+      "choose": "Choisir",
+      "chooseItem": "Choisir « {{title}} »",
+      "clearItem": "Retirer l’élément choisi",
+      "broadcast": "Diffusion",
+      "itemRequired": "Choisissez l’élément que la bannière met en avant."
     },
     "schedule": {
       "title": "Programmation",
@@ -369,8 +530,6 @@
     "enable": "Activer",
     "disable": "Désactiver",
     "sections": {
-      "title": "Sections de la page d’accueil",
-      "hint": "Ordonnez les sections avec les flèches, désactivez celles qui ne doivent pas apparaître ou programmez-les. Une section qui n’a rien à montrer n’est pas affichée aux visiteurs.",
       "names": {
         "live": "En direct maintenant",
         "stations": "Chaînes",
@@ -381,35 +540,137 @@
       }
     },
     "rows": {
-      "title": "Rangées de contenu",
-      "hint": "Rangées supplémentaires affichées sous la vitrine du contenu, dans l’ordre indiqué ici. Une rangée qui n’a rien à montrer n’est pas affichée aux visiteurs, et désactiver la vitrine du contenu masque aussi ces rangées.",
-      "add": "Ajouter une rangée",
-      "edit": "Modifier la rangée",
-      "empty": "Aucune rangée pour l’instant",
-      "content": "Contenu de la rangée",
-      "selection": "Mode de remplissage de la rangée",
+      "content": "Contenu de la section",
+      "selection": "Comment la section est remplie",
       "selections": {
         "Manual": "Choisi à la main",
         "Latest": "Contenu le plus récent, automatique",
-        "Popular": "Contenu le plus vu, automatique"
+        "Popular": "Contenu le plus vu, automatique",
+        "Trending": "Tendances : les plus vus ces derniers jours",
+        "Featured": "Contenus à la une",
+        "LiveNow": "Diffusions en direct à l’antenne",
+        "UpcomingLive": "Diffusions en direct à venir",
+        "LiveReplays": "Rediffusions des directs",
+        "Podcasts": "Podcasts",
+        "PodcastEpisodes": "Derniers épisodes de podcast",
+        "Favorites": "Personnel : les favoris du membre",
+        "FollowedChannels": "Personnel : nouveautés des chaînes que suit le membre",
+        "WatchLater": "Personnel : la liste « À regarder plus tard » du membre",
+        "ContinueWatching": "Reprendre la lecture (propre au membre)",
+        "Series": "Séries et émissions",
+        "Recommended": "Recommandé pour le membre",
+        "FromCountry": "Du pays du visiteur"
       },
       "contentType": "Type de contenu",
       "allTypes": "Tous les types",
       "allStations": "Toutes les chaînes",
       "itemCount": "Nombre d’éléments",
-      "itemCountHint": "De 1 à 50. Une rangée choisie à la main affiche au plus ce nombre de ses éléments.",
-      "items": "Éléments de la rangée",
+      "itemCountHint": "De 1 à 50. Une section choisie à la main affiche au plus ce nombre de ses éléments.",
+      "items": "Éléments de la section",
       "itemsHint": "Cherchez dans le contenu publié et ajoutez ce qui doit apparaître, puis ordonnez-le avec les flèches.",
       "search": "Chercher dans le contenu publié",
       "addShort": "Ajouter",
-      "addItem": "Ajouter « {{title}} » à la rangée",
+      "addItem": "Ajouter « {{title}} » à la section",
       "added": "Ajouté",
-      "removeItem": "Retirer « {{title}} » de la rangée",
+      "removeItem": "Retirer « {{title}} » de la section",
       "noItems": "Aucun élément choisi pour l’instant",
       "notPublished": "Non publié : les visiteurs ne le voient pas",
       "shownCount": "Éléments affichés en ce moment : {{formatted}}",
-      "emptyNow": "Rien à montrer pour le moment : les visiteurs ne voient donc pas cette rangée.",
-      "activeHint": "Une rangée désactivée n’est pas affichée aux visiteurs, quelle que soit sa programmation."
+      "emptyNow": "Rien à afficher pour le moment, les visiteurs ne voient donc pas cette section.",
+      "activeHint": "Une section désactivée n’est pas affichée aux visiteurs, quelle que soit sa programmation.",
+      "style": "Style des cartes",
+      "styles": {
+        "Standard": "Cartes standard",
+        "Cinematic": "Larges images de style cinéma",
+        "Poster": "Affiches verticales",
+        "Featured": "Grandes cartes à la une",
+        "Ranked": "Liste numérotée"
+      },
+      "filters": "Restreindre la liste",
+      "allCategories": "Toutes les catégories",
+      "contentLanguage": "Langue du contenu",
+      "allLanguages": "Toutes les langues",
+      "age": "Âge du public",
+      "anyAge": "Tout le monde",
+      "children": "Enfants de tout âge",
+      "rights": "Droits",
+      "anyRights": "Tous",
+      "minDuration": "Durée minimale, en minutes",
+      "maxDuration": "Durée maximale, en minutes",
+      "durationOrder": "La durée maximale ne doit pas être inférieure à la durée minimale.",
+      "periodDays": "Jours pris en compte",
+      "periodHint": "Les vues des derniers jours déterminent l’ordre. De 1 à 90.",
+      "podcastCategory": "Catégorie des podcasts et des diffusions",
+      "personalHint": "Cette section est remplie à partir des listes de chaque membre connecté et n’est pas affichée aux visiteurs.",
+      "sectionTitle": "Rubrique"
+    },
+    "audience": {
+      "title": "Qui la voit",
+      "languages": "Langues de l’interface",
+      "languagesHint": "Laissez tout décoché pour l’afficher dans toutes les langues."
+    },
+    "layout": {
+      "title": "Ordre de la page d’accueil",
+      "hint": "Blocs et sections dans l’ordre où les visiteurs les voient. Faites glisser une ligne, ou utilisez ses flèches, pour la déplacer. Une section qui n’a rien à afficher est retirée d’elle-même de la page, tout comme une liste automatique qui répète la liste au-dessus d’elle.",
+      "block": "Bloc intégré",
+      "drag": "Faire glisser pour déplacer « {{name}} »",
+      "addSection": "Ajouter une section",
+      "editSection": "Modifier la section",
+      "addRecommended": "Ajouter les sections recommandées",
+      "recommendedHint": "Ajoute les sections que la plupart des visiteurs attendent (à la une, tendances, ajouts récents, direct, podcasts et les sections personnelles) au-dessus de tout le reste. Les sections déjà présentes sont ignorées.",
+      "recommendedAdded": "Sections ajoutées : {{formatted}}",
+      "recommendedNone": "Toutes les sections recommandées sont déjà sur la page",
+      "settings": "Paramètres de la page",
+      "maxSections": "Nombre maximal de sections affichées",
+      "maxSectionsHint": "De 1 à 40. Les sections au-delà de ce nombre sont laissées de côté ; les blocs intégrés et les sections personnelles ne sont pas comptés.",
+      "autoFeatured": "Remplir le haut de la page avec le contenu à la une tant qu’aucune bannière n’est affichée",
+      "autoFeaturedHint": "Les éléments à la une qui ont une image sont affichés comme des bannières de style cinéma. Désactivez cette option pour garder la présentation par défaut.",
+      "empty": "Aucune section pour l’instant"
+    },
+    "templates": {
+      "title": "Choisir une section",
+      "hint": "Un modèle arrive avec sa règle, son style de cartes et son titre dans toutes les langues. Tout peut être modifié ensuite.",
+      "custom": "Partir d’une section vide",
+      "add": "Ajouter",
+      "added": "Sur la page",
+      "recommended": "Recommandée",
+      "needs": {
+        "category": "Choisissez la catégorie",
+        "station": "Choisissez la chaîne",
+        "language": "Choisissez la langue",
+        "items": "Vous choisissez ses éléments après l’avoir ajoutée."
+      },
+      "groups": {
+        "discovery": "Découverte",
+        "library": "Par type de contenu",
+        "documentary": "Documentaires",
+        "audience": "Publics",
+        "seasonal": "Saisons et occasions",
+        "live": "Direct",
+        "personal": "Personnelles",
+        "custom": "À partir de vos propres données"
+      }
+    },
+    "pages": {
+      "label": "Page",
+      "names": {
+        "home": "Page d’accueil",
+        "quran": "Coran",
+        "knowledge": "Savoir islamique",
+        "hajj": "Hajj et Omra",
+        "family": "Enfants et famille",
+        "ramadan": "Ramadan"
+      }
+    },
+    "hub": {
+      "title": "Sections de la page",
+      "hint": "Une page thématique se compose de sections, comme la page d'accueil. Elle apparaît dans le menu dès que l'une de ses sections a du contenu.",
+      "ramadanHint": "La page Ramadan et ses sections ne sont affichées que lorsque la saison du Ramadan est activée dans les paramètres. Pendant la saison, ses sections figurent aussi en tête de la page d'accueil.",
+      "quranHint": "La page Coran répertorie aussi les sourates auxquelles les éléments publiés sont rattachés ainsi que les récitateurs de l'annuaire.",
+      "open": "Ouvrir la page",
+      "empty": "Cette page n'a pas encore de sections",
+      "emptyHint": "Ajoutez une section pour que la page apparaisse sur le site.",
+      "seasonSettings": "Paramètres de la saison"
     }
   },
   "academies": {
@@ -419,7 +680,8 @@
     "courseCount": "Cours",
     "openCourses": "Cours de l’académie",
     "presentation": "Affichage",
-    "visibleHint": "Une académie masquée n’apparaît pas sur le site public."
+    "visibleHint": "Une académie masquée n’apparaît pas sur le site public.",
+    "countryHint": "Une académie associée à un pays figure sur la page de ce pays."
   },
   "courses": {
     "subtitle": "Gérez les cours, leurs modules et leurs leçons, ainsi que leur publication.",
@@ -545,7 +807,9 @@
       "ContentManager": "Responsable du contenu",
       "AcademyManager": "Responsable d’académie",
       "Specialist": "Spécialiste",
-      "Member": "Membre"
+      "Member": "Membre",
+      "Representative": "Représentant",
+      "Reviewer": "Relecteur"
     },
     "groups": {
       "Dashboard": "Tableau de bord",
@@ -563,7 +827,12 @@
       "Media": "Médiathèque",
       "Podcasts": "Podcasts",
       "Live": "Diffusions en direct",
-      "Assistant": "Assistant"
+      "Assistant": "Assistant",
+      "Feedback": "Avis",
+      "Countries": "Pays",
+      "People": "Savants et présentateurs",
+      "Representatives": "Représentants",
+      "Notifications": "Notifications"
     },
     "permissionNames": {
       "dashboard_view": "Consulter les chiffres du tableau de bord",
@@ -602,7 +871,19 @@
       "live_broadcast": "Passer à l’antenne et terminer une diffusion depuis le studio",
       "live_moderate": "Modérer les commentaires en direct : supprimer, épingler, restreindre des personnes et activer ou désactiver les commentaires",
       "assistant_view": "Voir les réglages, les sources et l’utilisation de l’assistant",
-      "assistant_manage": "Gérer l’assistant : réglages, sources approuvées et indexation"
+      "assistant_manage": "Gérer l’assistant : réglages, sources approuvées et indexation",
+      "feedback_view": "Lire les avis envoyés par les visiteurs",
+      "feedback_manage": "Marquer les avis comme examinés, les archiver et les supprimer",
+      "countries_view": "Voir tous les pays, y compris ceux qui sont masqués",
+      "countries_manage": "Modifier les pages des pays : noms, couverture, introduction, annonce et visibilité",
+      "people_view": "Voir les savants et présentateurs, quel que soit leur statut",
+      "people_manage": "Ajouter, modifier, publier et supprimer des profils de savants et de présentateurs",
+      "people_verify": "Marquer un savant ou un présentateur comme vérifié",
+      "representatives_view": "Lire les candidatures et les profils des représentants",
+      "representatives_manage": "Statuer sur les candidatures, modifier les profils des représentants, attribuer des pays et suspendre",
+      "representatives_submit": "Soumettre du contenu pour relecture, dans les pays attribués",
+      "content_review": "Approuver le contenu avant publication ou le renvoyer pour modifications",
+      "notifications_send": "Envoyer une annonce à tous les membres"
     }
   },
   "settings": {
@@ -618,7 +899,10 @@
       "homepage": "Page d’accueil",
       "live": "Commentaires en direct",
       "prayer": "Heures de prière",
-      "assistant": "Assistant"
+      "assistant": "Assistant",
+      "player": "Lecteur vidéo",
+      "editorial": "Processus éditorial",
+      "season": "Saisons"
     },
     "labels": {
       "platform_website": "Adresse du site public",
@@ -654,7 +938,14 @@
       "assistant_enabled": "L’assistant répond aux visiteurs",
       "assistant_instructions": "Consignes supplémentaires suivies par l’assistant",
       "assistant_dailyLimitMember": "Questions qu’un membre peut poser chaque jour",
-      "assistant_dailyLimitGuest": "Questions qu’un visiteur peut poser chaque jour (0 ferme l’assistant aux visiteurs)"
+      "assistant_dailyLimitGuest": "Questions qu’un visiteur peut poser chaque jour (0 ferme l’assistant aux visiteurs)",
+      "homepage_maxSections": "Nombre maximal de sections affichées sur la page d’accueil",
+      "homepage_autoFeaturedHero": "Remplir le haut de la page avec le contenu à la une tant qu’aucune bannière n’est affichée",
+      "player_autoplayNext": "Lancer automatiquement l'épisode suivant à la fin d'un épisode",
+      "editorial_requireApproval": "Exiger l'approbation d'un relecteur avant la publication",
+      "season_ramadan_enabled": "La saison du Ramadan est activée",
+      "season_ramadan_startsAt": "La saison du Ramadan commence le",
+      "season_ramadan_endsAt": "La saison du Ramadan se termine le"
     },
     "localized": {
       "title": "Textes dans d’autres langues",
@@ -662,6 +953,13 @@
       "text": "Texte",
       "add": "Ajouter",
       "allAdded": "Ce texte existe déjà dans toutes les langues activées."
+    },
+    "dateError": "Saisissez une date.",
+    "maintenance": {
+      "title": "Maintenance",
+      "searchHint": "L'index de recherche suit chaque modification faite dans le tableau de bord. Ne le reconstruisez qu'après une modification directe des données dans la base.",
+      "rebuild": "Reconstruire l'index de recherche",
+      "rebuilt": "L'index de recherche a été reconstruit. Entrées : {{formatted}}"
     }
   },
   "languages": {
@@ -714,7 +1012,8 @@
       "publishAt": "Publier le",
       "scheduleHint": "L’épisode apparaît de lui-même sur le site à ce moment-là.",
       "scheduleFuture": "Choisissez un moment dans le futur"
-    }
+    },
+    "peopleHint": "Les présentateurs qui ont un profil. Le premier est affiché en premier."
   },
   "live": {
     "subtitle": "Diffusions en direct depuis la caméra du studio ou un flux externe : les programmer, les afficher sur le site, les enregistrer et transformer les enregistrements en épisodes.",
@@ -910,5 +1209,447 @@
     "outputTokens": "Jetons reçus",
     "noUsage": "Aucune question sur cette période",
     "usageHint": "Seuls des nombres sont conservés ici. Ce que les gens demandent n’est visible que d’eux seuls."
+  },
+  "announcement": {
+    "subtitle": "La ligne affichée au-dessus du menu principal du site, dans toutes les langues.",
+    "text": "Texte de l’annonce",
+    "textTitle": "Texte",
+    "appearance": "Ce que la barre affiche",
+    "showBadge": "Afficher la mention « Bêta »",
+    "showFeedback": "Afficher le bouton d’avis",
+    "dismissible": "Les visiteurs peuvent fermer l’annonce",
+    "dismissibleHint": "Un visiteur qui l’a fermée ne la revoit pas tant que vous ne le demandez pas ci-dessous.",
+    "active": "Afficher l’annonce",
+    "activeHint": "Une annonce désactivée n’est pas affichée, quelle que soit sa programmation.",
+    "showAgain": "L’afficher de nouveau aux visiteurs qui l’ont fermée",
+    "showAgainHint": "Cochez cette case lorsque le texte a changé et que tout le monde doit le lire.",
+    "preview": "Aperçu du rendu",
+    "state": "État",
+    "textHint": "Une phrase courte se lit mieux. Un texte de plus de deux lignes est coupé, puis affiché en entier lorsqu’on appuie dessus."
+  },
+  "feedback": {
+    "subtitle": "Ce que les visiteurs et les membres ont écrit avec le bouton d’avis.",
+    "message": "Message",
+    "from": "De",
+    "visitor": "Visiteur",
+    "page": "Page",
+    "received": "Reçu",
+    "statuses": {
+      "New": "Nouvelle",
+      "Reviewed": "Examiné",
+      "Archived": "Archivé"
+    },
+    "markReviewed": "Marquer comme examiné",
+    "markNew": "Marquer comme nouveau",
+    "archive": "Archiver",
+    "search": "Rechercher dans les messages et les adresses",
+    "empty": "Aucun avis pour l’instant",
+    "counts": "Nouveaux : {{new}} · Examinés : {{reviewed}} · Archivés : {{archived}}"
+  },
+  "series": {
+    "subtitle": "Séries, documentaires en plusieurs parties et émissions : leurs saisons et les épisodes de chacune.",
+    "add": "Ajouter une série",
+    "addSubtitle": "Décrivez d'abord la série. Après l'enregistrement, vous ajouterez ses saisons et ses épisodes.",
+    "edit": "Modifier la série",
+    "backToList": "Retour aux séries",
+    "backToSeries": "Retour aux séries",
+    "empty": "Aucune série pour l'instant",
+    "emptyHint": "Ajoutez la première série, puis répartissez ses épisodes en saisons.",
+    "deleteBody": "Supprimer la série « {{name}} » ? Ses épisodes restent dans la bibliothèque de contenus, sans série.",
+    "draftNotice": "Une nouvelle série est enregistrée comme brouillon. Les visiteurs la voient après sa publication.",
+    "kind": "Type",
+    "types": {
+      "Series": "Séries",
+      "Documentary": "Série documentaire",
+      "Program": "Émission"
+    },
+    "releaseYear": "Année de sortie",
+    "yearRange": "Saisissez une année entre {{from}} et {{to}}.",
+    "sections": {
+      "basics": "La série",
+      "pictures": "Images et bande-annonce",
+      "presentation": "Présentation"
+    },
+    "poster": "Affiche verticale",
+    "posterHint": "Affichée sur les cartes et à côté du titre. Un format de deux de large pour trois de haut convient le mieux.",
+    "backdrop": "Image d'arrière-plan large",
+    "backdropHint": "Occupe le haut de la page de la série. Une image large sans texte convient le mieux.",
+    "trailer": "Bande-annonce",
+    "trailerHint": "Un lien vers une courte vidéo qui présente la série : YouTube, Vimeo, un flux ou un fichier.",
+    "featuredHint": "Les séries mises en avant viennent en premier dans les sections de la page d'accueil qui listent des séries.",
+    "seasons": {
+      "heading": "Saisons",
+      "hint": "Les épisodes sont des éléments de la bibliothèque de contenus. Ils reçoivent ici leur saison et leur ordre ; la publication d'un épisode se fait sur sa propre page.",
+      "none": "Cette série n'a pas encore de saison. Ajoutez-en une pour lui donner des épisodes.",
+      "add": "Ajouter une saison",
+      "edit": "Modifier la saison",
+      "editNamed": "Modifier la saison {{number}}",
+      "removeNamed": "Supprimer la saison {{number}}",
+      "removeBody": "Supprimer la saison {{number}} ? Seule une saison sans épisode peut être supprimée.",
+      "name": "Saison {{number}}",
+      "number": "Numéro de saison",
+      "numberInvalid": "Saisissez un nombre entier entre 1 et {{max}}.",
+      "numberTaken": "La série a déjà une saison portant ce numéro.",
+      "title": "Nom de la saison",
+      "titleHint": "Facultatif, par exemple « La période mecquoise »."
+    },
+    "episodes": {
+      "heading": "Épisodes",
+      "count": "Épisodes : {{formatted}}",
+      "publishedOf": "{{published}} publiés sur {{total}}",
+      "empty": "Cette saison n'a pas encore d'épisode.",
+      "addExisting": "Ajouter depuis la bibliothèque de contenus",
+      "addNew": "Créer un nouvel épisode",
+      "pickTitle": "Ajouter un épisode depuis la bibliothèque de contenus",
+      "addThis": "Ajouter comme épisode",
+      "alreadyHere": "Déjà un épisode de cette série",
+      "inOther": "Un épisode d'une autre série :",
+      "moveUp": "Déplacer « {{name}} » d'une place vers le début",
+      "moveDown": "Déplacer « {{name}} » d'une place vers la fin",
+      "moveTo": "Saison de « {{name}} »",
+      "remove": "Retirer « {{name}} » de la série",
+      "videoProcessing": "Conversion de la vidéo",
+      "newNotice": "Après l'enregistrement, cet élément devient le dernier épisode de la saison {{number}} de",
+      "pickDone": "Terminé"
+    }
+  },
+  "countries": {
+    "subtitle": "Chaque pays a une page sur le site. Choisissez ceux qui sont affichés et mis en avant, et rédigez le texte de leurs pages.",
+    "add": "Ajouter un territoire",
+    "edit": "Modifier le pays",
+    "searchLabel": "Rechercher par nom ou code",
+    "continent": "Continent",
+    "usage": "Utilisé par",
+    "unused": "Rien pour l'instant",
+    "counts": {
+      "content": "Éléments : {{formatted}}",
+      "channels": "Chaînes : {{formatted}}",
+      "people": "Profils : {{formatted}}",
+      "representatives": "Représentants : {{formatted}}"
+    },
+    "featuredOnly": "Mis en avant uniquement",
+    "feature": "Mettre à la une",
+    "unfeature": "Ne plus mettre en avant",
+    "openPage": "Ouvrir la page du pays",
+    "code": "Code du pays",
+    "codeHint": "Deux lettres latines, comme dans la norme ISO 3166-1. Il ne pourra plus être modifié.",
+    "codeFixed": "Le code ne peut pas être modifié : des contenus et des profils s'y réfèrent.",
+    "slugHint": "La fin de l'adresse de la page. Laissée vide, elle est formée à partir du nom anglais.",
+    "intro": "Introduction",
+    "announcement": "Annonce",
+    "introAr": "Introduction en arabe",
+    "announcementAr": "Annonce en arabe",
+    "announcementHint": "Un court avis affiché en haut de la page du pays. Laissez-le vide s'il n'y a rien à annoncer.",
+    "translationsHint": "Le nom, l'introduction et l'annonce dans d'autres langues. Le nom anglais est obligatoire. Une langue sans nom propre affiche le nom que le navigateur du visiteur connaît pour ce pays.",
+    "englishNameRequired": "Saisissez le nom anglais du pays dans l'onglet Anglais.",
+    "visibleHint": "Un pays masqué n'a pas de page et n'est proposé dans aucune liste.",
+    "featuredHint": "Les pays mis en avant viennent en premier et sont affichés avec leur image de couverture.",
+    "orderHint": "Les plus petits nombres viennent en premier parmi les pays mis en avant.",
+    "inUseNotice": "Des contenus, des chaînes, des profils ou des représentants se réfèrent à ce pays ; il peut donc être masqué mais pas supprimé.",
+    "sections": {
+      "identity": "Identité",
+      "page": "Page",
+      "publishing": "Affichage"
+    }
+  },
+  "people": {
+    "subtitle": "Les savants, récitateurs, enseignants, présentateurs et invités nommés dans les contenus. Seule l'administration décide qui porte le badge de vérification.",
+    "add": "Ajouter un profil",
+    "edit": "Modifier le profil",
+    "searchLabel": "Rechercher par nom ou spécialité",
+    "kind": "Type",
+    "published": "Publié",
+    "unpublished": "Non publié",
+    "publishedHint": "Un profil non publié est conservé dans le tableau de bord et n'est pas affiché sur le site.",
+    "featuredHint": "Les profils mis en avant viennent en premier dans l'annuaire.",
+    "verification": "Vérification",
+    "notVerified": "Non vérifié",
+    "verify": "Vérifier",
+    "unverify": "Retirer la vérification",
+    "verifyConfirm": "Marquer « {{name}} » comme vérifié ? Le badge indique aux visiteurs que l'administration a confirmé l'identité de cette personne.",
+    "unverifyConfirm": "Retirer le badge de vérification de « {{name}} » ?",
+    "verifyHint": "La vérification est une décision distincte : enregistrer un profil ne le vérifie jamais. Utilisez l'action du badge sur une ligne.",
+    "verifyRestricted": "Seuls les administrateurs disposant de l'autorisation de vérification peuvent attribuer ou retirer le badge de vérification.",
+    "verificationNotice": "Le badge de vérification ne se règle pas ici. Un administrateur autorisé l'attribue depuis la liste.",
+    "openProfile": "Ouvrir le profil public",
+    "contentCount": "Éléments",
+    "followerCount": "Abonnés",
+    "bioAr": "Biographie en arabe",
+    "languages": "Langues parlées",
+    "photo": "Photo",
+    "slugHint": "La fin de l'adresse du profil. Laissée vide, elle est formée à partir du nom.",
+    "sections": {
+      "identity": "Profil",
+      "publishing": "Affichage"
+    },
+    "picker": {
+      "search": "Saisissez un nom pour ajouter un profil",
+      "full": "Pas plus de {{max}} profils ne peuvent être nommés",
+      "failed": "La recherche n'a pas fonctionné. Réessayez.",
+      "none": "Aucun profil ne correspond. Ajoutez-le d'abord dans « Savants et présentateurs ».",
+      "results": "Profils correspondants",
+      "legend": "Savants et présentateurs",
+      "hint": "Les personnes qui apparaissent dans cet élément. La première est affichée en premier."
+    }
+  },
+  "representatives": {
+    "subtitle": "Les candidatures pour représenter Fadaa Iqraa, et les représentants eux-mêmes. Un représentant n'écrit que pour ses pays ; la publication reste du ressort de l'administration.",
+    "tabs": {
+      "applications": "Candidatures",
+      "representatives": "Représentants"
+    },
+    "reviewQueue": "Soumissions en attente d'examen",
+    "appoint": "Nommer un représentant",
+    "edit": "Modifier le représentant",
+    "applicant": "Candidat",
+    "representative": "Représentant",
+    "submittedOn": "Envoyée le",
+    "searchApplications": "Rechercher par nom, e-mail ou ville",
+    "searchRepresentatives": "Rechercher par nom, e-mail ou fonction",
+    "noApplications": "Aucune candidature pour l'instant",
+    "noRepresentatives": "Aucun représentant pour l'instant",
+    "reviewApplication": "Examiner la candidature",
+    "applicationStatus": {
+      "Pending": "En attente",
+      "UnderReview": "En cours d’examen",
+      "Approved": "Approuvée",
+      "Rejected": "Rejetée",
+      "Suspended": "Suspendue"
+    },
+    "status": {
+      "Active": "Active",
+      "Suspended": "Suspendue"
+    },
+    "submissions": "Soumissions",
+    "pendingCount": "En cours d'examen : {{formatted}}",
+    "publishedCount": "Publiées : {{formatted}}",
+    "alsoCovers": "Couvre aussi",
+    "countryCount": "Pays : {{formatted}}",
+    "openProfile": "Ouvrir le profil public",
+    "openSubmissions": "Ouvrir ce que ce représentant a envoyé",
+    "suspend": "Suspendre",
+    "reinstate": "Rétablir",
+    "remove": "Retirer le représentant",
+    "suspendConfirm": "Suspendre « {{name}} » ? Le profil public est masqué et le compte ne peut plus envoyer de contenu tant qu'il n'est pas rétabli.",
+    "reinstateConfirm": "Rétablir « {{name}} » ? Le profil public est de nouveau affiché et le compte peut envoyer du contenu.",
+    "removeConfirm": "Retirer « {{name}} » des représentants ? Le compte conserve son adhésion, et ce qui a déjà été publié reste publié.",
+    "application": {
+      "title": "Candidature de {{name}}",
+      "submittedAt": "Envoyée le {{date}}",
+      "privacy": "Ces informations sont privées. Rien n'en est affiché sur une page publique ; le profil public est rédigé séparément après l'approbation.",
+      "account": "Compte",
+      "accountEmail": "E-mail du compte",
+      "contactEmail": "E-mail de contact",
+      "motivation": "Pourquoi cette personne souhaite représenter Fadaa Iqraa",
+      "background": "Parcours professionnel",
+      "experience": "Expérience pertinente",
+      "contribution": "Contribution proposée",
+      "documents": "Documents justificatifs",
+      "reviewNote": "Note de l'examinateur",
+      "reviewedAt": "Décision prise le",
+      "startReview": "Commencer l'examen",
+      "approve": "Approuver…",
+      "reject": "Refuser…",
+      "approveTitle": "Approuver la candidature",
+      "approveHint": "L'approbation crée le profil de représentant et donne au compte le rôle limité de représentant : il peut envoyer du contenu pour les pays ci-dessous, et rien d'autre dans le tableau de bord.",
+      "rejectTitle": "Refuser la candidature",
+      "note": "Note interne",
+      "noteHint": "Conservée avec la candidature pour l'administration. Le candidat ne la voit pas.",
+      "confirmApprove": "Approuver et nommer",
+      "confirmReject": "Refuser la candidature"
+    },
+    "sections": {
+      "account": "Compte",
+      "profile": "Profil public",
+      "publishing": "Contact et affichage"
+    },
+    "form": {
+      "userEmail": "E-mail du compte du membre",
+      "userEmailHint": "Le membre doit déjà avoir un compte sur la plateforme.",
+      "roleNotice": "Le compte reçoit le rôle limité de représentant. Il ne reçoit pas les autorisations d'administrateur.",
+      "displayName": "Nom public",
+      "roleTitle": "Fonction ou titre",
+      "roleTitleHint": "Par exemple : Représentant de Fadaa Iqraa en Indonésie.",
+      "homeCountry": "Pays d'origine",
+      "countries": "Pays couverts",
+      "countriesHint": "Le représentant ne peut envoyer du contenu que pour ces pays. Le pays d'origine est toujours inclus.",
+      "addCountry": "Ajouter un pays…",
+      "slugHint": "La fin de l'adresse du profil. Laissée vide, elle est formée à partir du nom public.",
+      "bio": "Biographie",
+      "expertise": "Domaines d'expertise",
+      "responsibilities": "Responsabilités",
+      "languages": "Langues parlées",
+      "photo": "Photo",
+      "publicContact": "Contact public",
+      "publicContactHint": "Une adresse e-mail ou un lien destiné au public. Jamais les coordonnées privées de la candidature.",
+      "showContact": "Afficher le contact sur le profil public",
+      "showContactHint": "Uniquement avec l'accord du représentant.",
+      "contactHidden": "Le contact est conservé pour l'administration et n'est pas affiché sur le profil public.",
+      "verifiedHint": "Affiche la marque de vérification à côté du nom du représentant."
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "subtitle": "Envoyez une annonce à tous les membres et vérifiez que les notifications sont bien distribuées.",
+    "delivery": "Distribution",
+    "workerOffWarning": "Le traitement en arrière-plan est désactivé sur cette installation : les notifications sont mises en file d'attente mais ne sont pas distribuées. Activez le paramètre Jobs:Enabled du serveur.",
+    "worker": "Traitement en arrière-plan",
+    "workerOn": "En cours d'exécution",
+    "workerOff": "Désactivée",
+    "email": "E-mail",
+    "emailOn": "Configurée",
+    "emailOff": "Non configuré : les notifications restent à l'intérieur du site",
+    "sentLastDay": "Notifications des dernières 24 heures",
+    "waiting": "Distributions en attente",
+    "failed": "Distributions en échec",
+    "announce": "Envoyer une annonce",
+    "announceHint": "L'annonce parvient au centre de notifications de chaque membre actif qui n'a pas désactivé les annonces. Une fois envoyée, elle ne peut pas être retirée.",
+    "announcementTitle": "Titre",
+    "announcementBody": "Texte",
+    "announcementLink": "Lien",
+    "announcementLinkHint": "Facultatif. Une page de ce site, commençant par une barre oblique, par exemple /live.",
+    "linkInvalid": "Saisissez une page de ce site, commençant par une barre oblique.",
+    "send": "Envoyer à tous les membres",
+    "queued": "L'annonce est en route. Membres qui la recevront : {{formatted}}",
+    "history": "Dernières annonces",
+    "historyEmpty": "Aucune annonce n'a encore été envoyée",
+    "sentAt": "Envoyée",
+    "recipients": "Destinataires",
+    "jobStatus": {
+      "Queued": "En attente",
+      "Running": "En cours de distribution",
+      "Succeeded": "Distribuée",
+      "Failed": "En échec"
+    }
+  },
+  "editorial": {
+    "subtitle": "Ce qui attend une relecture, ce qui est approuvé et reste à publier, et ce qui est mis en avant.",
+    "summary": "Vue d'ensemble éditoriale",
+    "counts": {
+      "inReview": "En attente d'examen",
+      "approved": "Approuvé, pas encore publié",
+      "scheduled": "Programmée",
+      "drafts": "Brouillons",
+      "featured": "À la une"
+    },
+    "approvalOn": "L'approbation d'un relecteur est requise avant la publication d'un élément.",
+    "approvalOff": "L'approbation d'un relecteur n'est pas requise avant la publication d'un élément.",
+    "changeSetting": "Modifier ce paramètre",
+    "queue": "En attente d'examen",
+    "queueEmpty": "Rien n'attend de relecture",
+    "approvedQueue": "Approuvé et en attente de publication",
+    "approvedEmpty": "Rien d'approuvé n'attend d'être publié"
+  },
+  "analytics": {
+    "subtitle": "Des chiffres comptés à partir de ce qui est enregistré sur la plateforme, pour la période de votre choix.",
+    "period": {
+      "label": "Période",
+      "week": "7 derniers jours",
+      "month": "30 derniers jours",
+      "quarter": "90 derniers jours",
+      "year": "365 derniers jours",
+      "custom": "Choisir les jours",
+      "from": "De",
+      "to": "Au",
+      "apply": "Afficher",
+      "reversed": "La période se termine avant de commencer.",
+      "tooLong": "Une période couvre au plus 366 jours.",
+      "shown": "Du {{from}} au {{to}}"
+    },
+    "members": {
+      "title": "Membres",
+      "active": "Actifs pendant la période",
+      "new": "Inscrits pendant la période"
+    },
+    "views": {
+      "title": "Vues pendant la période",
+      "allTime": "Total des vues comptées"
+    },
+    "watch": {
+      "title": "Temps de visionnage pendant la période",
+      "hint": "Compté par le lecteur vidéo de la plateforme. L'audio, les vidéos intégrées depuis d'autres sites, les podcasts et les diffusions en direct ne sont pas inclus."
+    },
+    "library": {
+      "title": "Vidéos publiées",
+      "documentaries": "Documentaires",
+      "series": "Séries",
+      "channels": "Chaînes",
+      "podcasts": "Podcasts"
+    },
+    "live": {
+      "title": "En train de regarder le direct",
+      "onAir": "Diffusions à l'antenne"
+    },
+    "charts": {
+      "views": "Vues par jour",
+      "registrations": "Nouveaux membres par jour",
+      "summary": "{{total}} au total. Jour le plus élevé : {{peak}} le {{day}}.",
+      "none": "Rien n'a été compté pendant cette période.",
+      "table": "Afficher les chiffres sous forme de tableau",
+      "day": "Jour",
+      "count": "Nombre"
+    },
+    "top": {
+      "content": "Les plus vus pendant la période",
+      "contentEmpty": "Rien n'a été vu pendant cette période.",
+      "channels": "Chaînes les plus suivies",
+      "channelsEmpty": "Aucune chaîne n'a encore d'abonnés ni de vues."
+    },
+    "columns": {
+      "views": "Vues",
+      "watchTime": "Temps de visionnage",
+      "followers": "Abonnés",
+      "items": "Éléments publiés",
+      "members": "Membres",
+      "country": "Pays",
+      "language": "Langue"
+    },
+    "countries": {
+      "title": "Pays les plus actifs",
+      "hint": "Selon le pays dont traite un élément et le pays que les membres ont choisi dans leur profil.",
+      "empty": "Aucun élément ni membre n'est encore rattaché à un pays."
+    },
+    "languages": {
+      "title": "Langues",
+      "hint": "Selon la langue des éléments et la langue choisie par les membres.",
+      "empty": "Rien n'est encore publié."
+    },
+    "media": {
+      "title": "Téléversements et traitement",
+      "ready": "Vidéos prêtes",
+      "processing": "En cours de traitement",
+      "failed": "Traitement échoué",
+      "openUploads": "Téléversements en cours",
+      "waitingJobs": "Tâches en attente",
+      "failedJobs": "Tâches en échec",
+      "empty": "Aucune vidéo n'a encore été téléversée."
+    },
+    "applications": {
+      "title": "Candidatures de représentants",
+      "new": "Reçues pendant la période",
+      "empty": "Aucune candidature n'a encore été reçue."
+    }
+  },
+  "errorCodes": {
+    "episode_in_other_series": "Cet élément appartient déjà à une autre série. Retirez-le d'abord de celle-ci.",
+    "first_part_required": "La première partie du fichier doit arriver avant les autres. Recommencez le téléversement.",
+    "live_camera_status": "Une diffusion par caméra se lance et s'arrête depuis le studio.",
+    "live_external_source": "La diffusion affiche un flux externe. Basculez d'abord sa source sur la caméra.",
+    "live_no_recording": "La diffusion n'a pas d'enregistrement terminé.",
+    "live_not_on_air": "La diffusion n'est pas à l'antenne.",
+    "live_restart_required": "Le serveur ne conserve plus cette session. Relancez le flux.",
+    "live_session_replaced": "La diffusion se poursuit depuis une autre fenêtre ou un autre appareil.",
+    "live_source_on_air": "La diffusion est à l'antenne. Utilisez le sélecteur de source pour changer sa source.",
+    "media_not_replaceable": "Les fichiers audio et vidéo ne peuvent pas être remplacés. Téléversez le nouveau fichier et choisissez-le à la place.",
+    "media_not_video": "Seule une vidéo peut être préparée pour la diffusion en continu.",
+    "processing_disabled": "La conversion vidéo est désactivée sur ce serveur.",
+    "processing_running": "La vidéo est déjà en cours de préparation.",
+    "season_not_empty": "La saison contient encore des épisodes. Déplacez-les ou retirez-les d'abord.",
+    "too_many_tracks": "La vidéo a atteint le nombre de fichiers de sous-titres qu'elle peut porter.",
+    "too_many_uploads": "Trop de téléversements sont ouverts. Terminez-en un ou annulez-le d'abord.",
+    "track_exists": "La vidéo a déjà ce type de texte dans cette langue. Retirez-le d'abord.",
+    "upload_busy": "Le fichier est en cours d'assemblage. Réessayez dans un instant.",
+    "upload_closed": "Le téléversement n'est plus ouvert. Recommencez-le.",
+    "upload_not_assembled": "Le fichier n'a pas pu être assemblé. Essayez de terminer à nouveau le téléversement."
   }
 }

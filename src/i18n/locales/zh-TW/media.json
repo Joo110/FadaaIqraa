@@ -34,7 +34,8 @@
     "endedBody": "沒有可用的重播。",
     "recordingTitle": "直播重播",
     "openEpisode": "開啟節目單集",
-    "noBroadcasts": "目前沒有已排定的直播"
+    "noBroadcasts": "目前沒有已排定的直播",
+    "backToLive": "回到直播"
   },
   "events": {
     "title": "活動",
@@ -51,7 +52,49 @@
     "unavailableTitle": "媒體無法使用",
     "unavailableBody": "尚未為此內容新增播放來源。",
     "errorBody": "無法在瀏覽器中播放此來源。",
-    "openSource": "開啟來源"
+    "openSource": "開啟來源",
+    "videoTitle": "影片播放器：{{title}}",
+    "loading": "正在載入影片…",
+    "replay": "重新觀看",
+    "back": "倒退 {{seconds}} 秒",
+    "forward": "快轉 {{seconds}} 秒",
+    "volume": "音量",
+    "timeOf": "{{current}} / {{total}}",
+    "captions": "字幕",
+    "captionsOff": "關閉",
+    "settings": "設定",
+    "speedNormal": "正常",
+    "quality": "畫質",
+    "qualityAuto": "自動",
+    "qualityAutoNow": "自動（{{quality}}）",
+    "audio": "音訊語言",
+    "autoplayNext": "自動播放下一集",
+    "pictureInPicture": "子母畫面",
+    "theatre": "寬螢幕檢視",
+    "fullscreen": "全螢幕",
+    "exitFullscreen": "退出全螢幕",
+    "previousEpisode": "上一集",
+    "nextEpisode": "下一集",
+    "resumed": "續播位置：",
+    "startOver": "從頭開始",
+    "upNext": "接下來播放",
+    "nextIn": "{{seconds}} 後開始",
+    "playNext": "立即播放",
+    "stoppedTitle": "影片已停止",
+    "stoppedBody": "連線已中斷或影片無法播放。請再試一次，以便從停止處繼續。",
+    "shortcuts": {
+      "title": "鍵盤快速鍵",
+      "playPause": "播放或暫停",
+      "seek": "倒退或快轉 {{seconds}} 秒",
+      "volume": "調高或調低音量",
+      "mute": "開啟或關閉聲音",
+      "fullscreen": "全螢幕",
+      "theatre": "寬螢幕檢視",
+      "captions": "開啟或關閉字幕",
+      "jump": "跳到影片的十分之一處",
+      "speed": "減速或加速",
+      "episodes": "下一集或上一集"
+    }
   },
   "content": {
     "searchLabel": "在內容中搜尋",
@@ -72,7 +115,16 @@
     "openFile": "開啟檔案",
     "fileUnavailable": "尚未為此項目新增檔案。",
     "latestByType": "最新內容",
-    "featured": "精選內容"
+    "featured": "精選內容",
+    "activeFilters": "由您開啟的連結設定的篩選條件",
+    "onlyStation": "頻道：{{name}}",
+    "people": "出場",
+    "submittedBy": "製作",
+    "warning": "提示",
+    "sourcesTitle": "來源與參考",
+    "references": "參考資料",
+    "source": "來源",
+    "surah": "《{{name}}》章"
   },
   "podcasts": {
     "title": "Podcast 節目",
@@ -177,5 +229,43 @@
       "replyMissing": "您回覆的留言已不存在。"
     },
     "notStarted": "直播開始後開放留言。"
+  },
+  "discover": {
+    "title": "探索",
+    "subtitle": "所有目錄集中在一處：選擇類型、分類或語言。"
+  },
+  "series": {
+    "title": "系列和節目",
+    "subtitle": "可以一集一集追看的系列、紀錄片和節目。",
+    "searchLabel": "搜尋系列",
+    "kindLabel": "類型",
+    "allKinds": "所有類型",
+    "types": {
+      "Series": "系列",
+      "Documentary": "紀錄片系列",
+      "Program": "節目"
+    },
+    "empty": "還沒有已發布的系列",
+    "emptyHint": "系列從管理後台發布後會立即顯示在這裡。",
+    "seasonsCount": "季數：{{formatted}}",
+    "episodesCount": "單集：{{formatted}}",
+    "episodes": "單集",
+    "season": "季",
+    "seasonNumber": "第 {{number}} 季",
+    "seasonEpisodes": "第 {{number}} 季的單集",
+    "episodeLabel": "第 {{season}} 季第 {{episode}} 集",
+    "watchFirst": "觀看第一集",
+    "continueEpisode": "繼續：第 {{season}} 季第 {{episode}} 集",
+    "nextEpisode": "下一集：第 {{season}} 季第 {{episode}} 集",
+    "previousEpisode": "上一集",
+    "nextEpisodeShort": "下一集",
+    "nowPlaying": "正在播放",
+    "watched": "已觀看",
+    "noEpisodes": "這一季還沒有已發布的單集",
+    "noEpisodesHint": "單集發布後會顯示在這裡。",
+    "about": "關於該系列",
+    "similar": "相似系列",
+    "trailer": "預告片",
+    "trailerOf": "預告片：{{title}}"
   }
 }

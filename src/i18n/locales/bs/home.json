@@ -63,6 +63,38 @@
     "next": "Sljedeći baner",
     "pause": "Pauziraj automatsku izmjenu",
     "play": "Nastavi automatsku izmjenu",
-    "more": "Saznajte više"
+    "more": "Saznajte više",
+    "choose": "Odaberite baner"
+  },
+  "sections": {
+    "rank": "Broj {{formatted}}",
+    "more": "Prikaži još odjeljaka"
+  },
+  "country": {
+    "title": "Iz države: {{country}}",
+    "open": "Otvori stranicu države",
+    "empty": "Za ovu državu još ništa nije objavljeno: {{country}}"
+  },
+  "recommended": {
+    "reasons": {
+      "followedPerson": "Od učenjaka kojeg pratite",
+      "followedChannel": "Zato što pratite: {{subject}}",
+      "followedChannelPlain": "S kanala koji pratite",
+      "series": "Iz serije koju gledate",
+      "interest": "Zato što ste odabrali: {{subject}}",
+      "interestPlain": "Iz teme koju ste odabrali",
+      "history": "Zato što gledate: {{subject}}",
+      "historyPlain": "Slično onome što ste gledali",
+      "country": "Iz države: {{country}}",
+      "countryPlain": "Iz vaše zemlje",
+      "popular": "Popularno na Fadaa Iqraa"
+    }
+  },
+  "season": {
+    "ramadan": {
+      "title": "Ramazan mubarek olsun",
+      "body": "Emisije i serije odabrane za mubarek mjesec.",
+      "open": "Stranica Ramazan"
+    }
   }
 }

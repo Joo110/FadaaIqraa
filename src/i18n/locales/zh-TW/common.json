@@ -24,7 +24,8 @@
     "show": "顯示",
     "hide": "隱藏",
     "open": "開啟",
-    "backHome": "返回首頁"
+    "backHome": "返回首頁",
+    "removeNamed": "移除 {{name}}"
   },
   "state": {
     "loading": "載入中…",
@@ -114,7 +115,24 @@
     "assistant_disabled": "助理目前無法使用。",
     "assistant_sign_in_required": "登入後即可使用助理。",
     "assistant_daily_limit": "您已達到今天的提問次數。請明天再來。",
-    "knowledge_duplicate": "已存在文字完全相同的來源。"
+    "knowledge_duplicate": "已存在文字完全相同的來源。",
+    "watch_later_limit_reached": "您的「稍後觀看」清單已滿。請先移除一些項目。",
+    "too_many_rows": "首頁的區塊數量已達上限。請先刪除一個再新增。",
+    "already_representative": "此帳號已經是 Fadaa Iqraa 的代表。",
+    "application_open": "已有一份申請正在等待答覆。",
+    "not_representative": "此功能僅供 Fadaa Iqraa 的代表使用。",
+    "representative_suspended": "該代表的工作已暫停，目前無法變更任何內容。",
+    "country_not_assigned": "該國家不在指派給這位代表的國家之列。",
+    "submission_locked": "只有草稿可以變更。請先將投稿從審核中撤回。",
+    "submission_not_in_review": "只有等待審核的投稿才能撤回。",
+    "country_in_use": "無法刪除該國家，因為有內容、頻道、個人檔案或代表正在使用它。請改為隱藏。",
+    "representative_role_missing": "伺服器上缺少代表角色。請聯絡技術管理員。",
+    "playlist_limit_reached": "播放清單數量已達上限。請先刪除一個。",
+    "playlist_full": "此播放清單已滿。請先移除一些項目。",
+    "playlist_name_taken": "您已有同名的播放清單。",
+    "broadcast_not_upcoming": "只能為尚未開始的直播設定提醒。",
+    "reminder_limit_reached": "提醒數量已達上限。",
+    "approval_required": "此項目須經審核人核准後才能發布。"
   },
   "validation": {
     "required": "此欄位為必填",
@@ -143,7 +161,10 @@
     "serverDuplicate": "同一個項目出現了多次。",
     "link": "請輸入以 / 開頭的路徑，或以 http 或 https 開頭的完整連結",
     "streamUrl": "請使用 HLS（.m3u8）、YouTube 或 Vimeo 連結，或媒體檔案的直接連結。",
-    "mediaRequired": "發布前請新增錄音或錄影，或其連結。"
+    "mediaRequired": "發布前請新增錄音或錄影，或其連結。",
+    "countryCode": "請輸入國家的兩位字母代碼，例如 EG",
+    "serverTaken": "此值已被使用。請選擇其他值。",
+    "serverFixed": "此值儲存後無法變更。"
   },
   "fields": {
     "name": "名稱",
@@ -200,7 +221,11 @@
     "logo": "標誌",
     "coverImage": "封面圖片",
     "thumbnail": "縮圖",
-    "avatar": "大頭貼"
+    "avatar": "大頭貼",
+    "duration": "長度",
+    "noCountry": "無國家",
+    "city": "城市",
+    "verified": "已驗證"
   },
   "enums": {
     "contentType": {
@@ -217,7 +242,8 @@
       "Draft": "草稿",
       "InReview": "審核中",
       "Published": "已發布",
-      "Archived": "已封存"
+      "Archived": "已封存",
+      "Approved": "已核准"
     },
     "rightsType": {
       "OriginalProduction": "原創製作",
@@ -259,6 +285,22 @@
       "Draft": "草稿",
       "Published": "已發布",
       "Archived": "已封存"
+    },
+    "personType": {
+      "Scholar": "學者",
+      "Reciter": "誦讀者",
+      "Teacher": "教師",
+      "Presenter": "主持人",
+      "Guest": "來賓"
+    },
+    "continent": {
+      "Africa": "非洲",
+      "Asia": "亞洲",
+      "Europe": "歐洲",
+      "NorthAmerica": "北美洲",
+      "SouthAmerica": "南美洲",
+      "Oceania": "大洋洲",
+      "Antarctica": "南極洲"
     }
   },
   "pagination": {
@@ -318,7 +360,76 @@
     "questions": "問與答",
     "emptyTitle": "找不到符合的結果",
     "emptyBody": "請試試其他字詞或較短的詞句。",
-    "startTitle": "在平台內搜尋"
+    "startTitle": "在平台內搜尋",
+    "suggestions": "搜尋建議",
+    "recent": "最近搜尋",
+    "trending": "熱門搜尋",
+    "searchFor": "搜尋「{{query}}」",
+    "clearRecent": "清除最近搜尋",
+    "forget": "從最近搜尋中移除「{{query}}」",
+    "kinds": {
+      "Content": "項目",
+      "Series": "系列",
+      "Podcast": "Podcast 節目",
+      "Station": "頻道",
+      "Person": "學者或主持人",
+      "Country": "國家",
+      "Course": "課程",
+      "Category": "主題",
+      "Broadcast": "直播"
+    },
+    "broadcasts": "直播",
+    "allBroadcasts": "全部直播",
+    "series": "系列",
+    "categories": "主題",
+    "more": "顯示更多",
+    "corrected": "正在顯示「{{query}}」的結果。",
+    "searchInstead": "改為搜尋「{{query}}」",
+    "filters": {
+      "scope": "搜尋範圍",
+      "type": "項目類型",
+      "allTypes": "全部類型",
+      "duration": "長度",
+      "anyDuration": "任意長度",
+      "period": "已發布",
+      "anyTime": "任意時間",
+      "quality": "影片畫質",
+      "anyQuality": "任意畫質",
+      "language": "語言",
+      "anyLanguage": "任何語言",
+      "country": "國家",
+      "anyCountry": "任意國家",
+      "sort": "排序",
+      "clear": "清除篩選",
+      "contentOnly": "篩選條件適用於影片、音訊和文章；啟用篩選時，其他結果會被隱藏。"
+    },
+    "scopes": {
+      "All": "全部",
+      "Recorded": "錄播",
+      "Live": "直播"
+    },
+    "durations": {
+      "Short": "5 分鐘以內",
+      "Medium": "5 至 20 分鐘",
+      "Long": "20 至 60 分鐘",
+      "Feature": "超過一小時"
+    },
+    "periods": {
+      "1": "過去 24 小時",
+      "7": "本週",
+      "30": "本月",
+      "365": "今年"
+    },
+    "qualities": {
+      "Hd": "高畫質 (720p) 或更高",
+      "FullHd": "全高畫質 (1080p) 或更高",
+      "UltraHd": "4K"
+    },
+    "sorts": {
+      "Relevance": "最相關",
+      "Latest": "最新",
+      "Popular": "觀看最多"
+    }
   },
   "translations": {
     "title": "翻譯",
@@ -365,7 +476,8 @@
       "Content": "影片和講座",
       "Podcast": "Podcast 節目",
       "Episode": "單集",
-      "Station": "頻道"
+      "Station": "頻道",
+      "Series": "系列"
     },
     "followingTitle": "追蹤中",
     "followingSubtitle": "您追蹤的頻道及其最新內容。",
@@ -375,7 +487,30 @@
     "followedChannels": "您追蹤的頻道",
     "latestFromFollowed": "這些頻道的最新內容",
     "feedEmpty": "這些頻道尚未發布任何內容",
-    "followers": "追蹤者：{{formatted}}"
+    "followers": "追蹤者：{{formatted}}",
+    "watchLater": "稍後觀看",
+    "removeFromLater": "從「稍後觀看」中移除",
+    "inWatchLater": "已儲存，稍後觀看",
+    "savedForLater": "已儲存到「稍後觀看」",
+    "removedFromLater": "已從「稍後觀看」中移除",
+    "watchLaterTitle": "稍後觀看",
+    "watchLaterSubtitle": "您儲存下來、等有空時再看的內容。",
+    "watchLaterEmpty": "還沒有儲存任何稍後觀看的內容",
+    "watchLaterEmptyHint": "點按任何影片或講座上的時鐘圖示，即可將其保存在這裡。",
+    "watchedShare": "已觀看：{{formatted}}%",
+    "historyTitle": "觀看紀錄",
+    "historySubtitle": "您看過的內容，最近的排在最前。開啟某個項目即可從上次停下的地方繼續。",
+    "historyEmpty": "還沒有觀看紀錄",
+    "historyEmptyHint": "您開始觀看的影片會顯示在這裡，方便日後繼續觀看。",
+    "historyRemove": "移除",
+    "historyRemoved": "已從您的觀看紀錄中移除",
+    "historyClear": "清除紀錄",
+    "historyClearBody": "清除您的全部觀看紀錄？您停下的位置也會一併清除。",
+    "historyCleared": "您的觀看紀錄已清除",
+    "watchedFully": "看完的日期：",
+    "watchedOn": "觀看日期：",
+    "followedPerson": "您已追蹤此個人檔案",
+    "unfollowedPerson": "您已取消追蹤此個人檔案"
   },
   "prayer": {
     "title": "禮拜時間",
@@ -444,7 +579,8 @@
       "sound": {
         "blocked": "瀏覽器封鎖了聲音。請再按一次按鈕。",
         "failed": "無法在此裝置上播放聲音。"
-      }
+      },
+      "countryCities": "{{country}} 的城市"
     },
     "methods": {
       "MuslimWorldLeague": "世界穆斯林聯盟",
@@ -516,5 +652,82 @@
     "deleteBody": "刪除後無法復原。",
     "deleted": "對話已刪除",
     "deletedAll": "所有對話已刪除"
+  },
+  "announcement": {
+    "label": "公告",
+    "beta": "測試版",
+    "feedback": "傳送意見回饋",
+    "dismiss": "關閉公告",
+    "feedbackTitle": "您的意見回饋",
+    "feedbackHint": "請告訴我們您喜歡什麼、哪裡不好用，以及您希望看到什麼。",
+    "category": "意見回饋類型",
+    "categories": {
+      "Suggestion": "建議",
+      "Problem": "問題",
+      "Content": "關於內容",
+      "Other": "其他"
+    },
+    "message": "您的留言",
+    "messageTooShort": "請至少輸入 {{formatted}} 個字元。",
+    "email": "用於回覆的電子郵件地址（選填）",
+    "emailHint": "僅用於回覆這則留言。",
+    "thanks": "謝謝。我們已收到您的意見回饋。",
+    "thanksHint": "我們會閱讀每一則留言，並用它來改進平台。"
+  },
+  "countryNames": {
+    "PS": "巴勒斯坦"
+  },
+  "badges": {
+    "verified": "已驗證",
+    "verifiedChannel": "已驗證頻道",
+    "representative": "官方代表"
+  },
+  "playlists": {
+    "save": "儲存到播放清單",
+    "listLabel": "我的播放清單",
+    "none": "您還沒有播放清單。請在下方建立第一個。",
+    "newName": "新播放清單的名稱",
+    "createAndAdd": "建立並新增",
+    "create": "新增播放清單",
+    "created": "播放清單已建立",
+    "renamed": "播放清單已重新命名",
+    "deleted": "播放清單已刪除",
+    "added": "已新增到「{{name}}」",
+    "removed": "已從「{{name}}」中移除",
+    "itemRemoved": "已從播放清單中移除",
+    "itemCount": "項目：{{formatted}}",
+    "manage": "管理我的播放清單"
+  },
+  "notifications": {
+    "markAllRead": "全部標為已讀",
+    "allRead": "所有通知已標為已讀",
+    "deleted": "通知已刪除",
+    "readDeleted": "您已讀的通知已刪除",
+    "empty": "尚無通知",
+    "viewAll": "查看所有通知",
+    "unread": "未讀",
+    "remind": "提醒我",
+    "reminderOn": "已設定提醒",
+    "removeReminder": "取消提醒",
+    "reminderSet": "直播開始時會通知您",
+    "reminderRemoved": "提醒已取消",
+    "kinds": {
+      "NewEpisode": "新的一集",
+      "ChannelContent": "您追蹤的頻道有新內容",
+      "PersonContent": "您追蹤的學者有新內容",
+      "LiveScheduled": "即將開始的直播",
+      "LiveStarted": "正在直播",
+      "NewDocumentary": "新紀錄片",
+      "Announcement": "公告",
+      "ApplicationUpdate": "代表申請"
+    },
+    "application": {
+      "Pending": "已收到您的申請",
+      "UnderReview": "您的申請正在審核中",
+      "Approved": "您的申請已獲核准",
+      "Rejected": "您的申請未通過",
+      "Suspended": "您的申請已被擱置",
+      "other": "您的申請已更新"
+    }
   }
 }

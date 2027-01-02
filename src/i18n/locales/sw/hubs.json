@@ -1,0 +1,45 @@
+{
+  "quran": {
+    "title": "Qur’ani Tukufu",
+    "subtitle": "Visomo, tafsiri ya Qur’ani na masomo, kwa sura na kwa msomaji.",
+    "channel": "Chaneli ya Qur’ani"
+  },
+  "knowledge": {
+    "title": "Elimu ya Kiislamu",
+    "subtitle": "Mihadhara, masomo na vipindi, kwa mada na kwa mwanazuoni."
+  },
+  "hajj": {
+    "title": "Hija na Umra",
+    "subtitle": "Mwongozo, masomo na taarifa kwa mahujaji."
+  },
+  "family": {
+    "title": "Watoto na familia",
+    "subtitle": "Maudhui yaliyochaguliwa na wahariri kwa ajili ya watoto na familia nzima."
+  },
+  "ramadan": {
+    "title": "Ramadhani",
+    "subtitle": "Vipindi na mifululizo kwa ajili ya mwezi mtukufu."
+  },
+  "surahs": {
+    "title": "Vinjari kwa sura",
+    "hint": "Sura zenye visomo au masomo kwenye jukwaa.",
+    "search": "Tafuta sura",
+    "count": "Vipengee: {{formatted}}",
+    "none": "Hakuna sura inayolingana"
+  },
+  "surah": {
+    "title": "Sura ya {{name}}",
+    "subtitle": "Visomo, tafsiri ya Qur’ani na masomo kuhusu sura hii.",
+    "number": "Sura ya {{formatted}} kati ya {{total}}",
+    "empty": "Bado hakuna kilichochapishwa kuhusu sura hii",
+    "previous": "Uliotangulia",
+    "next": "Unaofuata",
+    "all": "Sura zote"
+  },
+  "reciters": {
+    "title": "Wasomaji wa Qurani"
+  },
+  "scholars": {
+    "title": "Wanazuoni"
+  }
+}

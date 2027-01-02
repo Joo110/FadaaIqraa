@@ -1,0 +1,45 @@
+{
+  "quran": {
+    "title": "Kur’an-ı Kerim",
+    "subtitle": "Sureye ve kâriye göre tilavetler, tefsir ve dersler.",
+    "channel": "Kur’an kanalı"
+  },
+  "knowledge": {
+    "title": "İslami ilimler",
+    "subtitle": "Konuya ve âlime göre sohbetler, dersler ve programlar."
+  },
+  "hajj": {
+    "title": "Hac ve Umre",
+    "subtitle": "Hacılar için rehberlik, dersler ve haberler."
+  },
+  "family": {
+    "title": "Çocuk ve aile",
+    "subtitle": "Editörlerin çocuklar ve tüm aile için seçtiği içerikler."
+  },
+  "ramadan": {
+    "title": "Ramazan",
+    "subtitle": "Mübarek ay için programlar ve diziler."
+  },
+  "surahs": {
+    "title": "Sureye göre göz at",
+    "hint": "Platformda tilaveti veya dersi bulunan sureler.",
+    "search": "Sure bul",
+    "count": "Öğeler: {{formatted}}",
+    "none": "Eşleşen sure yok"
+  },
+  "surah": {
+    "title": "{{name}} Suresi",
+    "subtitle": "Bu sureyle ilgili tilavetler, tefsir ve dersler.",
+    "number": "{{total}} sureden {{formatted}}. sure",
+    "empty": "Bu sure hakkında henüz bir şey yayımlanmadı",
+    "previous": "Önceki",
+    "next": "Sonraki",
+    "all": "Tüm sureler"
+  },
+  "reciters": {
+    "title": "Kâriler"
+  },
+  "scholars": {
+    "title": "Âlimler"
+  }
+}

@@ -24,7 +24,8 @@
     "show": "Onyesha",
     "hide": "Ficha",
     "open": "Fungua",
-    "backHome": "Rudi mwanzo"
+    "backHome": "Rudi mwanzo",
+    "removeNamed": "Ondoa {{name}}"
   },
   "state": {
     "loading": "Inapakia…",
@@ -114,7 +115,24 @@
     "assistant_disabled": "Msaidizi hapatikani kwa sasa.",
     "assistant_sign_in_required": "Ingia ili kutumia msaidizi.",
     "assistant_daily_limit": "Umefikia idadi ya maswali ya leo. Rudi kesho.",
-    "knowledge_duplicate": "Chanzo chenye maandishi hayo hayo kabisa tayari kipo."
+    "knowledge_duplicate": "Chanzo chenye maandishi hayo hayo kabisa tayari kipo.",
+    "watch_later_limit_reached": "Orodha yako ya “Tazama baadaye” imejaa. Ondoa baadhi ya vipengee kwanza.",
+    "too_many_rows": "Ukurasa wa nyumbani tayari una sehemu nyingi kadiri unavyoweza kubeba. Futa moja kabla ya kuongeza nyingine.",
+    "already_representative": "Akaunti hii tayari inawakilisha Fadaa Iqraa.",
+    "application_open": "Tayari kuna ombi linalosubiri jibu.",
+    "not_representative": "Hii inapatikana kwa wawakilishi wa Fadaa Iqraa pekee.",
+    "representative_suspended": "Kazi ya mwakilishi huyu imesimamishwa, kwa hiyo kwa sasa hakuna kinachoweza kubadilishwa.",
+    "country_not_assigned": "Nchi hii si mojawapo ya nchi alizopangiwa mwakilishi.",
+    "submission_locked": "Ni rasimu tu inayoweza kubadilishwa. Rudisha kwanza wasilisho kutoka kwenye ukaguzi.",
+    "submission_not_in_review": "Ni wasilisho linalosubiri ukaguzi tu linaloweza kurudishwa.",
+    "country_in_use": "Nchi haiwezi kufutwa kwa sababu maudhui, chaneli, wasifu au wawakilishi wanaitumia. Ifiche badala yake.",
+    "representative_role_missing": "Jukumu la mwakilishi halipo kwenye seva. Wasiliana na msimamizi wa kiufundi.",
+    "playlist_limit_reached": "Umefikia idadi kubwa zaidi ya orodha za kucheza. Futa moja kwanza.",
+    "playlist_full": "Orodha hii ya kucheza imejaa. Ondoa vipengee kadhaa kwanza.",
+    "playlist_name_taken": "Tayari una orodha ya kucheza yenye jina hili.",
+    "broadcast_not_upcoming": "Kikumbusho kinaweza kuwekwa tu kwa matangazo ambayo bado hayajaanza.",
+    "reminder_limit_reached": "Umefikia idadi kubwa zaidi ya vikumbusho.",
+    "approval_required": "Kipengee hiki lazima kiidhinishwe na mkaguzi kabla ya kuchapishwa."
   },
   "validation": {
     "required": "Sehemu hii ni ya lazima",
@@ -143,7 +161,10 @@
     "serverDuplicate": "Kipengee kilekile kinajitokeza zaidi ya mara moja.",
     "link": "Weka njia inayoanza na / au kiungo kamili kinachoanza na http au https",
     "streamUrl": "Tumia kiungo cha HLS (.m3u8), YouTube au Vimeo, au kiungo cha moja kwa moja cha faili ya midia.",
-    "mediaRequired": "Ongeza rekodi, au kiungo chake, kabla ya kuchapisha."
+    "mediaRequired": "Ongeza rekodi, au kiungo chake, kabla ya kuchapisha.",
+    "countryCode": "Weka msimbo wa herufi mbili wa nchi, kwa mfano EG",
+    "serverTaken": "Thamani hii tayari inatumika. Chagua nyingine.",
+    "serverFixed": "Thamani hii haiwezi kubadilishwa baada ya kuhifadhiwa."
   },
   "fields": {
     "name": "Jina",
@@ -200,7 +221,11 @@
     "logo": "Nembo",
     "coverImage": "Picha ya jalada",
     "thumbnail": "Picha ndogo",
-    "avatar": "Picha ya wasifu"
+    "avatar": "Picha ya wasifu",
+    "duration": "Muda",
+    "noCountry": "Hakuna nchi",
+    "city": "Jiji",
+    "verified": "Imethibitishwa"
   },
   "enums": {
     "contentType": {
@@ -217,7 +242,8 @@
       "Draft": "Rasimu",
       "InReview": "Inakaguliwa",
       "Published": "Imechapishwa",
-      "Archived": "Imewekwa kwenye kumbukumbu"
+      "Archived": "Imewekwa kwenye kumbukumbu",
+      "Approved": "Limeidhinishwa"
     },
     "rightsType": {
       "OriginalProduction": "Utayarishaji wa asili",
@@ -259,6 +285,22 @@
       "Draft": "Rasimu",
       "Published": "Imechapishwa",
       "Archived": "Imewekwa kwenye kumbukumbu"
+    },
+    "personType": {
+      "Scholar": "Mwanazuoni",
+      "Reciter": "Msomaji wa Qurani",
+      "Teacher": "Mwalimu",
+      "Presenter": "Mtangazaji",
+      "Guest": "Mgeni"
+    },
+    "continent": {
+      "Africa": "Afrika",
+      "Asia": "Asia",
+      "Europe": "Ulaya",
+      "NorthAmerica": "Amerika Kaskazini",
+      "SouthAmerica": "Amerika Kusini",
+      "Oceania": "Oceania",
+      "Antarctica": "Antaktika"
     }
   },
   "pagination": {
@@ -318,7 +360,76 @@
     "questions": "Maswali na majibu",
     "emptyTitle": "Hakuna matokeo yanayolingana",
     "emptyBody": "Jaribu maneno mengine au kifungu kifupi zaidi.",
-    "startTitle": "Tafuta kwenye jukwaa"
+    "startTitle": "Tafuta kwenye jukwaa",
+    "suggestions": "Mapendekezo ya utafutaji",
+    "recent": "Utafutaji wa hivi karibuni",
+    "trending": "Utafutaji unaovuma",
+    "searchFor": "Tafuta “{{query}}”",
+    "clearRecent": "Futa utafutaji wa hivi karibuni",
+    "forget": "Ondoa “{{query}}” kwenye utafutaji wa hivi karibuni",
+    "kinds": {
+      "Content": "Kipengee",
+      "Series": "Mifululizo",
+      "Podcast": "Podikasti",
+      "Station": "Chaneli",
+      "Person": "Mwanazuoni au mtangazaji",
+      "Country": "Nchi",
+      "Course": "Kozi",
+      "Category": "Mada",
+      "Broadcast": "Matangazo ya moja kwa moja"
+    },
+    "broadcasts": "Matangazo ya moja kwa moja",
+    "allBroadcasts": "Matangazo yote",
+    "series": "Mifululizo",
+    "categories": "Mada",
+    "more": "Onyesha zaidi",
+    "corrected": "Yanaonyeshwa matokeo ya “{{query}}”.",
+    "searchInstead": "Tafuta “{{query}}” badala yake",
+    "filters": {
+      "scope": "Mahali pa kutafuta",
+      "type": "Aina ya kipengee",
+      "allTypes": "Aina zote",
+      "duration": "Muda",
+      "anyDuration": "Urefu wowote",
+      "period": "Imechapishwa",
+      "anyTime": "Wakati wowote",
+      "quality": "Ubora wa video",
+      "anyQuality": "Ubora wowote",
+      "language": "Lugha",
+      "anyLanguage": "Lugha yoyote",
+      "country": "Nchi",
+      "anyCountry": "Nchi yoyote",
+      "sort": "Mpangilio",
+      "clear": "Futa vichujio",
+      "contentOnly": "Vichujio hutumika kwa video, sauti na makala; matokeo mengine hufichwa wakati kichujio kimewashwa."
+    },
+    "scopes": {
+      "All": "Vyote",
+      "Recorded": "Vilivyorekodiwa",
+      "Live": "Moja kwa moja"
+    },
+    "durations": {
+      "Short": "Chini ya dakika 5",
+      "Medium": "Dakika 5 hadi 20",
+      "Long": "Dakika 20 hadi 60",
+      "Feature": "Zaidi ya saa moja"
+    },
+    "periods": {
+      "1": "Saa 24 zilizopita",
+      "7": "Wiki hii",
+      "30": "Mwezi huu",
+      "365": "Mwaka huu"
+    },
+    "qualities": {
+      "Hd": "HD (720p) au bora zaidi",
+      "FullHd": "Full HD (1080p) au bora zaidi",
+      "UltraHd": "4K"
+    },
+    "sorts": {
+      "Relevance": "Zinazohusiana zaidi",
+      "Latest": "Mpya zaidi",
+      "Popular": "Zilizotazamwa zaidi"
+    }
   },
   "translations": {
     "title": "Tafsiri",
@@ -365,7 +476,8 @@
       "Content": "Video na mihadhara",
       "Podcast": "Podikasti",
       "Episode": "Vipindi",
-      "Station": "Chaneli"
+      "Station": "Chaneli",
+      "Series": "Mifululizo"
     },
     "followingTitle": "Unafuata",
     "followingSubtitle": "Chaneli unazofuata na maudhui yake mapya zaidi.",
@@ -375,7 +487,30 @@
     "followedChannels": "Chaneli unazofuata",
     "latestFromFollowed": "Mapya zaidi kutoka chaneli hizi",
     "feedEmpty": "Chaneli hizi bado hazijachapisha chochote",
-    "followers": "Wafuasi: {{formatted}}"
+    "followers": "Wafuasi: {{formatted}}",
+    "watchLater": "Tazama baadaye",
+    "removeFromLater": "Ondoa kwenye “Tazama baadaye”",
+    "inWatchLater": "Imehifadhiwa kwa ajili ya baadaye",
+    "savedForLater": "Imehifadhiwa kwenye “Tazama baadaye”",
+    "removedFromLater": "Imeondolewa kwenye “Tazama baadaye”",
+    "watchLaterTitle": "Tazama baadaye",
+    "watchLaterSubtitle": "Ulichohifadhi ili kutazama utakapopata muda.",
+    "watchLaterEmpty": "Bado hakuna kilichohifadhiwa kwa ajili ya baadaye",
+    "watchLaterEmptyHint": "Gusa alama ya saa kwenye video au mhadhara wowote ili kuuweka hapa.",
+    "watchedShare": "Imetazamwa: {{formatted}}%",
+    "historyTitle": "Historia ya kutazama",
+    "historySubtitle": "Ulichotazama, cha karibuni kwanza. Fungua kipengee ili kuendelea kutoka ulipoishia.",
+    "historyEmpty": "Bado hakuna kilichotazamwa",
+    "historyEmptyHint": "Video unazoanza huonekana hapa, ili uweze kuendelea kuzitazama baadaye.",
+    "historyRemove": "Ondoa",
+    "historyRemoved": "Imeondolewa kwenye historia yako ya kutazama",
+    "historyClear": "Futa historia",
+    "historyClearBody": "Futa historia yako yote ya kutazama? Sehemu ulizoishia pia zinasahaulika.",
+    "historyCleared": "Historia yako ya kutazama imefutwa",
+    "watchedFully": "Imetazamwa hadi mwisho tarehe",
+    "watchedOn": "Imetazamwa tarehe",
+    "followedPerson": "Sasa unafuata wasifu huu",
+    "unfollowedPerson": "Hufuati tena wasifu huu"
   },
   "prayer": {
     "title": "Nyakati za swala",
@@ -444,7 +579,8 @@
       "sound": {
         "blocked": "Kivinjari kimezuia sauti. Bonyeza kitufe tena.",
         "failed": "Sauti haikuweza kuchezwa kwenye kifaa hiki."
-      }
+      },
+      "countryCities": "Miji ya {{country}}"
     },
     "methods": {
       "MuslimWorldLeague": "Jumuiya ya Ulimwengu wa Kiislamu",
@@ -516,5 +652,82 @@
     "deleteBody": "Kilichofutwa hakiwezi kurejeshwa.",
     "deleted": "Mazungumzo yamefutwa",
     "deletedAll": "Mazungumzo yote yamefutwa"
+  },
+  "announcement": {
+    "label": "Taarifa",
+    "beta": "Beta",
+    "feedback": "Tuma maoni",
+    "dismiss": "Funga taarifa",
+    "feedbackTitle": "Maoni yako",
+    "feedbackHint": "Tuambie ulichopenda, kisichofanya kazi, na ungependa kuona nini.",
+    "category": "Aina ya maoni",
+    "categories": {
+      "Suggestion": "Pendekezo",
+      "Problem": "Tatizo",
+      "Content": "Kuhusu maudhui",
+      "Other": "Jambo jingine"
+    },
+    "message": "Ujumbe wako",
+    "messageTooShort": "Andika angalau herufi {{formatted}}.",
+    "email": "Anwani ya barua pepe kwa ajili ya jibu (si lazima)",
+    "emailHint": "Inatumika tu kujibu ujumbe huu.",
+    "thanks": "Asante. Maoni yako yamepokelewa.",
+    "thanksHint": "Tunasoma kila ujumbe na kuutumia kuboresha jukwaa."
+  },
+  "countryNames": {
+    "PS": "Palestina"
+  },
+  "badges": {
+    "verified": "Imethibitishwa",
+    "verifiedChannel": "Chaneli iliyothibitishwa",
+    "representative": "Mwakilishi rasmi"
+  },
+  "playlists": {
+    "save": "Hifadhi kwenye orodha ya kucheza",
+    "listLabel": "Orodha zangu za kucheza",
+    "none": "Bado huna orodha za kucheza. Unda ya kwanza hapa chini.",
+    "newName": "Jina la orodha mpya ya kucheza",
+    "createAndAdd": "Unda na uongeze",
+    "create": "Orodha mpya ya kucheza",
+    "created": "Orodha ya kucheza imeundwa",
+    "renamed": "Orodha ya kucheza imebadilishwa jina",
+    "deleted": "Orodha ya kucheza imefutwa",
+    "added": "Imeongezwa kwenye “{{name}}”",
+    "removed": "Imeondolewa kwenye “{{name}}”",
+    "itemRemoved": "Imeondolewa kwenye orodha ya kucheza",
+    "itemCount": "Vipengee: {{formatted}}",
+    "manage": "Simamia orodha zangu za kucheza"
+  },
+  "notifications": {
+    "markAllRead": "Weka zote kuwa zimesomwa",
+    "allRead": "Arifa zote zimewekwa kuwa zimesomwa",
+    "deleted": "Arifa imefutwa",
+    "readDeleted": "Arifa ulizosoma zimefutwa",
+    "empty": "Bado hakuna arifa",
+    "viewAll": "Tazama arifa zote",
+    "unread": "Hazijasomwa",
+    "remind": "Nikumbushe",
+    "reminderOn": "Kikumbusho kimewekwa",
+    "removeReminder": "Ondoa kikumbusho",
+    "reminderSet": "Utaarifiwa matangazo yanapoanza",
+    "reminderRemoved": "Kikumbusho kimeondolewa",
+    "kinds": {
+      "NewEpisode": "Kipindi kipya",
+      "ChannelContent": "Kipya kwenye chaneli unayofuata",
+      "PersonContent": "Kipya kutoka kwa mwanazuoni unayemfuata",
+      "LiveScheduled": "Matangazo ya moja kwa moja yajayo",
+      "LiveStarted": "Mubashara sasa",
+      "NewDocumentary": "Filamu mpya ya hali halisi",
+      "Announcement": "Taarifa",
+      "ApplicationUpdate": "Ombi la uwakilishi"
+    },
+    "application": {
+      "Pending": "Ombi lako limepokelewa",
+      "UnderReview": "Ombi lako linakaguliwa",
+      "Approved": "Ombi lako limeidhinishwa",
+      "Rejected": "Ombi lako halikukubaliwa",
+      "Suspended": "Ombi lako limesitishwa kwa muda",
+      "other": "Ombi lako limesasishwa"
+    }
   }
 }

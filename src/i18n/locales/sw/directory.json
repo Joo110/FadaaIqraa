@@ -1,0 +1,207 @@
+{
+  "countries": {
+    "title": "Fadaa Iqraa katika kila nchi",
+    "subtitle": "Kila nchi ina ukurasa wake: maudhui, wanazuoni, chaneli na wawakilishi wake.",
+    "searchLabel": "Tafuta nchi",
+    "continentLabel": "Bara",
+    "allContinents": "Mabara yote",
+    "sortLabel": "Mpangilio",
+    "sort": {
+      "Featured": "Zilizoangaziwa kwanza",
+      "Name": "Kwa jina",
+      "Content": "Maudhui mengi zaidi"
+    },
+    "withContentOnly": "Nchi zenye maudhui tu",
+    "featuredTitle": "Nchi zilizoangaziwa",
+    "allTitle": "Nchi zote",
+    "count": "Nchi: {{formatted}}",
+    "empty": "Hakuna nchi inayolingana",
+    "card": {
+      "content": "Vipengee: {{formatted}}",
+      "channels": "Chaneli: {{formatted}}",
+      "people": "Wanazuoni: {{formatted}}",
+      "representatives": "Wawakilishi: {{formatted}}"
+    },
+    "mine": {
+      "label": "Nchi yako",
+      "open": "Fungua ukurasa wake",
+      "forget": "Sahau chaguo langu",
+      "choose": "Chagua nchi yako",
+      "chooseHint": "Chaguo lako linakuletea karibu maudhui ya nchi yako. Linahifadhiwa kwenye kifaa hiki, na kwenye akaunti yako ukiwa umeingia.",
+      "suggest": "Je, uko {{country}}?",
+      "suggestHint": "Imependekezwa kutokana na mipangilio ya lugha ya kivinjari chako. Hakuna kinachotumwa na mahali ulipo hapaombwi.",
+      "accept": "Ndiyo, ifanye nchi yangu",
+      "decline": "Si sasa"
+    }
+  },
+  "country": {
+    "title": "Fadaa Iqraa {{country}}",
+    "description": "Maudhui, wanazuoni, chaneli na wawakilishi wa Fadaa Iqraa – {{country}}.",
+    "makeMine": "Ifanye nchi yangu",
+    "isMine": "Nchi yako",
+    "announcement": "Taarifa",
+    "about": "Kuhusu",
+    "languages": "Lugha za maudhui yake",
+    "stats": {
+      "content": "Vipengee vilivyochapishwa",
+      "channels": "Chaneli",
+      "people": "Wanazuoni na watangazaji",
+      "representatives": "Wawakilishi"
+    },
+    "statsTitle": "Nchi kwa takwimu",
+    "sections": {
+      "representatives": "Wawakilishi – {{country}}",
+      "channels": "Chaneli",
+      "live": "Matangazo ya moja kwa moja",
+      "content": "Maudhui – {{country}}",
+      "series": "Mifululizo na filamu za hali halisi",
+      "podcasts": "Podikasti",
+      "people": "Wanazuoni na watangazaji",
+      "academies": "Taasisi na vyuo"
+    },
+    "emptyTitle": "Bado hakuna kilichochapishwa kutoka {{country}}",
+    "emptyBody": "Fadaa Iqraa inatafuta wawakilishi katika kila nchi. Unaweza kuwa wa kwanza hapa.",
+    "becomeRepresentative": "Kuwa mwakilishi"
+  },
+  "people": {
+    "title": "Wanazuoni na watangazaji",
+    "subtitle": "Wanazuoni, wasomaji wa Qurani, walimu, watangazaji na wageni wanaoonekana kwenye Fadaa Iqraa.",
+    "searchLabel": "Tafuta kwa jina au utaalamu",
+    "kindLabel": "Aina",
+    "allKinds": "Kila mtu",
+    "allCountries": "Nchi zote",
+    "languageLabel": "Anazungumza",
+    "allLanguages": "Lugha yoyote",
+    "verifiedOnly": "Wasifu uliothibitishwa tu",
+    "sortLabel": "Mpangilio",
+    "sort": {
+      "Featured": "Zilizoangaziwa kwanza",
+      "Name": "Kwa jina",
+      "Latest": "Mpya zaidi",
+      "Followers": "Wanaofuatwa zaidi"
+    },
+    "empty": "Bado hakuna wasifu",
+    "emptyHint": "Wasifu huonekana hapa wahariri wanapouongeza.",
+    "card": {
+      "content": "Vipengee: {{formatted}}"
+    },
+    "verifiedHint": "Imethibitishwa na uongozi wa Fadaa Iqraa",
+    "about": "Wasifu wa maisha",
+    "noBio": "Bado hakuna wasifu wa maisha ulioongezwa.",
+    "speaks": "Lugha",
+    "channels": "Anaonekana katika",
+    "work": "Mihadhara na maudhui",
+    "series": "Mifululizo",
+    "podcasts": "Podikasti",
+    "stats": {
+      "content": "Vipengee",
+      "series": "Mifululizo",
+      "podcasts": "Podikasti"
+    },
+    "statsTitle": "Wasifu kwa takwimu",
+    "followed": {
+      "title": "Wanazuoni ninaowafuata",
+      "subtitle": "Wasifu unaoufuata, wa karibuni kwanza.",
+      "empty": "Bado humfuati yeyote",
+      "emptyHint": "Fungua orodha na ufuate wanazuoni ambao ungependa kufuatilia kazi zao.",
+      "browse": "Fungua orodha"
+    }
+  },
+  "representatives": {
+    "title": "Wawakilishi wa Kimataifa wa Fadaa Iqraa",
+    "subtitle": "Watu wanaowakilisha Fadaa Iqraa katika nchi zao na kuufikisha ujumbe wake karibu na jamii zao.",
+    "searchLabel": "Tafuta kwa jina, jiji au wadhifa",
+    "empty": "Bado hakuna wawakilishi",
+    "emptyHint": "Wawakilishi huonekana hapa baada ya kuteuliwa na uongozi.",
+    "applyCta": "Omba kuwa mwakilishi",
+    "applyTeaser": "Je, ungependa kuwakilisha Fadaa Iqraa katika nchi yako?",
+    "profile": {
+      "about": "Kuhusu",
+      "expertise": "Maeneo ya utaalamu",
+      "responsibilities": "Majukumu",
+      "contact": "Mawasiliano",
+      "countries": "Nchi",
+      "languages": "Lugha",
+      "channels": "Chaneli",
+      "content": "Maudhui yaliyochapishwa",
+      "noBio": "Bado hakuna wasifu wa maisha ulioongezwa."
+    },
+    "apply": {
+      "title": "Omba kuwakilisha Fadaa Iqraa",
+      "subtitle": "Tuambie kukuhusu. Uongozi husoma kila ombi na kulijibu.",
+      "privacy": "Unachoandika hapa husomwa na uongozi pekee. Hakuna chochote kinachoonekana kwenye ukurasa wa umma.",
+      "email": "Barua pepe ya mawasiliano",
+      "languages": "Lugha unazozungumza",
+      "background": "Historia ya kitaaluma",
+      "experience": "Uzoefu unaohusika",
+      "motivation": "Kwa nini ungependa kuwakilisha Fadaa Iqraa?",
+      "contribution": "Unapendekeza kuchangia nini?",
+      "documents": "Kiungo cha nyaraka zinazounga mkono",
+      "documentsHint": "Si lazima: kiungo cha wasifu wa kazi au folda ya nyaraka.",
+      "send": "Tuma ombi",
+      "sent": "Ombi lako limetumwa",
+      "withdraw": "Ondoa ombi",
+      "withdrawn": "Ombi lako limeondolewa",
+      "withdrawConfirm": "Ondoa ombi lako? Unaweza kuomba tena baadaye.",
+      "statusTitle": "Ombi lako",
+      "submittedAt": "Limetumwa tarehe {{date}}",
+      "status": {
+        "Pending": "Linasubiri kukaguliwa",
+        "UnderReview": "Inachunguzwa",
+        "Approved": "Limeidhinishwa",
+        "Rejected": "Halikukubaliwa",
+        "Suspended": "Limesimamishwa"
+      },
+      "statusBody": {
+        "Pending": "Uongozi umepokea ombi lako na utalisoma.",
+        "UnderReview": "Uongozi unakagua ombi lako.",
+        "Approved": "Unawakilisha Fadaa Iqraa. Fungua eneo lako la kazi ili kuandika kwa ajili ya nchi zako.",
+        "Rejected": "Ombi hili halikukubaliwa. Unaweza kutuma jipya.",
+        "Suspended": "Kazi yako kama mwakilishi imesimamishwa. Wasiliana na uongozi kwa maelezo."
+      },
+      "openWorkspace": "Fungua eneo langu la kazi"
+    },
+    "workspace": {
+      "title": "Eneo la kazi la mwakilishi",
+      "subtitle": "Andika kwa ajili ya nchi unazowakilisha. Uongozi hukagua unachotuma na kukichapisha.",
+      "countries": "Nchi zako",
+      "publicProfile": "Wasifu wangu wa umma",
+      "new": "Rasimu mpya",
+      "edit": "Hariri rasimu",
+      "empty": "Bado hujaandika chochote",
+      "emptyHint": "Anza na rasimu. Inabaki kuwa yako hadi utakapoituma kwa ukaguzi.",
+      "status": {
+        "Draft": "Rasimu",
+        "InReview": "Inakaguliwa",
+        "Published": "Imechapishwa",
+        "Archived": "Imewekwa kwenye kumbukumbu",
+        "Approved": "Limeidhinishwa"
+      },
+      "counts": {
+        "drafts": "Rasimu",
+        "inReview": "Inakaguliwa",
+        "published": "Imechapishwa"
+      },
+      "submit": "Tuma kwa ukaguzi",
+      "withdraw": "Rudisha kutoka kwenye ukaguzi",
+      "view": "Tazama kwenye tovuti",
+      "statusChanged": "Hali imesasishwa",
+      "deleteConfirm": "Futa rasimu “{{name}}”? Haiwezi kurejeshwa.",
+      "suspended": "Kazi yako kama mwakilishi imesimamishwa, kwa hiyo kwa sasa hakuna kinachoweza kubadilishwa.",
+      "notRepresentative": "Ukurasa huu ni kwa wawakilishi wa Fadaa Iqraa.",
+      "lockedHint": "Wasilisho lililo kwenye ukaguzi haliwezi kubadilishwa. Lirudishe kwanza.",
+      "listLabel": "Mawasilisho yako",
+      "form": {
+        "kind": "Aina",
+        "channel": "Chaneli",
+        "channelHint": "Chaneli ambayo kipengee kinachapishwa. Uongozi unaweza kuibadilisha.",
+        "thumbnail": "Kiungo cha picha",
+        "media": "Kiungo cha video au sauti",
+        "mediaHint": "Kiungo cha YouTube, Vimeo au faili ya midia.",
+        "minutes": "Urefu kwa dakika",
+        "notice": "Rasimu inabaki kuwa yako hadi utakapoituma kwa ukaguzi. Uongozi huamua kinachochapishwa."
+      },
+      "approvedHint": "Mkaguzi ameidhinisha kipengee hiki. Kinasubiri kuchapishwa."
+    }
+  }
+}

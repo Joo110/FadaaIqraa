@@ -7,6 +7,7 @@ import { Link } from 'react-router-dom';
 import { PERMISSIONS, usePermissions } from '@/modules/authentication';
 import { DetailList } from '@/shared/components/admin/AdminPage';
 import { FormNotice } from '@/shared/components/admin/FormSection';
+import { VideoPlayer } from '@/shared/components/media/VideoPlayer';
 import { useFormatters } from '@/shared/hooks/useFormatters';
 import { Button, ConfirmDialog, Dialog, DialogBody, DialogFooter, ErrorState, SelectField, Spinner, TextField } from '@/shared/ui';
 import { useToast } from '@/shared/ui/Toast';
@@ -18,6 +19,8 @@ import { useDeleteMedia, useMediaAsset, useMediaLimits, useReplaceMedia, useUpda
 import { isMediaKind, MEDIA_KINDS } from '../types/media.types';
 import type { MediaAssetDetails, MediaKind, MediaUsage } from '../types/media.types';
 import { checkImageFile, formatBytes, IMAGE_INPUT_ACCEPT } from '../utils/imageFiles';
+
+import { VideoAssetPanel } from './VideoAssetPanel';
 
 const ALT_TEXT_LIMIT = FIELD_LIMITS.reference;
 
@@ -46,6 +49,8 @@ function usagePath(usage: MediaUsage): string | null {
       return '/admin/podcasts';
     case 'LiveBroadcast':
       return '/admin/live';
+    case 'Series':
+      return usage.entityId ? `/admin/series/${usage.entityId}` : '/admin/series';
     default:
       return null;
   }
@@ -115,6 +120,8 @@ function Details({ asset, onClose }: { asset: MediaAssetDetails; onClose: () => 
             </div>
           ) : asset.type === 'Audio' ? (
             <audio controls preload="metadata" src={asset.url} aria-label={asset.fileName} className="w-full" />
+          ) : asset.streamUrl ? (
+            <VideoPlayer url={asset.streamUrl} title={asset.fileName} poster={asset.posterUrl} />
           ) : (
             <video controls preload="metadata" src={asset.url} aria-label={asset.fileName} className="aspect-video w-full rounded-2xl bg-black" />
           )}
@@ -134,11 +141,15 @@ function Details({ asset, onClose }: { asset: MediaAssetDetails; onClose: () => 
                     { label: t('media.fileType'), value: <bdi dir="ltr">{asset.contentType}</bdi> },
                     { label: t('media.fileSize'), value: formatBytes(asset.sizeBytes, i18n.language) },
                     { label: t('media.duration'), value: <bdi dir="ltr">{formatDuration(asset.durationSeconds) ?? '—'}</bdi> },
+                    ...(asset.type === 'Video' && asset.width > 0
+                      ? [{ label: t('media.dimensions'), value: <bdi dir="ltr">{`${format.number(asset.width)} × ${format.number(asset.height)}`}</bdi> }]
+                      : []),
                   ]),
               { label: t('media.uploadedAt'), value: format.dateTime(asset.createdAt) },
               { label: t('media.uploadedBy'), value: <bdi>{asset.uploadedByName ?? t('common:state.notProvided')}</bdi> },
             ]}
           />
+          {asset.type === 'Video' ? <VideoAssetPanel asset={asset} canManage={canManage} /> : null}
         </div>
 
         <div className="flex flex-col gap-5">

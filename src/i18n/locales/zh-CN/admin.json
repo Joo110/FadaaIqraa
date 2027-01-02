@@ -14,7 +14,8 @@
       "broadcast": "频道与内容",
       "learning": "学习",
       "community": "问答",
-      "administration": "管理"
+      "administration": "管理",
+      "directory": "国家与人物"
     },
     "collapseSidebar": "收起侧边栏",
     "expandSidebar": "展开侧边栏"
@@ -42,7 +43,16 @@
     "podcasts": "播客",
     "podcastCategories": "播客分类",
     "live": "直播",
-    "assistant": "助手"
+    "assistant": "助手",
+    "announcement": "公告栏",
+    "feedback": "访客反馈",
+    "series": "系列",
+    "countries": "国家",
+    "people": "学者和主持人",
+    "representatives": "代表",
+    "editorial": "编辑审核",
+    "notifications": "通知",
+    "analytics": "报告"
   },
   "dashboard": {
     "subtitle": "来自平台数据库的实时数据。",
@@ -144,7 +154,9 @@
     "linksHint": "显示在频道页面上的可选链接。",
     "website": "网站",
     "hidesSubchannels": "隐藏主频道后，其子频道及其内容也会对访客隐藏。",
-    "subchannels": "子频道"
+    "subchannels": "子频道",
+    "countryHint": "设置了国家的频道会列在该国家的页面上。",
+    "verifiedHint": "在频道名称旁显示认证标记。"
   },
   "categories": {
     "add": "添加分类",
@@ -201,7 +213,9 @@
       "media": "媒体",
       "schedule": "日期",
       "rights": "版权与展示",
-      "seo": "搜索引擎"
+      "seo": "搜索引擎",
+      "people": "人物与国家",
+      "editorial": "来源与参考"
     },
     "actions": {
       "submit": "送审",
@@ -211,8 +225,59 @@
       "archive": "归档",
       "restore": "从归档中恢复",
       "feature": "设为精选",
-      "unfeature": "取消精选"
-    }
+      "unfeature": "取消精选",
+      "approve": "批准",
+      "requestChanges": "要求修改"
+    },
+    "libraryVideo": "视频文件",
+    "libraryVideoHint": "从此设备上传视频，或从媒体库中选择。视频会转换为多种尺寸，以便在各种网络下流畅播放。",
+    "libraryAudio": "音频文件",
+    "libraryAudioHint": "从此设备上传录音，或从媒体库中选择。",
+    "externalMedia": "存放在别处的媒体链接",
+    "externalMediaHint": "仅在上方未选择文件时填写：YouTube 或 Vimeo 地址、流媒体 (.m3u8) 或文件的直接链接。",
+    "episodeOf": "第 {{season}} 季第 {{episode}} 集 – 系列：",
+    "videoProcessing": "视频转换中：{{percent}}%",
+    "videoProcessingNotice": "此条目的视频仍在转换。转换结束后即可发布，本页面会自动跟进。",
+    "videoFailedNotice": "此条目的视频转换失败，因此无法发布。请打开下方的文件详情查看原因并重新转换，或选择其他文件。",
+    "countryHint": "此条目所涉及或来自的国家。它会列在该国家的页面上。",
+    "submittedBy": "由代表 {{name}} 提交。",
+    "fromRepresentative": "来自代表 {{name}}",
+    "source": "来源",
+    "sourceRepresentatives": "代表提交",
+    "sourceEditors": "编辑添加",
+    "oneRepresentative": "仅显示一位代表提交的内容。",
+    "showAll": "显示全部",
+    "review": {
+      "approveTitle": "批准此条目",
+      "requestChangesTitle": "退回修改",
+      "note": "备注",
+      "noteOptionalHint": "可选。它会保存在条目的发布记录中。",
+      "noteRequiredHint": "请说明需要修改的内容。作者会在发布记录中看到这条备注。",
+      "approvalNeeded": "此条目须经审核人批准后才能发布。",
+      "history": "发布记录",
+      "steps": {
+        "Submitted": "已提交审核",
+        "Approved": "已批准",
+        "ChangesRequested": "已要求修改",
+        "Published": "已发布",
+        "Scheduled": "已安排发布",
+        "Unpublished": "已取消发布",
+        "Archived": "已归档",
+        "Restored": "已从归档中恢复",
+        "Withdrawn": "已从审核中撤回"
+      }
+    },
+    "sourceName": "来源",
+    "sourceNameHint": "内容的归属：制作方、出版方或原频道。",
+    "sourceUrl": "来源链接",
+    "contentWarning": "观看提示",
+    "contentWarningHint": "显示在条目上方，例如其中有不适合儿童观看的画面时。",
+    "references": "宗教依据",
+    "referencesHint": "条目所依据的经文、圣训和典籍，按访客将看到的样子填写。请完全依照其出处原样书写。",
+    "surah": "章",
+    "surahHint": "用于某一章的诵读、经注或讲课。条目随后会列在古兰经页面的该章之下。",
+    "noSurah": "不指定章",
+    "featuredOnly": "仅精选"
   },
   "media": {
     "subtitle": "上传到平台的图片：上传、搜索、替换，并删除未使用的图片。",
@@ -258,7 +323,8 @@
       "HeroBanner": "主横幅",
       "Podcast": "播客",
       "PodcastEpisode": "单集",
-      "LiveBroadcast": "直播"
+      "LiveBroadcast": "直播",
+      "Series": "系列"
     },
     "copyUrl": "复制地址",
     "copied": "地址已复制",
@@ -298,7 +364,17 @@
       "changeFile": "更换文件",
       "removeFile": "移除文件",
       "noFile": "未选择文件",
-      "externalFile": "外部地址"
+      "externalFile": "外部地址",
+      "missing": "所选文件已不在媒体库中。请另选一个。",
+      "uploading": "正在上传：{{percent}}%",
+      "uploadHint": "您可以继续填写表单。打开管理后台的其他页面时，上传也会继续。",
+      "emptyAudio": "尚未选择录音。请从此设备上传，或拖放到这里。",
+      "emptyVideo": "尚未选择视频。请从此设备上传，或拖放到这里。",
+      "emptyReadOnly": "未选择文件。",
+      "processing": "视频正在转换。现在可以保存该条目，转换结束后即可发布。",
+      "failed": "此视频转换失败：",
+      "uploadOther": "上传其他文件",
+      "details": "文件详情"
     },
     "crop": {
       "title": "裁剪图片",
@@ -329,10 +405,75 @@
     "fileDetails": "文件详情",
     "duration": "时长",
     "fileUploaded": "文件已上传",
-    "fileDeleteInUse": "正在使用的文件无法删除。请先将其从播放它的单集中移除。"
+    "fileDeleteInUse": "正在使用的文件无法删除。请先将其从播放它的单集中移除。",
+    "uploads": {
+      "title": "上传",
+      "titleActive": "正在上传：{{formatted}}",
+      "waiting": "正在排队等待",
+      "paused": "已在 {{percent}}% 处暂停",
+      "finishing": "正在合并文件…",
+      "done": "已上传",
+      "cancelled": "已取消",
+      "sent": "{{sent}} / {{total}}",
+      "speed": "每秒 {{speed}}",
+      "remaining": "还剩约 {{time}}",
+      "resumed": "已从中断处继续",
+      "pause": "暂停上传 {{name}}",
+      "resume": "继续上传 {{name}}",
+      "retry": "重试上传 {{name}}",
+      "cancel": "取消上传 {{name}}",
+      "dismiss": "将 {{name}} 移出列表",
+      "progressOf": "{{name}} 的上传进度",
+      "expand": "显示上传",
+      "collapse": "隐藏上传",
+      "tooMany": "未完成的上传过多。请先完成或取消其中一个，然后重试。",
+      "closed": "此上传已关闭或已过期。请重新开始。",
+      "tooLarge": "文件超过了服务器接受的大小。"
+    },
+    "video": {
+      "converting": "正在转换视频",
+      "convertingCount": "正在转换的视频：{{formatted}}。准备就绪后会自动显示在这里。",
+      "statusProcessing": "转换中 {{percent}}%",
+      "statusFailed": "转换失败",
+      "statusReady": "可以播放",
+      "statusOriginal": "原始文件",
+      "conversionHint": "上传后，视频会转换为最高 {{height}}p 的多种尺寸",
+      "noConversionHint": "视频按上传时的原样保存",
+      "requeued": "视频已加入转换队列",
+      "convert": "转换为流媒体格式",
+      "convertAgain": "重新转换",
+      "processing": "转换中：{{percent}}%",
+      "progressLabel": "转换进度",
+      "processingHint": "视频正在转换为多种尺寸。您可以离开此页面，转换会自动继续。",
+      "failed": "转换失败：",
+      "ready": "可按以下尺寸播放：",
+      "original": "此视频按上传时的原样保存，只能以一种尺寸播放。转换后在慢速网络下也能流畅播放。",
+      "originalNoConversion": "此视频按上传时的原样保存。此服务器已关闭转换功能。",
+      "poster": "海报图片",
+      "posterHint": "视频开始前显示的静止画面。请从视频截取的画面中选择一个。",
+      "posterChoose": "将画面 {{number}} 用作海报",
+      "tracks": "字幕",
+      "noTracks": "尚未添加字幕。",
+      "trackKinds": {
+        "Subtitles": "翻译",
+        "Captions": "听障字幕"
+      },
+      "trackDefault": "默认显示",
+      "trackRemove": "移除字幕：{{name}}",
+      "trackKind": "类型",
+      "trackLabel": "播放器中的名称",
+      "trackLabelHint": "留空则使用语言名称。",
+      "trackDefaultField": "设为默认显示",
+      "trackUpload": "上传字幕文件",
+      "trackFormats": "WebVTT (.vtt) 或 SubRip (.srt)，最大 {{size}}。",
+      "trackUnreadable": "该文件不是可读取的字幕文件。",
+      "trackExists": "此视频已有该语言的此类字幕。请先将其移除。",
+      "trackLimit": "此视频的字幕文件数量已达上限。",
+      "trackTooLarge": "字幕文件超过 {{size}}。"
+    }
   },
   "home": {
-    "subtitle": "主横幅，以及首页各版块的顺序和排期。",
+    "subtitle": "主横幅、首页顺序，以及填充首页的版块。",
     "banners": {
       "title": "主横幅",
       "hint": "横幅按此处的顺序显示在首页顶部。没有横幅显示时，将显示默认页首。",
@@ -346,7 +487,27 @@
       "watchUrl": "“立即观看”按钮的链接",
       "moreUrl": "“了解更多”按钮的链接",
       "linkHint": "本站以 / 开头的路径，或以 https 开头的完整链接。留空则隐藏按钮。",
-      "links": "频道和按钮"
+      "links": "频道和按钮",
+      "layout": "布局",
+      "layouts": {
+        "Cinematic": "影院式：图片铺满页面顶部",
+        "Split": "经典：文字位于带边框的图片旁"
+      },
+      "mobileImage": "手机用图片",
+      "mobileImageHint": "用于窄屏的竖版图片。未提供时使用主图片。",
+      "previewVideo": "预览视频链接",
+      "previewVideoHint": "一段简短的无声片段。仅在宽屏上、横幅显示片刻之后才加载，页面打开时绝不加载。",
+      "featured": "横幅推介的内容",
+      "featuredHint": "关联一个已发布的条目或一场直播：其详情以及收藏和“稍后观看”按钮会显示在横幅上；该条目未公开期间，横幅会被隐藏。",
+      "featuredNothing": "无：带有自定义链接的横幅",
+      "featuredContent": "内容条目",
+      "featuredBroadcast": "直播",
+      "chosen": "已选条目",
+      "choose": "选择",
+      "chooseItem": "选择“{{title}}”",
+      "clearItem": "移除已选条目",
+      "broadcast": "直播",
+      "itemRequired": "请选择横幅要推介的条目。"
     },
     "schedule": {
       "title": "排期",
@@ -369,8 +530,6 @@
     "enable": "开启",
     "disable": "关闭",
     "sections": {
-      "title": "首页版块",
-      "hint": "用箭头排列版块，关闭不应显示的版块，或为其设置排期。没有内容可显示的版块不会向访客展示。",
       "names": {
         "live": "正在直播",
         "stations": "频道",
@@ -381,35 +540,137 @@
       }
     },
     "rows": {
-      "title": "内容行",
-      "hint": "显示在内容展示下方的附加行，顺序与此处一致。没有内容可显示的行不会向访客显示，关闭内容展示也会一并隐藏这些行。",
-      "add": "添加行",
-      "edit": "编辑行",
-      "empty": "暂无内容行",
-      "content": "行的内容",
-      "selection": "行的填充方式",
+      "content": "版块内容",
+      "selection": "版块的填充方式",
       "selections": {
         "Manual": "手动选择",
         "Latest": "最新内容，自动",
-        "Popular": "观看最多的内容，自动"
+        "Popular": "观看最多的内容，自动",
+        "Trending": "热门：近几天观看最多",
+        "Featured": "精选内容",
+        "LiveNow": "正在进行的直播",
+        "UpcomingLive": "即将开始的直播",
+        "LiveReplays": "直播回放",
+        "Podcasts": "播客",
+        "PodcastEpisodes": "最新播客单集",
+        "Favorites": "个人：成员的收藏",
+        "FollowedChannels": "个人：成员关注的频道的新内容",
+        "WatchLater": "个人：成员的“稍后观看”列表",
+        "ContinueWatching": "继续观看（每位会员各自的）",
+        "Series": "系列和节目",
+        "Recommended": "为会员推荐",
+        "FromCountry": "来自访客所在国家"
       },
       "contentType": "内容类型",
       "allTypes": "全部类型",
       "allStations": "全部频道",
       "itemCount": "条目数量",
-      "itemCountHint": "1 到 50。手动选择的行最多显示这么多条目。",
-      "items": "行内条目",
+      "itemCountHint": "1 到 50。手动选择的版块最多显示这么多条目。",
+      "items": "版块中的条目",
       "itemsHint": "在已发布的内容中搜索并添加要显示的条目，然后用箭头排序。",
       "search": "搜索已发布的内容",
       "addShort": "添加",
-      "addItem": "将“{{title}}”添加到该行",
+      "addItem": "将“{{title}}”添加到版块",
       "added": "已添加",
-      "removeItem": "将“{{title}}”从该行移除",
+      "removeItem": "将“{{title}}”从版块中移除",
       "noItems": "尚未选择条目",
       "notPublished": "未发布：访客看不到",
       "shownCount": "当前显示的条目：{{formatted}}",
-      "emptyNow": "目前没有可显示的内容，因此访客看不到这一行。",
-      "activeHint": "已关闭的行不会向访客显示，无论其排期如何。"
+      "emptyNow": "目前没有内容可显示，因此访客看不到此版块。",
+      "activeHint": "已关闭的版块不会向访客显示，无论其排期如何。",
+      "style": "卡片样式",
+      "styles": {
+        "Standard": "标准卡片",
+        "Cinematic": "宽幅影院式剧照",
+        "Poster": "竖版海报",
+        "Featured": "大幅精选卡片",
+        "Ranked": "编号列表"
+      },
+      "filters": "缩小列表范围",
+      "allCategories": "所有分类",
+      "contentLanguage": "内容语言",
+      "allLanguages": "所有语言",
+      "age": "观众年龄",
+      "anyAge": "所有人",
+      "children": "任何年龄的儿童",
+      "rights": "版权",
+      "anyRights": "不限",
+      "minDuration": "最短时长（分钟）",
+      "maxDuration": "最长时长（分钟）",
+      "durationOrder": "最长时长不能短于最短时长。",
+      "periodDays": "计入的天数",
+      "periodHint": "近几天的浏览量决定排序。1 到 90。",
+      "podcastCategory": "播客和直播的分类",
+      "personalHint": "此版块由每位已登录成员自己的列表生成，不向访客显示。",
+      "sectionTitle": "栏目"
+    },
+    "audience": {
+      "title": "谁能看到",
+      "languages": "界面语言",
+      "languagesHint": "全部不勾选，则在所有语言中显示。"
+    },
+    "layout": {
+      "title": "首页顺序",
+      "hint": "区块和版块按访客看到的顺序排列。拖动某一行，或使用它的箭头来移动。没有内容可显示的版块会自动从页面中略去，与上方列表重复的自动列表也是如此。",
+      "block": "内置区块",
+      "drag": "拖动以移动“{{name}}”",
+      "addSection": "添加版块",
+      "editSection": "编辑版块",
+      "addRecommended": "添加推荐版块",
+      "recommendedHint": "将大多数访客期待的版块（精选、热门、最近添加、直播、播客以及个人版块）添加到其他所有内容之上。已存在的版块会被跳过。",
+      "recommendedAdded": "已添加的版块：{{formatted}}",
+      "recommendedNone": "所有推荐版块都已在页面上",
+      "settings": "页面设置",
+      "maxSections": "最多显示的版块数",
+      "maxSectionsHint": "1 到 40。超过此数量的版块将被略去；内置区块和个人版块不计入。",
+      "autoFeatured": "未显示任何横幅时，用精选内容填充页面顶部",
+      "autoFeaturedHint": "带有图片的精选条目会显示为影院式横幅。关闭此项可保留默认外观。",
+      "empty": "还没有版块"
+    },
+    "templates": {
+      "title": "选择版块",
+      "hint": "模板自带规则、卡片样式和各语言的标题。之后一切都可以更改。",
+      "custom": "从空白版块开始",
+      "add": "添加",
+      "added": "已在页面上",
+      "recommended": "推荐",
+      "needs": {
+        "category": "请选择分类",
+        "station": "请选择频道",
+        "language": "请选择语言",
+        "items": "添加之后再选择其中的条目。"
+      },
+      "groups": {
+        "discovery": "发现",
+        "library": "按内容类型",
+        "documentary": "纪录片",
+        "audience": "受众",
+        "seasonal": "季节与纪念活动",
+        "live": "直播",
+        "personal": "个人",
+        "custom": "来自您自己的数据"
+      }
+    },
+    "pages": {
+      "label": "页面",
+      "names": {
+        "home": "首页",
+        "quran": "古兰经",
+        "knowledge": "伊斯兰知识",
+        "hajj": "朝觐与副朝",
+        "family": "儿童与家庭",
+        "ramadan": "斋月"
+      }
+    },
+    "hub": {
+      "title": "页面栏目",
+      "hint": "专题页面与首页一样由栏目组成。只要其中一个栏目有内容，它就会出现在菜单中。",
+      "ramadanHint": "斋月页面及其栏目仅在设置中开启斋月季期间显示。在此期间，其栏目也会排在首页最前面。",
+      "quranHint": "古兰经页面还会列出已发布条目所标记的章，以及名录中的诵读者。",
+      "open": "打开页面",
+      "empty": "此页面还没有栏目",
+      "emptyHint": "添加一个栏目，页面才会出现在网站上。",
+      "seasonSettings": "斋月季设置"
     }
   },
   "academies": {
@@ -419,7 +680,8 @@
     "courseCount": "课程数",
     "openCourses": "学院课程",
     "presentation": "展示",
-    "visibleHint": "隐藏的学院不会出现在公开网站上。"
+    "visibleHint": "隐藏的学院不会出现在公开网站上。",
+    "countryHint": "设置了国家的学院会列在该国家的页面上。"
   },
   "courses": {
     "subtitle": "管理课程及其单元、课时和发布。",
@@ -545,7 +807,9 @@
       "ContentManager": "内容管理员",
       "AcademyManager": "学院管理员",
       "Specialist": "专业学者",
-      "Member": "成员"
+      "Member": "成员",
+      "Representative": "代表",
+      "Reviewer": "审核人"
     },
     "groups": {
       "Dashboard": "数据看板",
@@ -563,7 +827,12 @@
       "Media": "媒体库",
       "Podcasts": "播客",
       "Live": "直播",
-      "Assistant": "助手"
+      "Assistant": "助手",
+      "Feedback": "反馈",
+      "Countries": "国家",
+      "People": "学者和主持人",
+      "Representatives": "代表",
+      "Notifications": "通知"
     },
     "permissionNames": {
       "dashboard_view": "查看看板数据",
@@ -602,7 +871,19 @@
       "live_broadcast": "从演播室开播和结束直播",
       "live_moderate": "管理直播评论：删除、置顶、限制人员以及开启或关闭评论",
       "assistant_view": "查看助手的设置、来源和使用情况",
-      "assistant_manage": "管理助手：设置、已批准的来源和索引"
+      "assistant_manage": "管理助手：设置、已批准的来源和索引",
+      "feedback_view": "阅读访客发送的反馈",
+      "feedback_manage": "将反馈标记为已查看、归档和删除",
+      "countries_view": "查看所有国家，包括已隐藏的国家",
+      "countries_manage": "编辑国家页面：名称、封面、简介、公告和可见性",
+      "people_view": "查看处于任何状态的学者和主持人",
+      "people_manage": "添加、编辑、发布和删除学者与主持人的主页",
+      "people_verify": "将学者或主持人标记为已认证",
+      "representatives_view": "查看代表的申请和主页",
+      "representatives_manage": "决定申请、编辑代表主页、分配国家以及暂停代表",
+      "representatives_submit": "在所分配的国家范围内提交内容以供审核",
+      "content_review": "在发布前批准内容，或退回修改",
+      "notifications_send": "向所有会员发送公告"
     }
   },
   "settings": {
@@ -618,7 +899,10 @@
       "homepage": "首页",
       "live": "直播评论",
       "prayer": "礼拜时间",
-      "assistant": "助手"
+      "assistant": "助手",
+      "player": "视频播放器",
+      "editorial": "编辑流程",
+      "season": "季"
     },
     "labels": {
       "platform_website": "公开网站地址",
@@ -654,7 +938,14 @@
       "assistant_enabled": "助手回答访客的提问",
       "assistant_instructions": "助手遵循的补充指引",
       "assistant_dailyLimitMember": "成员每天可提问的次数",
-      "assistant_dailyLimitGuest": "访客每天可提问的次数（0 表示对访客关闭助手）"
+      "assistant_dailyLimitGuest": "访客每天可提问的次数（0 表示对访客关闭助手）",
+      "homepage_maxSections": "首页最多显示的版块数",
+      "homepage_autoFeaturedHero": "未显示任何横幅时，用精选内容填充页面顶部",
+      "player_autoplayNext": "一集结束后自动开始下一集",
+      "editorial_requireApproval": "发布前须经审核人批准",
+      "season_ramadan_enabled": "斋月季已开启",
+      "season_ramadan_startsAt": "斋月季开始日期",
+      "season_ramadan_endsAt": "斋月季结束日期"
     },
     "localized": {
       "title": "其他语言的文字",
@@ -662,6 +953,13 @@
       "text": "文本",
       "add": "添加",
       "allAdded": "这段文字已有全部已启用语言的版本。"
+    },
+    "dateError": "请输入日期。",
+    "maintenance": {
+      "title": "维护",
+      "searchHint": "搜索索引会跟随管理后台中的每一次更改。只有在直接改动了数据库中的数据之后才需要重建。",
+      "rebuild": "重建搜索索引",
+      "rebuilt": "搜索索引已重建。条目数：{{formatted}}"
     }
   },
   "languages": {
@@ -714,7 +1012,8 @@
       "publishAt": "发布时间",
       "scheduleHint": "单集将在该时间自动显示在网站上。",
       "scheduleFuture": "请选择将来的时间"
-    }
+    },
+    "peopleHint": "拥有主页的主持人。第一位显示在最前面。"
   },
   "live": {
     "subtitle": "来自演播室摄像头或外部流的直播：安排时间、在网站上显示、录制，并将录像转为单集。",
@@ -910,5 +1209,447 @@
     "outputTokens": "接收的 Token",
     "noUsage": "此时间段内没有提问",
     "usageHint": "这里只保存数字。人们提问的内容只有他们自己能看到。"
+  },
+  "announcement": {
+    "subtitle": "显示在网站主菜单上方的一行文字，支持所有语言。",
+    "text": "公告文字",
+    "textTitle": "文本",
+    "appearance": "公告栏显示的内容",
+    "showBadge": "显示“测试版”标记",
+    "showFeedback": "显示反馈按钮",
+    "dismissible": "访客可以关闭公告",
+    "dismissibleHint": "关闭公告的访客不会再看到它，除非您在下方要求重新显示。",
+    "active": "显示公告",
+    "activeHint": "已关闭的公告不会显示，无论其排期如何。",
+    "showAgain": "向已关闭它的访客重新显示",
+    "showAgainHint": "当文字已更改且希望所有人阅读时，请勾选此项。",
+    "preview": "显示效果",
+    "state": "状态",
+    "textHint": "一句简短的话最易阅读。超过两行的文字会被截断，点按后显示全文。"
+  },
+  "feedback": {
+    "subtitle": "访客和成员通过反馈按钮写下的内容。",
+    "message": "留言",
+    "from": "来自",
+    "visitor": "访客",
+    "page": "页面",
+    "received": "收到时间",
+    "statuses": {
+      "New": "新增",
+      "Reviewed": "已查看",
+      "Archived": "已归档"
+    },
+    "markReviewed": "标记为已查看",
+    "markNew": "标记为新反馈",
+    "archive": "归档",
+    "search": "在留言和地址中搜索",
+    "empty": "还没有反馈",
+    "counts": "新反馈：{{new}} · 已查看：{{reviewed}} · 已归档：{{archived}}"
+  },
+  "series": {
+    "subtitle": "系列、多集纪录片和节目：它们的各季以及每季的单集。",
+    "add": "添加系列",
+    "addSubtitle": "请先填写系列介绍。保存后再添加季和单集。",
+    "edit": "编辑系列",
+    "backToList": "返回系列列表",
+    "backToSeries": "返回系列列表",
+    "empty": "还没有系列",
+    "emptyHint": "添加第一个系列，然后把它的单集编入各季。",
+    "deleteBody": "删除系列“{{name}}”？其单集会保留在内容库中，不再属于任何系列。",
+    "draftNotice": "新系列会保存为草稿。发布后访客才能看到。",
+    "kind": "类型",
+    "types": {
+      "Series": "系列",
+      "Documentary": "纪录片系列",
+      "Program": "节目"
+    },
+    "releaseYear": "上映年份",
+    "yearRange": "请输入 {{from}} 到 {{to}} 之间的年份。",
+    "sections": {
+      "basics": "系列",
+      "pictures": "图片和预告片",
+      "presentation": "展示"
+    },
+    "poster": "竖版海报",
+    "posterHint": "显示在卡片上和标题旁。宽高比 2:3 最合适。",
+    "backdrop": "宽幅背景图",
+    "backdropHint": "铺满系列页面顶部。不带文字的宽幅图片最合适。",
+    "trailer": "预告片",
+    "trailerHint": "介绍该系列的短视频链接：YouTube、Vimeo、流媒体或文件。",
+    "featuredHint": "精选系列会排在首页系列栏目的最前面。",
+    "seasons": {
+      "heading": "季",
+      "hint": "单集是内容库中的条目。在这里为它们设置所属的季和顺序；单集的发布在其自己的页面进行。",
+      "none": "此系列还没有季。请添加一季以便编入单集。",
+      "add": "添加季",
+      "edit": "编辑季",
+      "editNamed": "编辑第 {{number}} 季",
+      "removeNamed": "删除第 {{number}} 季",
+      "removeBody": "删除第 {{number}} 季？只有没有单集的季才能删除。",
+      "name": "第 {{number}} 季",
+      "number": "季数",
+      "numberInvalid": "请输入 1 到 {{max}} 之间的整数。",
+      "numberTaken": "该系列已有此编号的季。",
+      "title": "季的名称",
+      "titleHint": "可选，例如“麦加时期”。"
+    },
+    "episodes": {
+      "heading": "单集",
+      "count": "单集：{{formatted}}",
+      "publishedOf": "已发布 {{published}} / {{total}}",
+      "empty": "这一季还没有单集。",
+      "addExisting": "从内容库添加",
+      "addNew": "新建单集",
+      "pickTitle": "从内容库添加单集",
+      "addThis": "添加为单集",
+      "alreadyHere": "已是该系列的单集",
+      "inOther": "另一个系列的单集：",
+      "moveUp": "将“{{name}}”前移一位",
+      "moveDown": "将“{{name}}”后移一位",
+      "moveTo": "“{{name}}”所属的季",
+      "remove": "将“{{name}}”移出系列",
+      "videoProcessing": "视频转换中",
+      "newNotice": "保存后，此条目将成为以下系列第 {{number}} 季的最后一集：",
+      "pickDone": "已完成"
+    }
+  },
+  "countries": {
+    "subtitle": "每个国家在网站上都有一个页面。选择要显示和精选的国家，并撰写页面内容。",
+    "add": "添加地区",
+    "edit": "编辑国家",
+    "searchLabel": "按名称或代码搜索",
+    "continent": "大洲",
+    "usage": "使用方",
+    "unused": "暂无",
+    "counts": {
+      "content": "条目：{{formatted}}",
+      "channels": "频道：{{formatted}}",
+      "people": "主页：{{formatted}}",
+      "representatives": "代表：{{formatted}}"
+    },
+    "featuredOnly": "仅精选",
+    "feature": "设为精选",
+    "unfeature": "取消精选",
+    "openPage": "打开该国家的页面",
+    "code": "国家代码",
+    "codeHint": "两个拉丁字母，与 ISO 3166-1 一致。之后无法更改。",
+    "codeFixed": "代码无法更改：内容和主页都引用了它。",
+    "slugHint": "页面地址的结尾部分。留空时将根据英文名称生成。",
+    "intro": "简介",
+    "announcement": "公告",
+    "introAr": "阿拉伯语简介",
+    "announcementAr": "阿拉伯语公告",
+    "announcementHint": "显示在国家页面顶部的简短通知。没有要公告的内容时请留空。",
+    "translationsHint": "其他语言的名称、简介和公告。英文名称为必填项。没有自己名称的语言会显示访客浏览器所知的国家名称。",
+    "englishNameRequired": "请在英语标签页中输入国家的英文名称。",
+    "visibleHint": "隐藏的国家没有页面，也不会出现在任何列表中。",
+    "featuredHint": "精选国家排在最前面，并显示其封面图片。",
+    "orderHint": "在精选国家中，数字较小的排在前面。",
+    "inUseNotice": "有内容、频道、主页或代表引用了该国家，因此可以隐藏，但不能删除。",
+    "sections": {
+      "identity": "基本标识",
+      "page": "页面",
+      "publishing": "展示"
+    }
+  },
+  "people": {
+    "subtitle": "内容中署名的学者、诵读者、教师、主持人和嘉宾。只有管理方可以决定谁拥有认证徽章。",
+    "add": "添加主页",
+    "edit": "编辑主页",
+    "searchLabel": "按姓名或专长搜索",
+    "kind": "类型",
+    "published": "已发布",
+    "unpublished": "未发布",
+    "publishedHint": "未发布的主页保存在管理后台，不会显示在网站上。",
+    "featuredHint": "精选主页在名录中排在前面。",
+    "verification": "认证",
+    "notVerified": "未认证",
+    "verify": "认证",
+    "unverify": "取消认证",
+    "verifyConfirm": "要将“{{name}}”标记为已认证吗？徽章会告诉访客，管理方已确认此人的身份。",
+    "unverifyConfirm": "要移除“{{name}}”的认证徽章吗？",
+    "verifyHint": "认证是一项单独的决定：保存主页绝不会使其通过认证。请使用行内的徽章操作。",
+    "verifyRestricted": "只有拥有认证权限的管理员才能授予或移除认证徽章。",
+    "verificationNotice": "认证徽章不在此处设置。由获得授权的管理员在列表中授予。",
+    "openProfile": "打开公开主页",
+    "contentCount": "条目",
+    "followerCount": "关注者",
+    "bioAr": "阿拉伯语简历",
+    "languages": "使用的语言",
+    "photo": "照片",
+    "slugHint": "主页地址的结尾部分。留空时将根据姓名生成。",
+    "sections": {
+      "identity": "主页",
+      "publishing": "展示"
+    },
+    "picker": {
+      "search": "输入姓名以添加主页",
+      "full": "最多只能指定 {{max}} 个主页",
+      "failed": "搜索未成功。请重试。",
+      "none": "没有匹配的主页。请先在“学者和主持人”中添加。",
+      "results": "匹配的主页",
+      "legend": "学者和主持人",
+      "hint": "出现在此条目中的人物。第一位显示在最前面。"
+    }
+  },
+  "representatives": {
+    "subtitle": "代表 Fadaa Iqraa 的申请，以及各位代表本人。代表只为自己负责的国家撰写内容；发布权仍在管理方手中。",
+    "tabs": {
+      "applications": "申请",
+      "representatives": "代表"
+    },
+    "reviewQueue": "等待审核的投稿",
+    "appoint": "任命代表",
+    "edit": "编辑代表",
+    "applicant": "申请人",
+    "representative": "代表",
+    "submittedOn": "提交时间",
+    "searchApplications": "按姓名、电子邮箱或城市搜索",
+    "searchRepresentatives": "按姓名、电子邮箱或角色搜索",
+    "noApplications": "暂无申请",
+    "noRepresentatives": "还没有代表",
+    "reviewApplication": "审核申请",
+    "applicationStatus": {
+      "Pending": "等待中",
+      "UnderReview": "正在研究",
+      "Approved": "已批准",
+      "Rejected": "已拒绝",
+      "Suspended": "已暂停"
+    },
+    "status": {
+      "Active": "启用",
+      "Suspended": "已暂停"
+    },
+    "submissions": "投稿",
+    "pendingCount": "审核中：{{formatted}}",
+    "publishedCount": "已发布：{{formatted}}",
+    "alsoCovers": "同时负责",
+    "countryCount": "国家：{{formatted}}",
+    "openProfile": "打开公开主页",
+    "openSubmissions": "打开这位代表提交的内容",
+    "suspend": "暂停",
+    "reinstate": "恢复",
+    "remove": "移除代表",
+    "suspendConfirm": "要暂停“{{name}}”吗？公开主页将被隐藏，在恢复之前该账号无法再提交内容。",
+    "reinstateConfirm": "要恢复“{{name}}”吗？公开主页将重新显示，该账号可以提交内容。",
+    "removeConfirm": "要将“{{name}}”从代表中移除吗？该账号保留会员身份，已发布的内容仍保持发布。",
+    "application": {
+      "title": "{{name}} 的申请",
+      "submittedAt": "提交于 {{date}}",
+      "privacy": "这些信息是私密的。其中任何内容都不会显示在公开页面上；公开主页在批准后另行撰写。",
+      "account": "账号",
+      "accountEmail": "账号邮箱",
+      "contactEmail": "联系邮箱",
+      "motivation": "希望代表 Fadaa Iqraa 的原因",
+      "background": "职业背景",
+      "experience": "相关经验",
+      "contribution": "拟作出的贡献",
+      "documents": "证明材料",
+      "reviewNote": "审核人备注",
+      "reviewedAt": "决定日期",
+      "startReview": "开始审核",
+      "approve": "批准…",
+      "reject": "拒绝…",
+      "approveTitle": "批准申请",
+      "approveHint": "批准后会创建代表主页，并为该账号授予受限的代表角色：它可以为下列国家提交内容，在管理后台不能进行其他操作。",
+      "rejectTitle": "拒绝申请",
+      "note": "内部备注",
+      "noteHint": "随申请一并保存，供管理方查看。申请人看不到。",
+      "confirmApprove": "批准并任命",
+      "confirmReject": "拒绝申请"
+    },
+    "sections": {
+      "account": "账号",
+      "profile": "公开主页",
+      "publishing": "联系方式与显示"
+    },
+    "form": {
+      "userEmail": "会员账号的邮箱",
+      "userEmailHint": "该会员必须已在平台上拥有账号。",
+      "roleNotice": "该账号获得受限的代表角色，不会获得管理员权限。",
+      "displayName": "公开名称",
+      "roleTitle": "职务或头衔",
+      "roleTitleHint": "例如：Fadaa Iqraa 驻印度尼西亚代表。",
+      "homeCountry": "所在国家",
+      "countries": "负责的国家",
+      "countriesHint": "代表只能为这些国家提交内容。所在国家始终包含在内。",
+      "addCountry": "添加国家…",
+      "slugHint": "主页地址的结尾部分。留空时将根据公开名称生成。",
+      "bio": "简历",
+      "expertise": "专业领域",
+      "responsibilities": "职责",
+      "languages": "使用的语言",
+      "photo": "照片",
+      "publicContact": "公开联系方式",
+      "publicContactHint": "面向公众的电子邮箱或链接。切勿填写申请中的私人信息。",
+      "showContact": "在公开主页上显示联系方式",
+      "showContactHint": "须经代表同意。",
+      "contactHidden": "联系方式仅供管理方留存，不会显示在公开主页上。",
+      "verifiedHint": "在代表姓名旁显示认证标记。"
+    }
+  },
+  "notifications": {
+    "title": "通知",
+    "subtitle": "向所有会员发送公告，并查看通知是否正在送达。",
+    "delivery": "送达情况",
+    "workerOffWarning": "此安装环境已关闭后台处理，因此通知只会排队而不会送达。请开启服务器的 Jobs:Enabled 设置。",
+    "worker": "后台处理",
+    "workerOn": "运行中",
+    "workerOff": "已关闭",
+    "email": "电子邮件",
+    "emailOn": "已配置",
+    "emailOff": "未配置：通知仅在站内显示",
+    "sentLastDay": "过去 24 小时的通知",
+    "waiting": "等待送达",
+    "failed": "送达失败",
+    "announce": "发送公告",
+    "announceHint": "公告会送达每位未关闭公告的活跃会员的通知中心。发送后无法撤回。",
+    "announcementTitle": "标题",
+    "announcementBody": "文本",
+    "announcementLink": "链接",
+    "announcementLinkHint": "可选。本站的某个页面，以斜杠开头，例如 /live。",
+    "linkInvalid": "请输入本站的某个页面，以斜杠开头。",
+    "send": "发送给所有会员",
+    "queued": "公告正在发送。将收到公告的会员：{{formatted}}",
+    "history": "最近的公告",
+    "historyEmpty": "尚未发送过公告",
+    "sentAt": "已发送",
+    "recipients": "接收者",
+    "jobStatus": {
+      "Queued": "等待中",
+      "Running": "正在送达",
+      "Succeeded": "已送达",
+      "Failed": "失败"
+    }
+  },
+  "editorial": {
+    "subtitle": "等待审核的、已批准待发布的，以及被精选的内容。",
+    "summary": "编辑概览",
+    "counts": {
+      "inReview": "等待审核",
+      "approved": "已批准，尚未发布",
+      "scheduled": "已排期",
+      "drafts": "草稿",
+      "featured": "精选"
+    },
+    "approvalOn": "条目发布前需要审核人批准。",
+    "approvalOff": "条目发布前不需要审核人批准。",
+    "changeSetting": "更改此设置",
+    "queue": "等待审核",
+    "queueEmpty": "没有等待审核的内容",
+    "approvedQueue": "已批准，等待发布",
+    "approvedEmpty": "没有已批准且等待发布的内容"
+  },
+  "analytics": {
+    "subtitle": "根据平台上保存的数据，针对您选择的时段统计出的数字。",
+    "period": {
+      "label": "时间段",
+      "week": "过去 7 天",
+      "month": "过去 30 天",
+      "quarter": "过去 90 天",
+      "year": "过去 365 天",
+      "custom": "选择日期",
+      "from": "来自",
+      "to": "至",
+      "apply": "显示",
+      "reversed": "时段的结束早于开始。",
+      "tooLong": "一个时段最多涵盖 366 天。",
+      "shown": "从 {{from}} 到 {{to}}"
+    },
+    "members": {
+      "title": "会员",
+      "active": "时段内活跃",
+      "new": "时段内加入"
+    },
+    "views": {
+      "title": "时段内的观看次数",
+      "allTime": "累计统计的全部观看次数"
+    },
+    "watch": {
+      "title": "时段内的观看时长",
+      "hint": "由平台自有的视频播放器统计。不包括音频、从其他网站嵌入的视频、播客和直播。"
+    },
+    "library": {
+      "title": "已发布的视频",
+      "documentaries": "纪录片",
+      "series": "系列",
+      "channels": "频道",
+      "podcasts": "播客"
+    },
+    "live": {
+      "title": "正在观看直播",
+      "onAir": "正在进行的直播"
+    },
+    "charts": {
+      "views": "每日观看次数",
+      "registrations": "每日新会员",
+      "summary": "共 {{total}}。最高的一天：{{day}}，{{peak}}。",
+      "none": "此时段内没有统计到任何数据。",
+      "table": "以表格显示数字",
+      "day": "日期",
+      "count": "数量"
+    },
+    "top": {
+      "content": "时段内观看最多",
+      "contentEmpty": "此时段内没有任何观看。",
+      "channels": "关注最多的频道",
+      "channelsEmpty": "还没有频道拥有关注者或观看次数。"
+    },
+    "columns": {
+      "views": "浏览量",
+      "watchTime": "观看时长",
+      "followers": "关注者",
+      "items": "已发布内容",
+      "members": "会员",
+      "country": "国家",
+      "language": "语言"
+    },
+    "countries": {
+      "title": "最活跃的国家",
+      "hint": "依据条目所涉及的国家以及会员在个人资料中选择的国家。",
+      "empty": "还没有条目或会员与某个国家关联。"
+    },
+    "languages": {
+      "title": "语言",
+      "hint": "依据条目的语言以及会员选择的语言。",
+      "empty": "还没有发布任何内容。"
+    },
+    "media": {
+      "title": "上传与处理",
+      "ready": "已就绪的视频",
+      "processing": "处理中",
+      "failed": "处理失败",
+      "openUploads": "进行中的上传",
+      "waitingJobs": "等待中的任务",
+      "failedJobs": "失败的任务",
+      "empty": "还没有上传任何视频。"
+    },
+    "applications": {
+      "title": "代表申请",
+      "new": "时段内收到",
+      "empty": "还没有收到任何申请。"
+    }
+  },
+  "errorCodes": {
+    "episode_in_other_series": "此条目已属于另一个系列。请先将它从那里移除。",
+    "first_part_required": "文件的第一部分必须先于其他部分到达。请重新开始上传。",
+    "live_camera_status": "摄像头直播在演播室中开始和停止。",
+    "live_external_source": "该直播正在显示外部流。请先将其信号源切换为摄像头。",
+    "live_no_recording": "该直播没有已完成的录像。",
+    "live_not_on_air": "该直播未在播出。",
+    "live_restart_required": "服务器已不再保留此会话。请重新开始推流。",
+    "live_session_replaced": "直播已转到另一个窗口或设备继续进行。",
+    "live_source_on_air": "该直播正在播出。请使用信号源切换来更改其信号源。",
+    "media_not_replaceable": "音频和视频文件无法替换。请上传新文件并改为选择它。",
+    "media_not_video": "只有视频可以准备用于流式播放。",
+    "processing_disabled": "此服务器已关闭视频转换。",
+    "processing_running": "该视频已在准备中。",
+    "season_not_empty": "这一季还有剧集。请先移动或移除它们。",
+    "too_many_tracks": "该视频已达到可携带的字幕文件数量上限。",
+    "too_many_uploads": "打开的上传过多。请先完成或取消其中一个。",
+    "track_exists": "该视频已有此语言的这类文本。请先将其移除。",
+    "upload_busy": "文件正在合并。请稍后重试。",
+    "upload_closed": "该上传已不再开放。请重新开始。",
+    "upload_not_assembled": "文件无法合并。请再次尝试完成上传。"
   }
 }

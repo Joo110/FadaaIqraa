@@ -1,0 +1,121 @@
+{
+  "library": {
+    "title": "Minha biblioteca",
+    "subtitle": "Tudo o que você salvou, segue e começou a assistir, em um só lugar.",
+    "shelvesLabel": "O que minha biblioteca contém",
+    "shelves": {
+      "inProgress": "Em andamento",
+      "watchLater": "Assistir mais tarde",
+      "favorites": "Favoritos",
+      "playlists": "Playlists",
+      "history": "Assistido",
+      "following": "Canais seguidos",
+      "people": "Eruditos seguidos"
+    },
+    "empty": "Sua biblioteca está vazia",
+    "emptyHint": "Salve um item, siga um canal ou comece a assistir, e ele aparecerá aqui.",
+    "continueWatching": "Continuar assistindo",
+    "recommended": "Recomendado para você",
+    "recommendedHint": "Escolhido a partir do que você segue, assiste e selecionou como temas."
+  },
+  "playlists": {
+    "title": "Minhas playlists",
+    "subtitle": "Listas privadas que você mesmo organiza. Só você pode vê-las.",
+    "empty": "Nenhuma playlist ainda",
+    "emptyHint": "Crie uma playlist e depois adicione vídeos e palestras a partir das páginas deles.",
+    "name": "Nome da playlist",
+    "nameHint": "Um nome que você ainda não usa em outra playlist.",
+    "rename": "Renomear",
+    "delete": "Excluir a playlist",
+    "deleteBody": "Excluir a playlist “{{name}}”? Os itens em si não são excluídos.",
+    "noItems": "Esta playlist está vazia",
+    "noItemsHint": "Abra um vídeo ou uma palestra e pressione “Salvar em uma playlist”.",
+    "position": "N.º {{formatted}}",
+    "moveUp": "Mover para cima",
+    "moveDown": "Mover para baixo",
+    "removeItem": "Remover da playlist"
+  },
+  "recommendations": {
+    "title": "Recomendado para você",
+    "subtitle": "Cada item diz por que é sugerido. As regras são simples e você as controla.",
+    "manage": "Preferências de recomendação",
+    "empty": "Nada para recomendar ainda",
+    "emptyHint": "Siga canais ou eruditos, ou escolha temas nas suas preferências."
+  },
+  "preferences": {
+    "title": "Preferências",
+    "subtitle": "Escolha o que é recomendado a você e quais notificações você recebe.",
+    "recommendations": "Recomendações",
+    "recommendationsHint": "As recomendações seguem regras fixas: o que você segue, os temas que escolhe, seus idiomas, seu país e, se você permitir, o que você assistiu.",
+    "languages": "Idiomas do conteúdo",
+    "languagesHint": "Recomendar conteúdo nestes idiomas. Não escolha nenhum para todos os idiomas. Até {{formatted}}.",
+    "topics": "Temas",
+    "topicsHint": "Temas dos quais você quer ver mais. Até {{formatted}}.",
+    "country": "País",
+    "countryHint": "O conteúdo do seu país é sugerido a você. Esta escolha é salva imediatamente.",
+    "noCountry": "Sem país",
+    "useHistory": "Usar o que assisti",
+    "useHistoryHint": "Sugerir itens parecidos com os que você assistiu. Desative para manter seu histórico de exibição fora das recomendações.",
+    "saveRecommendations": "Salvar preferências de recomendação",
+    "seeRecommendations": "Ver minhas recomendações",
+    "notifications": "Notificações",
+    "notificationsHint": "Você só é avisado sobre o que ativar aqui.",
+    "kinds": "Avisar-me sobre",
+    "notify": {
+      "series": {
+        "label": "Novos episódios",
+        "hint": "Das séries que você salvou."
+      },
+      "channels": {
+        "label": "Novo conteúdo de canais",
+        "hint": "Dos canais que você segue."
+      },
+      "people": {
+        "label": "Novo conteúdo de eruditos",
+        "hint": "Dos eruditos e apresentadores que você segue."
+      },
+      "reminders": {
+        "label": "Lembretes de transmissão",
+        "hint": "Quando começa uma transmissão para a qual você pediu um lembrete."
+      },
+      "allLive": {
+        "label": "Todas as transmissões ao vivo",
+        "hint": "Quando qualquer transmissão é agendada ou começa."
+      },
+      "documentaries": {
+        "label": "Novos documentários",
+        "hint": "Sempre que um documentário é publicado."
+      },
+      "announcements": {
+        "label": "Anúncios da plataforma",
+        "hint": "Notícias importantes da Fadaa Iqraa."
+      },
+      "applications": {
+        "label": "Candidatura a representante",
+        "hint": "Quando sua candidatura para representar a Fadaa Iqraa é respondida."
+      }
+    },
+    "delivery": "Como elas chegam até mim",
+    "email": {
+      "label": "Também por e-mail",
+      "hint": "Um e-mail curto para cada notificação, no endereço da sua conta.",
+      "unavailable": "As notificações por e-mail ainda não estão disponíveis nesta plataforma."
+    },
+    "inAppNote": "As notificações sempre aparecem sob o sino, no topo do site.",
+    "saveNotifications": "Salvar preferências de notificação"
+  },
+  "notifications": {
+    "title": "Notificações",
+    "subtitle": "Novidades sobre o que você segue, salvou e pediu para ser lembrado.",
+    "tabs": {
+      "all": "Todos",
+      "unread": "Não lidas"
+    },
+    "markRead": "Marcar como lida",
+    "deleteRead": "Excluir notificações lidas",
+    "deleteReadBody": "Excluir todas as notificações que você leu? As não lidas são mantidas.",
+    "settings": "Preferências de notificação",
+    "noUnread": "Você leu tudo",
+    "emptyHint": "Siga um canal ou um erudito, salve uma série ou defina um lembrete de transmissão para ser avisado aqui."
+  }
+}

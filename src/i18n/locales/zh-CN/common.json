@@ -24,7 +24,8 @@
     "show": "显示",
     "hide": "隐藏",
     "open": "打开",
-    "backHome": "返回首页"
+    "backHome": "返回首页",
+    "removeNamed": "移除 {{name}}"
   },
   "state": {
     "loading": "加载中…",
@@ -114,7 +115,24 @@
     "assistant_disabled": "助手目前不可用。",
     "assistant_sign_in_required": "登录后即可使用助手。",
     "assistant_daily_limit": "您已达到今天的提问次数。请明天再来。",
-    "knowledge_duplicate": "已存在文本完全相同的来源。"
+    "knowledge_duplicate": "已存在文本完全相同的来源。",
+    "watch_later_limit_reached": "您的“稍后观看”列表已满。请先移除一些条目。",
+    "too_many_rows": "首页的版块数量已达上限。请先删除一个再添加。",
+    "already_representative": "此账号已经是 Fadaa Iqraa 的代表。",
+    "application_open": "已有一份申请正在等待答复。",
+    "not_representative": "此功能仅供 Fadaa Iqraa 的代表使用。",
+    "representative_suspended": "该代表的工作已暂停，目前无法更改任何内容。",
+    "country_not_assigned": "该国家不在分配给这位代表的国家之列。",
+    "submission_locked": "只有草稿可以更改。请先将投稿从审核中撤回。",
+    "submission_not_in_review": "只有等待审核的投稿才能撤回。",
+    "country_in_use": "无法删除该国家，因为有内容、频道、主页或代表正在使用它。请改为隐藏。",
+    "representative_role_missing": "服务器上缺少代表角色。请联系技术管理员。",
+    "playlist_limit_reached": "播放列表数量已达上限。请先删除一个。",
+    "playlist_full": "此播放列表已满。请先移除一些条目。",
+    "playlist_name_taken": "您已有同名的播放列表。",
+    "broadcast_not_upcoming": "只能为尚未开始的直播设置提醒。",
+    "reminder_limit_reached": "提醒数量已达上限。",
+    "approval_required": "此条目须经审核人批准后才能发布。"
   },
   "validation": {
     "required": "此项为必填",
@@ -143,7 +161,10 @@
     "serverDuplicate": "同一项目出现了多次。",
     "link": "请输入以 / 开头的路径，或以 http 或 https 开头的完整链接",
     "streamUrl": "请使用 HLS（.m3u8）、YouTube 或 Vimeo 链接，或媒体文件的直接链接。",
-    "mediaRequired": "发布前请添加录音或录像，或其链接。"
+    "mediaRequired": "发布前请添加录音或录像，或其链接。",
+    "countryCode": "请输入国家的两位字母代码，例如 EG",
+    "serverTaken": "此值已被使用。请选择其他值。",
+    "serverFixed": "此值保存后无法更改。"
   },
   "fields": {
     "name": "名称",
@@ -200,7 +221,11 @@
     "logo": "标志",
     "coverImage": "封面图片",
     "thumbnail": "缩略图",
-    "avatar": "头像"
+    "avatar": "头像",
+    "duration": "时长",
+    "noCountry": "无国家",
+    "city": "城市",
+    "verified": "已认证"
   },
   "enums": {
     "contentType": {
@@ -217,7 +242,8 @@
       "Draft": "草稿",
       "InReview": "审核中",
       "Published": "已发布",
-      "Archived": "已归档"
+      "Archived": "已归档",
+      "Approved": "已批准"
     },
     "rightsType": {
       "OriginalProduction": "原创制作",
@@ -259,6 +285,22 @@
       "Draft": "草稿",
       "Published": "已发布",
       "Archived": "已归档"
+    },
+    "personType": {
+      "Scholar": "学者",
+      "Reciter": "诵读者",
+      "Teacher": "教师",
+      "Presenter": "主持人",
+      "Guest": "嘉宾"
+    },
+    "continent": {
+      "Africa": "非洲",
+      "Asia": "亚洲",
+      "Europe": "欧洲",
+      "NorthAmerica": "北美洲",
+      "SouthAmerica": "南美洲",
+      "Oceania": "大洋洲",
+      "Antarctica": "南极洲"
     }
   },
   "pagination": {
@@ -318,7 +360,76 @@
     "questions": "问答",
     "emptyTitle": "没有符合条件的结果",
     "emptyBody": "请尝试其他词语或更短的短语。",
-    "startTitle": "在平台内搜索"
+    "startTitle": "在平台内搜索",
+    "suggestions": "搜索建议",
+    "recent": "最近搜索",
+    "trending": "热门搜索",
+    "searchFor": "搜索“{{query}}”",
+    "clearRecent": "清除最近搜索",
+    "forget": "从最近搜索中移除“{{query}}”",
+    "kinds": {
+      "Content": "条目",
+      "Series": "系列",
+      "Podcast": "播客",
+      "Station": "频道",
+      "Person": "学者或主持人",
+      "Country": "国家",
+      "Course": "课程",
+      "Category": "主题",
+      "Broadcast": "直播"
+    },
+    "broadcasts": "直播",
+    "allBroadcasts": "全部直播",
+    "series": "系列",
+    "categories": "主题",
+    "more": "显示更多",
+    "corrected": "正在显示“{{query}}”的结果。",
+    "searchInstead": "改为搜索“{{query}}”",
+    "filters": {
+      "scope": "搜索范围",
+      "type": "条目类型",
+      "allTypes": "全部类型",
+      "duration": "时长",
+      "anyDuration": "任意时长",
+      "period": "已发布",
+      "anyTime": "任意时间",
+      "quality": "视频画质",
+      "anyQuality": "任意画质",
+      "language": "语言",
+      "anyLanguage": "任何语言",
+      "country": "国家",
+      "anyCountry": "任意国家",
+      "sort": "排序",
+      "clear": "清除筛选",
+      "contentOnly": "筛选条件适用于视频、音频和文章；启用筛选时，其他结果会被隐藏。"
+    },
+    "scopes": {
+      "All": "全部",
+      "Recorded": "录播",
+      "Live": "直播"
+    },
+    "durations": {
+      "Short": "5 分钟以内",
+      "Medium": "5 至 20 分钟",
+      "Long": "20 至 60 分钟",
+      "Feature": "超过一小时"
+    },
+    "periods": {
+      "1": "过去 24 小时",
+      "7": "本周",
+      "30": "本月",
+      "365": "今年"
+    },
+    "qualities": {
+      "Hd": "高清 (720p) 或更高",
+      "FullHd": "全高清 (1080p) 或更高",
+      "UltraHd": "4K"
+    },
+    "sorts": {
+      "Relevance": "最相关",
+      "Latest": "最新",
+      "Popular": "观看最多"
+    }
   },
   "translations": {
     "title": "翻译",
@@ -365,7 +476,8 @@
       "Content": "视频和讲座",
       "Podcast": "播客",
       "Episode": "单集",
-      "Station": "频道"
+      "Station": "频道",
+      "Series": "系列"
     },
     "followingTitle": "已关注",
     "followingSubtitle": "您关注的频道及其最新内容。",
@@ -375,7 +487,30 @@
     "followedChannels": "您关注的频道",
     "latestFromFollowed": "这些频道的最新内容",
     "feedEmpty": "这些频道尚未发布任何内容",
-    "followers": "关注者：{{formatted}}"
+    "followers": "关注者：{{formatted}}",
+    "watchLater": "稍后观看",
+    "removeFromLater": "从“稍后观看”中移除",
+    "inWatchLater": "已保存，稍后观看",
+    "savedForLater": "已保存到“稍后观看”",
+    "removedFromLater": "已从“稍后观看”中移除",
+    "watchLaterTitle": "稍后观看",
+    "watchLaterSubtitle": "您保存下来、等有空时再看的内容。",
+    "watchLaterEmpty": "还没有保存任何稍后观看的内容",
+    "watchLaterEmptyHint": "点按任意视频或讲座上的时钟图标，即可将其保存在这里。",
+    "watchedShare": "已观看：{{formatted}}%",
+    "historyTitle": "观看历史",
+    "historySubtitle": "您看过的内容，最近的排在最前。打开某个条目即可从上次停下的地方继续。",
+    "historyEmpty": "还没有观看记录",
+    "historyEmptyHint": "您开始观看的视频会显示在这里，方便以后继续观看。",
+    "historyRemove": "移除",
+    "historyRemoved": "已从您的观看历史中移除",
+    "historyClear": "清空历史",
+    "historyClearBody": "清空您的全部观看历史？您停下的位置也会一并清除。",
+    "historyCleared": "您的观看历史已清空",
+    "watchedFully": "看完的日期：",
+    "watchedOn": "观看日期：",
+    "followedPerson": "您已关注此主页",
+    "unfollowedPerson": "您已取消关注此主页"
   },
   "prayer": {
     "title": "礼拜时间",
@@ -444,7 +579,8 @@
       "sound": {
         "blocked": "浏览器拦截了声音。请再按一次按钮。",
         "failed": "无法在此设备上播放声音。"
-      }
+      },
+      "countryCities": "{{country}} 的城市"
     },
     "methods": {
       "MuslimWorldLeague": "世界穆斯林联盟",
@@ -516,5 +652,82 @@
     "deleteBody": "删除后无法恢复。",
     "deleted": "对话已删除",
     "deletedAll": "所有对话已删除"
+  },
+  "announcement": {
+    "label": "公告",
+    "beta": "测试版",
+    "feedback": "发送反馈",
+    "dismiss": "关闭公告",
+    "feedbackTitle": "您的反馈",
+    "feedbackHint": "请告诉我们您喜欢什么、哪里不好用，以及您希望看到什么。",
+    "category": "反馈类型",
+    "categories": {
+      "Suggestion": "建议",
+      "Problem": "问题",
+      "Content": "关于内容",
+      "Other": "其他"
+    },
+    "message": "您的留言",
+    "messageTooShort": "请至少输入 {{formatted}} 个字符。",
+    "email": "用于回复的邮箱地址（选填）",
+    "emailHint": "仅用于回复这条留言。",
+    "thanks": "谢谢。我们已收到您的反馈。",
+    "thanksHint": "我们会阅读每一条留言，并用它来改进平台。"
+  },
+  "countryNames": {
+    "PS": "巴勒斯坦"
+  },
+  "badges": {
+    "verified": "已认证",
+    "verifiedChannel": "已认证频道",
+    "representative": "官方代表"
+  },
+  "playlists": {
+    "save": "保存到播放列表",
+    "listLabel": "我的播放列表",
+    "none": "您还没有播放列表。请在下方创建第一个。",
+    "newName": "新播放列表的名称",
+    "createAndAdd": "创建并添加",
+    "create": "新建播放列表",
+    "created": "播放列表已创建",
+    "renamed": "播放列表已重命名",
+    "deleted": "播放列表已删除",
+    "added": "已添加到“{{name}}”",
+    "removed": "已从“{{name}}”中移除",
+    "itemRemoved": "已从播放列表中移除",
+    "itemCount": "条目：{{formatted}}",
+    "manage": "管理我的播放列表"
+  },
+  "notifications": {
+    "markAllRead": "全部标为已读",
+    "allRead": "所有通知已标为已读",
+    "deleted": "通知已删除",
+    "readDeleted": "您已读的通知已删除",
+    "empty": "暂无通知",
+    "viewAll": "查看所有通知",
+    "unread": "未读",
+    "remind": "提醒我",
+    "reminderOn": "已设置提醒",
+    "removeReminder": "取消提醒",
+    "reminderSet": "直播开始时会通知您",
+    "reminderRemoved": "提醒已取消",
+    "kinds": {
+      "NewEpisode": "新的一集",
+      "ChannelContent": "您关注的频道有新内容",
+      "PersonContent": "您关注的学者有新内容",
+      "LiveScheduled": "即将开始的直播",
+      "LiveStarted": "正在直播",
+      "NewDocumentary": "新纪录片",
+      "Announcement": "公告",
+      "ApplicationUpdate": "代表申请"
+    },
+    "application": {
+      "Pending": "已收到您的申请",
+      "UnderReview": "您的申请正在审核中",
+      "Approved": "您的申请已获批准",
+      "Rejected": "您的申请未通过",
+      "Suspended": "您的申请已被搁置",
+      "other": "您的申请已更新"
+    }
   }
 }

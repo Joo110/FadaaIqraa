@@ -14,7 +14,8 @@
       "broadcast": "頻道與內容",
       "learning": "學習",
       "community": "問與答",
-      "administration": "管理"
+      "administration": "管理",
+      "directory": "國家與人物"
     },
     "collapseSidebar": "收合側邊欄",
     "expandSidebar": "展開側邊欄"
@@ -42,7 +43,16 @@
     "podcasts": "Podcast 節目",
     "podcastCategories": "節目分類",
     "live": "直播",
-    "assistant": "助理"
+    "assistant": "助理",
+    "announcement": "公告列",
+    "feedback": "訪客意見回饋",
+    "series": "系列",
+    "countries": "國家",
+    "people": "學者與主持人",
+    "representatives": "代表",
+    "editorial": "編輯審核",
+    "notifications": "通知",
+    "analytics": "報告"
   },
   "dashboard": {
     "subtitle": "來自平台資料庫的即時數據。",
@@ -144,7 +154,9 @@
     "linksHint": "顯示在頻道頁面上的選填連結。",
     "website": "網站",
     "hidesSubchannels": "隱藏主頻道後，其子頻道及其內容也會對訪客隱藏。",
-    "subchannels": "子頻道"
+    "subchannels": "子頻道",
+    "countryHint": "設定了國家的頻道會列在該國家的頁面上。",
+    "verifiedHint": "在頻道名稱旁顯示驗證標記。"
   },
   "categories": {
     "add": "新增分類",
@@ -201,7 +213,9 @@
       "media": "媒體",
       "schedule": "日期",
       "rights": "權利與呈現",
-      "seo": "搜尋引擎"
+      "seo": "搜尋引擎",
+      "people": "人物與國家",
+      "editorial": "來源與參考"
     },
     "actions": {
       "submit": "送審",
@@ -211,8 +225,59 @@
       "archive": "封存",
       "restore": "從封存還原",
       "feature": "設為精選",
-      "unfeature": "取消精選"
-    }
+      "unfeature": "取消精選",
+      "approve": "核准",
+      "requestChanges": "要求修改"
+    },
+    "libraryVideo": "影片檔",
+    "libraryVideoHint": "從此裝置上傳影片，或從媒體庫中選擇。影片會轉換為多種尺寸，以便在各種網路下順暢播放。",
+    "libraryAudio": "音訊檔",
+    "libraryAudioHint": "從此裝置上傳錄音，或從媒體庫中選擇。",
+    "externalMedia": "存放在別處的媒體連結",
+    "externalMediaHint": "僅在上方未選擇檔案時填寫：YouTube 或 Vimeo 網址、串流 (.m3u8) 或檔案的直接連結。",
+    "episodeOf": "第 {{season}} 季第 {{episode}} 集 – 系列：",
+    "videoProcessing": "影片轉換中：{{percent}}%",
+    "videoProcessingNotice": "此項目的影片仍在轉換。轉換結束後即可發布，本頁面會自動跟進。",
+    "videoFailedNotice": "此項目的影片轉換失敗，因此無法發布。請開啟下方的檔案詳細資料查看原因並重新轉換，或選擇其他檔案。",
+    "countryHint": "此項目所涉及或來自的國家。它會列在該國家的頁面上。",
+    "submittedBy": "由代表 {{name}} 送出。",
+    "fromRepresentative": "來自代表 {{name}}",
+    "source": "來源",
+    "sourceRepresentatives": "代表送出",
+    "sourceEditors": "編輯新增",
+    "oneRepresentative": "僅顯示一位代表送出的內容。",
+    "showAll": "顯示全部",
+    "review": {
+      "approveTitle": "核准此項目",
+      "requestChangesTitle": "退回修改",
+      "note": "備註",
+      "noteOptionalHint": "選填。它會保存在項目的發布紀錄中。",
+      "noteRequiredHint": "請說明需要修改的內容。作者會在發布紀錄中看到這則備註。",
+      "approvalNeeded": "此項目須經審核人核准後才能發布。",
+      "history": "發布紀錄",
+      "steps": {
+        "Submitted": "已送交審核",
+        "Approved": "已核准",
+        "ChangesRequested": "已要求修改",
+        "Published": "已發布",
+        "Scheduled": "已排定發布",
+        "Unpublished": "已取消發布",
+        "Archived": "已封存",
+        "Restored": "已從封存中還原",
+        "Withdrawn": "已從審核中撤回"
+      }
+    },
+    "sourceName": "來源",
+    "sourceNameHint": "內容的歸屬：製作方、出版方或原頻道。",
+    "sourceUrl": "來源連結",
+    "contentWarning": "觀看提示",
+    "contentWarningHint": "顯示在項目上方，例如其中有不適合兒童觀看的畫面時。",
+    "references": "宗教依據",
+    "referencesHint": "項目所依據的經文、聖訓和典籍，依訪客將看到的樣子填寫。請完全依照其出處原樣書寫。",
+    "surah": "章",
+    "surahHint": "用於某一章的誦讀、經注或講課。項目隨後會列在古蘭經頁面的該章之下。",
+    "noSurah": "不指定章",
+    "featuredOnly": "僅精選"
   },
   "media": {
     "subtitle": "上傳到平台的圖片：上傳、搜尋、替換，並刪除未使用的圖片。",
@@ -258,7 +323,8 @@
       "HeroBanner": "主橫幅",
       "Podcast": "Podcast 節目",
       "PodcastEpisode": "單集",
-      "LiveBroadcast": "直播"
+      "LiveBroadcast": "直播",
+      "Series": "系列"
     },
     "copyUrl": "複製網址",
     "copied": "網址已複製",
@@ -298,7 +364,17 @@
       "changeFile": "更換檔案",
       "removeFile": "移除檔案",
       "noFile": "尚未選擇檔案",
-      "externalFile": "外部網址"
+      "externalFile": "外部網址",
+      "missing": "所選檔案已不在媒體庫中。請另選一個。",
+      "uploading": "正在上傳：{{percent}}%",
+      "uploadHint": "您可以繼續填寫表單。開啟管理後台的其他頁面時，上傳也會繼續。",
+      "emptyAudio": "尚未選擇錄音。請從此裝置上傳，或拖放到這裡。",
+      "emptyVideo": "尚未選擇影片。請從此裝置上傳，或拖放到這裡。",
+      "emptyReadOnly": "未選擇檔案。",
+      "processing": "影片正在轉換。現在可以儲存此項目，轉換結束後即可發布。",
+      "failed": "此影片轉換失敗：",
+      "uploadOther": "上傳其他檔案",
+      "details": "檔案詳細資料"
     },
     "crop": {
       "title": "裁切圖片",
@@ -329,10 +405,75 @@
     "fileDetails": "檔案詳細資料",
     "duration": "長度",
     "fileUploaded": "檔案已上傳",
-    "fileDeleteInUse": "使用中的檔案無法刪除。請先將它從播放它的單集中移除。"
+    "fileDeleteInUse": "使用中的檔案無法刪除。請先將它從播放它的單集中移除。",
+    "uploads": {
+      "title": "上傳",
+      "titleActive": "正在上傳：{{formatted}}",
+      "waiting": "正在排隊等候",
+      "paused": "已在 {{percent}}% 暫停",
+      "finishing": "正在合併檔案…",
+      "done": "已上傳",
+      "cancelled": "已取消",
+      "sent": "{{sent}} / {{total}}",
+      "speed": "每秒 {{speed}}",
+      "remaining": "還剩約 {{time}}",
+      "resumed": "已從中斷處繼續",
+      "pause": "暫停上傳 {{name}}",
+      "resume": "繼續上傳 {{name}}",
+      "retry": "重試上傳 {{name}}",
+      "cancel": "取消上傳 {{name}}",
+      "dismiss": "將 {{name}} 移出清單",
+      "progressOf": "{{name}} 的上傳進度",
+      "expand": "顯示上傳",
+      "collapse": "隱藏上傳",
+      "tooMany": "未完成的上傳過多。請先完成或取消其中一個，然後再試一次。",
+      "closed": "此上傳已關閉或已過期。請重新開始。",
+      "tooLarge": "檔案超過伺服器接受的大小。"
+    },
+    "video": {
+      "converting": "正在轉換影片",
+      "convertingCount": "正在轉換的影片：{{formatted}}。準備就緒後會自動顯示在這裡。",
+      "statusProcessing": "轉換中 {{percent}}%",
+      "statusFailed": "轉換失敗",
+      "statusReady": "可以播放",
+      "statusOriginal": "原始檔案",
+      "conversionHint": "上傳後，影片會轉換為最高 {{height}}p 的多種尺寸",
+      "noConversionHint": "影片依上傳時的原樣保存",
+      "requeued": "影片已加入轉換佇列",
+      "convert": "轉換為串流格式",
+      "convertAgain": "重新轉換",
+      "processing": "轉換中：{{percent}}%",
+      "progressLabel": "轉換進度",
+      "processingHint": "影片正在轉換為多種尺寸。您可以離開此頁面，轉換會自動繼續。",
+      "failed": "轉換失敗：",
+      "ready": "可依下列尺寸播放：",
+      "original": "此影片依上傳時的原樣保存，只能以一種尺寸播放。轉換後在慢速網路下也能順暢播放。",
+      "originalNoConversion": "此影片依上傳時的原樣保存。此伺服器已關閉轉換功能。",
+      "poster": "海報圖片",
+      "posterHint": "影片開始前顯示的靜態畫面。請從影片擷取的畫面中選擇一個。",
+      "posterChoose": "將畫面 {{number}} 用作海報",
+      "tracks": "字幕",
+      "noTracks": "尚未新增字幕。",
+      "trackKinds": {
+        "Subtitles": "翻譯",
+        "Captions": "聽障字幕"
+      },
+      "trackDefault": "預設顯示",
+      "trackRemove": "移除字幕：{{name}}",
+      "trackKind": "類型",
+      "trackLabel": "播放器中的名稱",
+      "trackLabelHint": "留空則使用語言名稱。",
+      "trackDefaultField": "設為預設顯示",
+      "trackUpload": "上傳字幕檔",
+      "trackFormats": "WebVTT (.vtt) 或 SubRip (.srt)，最大 {{size}}。",
+      "trackUnreadable": "此檔案不是可讀取的字幕檔。",
+      "trackExists": "此影片已有該語言的此類字幕。請先將其移除。",
+      "trackLimit": "此影片的字幕檔數量已達上限。",
+      "trackTooLarge": "字幕檔超過 {{size}}。"
+    }
   },
   "home": {
-    "subtitle": "主橫幅，以及首頁各區塊的順序和排程。",
+    "subtitle": "主橫幅、首頁順序，以及填滿首頁的區塊。",
     "banners": {
       "title": "主橫幅",
       "hint": "橫幅依這裡的順序顯示在首頁頂端。沒有橫幅顯示時，會顯示預設頁首。",
@@ -346,7 +487,27 @@
       "watchUrl": "「立即觀看」按鈕的連結",
       "moreUrl": "「瞭解更多」按鈕的連結",
       "linkHint": "本站以 / 開頭的路徑，或以 https 開頭的完整連結。留空則隱藏按鈕。",
-      "links": "頻道和按鈕"
+      "links": "頻道和按鈕",
+      "layout": "版面配置",
+      "layouts": {
+        "Cinematic": "電影式：圖片鋪滿頁面頂部",
+        "Split": "經典：文字位於帶邊框的圖片旁"
+      },
+      "mobileImage": "手機用圖片",
+      "mobileImageHint": "用於窄螢幕的直式圖片。未提供時使用主圖片。",
+      "previewVideo": "預覽影片連結",
+      "previewVideoHint": "一段簡短的無聲片段。僅在寬螢幕上、橫幅顯示片刻之後才載入，頁面開啟時絕不載入。",
+      "featured": "橫幅推介的內容",
+      "featuredHint": "連結一個已發布的項目或一場直播：其詳細資料以及收藏和「稍後觀看」按鈕會顯示在橫幅上；該項目未公開期間，橫幅會被隱藏。",
+      "featuredNothing": "無：帶有自訂連結的橫幅",
+      "featuredContent": "內容項目",
+      "featuredBroadcast": "直播",
+      "chosen": "已選項目",
+      "choose": "選擇",
+      "chooseItem": "選擇「{{title}}」",
+      "clearItem": "移除已選項目",
+      "broadcast": "直播",
+      "itemRequired": "請選擇橫幅要推介的項目。"
     },
     "schedule": {
       "title": "排程",
@@ -369,8 +530,6 @@
     "enable": "開啟",
     "disable": "關閉",
     "sections": {
-      "title": "首頁區塊",
-      "hint": "用箭頭排列區塊，關閉不應顯示的區塊，或為其設定排程。沒有內容可顯示的區塊不會向訪客展示。",
       "names": {
         "live": "正在直播",
         "stations": "頻道",
@@ -381,35 +540,137 @@
       }
     },
     "rows": {
-      "title": "內容列",
-      "hint": "顯示在內容展示下方的附加列，順序與此處一致。沒有內容可顯示的列不會向訪客顯示，關閉內容展示也會一併隱藏這些列。",
-      "add": "新增列",
-      "edit": "編輯列",
-      "empty": "尚無內容列",
-      "content": "列的內容",
-      "selection": "列的填入方式",
+      "content": "區塊內容",
+      "selection": "區塊的填入方式",
       "selections": {
         "Manual": "手動選擇",
         "Latest": "最新內容，自動",
-        "Popular": "觀看最多的內容，自動"
+        "Popular": "觀看最多的內容，自動",
+        "Trending": "熱門：近幾天觀看最多",
+        "Featured": "精選內容",
+        "LiveNow": "正在進行的直播",
+        "UpcomingLive": "即將開始的直播",
+        "LiveReplays": "直播重播",
+        "Podcasts": "Podcast 節目",
+        "PodcastEpisodes": "最新 Podcast 單集",
+        "Favorites": "個人：成員的收藏",
+        "FollowedChannels": "個人：成員追蹤的頻道的新內容",
+        "WatchLater": "個人：成員的「稍後觀看」清單",
+        "ContinueWatching": "繼續觀看（每位會員各自的）",
+        "Series": "系列和節目",
+        "Recommended": "為會員推薦",
+        "FromCountry": "來自訪客所在國家"
       },
       "contentType": "內容類型",
       "allTypes": "全部類型",
       "allStations": "全部頻道",
       "itemCount": "項目數量",
-      "itemCountHint": "1 到 50。手動選擇的列最多顯示這麼多個項目。",
-      "items": "列內項目",
+      "itemCountHint": "1 到 50。手動選擇的區塊最多顯示這麼多項目。",
+      "items": "區塊中的項目",
       "itemsHint": "在已發布的內容中搜尋並加入要顯示的項目，然後用箭頭排序。",
       "search": "搜尋已發布的內容",
       "addShort": "加入",
-      "addItem": "將「{{title}}」加入此列",
+      "addItem": "將「{{title}}」加入區塊",
       "added": "已加入",
-      "removeItem": "將「{{title}}」從此列移除",
+      "removeItem": "將「{{title}}」從區塊中移除",
       "noItems": "尚未選擇項目",
       "notPublished": "未發布：訪客看不到",
       "shownCount": "目前顯示的項目：{{formatted}}",
-      "emptyNow": "目前沒有可顯示的內容，因此訪客看不到這一列。",
-      "activeHint": "已關閉的列不會向訪客顯示，無論其排程為何。"
+      "emptyNow": "目前沒有內容可顯示，因此訪客看不到此區塊。",
+      "activeHint": "已關閉的區塊不會向訪客顯示，無論其排程為何。",
+      "style": "卡片樣式",
+      "styles": {
+        "Standard": "標準卡片",
+        "Cinematic": "寬幅電影式劇照",
+        "Poster": "直式海報",
+        "Featured": "大幅精選卡片",
+        "Ranked": "編號清單"
+      },
+      "filters": "縮小清單範圍",
+      "allCategories": "所有分類",
+      "contentLanguage": "內容語言",
+      "allLanguages": "所有語言",
+      "age": "觀眾年齡",
+      "anyAge": "所有人",
+      "children": "任何年齡的兒童",
+      "rights": "權利",
+      "anyRights": "不限",
+      "minDuration": "最短長度（分鐘）",
+      "maxDuration": "最長長度（分鐘）",
+      "durationOrder": "最長長度不能短於最短長度。",
+      "periodDays": "計入的天數",
+      "periodHint": "近幾天的觀看次數決定排序。1 到 90。",
+      "podcastCategory": "Podcast 節目和直播的分類",
+      "personalHint": "此區塊由每位已登入成員自己的清單產生，不向訪客顯示。",
+      "sectionTitle": "單元區"
+    },
+    "audience": {
+      "title": "誰能看到",
+      "languages": "介面語言",
+      "languagesHint": "全部不勾選，則在所有語言中顯示。"
+    },
+    "layout": {
+      "title": "首頁順序",
+      "hint": "模組和區塊依訪客看到的順序排列。拖曳某一列，或使用它的箭頭來移動。沒有內容可顯示的區塊會自動從頁面中略去，與上方清單重複的自動清單也是如此。",
+      "block": "內建模組",
+      "drag": "拖曳以移動「{{name}}」",
+      "addSection": "新增區塊",
+      "editSection": "編輯區塊",
+      "addRecommended": "新增推薦區塊",
+      "recommendedHint": "將大多數訪客期待的區塊（精選、熱門、最近新增、直播、Podcast 節目以及個人區塊）加到其他所有內容之上。已存在的區塊會被略過。",
+      "recommendedAdded": "已新增的區塊：{{formatted}}",
+      "recommendedNone": "所有推薦區塊都已在頁面上",
+      "settings": "頁面設定",
+      "maxSections": "最多顯示的區塊數",
+      "maxSectionsHint": "1 到 40。超過此數量的區塊將被略去；內建模組和個人區塊不計入。",
+      "autoFeatured": "未顯示任何橫幅時，用精選內容填滿頁面頂部",
+      "autoFeaturedHint": "帶有圖片的精選項目會顯示為電影式橫幅。關閉此項可保留預設外觀。",
+      "empty": "還沒有區塊"
+    },
+    "templates": {
+      "title": "選擇區塊",
+      "hint": "範本自帶規則、卡片樣式和各語言的標題。之後一切都可以變更。",
+      "custom": "從空白區塊開始",
+      "add": "加入",
+      "added": "已在頁面上",
+      "recommended": "推薦",
+      "needs": {
+        "category": "請選擇分類",
+        "station": "請選擇頻道",
+        "language": "請選擇語言",
+        "items": "新增之後再選擇其中的項目。"
+      },
+      "groups": {
+        "discovery": "探索",
+        "library": "依內容類型",
+        "documentary": "紀錄片",
+        "audience": "受眾",
+        "seasonal": "季節與紀念活動",
+        "live": "直播",
+        "personal": "個人",
+        "custom": "來自您自己的資料"
+      }
+    },
+    "pages": {
+      "label": "頁面",
+      "names": {
+        "home": "首頁",
+        "quran": "古蘭經",
+        "knowledge": "伊斯蘭知識",
+        "hajj": "朝覲與副朝",
+        "family": "兒童與家庭",
+        "ramadan": "齋月"
+      }
+    },
+    "hub": {
+      "title": "頁面單元區",
+      "hint": "專題頁面與首頁一樣由單元區組成。只要其中一個單元區有內容，它就會出現在選單中。",
+      "ramadanHint": "齋月頁面及其單元區僅在設定中開啟齋月季期間顯示。在此期間，其單元區也會排在首頁最前面。",
+      "quranHint": "古蘭經頁面還會列出已發布項目所標記的章，以及名錄中的誦讀者。",
+      "open": "開啟頁面",
+      "empty": "此頁面還沒有單元區",
+      "emptyHint": "新增一個單元區，頁面才會出現在網站上。",
+      "seasonSettings": "齋月季設定"
     }
   },
   "academies": {
@@ -419,7 +680,8 @@
     "courseCount": "課程數",
     "openCourses": "學院課程",
     "presentation": "呈現",
-    "visibleHint": "隱藏的學院不會出現在公開網站上。"
+    "visibleHint": "隱藏的學院不會出現在公開網站上。",
+    "countryHint": "設定了國家的學院會列在該國家的頁面上。"
   },
   "courses": {
     "subtitle": "管理課程及其章節、單元和發布。",
@@ -545,7 +807,9 @@
       "ContentManager": "內容管理員",
       "AcademyManager": "學院管理員",
       "Specialist": "專業學者",
-      "Member": "成員"
+      "Member": "成員",
+      "Representative": "代表",
+      "Reviewer": "審核人"
     },
     "groups": {
       "Dashboard": "資訊看板",
@@ -563,7 +827,12 @@
       "Media": "媒體庫",
       "Podcasts": "Podcast 節目",
       "Live": "直播",
-      "Assistant": "助理"
+      "Assistant": "助理",
+      "Feedback": "意見回饋",
+      "Countries": "國家",
+      "People": "學者與主持人",
+      "Representatives": "代表",
+      "Notifications": "通知"
     },
     "permissionNames": {
       "dashboard_view": "檢視看板數據",
@@ -602,7 +871,19 @@
       "live_broadcast": "從攝影棚開播與結束直播",
       "live_moderate": "管理直播留言：刪除、置頂、限制人員以及開啟或關閉留言",
       "assistant_view": "檢視助理的設定、來源和使用情況",
-      "assistant_manage": "管理助理：設定、已核准的來源和索引"
+      "assistant_manage": "管理助理：設定、已核准的來源和索引",
+      "feedback_view": "閱讀訪客傳送的意見回饋",
+      "feedback_manage": "將意見回饋標示為已檢視、封存和刪除",
+      "countries_view": "查看所有國家，包括已隱藏的國家",
+      "countries_manage": "編輯國家頁面：名稱、封面、簡介、公告和可見性",
+      "people_view": "查看處於任何狀態的學者和主持人",
+      "people_manage": "新增、編輯、發布和刪除學者與主持人的個人檔案",
+      "people_verify": "將學者或主持人標記為已驗證",
+      "representatives_view": "查看代表的申請和個人檔案",
+      "representatives_manage": "決定申請、編輯代表個人檔案、指派國家以及暫停代表",
+      "representatives_submit": "在所指派的國家範圍內送交內容以供審核",
+      "content_review": "在發布前核准內容，或退回修改",
+      "notifications_send": "向所有會員發送公告"
     }
   },
   "settings": {
@@ -618,7 +899,10 @@
       "homepage": "首頁",
       "live": "直播留言",
       "prayer": "禮拜時間",
-      "assistant": "助理"
+      "assistant": "助理",
+      "player": "影片播放器",
+      "editorial": "編輯流程",
+      "season": "季"
     },
     "labels": {
       "platform_website": "公開網站位址",
@@ -654,7 +938,14 @@
       "assistant_enabled": "助理回答訪客的提問",
       "assistant_instructions": "助理遵循的補充指引",
       "assistant_dailyLimitMember": "成員每天可提問的次數",
-      "assistant_dailyLimitGuest": "訪客每天可提問的次數（0 表示對訪客關閉助理）"
+      "assistant_dailyLimitGuest": "訪客每天可提問的次數（0 表示對訪客關閉助理）",
+      "homepage_maxSections": "首頁最多顯示的區塊數",
+      "homepage_autoFeaturedHero": "未顯示任何橫幅時，用精選內容填滿頁面頂部",
+      "player_autoplayNext": "一集結束後自動開始下一集",
+      "editorial_requireApproval": "發布前須經審核人核准",
+      "season_ramadan_enabled": "齋月季已開啟",
+      "season_ramadan_startsAt": "齋月季開始日期",
+      "season_ramadan_endsAt": "齋月季結束日期"
     },
     "localized": {
       "title": "其他語言的文字",
@@ -662,6 +953,13 @@
       "text": "文字",
       "add": "新增",
       "allAdded": "這段文字已有所有已啟用語言的版本。"
+    },
+    "dateError": "請輸入日期。",
+    "maintenance": {
+      "title": "維護",
+      "searchHint": "搜尋索引會跟隨管理後台中的每一次變更。只有在直接更動了資料庫中的資料之後才需要重建。",
+      "rebuild": "重建搜尋索引",
+      "rebuilt": "搜尋索引已重建。項目數：{{formatted}}"
     }
   },
   "languages": {
@@ -714,7 +1012,8 @@
       "publishAt": "發布時間",
       "scheduleHint": "單集會在該時間自動顯示在網站上。",
       "scheduleFuture": "請選擇未來的時間"
-    }
+    },
+    "peopleHint": "擁有個人檔案的主持人。第一位顯示在最前面。"
   },
   "live": {
     "subtitle": "來自攝影棚攝影機或外部串流的直播：排定時間、顯示在網站上、錄製，並將錄影轉為單集。",
@@ -910,5 +1209,447 @@
     "outputTokens": "接收的 Token",
     "noUsage": "此期間內沒有提問",
     "usageHint": "這裡只保存數字。人們提問的內容只有他們自己能看到。"
+  },
+  "announcement": {
+    "subtitle": "顯示在網站主選單上方的一行文字，支援所有語言。",
+    "text": "公告文字",
+    "textTitle": "文字",
+    "appearance": "公告列顯示的內容",
+    "showBadge": "顯示「測試版」標記",
+    "showFeedback": "顯示意見回饋按鈕",
+    "dismissible": "訪客可以關閉公告",
+    "dismissibleHint": "關閉公告的訪客不會再看到它，除非您在下方要求重新顯示。",
+    "active": "顯示公告",
+    "activeHint": "已關閉的公告不會顯示，無論其排程為何。",
+    "showAgain": "向已關閉它的訪客重新顯示",
+    "showAgainHint": "當文字已變更且希望所有人閱讀時，請勾選此項。",
+    "preview": "顯示效果",
+    "state": "狀態",
+    "textHint": "一句簡短的話最易閱讀。超過兩行的文字會被截斷，點按後顯示全文。"
+  },
+  "feedback": {
+    "subtitle": "訪客和成員透過意見回饋按鈕寫下的內容。",
+    "message": "留言",
+    "from": "來自",
+    "visitor": "訪客",
+    "page": "頁面",
+    "received": "收到時間",
+    "statuses": {
+      "New": "新增",
+      "Reviewed": "已檢視",
+      "Archived": "已封存"
+    },
+    "markReviewed": "標示為已檢視",
+    "markNew": "標示為新的意見回饋",
+    "archive": "封存",
+    "search": "在留言和地址中搜尋",
+    "empty": "還沒有意見回饋",
+    "counts": "新的：{{new}} · 已檢視：{{reviewed}} · 已封存：{{archived}}"
+  },
+  "series": {
+    "subtitle": "系列、多集紀錄片和節目：它們的各季以及每季的單集。",
+    "add": "新增系列",
+    "addSubtitle": "請先填寫系列介紹。儲存後再新增季和單集。",
+    "edit": "編輯系列",
+    "backToList": "返回系列清單",
+    "backToSeries": "返回系列清單",
+    "empty": "還沒有系列",
+    "emptyHint": "新增第一個系列，然後把它的單集編入各季。",
+    "deleteBody": "刪除系列「{{name}}」？其單集會保留在內容庫中，不再屬於任何系列。",
+    "draftNotice": "新系列會儲存為草稿。發布後訪客才能看到。",
+    "kind": "類型",
+    "types": {
+      "Series": "系列",
+      "Documentary": "紀錄片系列",
+      "Program": "節目"
+    },
+    "releaseYear": "上映年份",
+    "yearRange": "請輸入 {{from}} 到 {{to}} 之間的年份。",
+    "sections": {
+      "basics": "系列",
+      "pictures": "圖片和預告片",
+      "presentation": "呈現方式"
+    },
+    "poster": "直式海報",
+    "posterHint": "顯示在卡片上和標題旁。寬高比 2:3 最合適。",
+    "backdrop": "寬幅背景圖",
+    "backdropHint": "鋪滿系列頁面頂部。不含文字的寬幅圖片最合適。",
+    "trailer": "預告片",
+    "trailerHint": "介紹該系列的短片連結：YouTube、Vimeo、串流或檔案。",
+    "featuredHint": "精選系列會排在首頁系列區塊的最前面。",
+    "seasons": {
+      "heading": "季",
+      "hint": "單集是內容庫中的項目。在這裡為它們設定所屬的季和順序；單集的發布在其自己的頁面進行。",
+      "none": "此系列還沒有季。請新增一季以便編入單集。",
+      "add": "新增季",
+      "edit": "編輯季",
+      "editNamed": "編輯第 {{number}} 季",
+      "removeNamed": "刪除第 {{number}} 季",
+      "removeBody": "刪除第 {{number}} 季？只有沒有單集的季才能刪除。",
+      "name": "第 {{number}} 季",
+      "number": "季數",
+      "numberInvalid": "請輸入 1 到 {{max}} 之間的整數。",
+      "numberTaken": "該系列已有此編號的季。",
+      "title": "季的名稱",
+      "titleHint": "選填，例如「麥加時期」。"
+    },
+    "episodes": {
+      "heading": "單集",
+      "count": "單集：{{formatted}}",
+      "publishedOf": "已發布 {{published}} / {{total}}",
+      "empty": "這一季還沒有單集。",
+      "addExisting": "從內容庫新增",
+      "addNew": "建立新單集",
+      "pickTitle": "從內容庫新增單集",
+      "addThis": "新增為單集",
+      "alreadyHere": "已是該系列的單集",
+      "inOther": "另一個系列的單集：",
+      "moveUp": "將「{{name}}」前移一位",
+      "moveDown": "將「{{name}}」後移一位",
+      "moveTo": "「{{name}}」所屬的季",
+      "remove": "將「{{name}}」移出系列",
+      "videoProcessing": "影片轉換中",
+      "newNotice": "儲存後，此項目將成為下列系列第 {{number}} 季的最後一集：",
+      "pickDone": "已完成"
+    }
+  },
+  "countries": {
+    "subtitle": "每個國家在網站上都有一個頁面。選擇要顯示和精選的國家，並撰寫頁面內容。",
+    "add": "新增地區",
+    "edit": "編輯國家",
+    "searchLabel": "依名稱或代碼搜尋",
+    "continent": "大洲",
+    "usage": "使用方",
+    "unused": "尚無",
+    "counts": {
+      "content": "項目：{{formatted}}",
+      "channels": "頻道：{{formatted}}",
+      "people": "個人檔案：{{formatted}}",
+      "representatives": "代表：{{formatted}}"
+    },
+    "featuredOnly": "僅精選",
+    "feature": "設為精選",
+    "unfeature": "取消精選",
+    "openPage": "開啟該國家的頁面",
+    "code": "國家代碼",
+    "codeHint": "兩個拉丁字母，與 ISO 3166-1 一致。之後無法變更。",
+    "codeFixed": "代碼無法變更：內容和個人檔案都參照了它。",
+    "slugHint": "頁面網址的結尾部分。留空時將依英文名稱產生。",
+    "intro": "簡介",
+    "announcement": "公告",
+    "introAr": "阿拉伯文簡介",
+    "announcementAr": "阿拉伯文公告",
+    "announcementHint": "顯示在國家頁面頂端的簡短通知。沒有要公告的內容時請留空。",
+    "translationsHint": "其他語言的名稱、簡介和公告。英文名稱為必填。沒有自己名稱的語言會顯示訪客瀏覽器所知的國家名稱。",
+    "englishNameRequired": "請在英文分頁中輸入國家的英文名稱。",
+    "visibleHint": "隱藏的國家沒有頁面，也不會出現在任何清單中。",
+    "featuredHint": "精選國家排在最前面，並顯示其封面圖片。",
+    "orderHint": "在精選國家中，數字較小的排在前面。",
+    "inUseNotice": "有內容、頻道、個人檔案或代表參照了該國家，因此可以隱藏，但不能刪除。",
+    "sections": {
+      "identity": "識別資料",
+      "page": "頁面",
+      "publishing": "呈現"
+    }
+  },
+  "people": {
+    "subtitle": "內容中具名的學者、誦讀者、教師、主持人和來賓。只有管理方可以決定誰擁有驗證徽章。",
+    "add": "新增個人檔案",
+    "edit": "編輯個人檔案",
+    "searchLabel": "依姓名或專長搜尋",
+    "kind": "類型",
+    "published": "已發布",
+    "unpublished": "未發布",
+    "publishedHint": "未發布的個人檔案保存在管理後台，不會顯示在網站上。",
+    "featuredHint": "精選個人檔案在名錄中排在前面。",
+    "verification": "驗證",
+    "notVerified": "未驗證",
+    "verify": "驗證",
+    "unverify": "取消驗證",
+    "verifyConfirm": "要將「{{name}}」標記為已驗證嗎？徽章會告訴訪客，管理方已確認此人的身分。",
+    "unverifyConfirm": "要移除「{{name}}」的驗證徽章嗎？",
+    "verifyHint": "驗證是一項獨立的決定：儲存個人檔案絕不會使其通過驗證。請使用列上的徽章操作。",
+    "verifyRestricted": "只有擁有驗證權限的管理員才能授予或移除驗證徽章。",
+    "verificationNotice": "驗證徽章不在此處設定。由獲得授權的管理員在清單中授予。",
+    "openProfile": "開啟公開個人檔案",
+    "contentCount": "項目",
+    "followerCount": "追蹤者",
+    "bioAr": "阿拉伯文簡歷",
+    "languages": "使用的語言",
+    "photo": "照片",
+    "slugHint": "個人檔案網址的結尾部分。留空時將依姓名產生。",
+    "sections": {
+      "identity": "個人檔案",
+      "publishing": "呈現"
+    },
+    "picker": {
+      "search": "輸入姓名以新增個人檔案",
+      "full": "最多只能指定 {{max}} 個個人檔案",
+      "failed": "搜尋未成功。請再試一次。",
+      "none": "沒有相符的個人檔案。請先在「學者與主持人」中新增。",
+      "results": "相符的個人檔案",
+      "legend": "學者與主持人",
+      "hint": "出現在此項目中的人物。第一位顯示在最前面。"
+    }
+  },
+  "representatives": {
+    "subtitle": "代表 Fadaa Iqraa 的申請，以及各位代表本人。代表只為自己負責的國家撰寫內容；發布權仍在管理方手中。",
+    "tabs": {
+      "applications": "申請",
+      "representatives": "代表"
+    },
+    "reviewQueue": "等待審核的投稿",
+    "appoint": "任命代表",
+    "edit": "編輯代表",
+    "applicant": "申請人",
+    "representative": "代表",
+    "submittedOn": "送出時間",
+    "searchApplications": "依姓名、電子郵件或城市搜尋",
+    "searchRepresentatives": "依姓名、電子郵件或角色搜尋",
+    "noApplications": "尚無申請",
+    "noRepresentatives": "還沒有代表",
+    "reviewApplication": "審核申請",
+    "applicationStatus": {
+      "Pending": "等待中",
+      "UnderReview": "研議中",
+      "Approved": "已核准",
+      "Rejected": "已拒絕",
+      "Suspended": "已暫停"
+    },
+    "status": {
+      "Active": "啟用",
+      "Suspended": "已暫停"
+    },
+    "submissions": "投稿",
+    "pendingCount": "審核中：{{formatted}}",
+    "publishedCount": "已發布：{{formatted}}",
+    "alsoCovers": "同時負責",
+    "countryCount": "國家：{{formatted}}",
+    "openProfile": "開啟公開個人檔案",
+    "openSubmissions": "開啟這位代表送出的內容",
+    "suspend": "暫停",
+    "reinstate": "恢復",
+    "remove": "移除代表",
+    "suspendConfirm": "要暫停「{{name}}」嗎？公開個人檔案將被隱藏，在恢復之前該帳號無法再送出內容。",
+    "reinstateConfirm": "要恢復「{{name}}」嗎？公開個人檔案將重新顯示，該帳號可以送出內容。",
+    "removeConfirm": "要將「{{name}}」從代表中移除嗎？該帳號保留會員身分，已發布的內容仍維持發布。",
+    "application": {
+      "title": "{{name}} 的申請",
+      "submittedAt": "送出於 {{date}}",
+      "privacy": "這些資訊是私密的。其中任何內容都不會顯示在公開頁面上；公開個人檔案在核准後另行撰寫。",
+      "account": "帳號",
+      "accountEmail": "帳號電子郵件",
+      "contactEmail": "聯絡信箱",
+      "motivation": "希望代表 Fadaa Iqraa 的原因",
+      "background": "職業背景",
+      "experience": "相關經驗",
+      "contribution": "擬提供的貢獻",
+      "documents": "證明文件",
+      "reviewNote": "審核人備註",
+      "reviewedAt": "決定日期",
+      "startReview": "開始審核",
+      "approve": "核准…",
+      "reject": "拒絕…",
+      "approveTitle": "核准申請",
+      "approveHint": "核准後會建立代表個人檔案，並為該帳號授予受限的代表角色：它可以為下列國家送出內容，在管理後台不能進行其他操作。",
+      "rejectTitle": "拒絕申請",
+      "note": "內部備註",
+      "noteHint": "隨申請一併保存，供管理方查看。申請人看不到。",
+      "confirmApprove": "核准並任命",
+      "confirmReject": "拒絕申請"
+    },
+    "sections": {
+      "account": "帳號",
+      "profile": "公開個人檔案",
+      "publishing": "聯絡方式與顯示"
+    },
+    "form": {
+      "userEmail": "會員帳號的電子郵件",
+      "userEmailHint": "該會員必須已在平台上擁有帳號。",
+      "roleNotice": "該帳號獲得受限的代表角色，不會獲得管理員權限。",
+      "displayName": "公開名稱",
+      "roleTitle": "職務或頭銜",
+      "roleTitleHint": "例如：Fadaa Iqraa 駐印尼代表。",
+      "homeCountry": "所在國家",
+      "countries": "負責的國家",
+      "countriesHint": "代表只能為這些國家送出內容。所在國家一律包含在內。",
+      "addCountry": "新增國家…",
+      "slugHint": "個人檔案網址的結尾部分。留空時將依公開名稱產生。",
+      "bio": "簡歷",
+      "expertise": "專業領域",
+      "responsibilities": "職責",
+      "languages": "使用的語言",
+      "photo": "照片",
+      "publicContact": "公開聯絡方式",
+      "publicContactHint": "面向大眾的電子郵件或連結。切勿填寫申請中的私人資訊。",
+      "showContact": "在公開個人檔案上顯示聯絡方式",
+      "showContactHint": "須經代表同意。",
+      "contactHidden": "聯絡方式僅供管理方留存，不會顯示在公開個人檔案上。",
+      "verifiedHint": "在代表姓名旁顯示驗證標記。"
+    }
+  },
+  "notifications": {
+    "title": "通知",
+    "subtitle": "向所有會員發送公告，並查看通知是否正在送達。",
+    "delivery": "送達情況",
+    "workerOffWarning": "此安裝環境已關閉背景處理，因此通知只會排入佇列而不會送達。請開啟伺服器的 Jobs:Enabled 設定。",
+    "worker": "背景處理",
+    "workerOn": "執行中",
+    "workerOff": "已關閉",
+    "email": "電子郵件",
+    "emailOn": "已設定",
+    "emailOff": "未設定：通知僅在站內顯示",
+    "sentLastDay": "過去 24 小時的通知",
+    "waiting": "等待送達",
+    "failed": "送達失敗",
+    "announce": "發送公告",
+    "announceHint": "公告會送達每位未關閉公告的活躍會員的通知中心。發送後無法撤回。",
+    "announcementTitle": "標題",
+    "announcementBody": "文字",
+    "announcementLink": "連結",
+    "announcementLinkHint": "選填。本站的某個頁面，以斜線開頭，例如 /live。",
+    "linkInvalid": "請輸入本站的某個頁面，以斜線開頭。",
+    "send": "發送給所有會員",
+    "queued": "公告正在發送。將收到公告的會員：{{formatted}}",
+    "history": "最近的公告",
+    "historyEmpty": "尚未發送過公告",
+    "sentAt": "已發送",
+    "recipients": "接收者",
+    "jobStatus": {
+      "Queued": "等待中",
+      "Running": "正在送達",
+      "Succeeded": "已送達",
+      "Failed": "失敗"
+    }
+  },
+  "editorial": {
+    "subtitle": "等待審核的、已核准待發布的，以及被精選的內容。",
+    "summary": "編輯總覽",
+    "counts": {
+      "inReview": "等待審核",
+      "approved": "已核准，尚未發布",
+      "scheduled": "已排程",
+      "drafts": "草稿",
+      "featured": "精選"
+    },
+    "approvalOn": "項目發布前需要審核人核准。",
+    "approvalOff": "項目發布前不需要審核人核准。",
+    "changeSetting": "變更此設定",
+    "queue": "等待審核",
+    "queueEmpty": "沒有等待審核的內容",
+    "approvedQueue": "已核准，等待發布",
+    "approvedEmpty": "沒有已核准且等待發布的內容"
+  },
+  "analytics": {
+    "subtitle": "根據平台上保存的資料，針對您選擇的時段統計出的數字。",
+    "period": {
+      "label": "期間",
+      "week": "過去 7 天",
+      "month": "過去 30 天",
+      "quarter": "過去 90 天",
+      "year": "過去 365 天",
+      "custom": "選擇日期",
+      "from": "來自",
+      "to": "至",
+      "apply": "顯示",
+      "reversed": "時段的結束早於開始。",
+      "tooLong": "一個時段最多涵蓋 366 天。",
+      "shown": "從 {{from}} 到 {{to}}"
+    },
+    "members": {
+      "title": "會員",
+      "active": "時段內活躍",
+      "new": "時段內加入"
+    },
+    "views": {
+      "title": "時段內的觀看次數",
+      "allTime": "累計統計的全部觀看次數"
+    },
+    "watch": {
+      "title": "時段內的觀看時長",
+      "hint": "由平台自有的影片播放器統計。不包括音訊、從其他網站嵌入的影片、Podcast 和直播。"
+    },
+    "library": {
+      "title": "已發布的影片",
+      "documentaries": "紀錄片",
+      "series": "系列",
+      "channels": "頻道",
+      "podcasts": "Podcast 節目"
+    },
+    "live": {
+      "title": "正在觀看直播",
+      "onAir": "正在進行的直播"
+    },
+    "charts": {
+      "views": "每日觀看次數",
+      "registrations": "每日新會員",
+      "summary": "共 {{total}}。最高的一天：{{day}}，{{peak}}。",
+      "none": "此時段內沒有統計到任何資料。",
+      "table": "以表格顯示數字",
+      "day": "日期",
+      "count": "數量"
+    },
+    "top": {
+      "content": "時段內觀看最多",
+      "contentEmpty": "此時段內沒有任何觀看。",
+      "channels": "追蹤最多的頻道",
+      "channelsEmpty": "還沒有頻道擁有追蹤者或觀看次數。"
+    },
+    "columns": {
+      "views": "觀看次數",
+      "watchTime": "觀看時長",
+      "followers": "追蹤者",
+      "items": "已發布內容",
+      "members": "會員",
+      "country": "國家",
+      "language": "語言"
+    },
+    "countries": {
+      "title": "最活躍的國家",
+      "hint": "依據項目所涉及的國家以及會員在個人資料中選擇的國家。",
+      "empty": "還沒有項目或會員與某個國家關聯。"
+    },
+    "languages": {
+      "title": "語言",
+      "hint": "依據項目的語言以及會員選擇的語言。",
+      "empty": "還沒有發布任何內容。"
+    },
+    "media": {
+      "title": "上傳與處理",
+      "ready": "已就緒的影片",
+      "processing": "處理中",
+      "failed": "處理失敗",
+      "openUploads": "進行中的上傳",
+      "waitingJobs": "等待中的工作",
+      "failedJobs": "失敗的工作",
+      "empty": "還沒有上傳任何影片。"
+    },
+    "applications": {
+      "title": "代表申請",
+      "new": "時段內收到",
+      "empty": "還沒有收到任何申請。"
+    }
+  },
+  "errorCodes": {
+    "episode_in_other_series": "此項目已屬於另一個系列。請先將它從那裡移除。",
+    "first_part_required": "檔案的第一部分必須先於其他部分到達。請重新開始上傳。",
+    "live_camera_status": "攝影機直播在攝影棚中開始和停止。",
+    "live_external_source": "該直播正在顯示外部串流。請先將其訊號源切換為攝影機。",
+    "live_no_recording": "該直播沒有已完成的錄影。",
+    "live_not_on_air": "該直播未在播出。",
+    "live_restart_required": "伺服器已不再保留此工作階段。請重新開始串流。",
+    "live_session_replaced": "直播已改由另一個視窗或裝置繼續進行。",
+    "live_source_on_air": "該直播正在播出。請使用訊號源切換來變更其訊號源。",
+    "media_not_replaceable": "音訊和影片檔案無法取代。請上傳新檔案並改為選擇它。",
+    "media_not_video": "只有影片可以準備用於串流播放。",
+    "processing_disabled": "此伺服器已關閉影片轉換。",
+    "processing_running": "該影片已在準備中。",
+    "season_not_empty": "這一季還有集數。請先移動或移除它們。",
+    "too_many_tracks": "該影片已達到可攜帶的字幕檔數量上限。",
+    "too_many_uploads": "開啟中的上傳過多。請先完成或取消其中一個。",
+    "track_exists": "該影片已有此語言的這類文字。請先將其移除。",
+    "upload_busy": "檔案正在合併。請稍後再試。",
+    "upload_closed": "該上傳已不再開放。請重新開始。",
+    "upload_not_assembled": "檔案無法合併。請再次嘗試完成上傳。"
   }
 }

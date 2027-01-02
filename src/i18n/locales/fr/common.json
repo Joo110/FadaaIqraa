@@ -24,7 +24,8 @@
     "show": "Afficher",
     "hide": "Masquer",
     "open": "Ouvrir",
-    "backHome": "Retour à l’accueil"
+    "backHome": "Retour à l’accueil",
+    "removeNamed": "Retirer {{name}}"
   },
   "state": {
     "loading": "Chargement…",
@@ -114,7 +115,24 @@
     "assistant_disabled": "L’assistant n’est pas disponible pour le moment.",
     "assistant_sign_in_required": "Connectez-vous pour utiliser l’assistant.",
     "assistant_daily_limit": "Vous avez atteint le nombre de questions du jour. Revenez demain.",
-    "knowledge_duplicate": "Une source au texte strictement identique existe déjà."
+    "knowledge_duplicate": "Une source au texte strictement identique existe déjà.",
+    "watch_later_limit_reached": "Votre liste « À regarder plus tard » est pleine. Retirez d’abord quelques éléments.",
+    "too_many_rows": "La page d’accueil contient déjà autant de sections que possible. Supprimez-en une avant d’en ajouter une autre.",
+    "already_representative": "Ce compte représente déjà Fadaa Iqraa.",
+    "application_open": "Une candidature attend déjà une réponse.",
+    "not_representative": "Ceci est réservé aux représentants de Fadaa Iqraa.",
+    "representative_suspended": "L'activité de ce représentant est suspendue, rien ne peut donc être modifié pour l'instant.",
+    "country_not_assigned": "Ce pays ne fait pas partie des pays attribués au représentant.",
+    "submission_locked": "Seul un brouillon peut être modifié. Retirez d'abord la soumission de l'examen.",
+    "submission_not_in_review": "Seule une soumission en attente d'examen peut être retirée.",
+    "country_in_use": "Le pays ne peut pas être supprimé, car des contenus, des chaînes, des profils ou des représentants l'utilisent. Masquez-le plutôt.",
+    "representative_role_missing": "Le rôle de représentant est absent du serveur. Contactez l'administrateur technique.",
+    "playlist_limit_reached": "Vous avez atteint le nombre maximal de listes de lecture. Supprimez-en une d'abord.",
+    "playlist_full": "Cette liste de lecture est pleine. Retirez d'abord quelques éléments.",
+    "playlist_name_taken": "Vous avez déjà une liste de lecture portant ce nom.",
+    "broadcast_not_upcoming": "Un rappel ne peut être défini que pour une diffusion qui n'a pas encore commencé.",
+    "reminder_limit_reached": "Vous avez atteint le nombre maximal de rappels.",
+    "approval_required": "Cet élément doit être approuvé par un relecteur avant d'être publié."
   },
   "validation": {
     "required": "Ce champ est obligatoire",
@@ -143,7 +161,10 @@
     "serverDuplicate": "Le même élément apparaît plusieurs fois.",
     "link": "Saisissez un chemin commençant par / ou un lien complet commençant par http ou https",
     "streamUrl": "Utilisez un lien HLS (.m3u8), YouTube ou Vimeo, ou un lien direct vers un fichier multimédia.",
-    "mediaRequired": "Ajoutez un enregistrement, ou un lien vers celui-ci, avant de publier."
+    "mediaRequired": "Ajoutez un enregistrement, ou un lien vers celui-ci, avant de publier.",
+    "countryCode": "Saisissez le code à deux lettres du pays, par exemple EG",
+    "serverTaken": "Cette valeur est déjà utilisée. Choisissez-en une autre.",
+    "serverFixed": "Cette valeur ne peut plus être modifiée une fois enregistrée."
   },
   "fields": {
     "name": "Nom",
@@ -200,7 +221,11 @@
     "logo": "Logo",
     "coverImage": "Image de couverture",
     "thumbnail": "Miniature",
-    "avatar": "Photo de profil"
+    "avatar": "Photo de profil",
+    "duration": "Durée",
+    "noCountry": "Aucun pays",
+    "city": "Ville",
+    "verified": "Vérifié"
   },
   "enums": {
     "contentType": {
@@ -217,7 +242,8 @@
       "Draft": "Brouillon",
       "InReview": "En révision",
       "Published": "Publié",
-      "Archived": "Archivé"
+      "Archived": "Archivé",
+      "Approved": "Approuvée"
     },
     "rightsType": {
       "OriginalProduction": "Production originale",
@@ -259,6 +285,22 @@
       "Draft": "Brouillon",
       "Published": "Publié",
       "Archived": "Archivé"
+    },
+    "personType": {
+      "Scholar": "Savant",
+      "Reciter": "Récitateur",
+      "Teacher": "Enseignant",
+      "Presenter": "Présentateur",
+      "Guest": "Invité"
+    },
+    "continent": {
+      "Africa": "Afrique",
+      "Asia": "Asie",
+      "Europe": "Europe",
+      "NorthAmerica": "Amérique du Nord",
+      "SouthAmerica": "Amérique du Sud",
+      "Oceania": "Océanie",
+      "Antarctica": "Antarctique"
     }
   },
   "pagination": {
@@ -318,7 +360,76 @@
     "questions": "Questions et réponses",
     "emptyTitle": "Aucun résultat correspondant",
     "emptyBody": "Essayez d’autres mots ou une expression plus courte.",
-    "startTitle": "Rechercher sur la plateforme"
+    "startTitle": "Rechercher sur la plateforme",
+    "suggestions": "Suggestions de recherche",
+    "recent": "Recherches récentes",
+    "trending": "Recherches populaires",
+    "searchFor": "Rechercher « {{query}} »",
+    "clearRecent": "Effacer les recherches récentes",
+    "forget": "Retirer « {{query}} » des recherches récentes",
+    "kinds": {
+      "Content": "Élément",
+      "Series": "Séries",
+      "Podcast": "Podcast",
+      "Station": "Chaîne",
+      "Person": "Savant ou présentateur",
+      "Country": "Pays",
+      "Course": "Cours",
+      "Category": "Thème",
+      "Broadcast": "Diffusion en direct"
+    },
+    "broadcasts": "Diffusions en direct",
+    "allBroadcasts": "Toutes les diffusions",
+    "series": "Séries",
+    "categories": "Thèmes",
+    "more": "Afficher plus",
+    "corrected": "Résultats affichés pour « {{query}} ».",
+    "searchInstead": "Rechercher plutôt « {{query}} »",
+    "filters": {
+      "scope": "Où rechercher",
+      "type": "Type d'élément",
+      "allTypes": "Tous les types",
+      "duration": "Durée",
+      "anyDuration": "Toute durée",
+      "period": "Publié",
+      "anyTime": "Toute période",
+      "quality": "Qualité vidéo",
+      "anyQuality": "Toute qualité",
+      "language": "Langue",
+      "anyLanguage": "Toutes les langues",
+      "country": "Pays",
+      "anyCountry": "Tous les pays",
+      "sort": "Ordre",
+      "clear": "Effacer les filtres",
+      "contentOnly": "Les filtres s'appliquent aux vidéos, aux audios et aux articles ; les autres résultats sont masqués tant qu'un filtre est actif."
+    },
+    "scopes": {
+      "All": "Tout",
+      "Recorded": "Enregistré",
+      "Live": "Direct"
+    },
+    "durations": {
+      "Short": "Moins de 5 minutes",
+      "Medium": "De 5 à 20 minutes",
+      "Long": "De 20 à 60 minutes",
+      "Feature": "Plus d'une heure"
+    },
+    "periods": {
+      "1": "Dernières 24 heures",
+      "7": "Cette semaine",
+      "30": "Ce mois-ci",
+      "365": "Cette année"
+    },
+    "qualities": {
+      "Hd": "HD (720p) ou mieux",
+      "FullHd": "Full HD (1080p) ou mieux",
+      "UltraHd": "4K"
+    },
+    "sorts": {
+      "Relevance": "Les plus pertinents",
+      "Latest": "Les plus récents",
+      "Popular": "Les plus regardés"
+    }
   },
   "translations": {
     "title": "Traductions",
@@ -365,7 +476,8 @@
       "Content": "Vidéos et conférences",
       "Podcast": "Podcasts",
       "Episode": "Épisodes",
-      "Station": "Chaînes"
+      "Station": "Chaînes",
+      "Series": "Séries"
     },
     "followingTitle": "Suivi",
     "followingSubtitle": "Les chaînes que vous suivez et leurs derniers contenus.",
@@ -375,7 +487,30 @@
     "followedChannels": "Chaînes que vous suivez",
     "latestFromFollowed": "Dernières publications de ces chaînes",
     "feedEmpty": "Ces chaînes n’ont encore rien publié",
-    "followers": "Abonnés : {{formatted}}"
+    "followers": "Abonnés : {{formatted}}",
+    "watchLater": "À regarder plus tard",
+    "removeFromLater": "Retirer de « À regarder plus tard »",
+    "inWatchLater": "Enregistré pour plus tard",
+    "savedForLater": "Ajouté à « À regarder plus tard »",
+    "removedFromLater": "Retiré de « À regarder plus tard »",
+    "watchLaterTitle": "À regarder plus tard",
+    "watchLaterSubtitle": "Ce que vous avez mis de côté pour le regarder quand vous aurez le temps.",
+    "watchLaterEmpty": "Rien n’est encore enregistré pour plus tard",
+    "watchLaterEmptyHint": "Appuyez sur l’horloge d’une vidéo ou d’une conférence pour la garder ici.",
+    "watchedShare": "Vu : {{formatted}} %",
+    "historyTitle": "Historique de visionnage",
+    "historySubtitle": "Ce que vous avez regardé, du plus récent au plus ancien. Ouvrez un élément pour reprendre là où vous vous êtes arrêté.",
+    "historyEmpty": "Rien regardé pour l'instant",
+    "historyEmptyHint": "Les vidéos que vous commencez apparaissent ici, pour que vous puissiez les reprendre plus tard.",
+    "historyRemove": "Retirer",
+    "historyRemoved": "Retiré de votre historique de visionnage",
+    "historyClear": "Effacer l'historique",
+    "historyClearBody": "Effacer tout votre historique de visionnage ? Les endroits où vous vous êtes arrêté sont oubliés eux aussi.",
+    "historyCleared": "Votre historique de visionnage a été effacé",
+    "watchedFully": "Regardé jusqu'à la fin le",
+    "watchedOn": "Regardé le",
+    "followedPerson": "Vous suivez maintenant ce profil",
+    "unfollowedPerson": "Vous ne suivez plus ce profil"
   },
   "prayer": {
     "title": "Heures de prière",
@@ -444,7 +579,8 @@
       "sound": {
         "blocked": "Le navigateur a bloqué le son. Appuyez de nouveau sur le bouton.",
         "failed": "Le son n’a pas pu être diffusé sur cet appareil."
-      }
+      },
+      "countryCities": "Villes en {{country}}"
     },
     "methods": {
       "MuslimWorldLeague": "Ligue islamique mondiale",
@@ -516,5 +652,82 @@
     "deleteBody": "Ce qui est supprimé ne peut pas être récupéré.",
     "deleted": "La conversation a été supprimée",
     "deletedAll": "Toutes les conversations ont été supprimées"
+  },
+  "announcement": {
+    "label": "Annonce",
+    "beta": "Bêta",
+    "feedback": "Envoyer un avis",
+    "dismiss": "Fermer l’annonce",
+    "feedbackTitle": "Votre avis",
+    "feedbackHint": "Dites-nous ce qui vous a plu, ce qui n’a pas fonctionné et ce que vous aimeriez voir.",
+    "category": "Type d’avis",
+    "categories": {
+      "Suggestion": "Suggestion",
+      "Problem": "Problème",
+      "Content": "À propos du contenu",
+      "Other": "Autre chose"
+    },
+    "message": "Votre message",
+    "messageTooShort": "Écrivez au moins {{formatted}} caractères.",
+    "email": "Adresse e-mail pour la réponse (facultatif)",
+    "emailHint": "Elle sert uniquement à répondre à ce message.",
+    "thanks": "Merci. Votre avis a bien été reçu.",
+    "thanksHint": "Nous lisons chaque message et nous en servons pour améliorer la plateforme."
+  },
+  "countryNames": {
+    "PS": "Palestine"
+  },
+  "badges": {
+    "verified": "Vérifié",
+    "verifiedChannel": "Chaîne vérifiée",
+    "representative": "Représentant officiel"
+  },
+  "playlists": {
+    "save": "Enregistrer dans une liste de lecture",
+    "listLabel": "Mes listes de lecture",
+    "none": "Vous n'avez pas encore de liste de lecture. Créez la première ci-dessous.",
+    "newName": "Nom d'une nouvelle liste de lecture",
+    "createAndAdd": "Créer et ajouter",
+    "create": "Nouvelle liste de lecture",
+    "created": "La liste de lecture a été créée",
+    "renamed": "La liste de lecture a été renommée",
+    "deleted": "La liste de lecture a été supprimée",
+    "added": "Ajouté à « {{name}} »",
+    "removed": "Retiré de « {{name}} »",
+    "itemRemoved": "Retiré de la liste de lecture",
+    "itemCount": "Éléments : {{formatted}}",
+    "manage": "Gérer mes listes de lecture"
+  },
+  "notifications": {
+    "markAllRead": "Tout marquer comme lu",
+    "allRead": "Toutes les notifications ont été marquées comme lues",
+    "deleted": "La notification a été supprimée",
+    "readDeleted": "Les notifications que vous avez lues ont été supprimées",
+    "empty": "Aucune notification pour le moment",
+    "viewAll": "Voir toutes les notifications",
+    "unread": "Non lues",
+    "remind": "Me le rappeler",
+    "reminderOn": "Rappel défini",
+    "removeReminder": "Supprimer le rappel",
+    "reminderSet": "Vous serez averti au début de la diffusion",
+    "reminderRemoved": "Le rappel a été supprimé",
+    "kinds": {
+      "NewEpisode": "Nouvel épisode",
+      "ChannelContent": "Nouveauté sur une chaîne que vous suivez",
+      "PersonContent": "Nouveauté d'un savant que vous suivez",
+      "LiveScheduled": "Diffusion en direct à venir",
+      "LiveStarted": "En direct maintenant",
+      "NewDocumentary": "Nouveau documentaire",
+      "Announcement": "Annonce",
+      "ApplicationUpdate": "Candidature de représentant"
+    },
+    "application": {
+      "Pending": "Votre candidature a été reçue",
+      "UnderReview": "Votre candidature est en cours d'examen",
+      "Approved": "Votre candidature a été approuvée",
+      "Rejected": "Votre candidature n'a pas été acceptée",
+      "Suspended": "Votre candidature a été suspendue",
+      "other": "Votre candidature a été mise à jour"
+    }
   }
 }

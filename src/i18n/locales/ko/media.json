@@ -34,7 +34,8 @@
     "endedBody": "녹화본이 없습니다.",
     "recordingTitle": "방송 녹화본",
     "openEpisode": "팟캐스트 에피소드 열기",
-    "noBroadcasts": "현재 예정된 방송이 없습니다"
+    "noBroadcasts": "현재 예정된 방송이 없습니다",
+    "backToLive": "실시간으로 돌아가기"
   },
   "events": {
     "title": "행사",
@@ -51,7 +52,49 @@
     "unavailableTitle": "미디어를 사용할 수 없습니다",
     "unavailableBody": "이 콘텐츠에는 아직 재생 소스가 추가되지 않았습니다.",
     "errorBody": "브라우저에서 이 소스를 재생할 수 없습니다.",
-    "openSource": "소스 열기"
+    "openSource": "소스 열기",
+    "videoTitle": "동영상 플레이어: {{title}}",
+    "loading": "동영상을 불러오는 중…",
+    "replay": "다시 보기",
+    "back": "{{seconds}}초 뒤로",
+    "forward": "{{seconds}}초 앞으로",
+    "volume": "음량",
+    "timeOf": "{{current}} / {{total}}",
+    "captions": "자막",
+    "captionsOff": "꺼짐",
+    "settings": "설정",
+    "speedNormal": "보통",
+    "quality": "화질",
+    "qualityAuto": "자동",
+    "qualityAutoNow": "자동 ({{quality}})",
+    "audio": "오디오 언어",
+    "autoplayNext": "다음 에피소드 자동 재생",
+    "pictureInPicture": "화면 속 화면",
+    "theatre": "넓게 보기",
+    "fullscreen": "전체 화면",
+    "exitFullscreen": "전체 화면 종료",
+    "previousEpisode": "이전 에피소드",
+    "nextEpisode": "다음 에피소드",
+    "resumed": "이어 본 위치:",
+    "startOver": "처음부터 시작",
+    "upNext": "다음 재생",
+    "nextIn": "{{seconds}} 후 시작",
+    "playNext": "지금 재생",
+    "stoppedTitle": "동영상이 멈췄습니다",
+    "stoppedBody": "연결이 끊겼거나 동영상을 재생할 수 없습니다. 다시 시도하면 멈춘 곳에서 이어집니다.",
+    "shortcuts": {
+      "title": "키보드 단축키",
+      "playPause": "재생 또는 일시 중지",
+      "seek": "{{seconds}}초 뒤로 또는 앞으로",
+      "volume": "소리 크게 또는 작게",
+      "mute": "소리 켜기 또는 끄기",
+      "fullscreen": "전체 화면",
+      "theatre": "넓게 보기",
+      "captions": "자막 켜기 또는 끄기",
+      "jump": "동영상의 10분의 1 지점으로 이동",
+      "speed": "느리게 또는 빠르게",
+      "episodes": "다음 또는 이전 에피소드"
+    }
   },
   "content": {
     "searchLabel": "콘텐츠에서 검색",
@@ -72,7 +115,16 @@
     "openFile": "파일 열기",
     "fileUnavailable": "이 항목에는 아직 파일이 추가되지 않았습니다.",
     "latestByType": "최신 콘텐츠",
-    "featured": "추천 콘텐츠"
+    "featured": "추천 콘텐츠",
+    "activeFilters": "열어 본 링크에서 설정된 필터",
+    "onlyStation": "채널: {{name}}",
+    "people": "출연",
+    "submittedBy": "제작",
+    "warning": "안내",
+    "sourcesTitle": "출처와 참고 자료",
+    "references": "참고 자료",
+    "source": "소스",
+    "surah": "수라 {{name}}"
   },
   "podcasts": {
     "title": "팟캐스트",
@@ -177,5 +229,43 @@
       "replyMissing": "답글을 달려는 댓글이 더 이상 존재하지 않습니다."
     },
     "notStarted": "방송이 시작되면 댓글을 작성할 수 있습니다."
+  },
+  "discover": {
+    "title": "둘러보기",
+    "subtitle": "전체 카탈로그를 한곳에서: 유형, 분류 또는 언어를 선택하세요."
+  },
+  "series": {
+    "title": "시리즈와 프로그램",
+    "subtitle": "에피소드별로 따라 볼 수 있는 시리즈, 다큐멘터리, 프로그램.",
+    "searchLabel": "시리즈 검색",
+    "kindLabel": "종류",
+    "allKinds": "모든 종류",
+    "types": {
+      "Series": "시리즈",
+      "Documentary": "다큐멘터리 시리즈",
+      "Program": "프로그램"
+    },
+    "empty": "아직 게시된 시리즈가 없습니다",
+    "emptyHint": "관리 화면에서 게시하는 즉시 시리즈가 여기에 표시됩니다.",
+    "seasonsCount": "시즌: {{formatted}}",
+    "episodesCount": "에피소드: {{formatted}}",
+    "episodes": "에피소드",
+    "season": "시즌",
+    "seasonNumber": "시즌 {{number}}",
+    "seasonEpisodes": "시즌 {{number}}의 에피소드",
+    "episodeLabel": "시즌 {{season}}, 에피소드 {{episode}}",
+    "watchFirst": "첫 에피소드 보기",
+    "continueEpisode": "이어 보기: 시즌 {{season}}, 에피소드 {{episode}}",
+    "nextEpisode": "다음: 시즌 {{season}}, 에피소드 {{episode}}",
+    "previousEpisode": "이전 에피소드",
+    "nextEpisodeShort": "다음 에피소드",
+    "nowPlaying": "지금 재생 중",
+    "watched": "시청함",
+    "noEpisodes": "이 시즌에는 아직 게시된 에피소드가 없습니다",
+    "noEpisodesHint": "에피소드는 게시되는 대로 여기에 표시됩니다.",
+    "about": "시리즈 소개",
+    "similar": "비슷한 시리즈",
+    "trailer": "예고편",
+    "trailerOf": "예고편: {{title}}"
   }
 }

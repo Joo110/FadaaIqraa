@@ -34,7 +34,8 @@
     "endedBody": "لا يتوفر تسجيل له.",
     "recordingTitle": "تسجيل البث",
     "openEpisode": "فتح حلقة البودكاست",
-    "noBroadcasts": "لا توجد بثوث مجدولة الآن"
+    "noBroadcasts": "لا توجد بثوث مجدولة الآن",
+    "backToLive": "العودة إلى البث المباشر"
   },
   "events": {
     "title": "الفعاليات",
@@ -51,7 +52,49 @@
     "unavailableTitle": "الوسائط غير متاحة",
     "unavailableBody": "لم يُضف مصدر تشغيل لهذا المحتوى بعد.",
     "errorBody": "تعذّر تشغيل هذا المصدر في المتصفح.",
-    "openSource": "فتح المصدر"
+    "openSource": "فتح المصدر",
+    "videoTitle": "مشغّل الفيديو: {{title}}",
+    "loading": "جارٍ تحميل الفيديو…",
+    "replay": "إعادة المشاهدة",
+    "back": "رجوع {{seconds}} ثوانٍ",
+    "forward": "تقديم {{seconds}} ثوانٍ",
+    "volume": "مستوى الصوت",
+    "timeOf": "{{current}} من {{total}}",
+    "captions": "الترجمة النصية",
+    "captionsOff": "إيقاف",
+    "settings": "الإعدادات",
+    "speedNormal": "عادية",
+    "quality": "الجودة",
+    "qualityAuto": "تلقائية",
+    "qualityAutoNow": "تلقائية ({{quality}})",
+    "audio": "لغة الصوت",
+    "autoplayNext": "تشغيل الحلقة التالية تلقائياً",
+    "pictureInPicture": "صورة داخل صورة",
+    "theatre": "العرض الواسع",
+    "fullscreen": "ملء الشاشة",
+    "exitFullscreen": "الخروج من ملء الشاشة",
+    "previousEpisode": "الحلقة السابقة",
+    "nextEpisode": "الحلقة التالية",
+    "resumed": "استُكملت المشاهدة من",
+    "startOver": "البدء من الأول",
+    "upNext": "التالي",
+    "nextIn": "يبدأ خلال {{seconds}}",
+    "playNext": "تشغيل الآن",
+    "stoppedTitle": "توقف الفيديو",
+    "stoppedBody": "انقطع الاتصال أو تعذّر تشغيل الفيديو. أعد المحاولة للمتابعة من حيث توقف.",
+    "shortcuts": {
+      "title": "اختصارات لوحة المفاتيح",
+      "playPause": "تشغيل أو إيقاف مؤقت",
+      "seek": "رجوع أو تقديم {{seconds}} ثوانٍ",
+      "volume": "رفع الصوت أو خفضه",
+      "mute": "تشغيل الصوت أو كتمه",
+      "fullscreen": "ملء الشاشة",
+      "theatre": "العرض الواسع",
+      "captions": "إظهار الترجمة أو إخفاؤها",
+      "jump": "الانتقال إلى عُشر من الفيديو",
+      "speed": "أبطأ أو أسرع",
+      "episodes": "الحلقة التالية أو السابقة"
+    }
   },
   "content": {
     "searchLabel": "ابحث في المحتوى",
@@ -72,7 +115,16 @@
     "openFile": "فتح الملف",
     "fileUnavailable": "لم يُضف ملف لهذا العنصر بعد.",
     "latestByType": "أحدث المحتوى",
-    "featured": "محتوى مميّز"
+    "featured": "محتوى مميّز",
+    "activeFilters": "تصفية حدّدها الرابط الذي جئت منه",
+    "onlyStation": "القناة: {{name}}",
+    "people": "المشاركون",
+    "submittedBy": "من إعداد",
+    "warning": "تنبيه",
+    "sourcesTitle": "المصدر والمراجع",
+    "references": "المراجع",
+    "source": "المصدر",
+    "surah": "سورة {{name}}"
   },
   "podcasts": {
     "title": "البودكاست",
@@ -177,5 +229,43 @@
       "replyMissing": "التعليق الذي ترد عليه لم يعد موجودًا."
     },
     "notStarted": "تُفتح التعليقات عند بدء البث."
+  },
+  "discover": {
+    "title": "اكتشف",
+    "subtitle": "كل المحتوى في مكان واحد: اختر نوعاً أو تصنيفاً أو لغة."
+  },
+  "series": {
+    "title": "السلاسل والبرامج",
+    "subtitle": "سلاسل ووثائقيات وبرامج تتابعها حلقة بعد حلقة.",
+    "searchLabel": "ابحث في السلاسل",
+    "kindLabel": "النوع",
+    "allKinds": "كل الأنواع",
+    "types": {
+      "Series": "سلسلة",
+      "Documentary": "سلسلة وثائقية",
+      "Program": "برنامج"
+    },
+    "empty": "لم تُنشر سلاسل بعد",
+    "emptyHint": "تظهر السلاسل هنا فور نشرها من لوحة التحكم.",
+    "seasonsCount": "المواسم: {{formatted}}",
+    "episodesCount": "الحلقات: {{formatted}}",
+    "episodes": "الحلقات",
+    "season": "الموسم",
+    "seasonNumber": "الموسم {{number}}",
+    "seasonEpisodes": "حلقات الموسم {{number}}",
+    "episodeLabel": "الموسم {{season}}، الحلقة {{episode}}",
+    "watchFirst": "شاهد الحلقة الأولى",
+    "continueEpisode": "تابع: الموسم {{season}}، الحلقة {{episode}}",
+    "nextEpisode": "التالي: الموسم {{season}}، الحلقة {{episode}}",
+    "previousEpisode": "الحلقة السابقة",
+    "nextEpisodeShort": "الحلقة التالية",
+    "nowPlaying": "تُعرض الآن",
+    "watched": "شوهدت",
+    "noEpisodes": "لم تُنشر حلقات في هذا الموسم بعد",
+    "noEpisodesHint": "تظهر الحلقات هنا فور نشرها.",
+    "about": "عن السلسلة",
+    "similar": "سلاسل مشابهة",
+    "trailer": "الإعلان التشويقي",
+    "trailerOf": "الإعلان التشويقي: {{title}}"
   }
 }

@@ -1,3 +1,4 @@
+import type { i18n as I18nInstance } from 'i18next';
 import { useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
 
@@ -47,6 +48,8 @@ const KNOWN_CODES = [
   'question_not_answered',
   'favorites_limit_reached',
   'following_limit_reached',
+  'watch_later_limit_reached',
+  'too_many_rows',
   'external_email_missing',
   'external_email_unverified',
   'account_link_required',
@@ -70,11 +73,27 @@ const KNOWN_CODES = [
   'assistant_sign_in_required',
   'assistant_daily_limit',
   'knowledge_duplicate',
+  'already_representative',
+  'application_open',
+  'not_representative',
+  'representative_suspended',
+  'country_not_assigned',
+  'submission_locked',
+  'submission_not_in_review',
+  'country_in_use',
+  'representative_role_missing',
+  'playlist_limit_reached',
+  'playlist_full',
+  'playlist_name_taken',
+  'broadcast_not_upcoming',
+  'reminder_limit_reached',
+  'approval_required',
 ] as const;
 
 type KnownCode = (typeof KNOWN_CODES)[number];
 
 const GENERIC_CODES: readonly string[] = ['conflict', 'business_rule_violation'];
+const CODE_PATTERN = /^[a-z][a-z_]*$/;
 
 function isKnownCode(code: string): code is KnownCode {
   return (KNOWN_CODES as readonly string[]).includes(code);
@@ -100,12 +119,28 @@ export interface ErrorDescription {
   reference: string | null;
 }
 
+/**
+ * The text of a refusal only the dashboard can meet (an upload, the studio, a series). These texts are kept with the
+ * dashboard's own, which visitors of the site never download; `null` when there is none or they are not loaded.
+ */
+function dashboardText(i18n: I18nInstance, code: string): string | null {
+  const key = `admin:errorCodes.${code}`;
+
+  return CODE_PATTERN.test(code) && i18n.hasLoadedNamespace('admin') && i18n.exists(key) ? i18n.t(key as 'admin:nav.dashboard') : null;
+}
+
 export function useErrorMessage(): (error: unknown) => ErrorDescription {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
 
   return useCallback(
     (error: unknown) => {
       const apiError = toApiError(error);
+      const own = isKnownCode(apiError.code) ? null : dashboardText(i18n, apiError.code);
+
+      if (own !== null) {
+        return { code: apiError.code, status: apiError.status, message: own, detail: null, reference: null };
+      }
+
       const code = isKnownCode(apiError.code) ? apiError.code : codeForStatus(apiError.status);
       const showsServerDetail = GENERIC_CODES.includes(code) && Boolean(apiError.serverMessage);
 
@@ -117,6 +152,6 @@ export function useErrorMessage(): (error: unknown) => ErrorDescription {
         reference: apiError.status >= 500 ? apiError.traceId : null,
       };
     },
-    [t],
+    [t, i18n],
   );
 }

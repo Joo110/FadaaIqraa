@@ -14,7 +14,8 @@
       "broadcast": "Saluran dan konten",
       "learning": "Pembelajaran",
       "community": "Tanya jawab",
-      "administration": "Administrasi"
+      "administration": "Administrasi",
+      "directory": "Negara dan tokoh"
     },
     "collapseSidebar": "Ciutkan bilah sisi",
     "expandSidebar": "Luaskan bilah sisi"
@@ -42,7 +43,16 @@
     "podcasts": "Podcast",
     "podcastCategories": "Kategori podcast",
     "live": "Siaran langsung",
-    "assistant": "Asisten"
+    "assistant": "Asisten",
+    "announcement": "Bilah pengumuman",
+    "feedback": "Masukan pengunjung",
+    "series": "Serial",
+    "countries": "Negara",
+    "people": "Ulama dan pembawa acara",
+    "representatives": "Perwakilan",
+    "editorial": "Tinjauan redaksi",
+    "notifications": "Notifikasi",
+    "analytics": "Laporan"
   },
   "dashboard": {
     "subtitle": "Angka terkini dari basis data platform.",
@@ -144,7 +154,9 @@
     "linksHint": "Tautan opsional yang ditampilkan di halaman saluran.",
     "website": "Situs web",
     "hidesSubchannels": "Menyembunyikan saluran utama juga menyembunyikan subsaluran dan kontennya dari pengunjung.",
-    "subchannels": "Subsaluran"
+    "subchannels": "Subsaluran",
+    "countryHint": "Saluran yang memiliki negara dicantumkan di halaman negara tersebut.",
+    "verifiedHint": "Menampilkan tanda terverifikasi di samping nama saluran."
   },
   "categories": {
     "add": "Tambah kategori",
@@ -201,7 +213,9 @@
       "media": "Media",
       "schedule": "Tanggal",
       "rights": "Hak dan tampilan",
-      "seo": "Mesin pencari"
+      "seo": "Mesin pencari",
+      "people": "Tokoh dan negara",
+      "editorial": "Sumber dan rujukan"
     },
     "actions": {
       "submit": "Kirim untuk ditinjau",
@@ -211,8 +225,59 @@
       "archive": "Arsipkan",
       "restore": "Pulihkan dari arsip",
       "feature": "Jadikan unggulan",
-      "unfeature": "Hapus dari unggulan"
-    }
+      "unfeature": "Hapus dari unggulan",
+      "approve": "Setujui",
+      "requestChanges": "Minta perubahan"
+    },
+    "libraryVideo": "Berkas video",
+    "libraryVideoHint": "Unggah video dari perangkat ini atau pilih dari pustaka media. Video dikonversi ke beberapa ukuran agar lancar diputar pada setiap koneksi.",
+    "libraryAudio": "Berkas audio",
+    "libraryAudioHint": "Unggah rekaman dari perangkat ini atau pilih dari pustaka media.",
+    "externalMedia": "Tautan ke media yang disimpan di tempat lain",
+    "externalMediaHint": "Hanya jika tidak ada berkas yang dipilih di atas: alamat YouTube atau Vimeo, siaran (.m3u8), atau tautan langsung ke berkas.",
+    "episodeOf": "Episode {{episode}} musim {{season}} dari",
+    "videoProcessing": "Video dikonversi: {{percent}}%",
+    "videoProcessingNotice": "Video item ini masih dikonversi. Item dapat diterbitkan segera setelah konversi selesai; halaman ini mengikutinya sendiri.",
+    "videoFailedNotice": "Konversi video item ini gagal sehingga item tidak dapat diterbitkan. Buka rincian berkas di bawah untuk melihat sebabnya dan mengonversinya lagi, atau pilih berkas lain.",
+    "countryHint": "Negara yang dibahas atau menjadi asal item ini. Item dicantumkan di halaman negara tersebut.",
+    "submittedBy": "Dikirim oleh perwakilan {{name}}.",
+    "fromRepresentative": "Dari perwakilan {{name}}",
+    "source": "Sumber",
+    "sourceRepresentatives": "Dikirim oleh perwakilan",
+    "sourceEditors": "Ditambahkan oleh redaksi",
+    "oneRepresentative": "Hanya kiriman dari satu perwakilan yang ditampilkan.",
+    "showAll": "Tampilkan semua",
+    "review": {
+      "approveTitle": "Setujui item ini",
+      "requestChangesTitle": "Kembalikan untuk diubah",
+      "note": "Catatan",
+      "noteOptionalHint": "Opsional. Disimpan dalam riwayat penerbitan item.",
+      "noteRequiredHint": "Tuliskan apa yang harus diubah. Penulis membaca catatan ini di riwayat penerbitan.",
+      "approvalNeeded": "Peninjau harus menyetujui item ini sebelum dapat diterbitkan.",
+      "history": "Riwayat penerbitan",
+      "steps": {
+        "Submitted": "Dikirim untuk ditinjau",
+        "Approved": "Disetujui",
+        "ChangesRequested": "Perubahan diminta",
+        "Published": "Diterbitkan",
+        "Scheduled": "Dijadwalkan untuk terbit",
+        "Unpublished": "Penerbitan dibatalkan",
+        "Archived": "Diarsipkan",
+        "Restored": "Dipulihkan dari arsip",
+        "Withdrawn": "Ditarik dari peninjauan"
+      }
+    },
+    "sourceName": "Sumber",
+    "sourceNameHint": "Kepada siapa materi dinisbatkan: produser, penerbit, atau kanal asalnya.",
+    "sourceUrl": "Tautan ke sumber",
+    "contentWarning": "Pemberitahuan bagi pemirsa",
+    "contentWarningHint": "Ditampilkan di atas item, misalnya bila ada adegan yang tidak cocok untuk anak-anak.",
+    "references": "Rujukan keagamaan",
+    "referencesHint": "Ayat, hadis, dan kitab yang menjadi dasar item, sebagaimana akan dibaca pengunjung. Tulislah persis seperti dalam sumbernya.",
+    "surah": "Surah",
+    "surahHint": "Untuk tilawah, tafsir, atau pelajaran tentang satu surah. Item kemudian dicantumkan di bawah surah tersebut di halaman Al-Qur’an.",
+    "noSurah": "Tanpa surah",
+    "featuredOnly": "Hanya unggulan"
   },
   "media": {
     "subtitle": "Gambar yang diunggah ke platform: unggah, cari, ganti, dan hapus yang tidak dipakai.",
@@ -258,7 +323,8 @@
       "HeroBanner": "Spanduk utama",
       "Podcast": "Podcast",
       "PodcastEpisode": "Episode",
-      "LiveBroadcast": "Siaran langsung"
+      "LiveBroadcast": "Siaran langsung",
+      "Series": "Serial"
     },
     "copyUrl": "Salin alamat",
     "copied": "Alamat disalin",
@@ -298,7 +364,17 @@
       "changeFile": "Ganti berkas",
       "removeFile": "Lepas berkas",
       "noFile": "Belum ada berkas yang dipilih",
-      "externalFile": "Alamat eksternal"
+      "externalFile": "Alamat eksternal",
+      "missing": "Berkas yang dipilih sudah tidak ada di pustaka media. Pilih yang lain.",
+      "uploading": "Mengunggah: {{percent}}%",
+      "uploadHint": "Anda dapat terus mengisi formulir. Unggahan juga berlanjut jika Anda membuka halaman lain di panel kendali.",
+      "emptyAudio": "Belum ada rekaman yang dipilih. Unggah dari perangkat ini atau letakkan di sini.",
+      "emptyVideo": "Belum ada video yang dipilih. Unggah dari perangkat ini atau letakkan di sini.",
+      "emptyReadOnly": "Tidak ada berkas yang dipilih.",
+      "processing": "Video sedang dikonversi. Item dapat disimpan sekarang dan diterbitkan setelah konversi selesai.",
+      "failed": "Konversi video ini gagal:",
+      "uploadOther": "Unggah berkas lain",
+      "details": "Detail berkas"
     },
     "crop": {
       "title": "Pangkas gambar",
@@ -329,10 +405,75 @@
     "fileDetails": "Detail berkas",
     "duration": "Durasi",
     "fileUploaded": "Berkas terunggah",
-    "fileDeleteInUse": "Berkas yang sedang digunakan tidak dapat dihapus. Lepaskan dulu dari episode yang memutarnya."
+    "fileDeleteInUse": "Berkas yang sedang digunakan tidak dapat dihapus. Lepaskan dulu dari episode yang memutarnya.",
+    "uploads": {
+      "title": "Unggahan",
+      "titleActive": "Mengunggah: {{formatted}}",
+      "waiting": "Menunggu giliran",
+      "paused": "Dijeda pada {{percent}}%",
+      "finishing": "Menyatukan berkas…",
+      "done": "Terunggah",
+      "cancelled": "Dibatalkan",
+      "sent": "{{sent}} dari {{total}}",
+      "speed": "{{speed}} per detik",
+      "remaining": "sekitar {{time}} lagi",
+      "resumed": "dilanjutkan dari tempat terhenti",
+      "pause": "Jeda unggahan {{name}}",
+      "resume": "Lanjutkan unggahan {{name}}",
+      "retry": "Coba lagi unggahan {{name}}",
+      "cancel": "Batalkan unggahan {{name}}",
+      "dismiss": "Keluarkan {{name}} dari daftar",
+      "progressOf": "Kemajuan unggahan {{name}}",
+      "expand": "Tampilkan unggahan",
+      "collapse": "Sembunyikan unggahan",
+      "tooMany": "Terlalu banyak unggahan yang belum selesai. Selesaikan atau batalkan salah satunya, lalu coba lagi.",
+      "closed": "Unggahan ini telah ditutup atau kedaluwarsa. Mulai lagi.",
+      "tooLarge": "Berkas lebih besar daripada yang diterima server."
+    },
+    "video": {
+      "converting": "Mengonversi video",
+      "convertingCount": "Video yang sedang dikonversi: {{formatted}}. Video akan muncul di sini sebagai siap dengan sendirinya.",
+      "statusProcessing": "Mengonversi {{percent}}%",
+      "statusFailed": "Konversi gagal",
+      "statusReady": "Siap diputar",
+      "statusOriginal": "Berkas asli",
+      "conversionHint": "setelah diunggah, video dikonversi ke ukuran hingga {{height}}p",
+      "noConversionHint": "video disimpan sebagaimana diunggah",
+      "requeued": "Video dimasukkan ke antrean konversi",
+      "convert": "Konversi untuk streaming",
+      "convertAgain": "Konversi lagi",
+      "processing": "Mengonversi: {{percent}}%",
+      "progressLabel": "Kemajuan konversi",
+      "processingHint": "Video sedang dikonversi ke beberapa ukuran. Anda boleh meninggalkan halaman ini; proses berjalan sendiri.",
+      "failed": "Konversi gagal:",
+      "ready": "Siap diputar dalam ukuran berikut:",
+      "original": "Video ini disimpan sebagaimana diunggah dan diputar dalam satu ukuran. Mengonversinya membuat video juga lancar diputar pada koneksi lambat.",
+      "originalNoConversion": "Video ini disimpan sebagaimana diunggah. Konversi dimatikan di server ini.",
+      "poster": "Gambar poster",
+      "posterHint": "Gambar diam yang ditampilkan sebelum video dimulai. Pilih salah satu momen yang diambil dari video.",
+      "posterChoose": "Gunakan gambar {{number}} sebagai poster",
+      "tracks": "Subtitel",
+      "noTracks": "Belum ada subtitel yang ditambahkan.",
+      "trackKinds": {
+        "Subtitles": "Terjemahan",
+        "Captions": "Teks untuk penyandang gangguan pendengaran"
+      },
+      "trackDefault": "Ditampilkan secara bawaan",
+      "trackRemove": "Hapus subtitel: {{name}}",
+      "trackKind": "Jenis",
+      "trackLabel": "Nama di pemutar",
+      "trackLabelHint": "Jika dikosongkan, nama bahasa yang digunakan.",
+      "trackDefaultField": "Tampilkan secara bawaan",
+      "trackUpload": "Unggah berkas subtitel",
+      "trackFormats": "WebVTT (.vtt) atau SubRip (.srt), hingga {{size}}.",
+      "trackUnreadable": "Berkas ini bukan berkas subtitel yang dapat dibaca.",
+      "trackExists": "Video ini sudah memiliki subtitel jenis ini dalam bahasa ini. Hapus dulu yang ada.",
+      "trackLimit": "Video ini telah mencapai jumlah berkas subtitel terbanyak.",
+      "trackTooLarge": "Berkas subtitel lebih besar dari {{size}}."
+    }
   },
   "home": {
-    "subtitle": "Spanduk utama, serta urutan dan jadwal bagian-bagian halaman beranda.",
+    "subtitle": "Spanduk utama, urutan halaman beranda, dan bagian-bagian yang mengisinya.",
     "banners": {
       "title": "Spanduk utama",
       "hint": "Spanduk tampil di bagian atas beranda sesuai urutan di sini. Bila tidak ada spanduk yang tampil, kepala halaman bawaan ditampilkan.",
@@ -346,7 +487,27 @@
       "watchUrl": "Tautan tombol “Tonton sekarang”",
       "moreUrl": "Tautan tombol “Selengkapnya”",
       "linkHint": "Jalur di situs ini yang diawali /, atau tautan lengkap yang diawali https. Kosongkan untuk menyembunyikan tombol.",
-      "links": "Saluran dan tombol"
+      "links": "Saluran dan tombol",
+      "layout": "Tata letak",
+      "layouts": {
+        "Cinematic": "Sinematik: gambar memenuhi bagian atas halaman",
+        "Split": "Klasik: teks di samping gambar berbingkai"
+      },
+      "mobileImage": "Gambar untuk ponsel",
+      "mobileImageHint": "Gambar tegak untuk layar sempit. Tanpa gambar ini, gambar utama yang dipakai.",
+      "previewVideo": "Tautan video pratinjau",
+      "previewVideoHint": "Klip pendek tanpa suara. Klip hanya dimuat di layar lebar, setelah spanduk tampil sejenak, dan tidak pernah saat halaman dibuka.",
+      "featured": "Yang ditonjolkan spanduk",
+      "featuredHint": "Tautkan item yang sudah terbit atau siaran langsung: rinciannya serta tombol favorit dan “Tonton nanti” muncul di spanduk, dan spanduk disembunyikan selama item itu belum terbuka untuk umum.",
+      "featuredNothing": "Tidak ada: spanduk dengan tautannya sendiri",
+      "featuredContent": "Item konten",
+      "featuredBroadcast": "Siaran langsung",
+      "chosen": "Item terpilih",
+      "choose": "Pilih",
+      "chooseItem": "Pilih “{{title}}”",
+      "clearItem": "Hapus item terpilih",
+      "broadcast": "Siaran",
+      "itemRequired": "Pilih item yang ditonjolkan spanduk."
     },
     "schedule": {
       "title": "Jadwal",
@@ -369,8 +530,6 @@
     "enable": "Nyalakan",
     "disable": "Matikan",
     "sections": {
-      "title": "Bagian halaman beranda",
-      "hint": "Urutkan bagian dengan panah, matikan yang tidak perlu tampil, atau beri jadwal. Bagian yang tidak punya isi tidak ditampilkan kepada pengunjung.",
       "names": {
         "live": "Siaran langsung sekarang",
         "stations": "Saluran",
@@ -381,35 +540,137 @@
       }
     },
     "rows": {
-      "title": "Baris konten",
-      "hint": "Baris tambahan yang ditampilkan di bawah etalase konten, sesuai urutan di sini. Baris yang tidak punya apa pun untuk ditampilkan tidak diperlihatkan kepada pengunjung, dan menonaktifkan etalase konten ikut menyembunyikan baris-baris ini.",
-      "add": "Tambah baris",
-      "edit": "Ubah baris",
-      "empty": "Belum ada baris",
-      "content": "Isi baris",
-      "selection": "Cara baris diisi",
+      "content": "Isi bagian",
+      "selection": "Cara bagian diisi",
       "selections": {
         "Manual": "Dipilih sendiri",
         "Latest": "Konten terbaru, otomatis",
-        "Popular": "Konten paling banyak ditonton, otomatis"
+        "Popular": "Konten paling banyak ditonton, otomatis",
+        "Trending": "Sedang tren: paling banyak ditonton beberapa hari terakhir",
+        "Featured": "Konten unggulan",
+        "LiveNow": "Siaran langsung yang sedang mengudara",
+        "UpcomingLive": "Siaran langsung mendatang",
+        "LiveReplays": "Tayangan ulang siaran langsung",
+        "Podcasts": "Podcast",
+        "PodcastEpisodes": "Episode podcast terbaru",
+        "Favorites": "Pribadi: favorit anggota",
+        "FollowedChannels": "Pribadi: hal baru dari kanal yang diikuti anggota",
+        "WatchLater": "Pribadi: daftar “Tonton nanti” anggota",
+        "ContinueWatching": "Lanjutkan menonton (milik anggota sendiri)",
+        "Series": "Serial dan program",
+        "Recommended": "Direkomendasikan untuk anggota",
+        "FromCountry": "Dari negara pengunjung"
       },
       "contentType": "Jenis konten",
       "allTypes": "Semua jenis",
       "allStations": "Semua saluran",
       "itemCount": "Jumlah item",
-      "itemCountHint": "Dari 1 sampai 50. Baris yang dipilih sendiri menampilkan paling banyak sejumlah ini dari itemnya.",
-      "items": "Item baris",
+      "itemCountHint": "Dari 1 sampai 50. Bagian yang dipilih sendiri menampilkan paling banyak sejumlah ini dari item-itemnya.",
+      "items": "Item bagian",
       "itemsHint": "Cari di konten yang sudah terbit dan tambahkan yang perlu tampil, lalu urutkan dengan panah.",
       "search": "Cari di konten yang sudah terbit",
       "addShort": "Tambah",
-      "addItem": "Tambahkan “{{title}}” ke baris",
+      "addItem": "Tambahkan “{{title}}” ke bagian",
       "added": "Sudah ditambahkan",
-      "removeItem": "Hapus “{{title}}” dari baris",
+      "removeItem": "Hapus “{{title}}” dari bagian",
       "noItems": "Belum ada item yang dipilih",
       "notPublished": "Belum terbit: pengunjung tidak melihatnya",
       "shownCount": "Item yang tampil sekarang: {{formatted}}",
-      "emptyNow": "Saat ini tidak ada yang bisa ditampilkan, jadi pengunjung tidak melihat baris ini.",
-      "activeHint": "Baris yang dinonaktifkan tidak ditampilkan kepada pengunjung, apa pun jadwalnya."
+      "emptyNow": "Saat ini tidak ada yang bisa ditampilkan, sehingga pengunjung tidak melihat bagian ini.",
+      "activeHint": "Bagian yang dimatikan tidak ditampilkan kepada pengunjung, apa pun jadwalnya.",
+      "style": "Gaya kartu",
+      "styles": {
+        "Standard": "Kartu standar",
+        "Cinematic": "Gambar lebar bergaya sinema",
+        "Poster": "Poster tegak",
+        "Featured": "Kartu unggulan besar",
+        "Ranked": "Daftar bernomor"
+      },
+      "filters": "Persempit daftar",
+      "allCategories": "Semua kategori",
+      "contentLanguage": "Bahasa konten",
+      "allLanguages": "Semua bahasa",
+      "age": "Usia penonton",
+      "anyAge": "Semua orang",
+      "children": "Anak-anak segala usia",
+      "rights": "Hak",
+      "anyRights": "Apa saja",
+      "minDuration": "Durasi terpendek, dalam menit",
+      "maxDuration": "Durasi terpanjang, dalam menit",
+      "durationOrder": "Durasi terpanjang tidak boleh lebih pendek daripada durasi terpendek.",
+      "periodDays": "Jumlah hari yang dihitung",
+      "periodHint": "Tayangan beberapa hari terakhir menentukan urutan. Dari 1 sampai 90.",
+      "podcastCategory": "Kategori podcast dan siaran",
+      "personalHint": "Bagian ini diisi dari daftar milik setiap anggota yang masuk dan tidak ditampilkan kepada pengunjung.",
+      "sectionTitle": "Bagian"
+    },
+    "audience": {
+      "title": "Siapa yang melihatnya",
+      "languages": "Bahasa antarmuka",
+      "languagesHint": "Biarkan semuanya tidak dicentang agar tampil dalam semua bahasa."
+    },
+    "layout": {
+      "title": "Urutan halaman beranda",
+      "hint": "Blok dan bagian sesuai urutan yang dilihat pengunjung. Seret sebuah baris, atau gunakan tanda panahnya, untuk memindahkannya. Bagian yang tidak punya apa pun untuk ditampilkan otomatis tidak dimunculkan, begitu juga daftar otomatis yang mengulang daftar di atasnya.",
+      "block": "Blok bawaan",
+      "drag": "Seret untuk memindahkan “{{name}}”",
+      "addSection": "Tambah bagian",
+      "editSection": "Ubah bagian",
+      "addRecommended": "Tambahkan bagian yang disarankan",
+      "recommendedHint": "Menambahkan bagian yang diharapkan kebanyakan pengunjung (unggulan, sedang tren, baru ditambahkan, siaran langsung, podcast, dan bagian pribadi) di atas semua yang lain. Bagian yang sudah ada dilewati.",
+      "recommendedAdded": "Bagian yang ditambahkan: {{formatted}}",
+      "recommendedNone": "Semua bagian yang disarankan sudah ada di halaman",
+      "settings": "Pengaturan halaman",
+      "maxSections": "Jumlah bagian terbanyak yang ditampilkan",
+      "maxSectionsHint": "Dari 1 sampai 40. Bagian setelah jumlah ini tidak dimunculkan; blok bawaan dan bagian pribadi tidak dihitung.",
+      "autoFeatured": "Isi bagian atas halaman dengan konten unggulan selama tidak ada spanduk yang tampil",
+      "autoFeaturedHint": "Item unggulan yang memiliki gambar ditampilkan sebagai spanduk sinematik. Matikan untuk mempertahankan tampilan bawaan.",
+      "empty": "Belum ada bagian"
+    },
+    "templates": {
+      "title": "Pilih bagian",
+      "hint": "Templat sudah dilengkapi aturan, gaya kartu, dan judulnya dalam semua bahasa. Semuanya bisa diubah setelahnya.",
+      "custom": "Mulai dari bagian kosong",
+      "add": "Tambah",
+      "added": "Sudah di halaman",
+      "recommended": "Disarankan",
+      "needs": {
+        "category": "Pilih kategorinya",
+        "station": "Pilih salurannya",
+        "language": "Pilih bahasanya",
+        "items": "Anda memilih item-itemnya setelah menambahkannya."
+      },
+      "groups": {
+        "discovery": "Penjelajahan",
+        "library": "Menurut jenis konten",
+        "documentary": "Dokumenter",
+        "audience": "Kelompok penonton",
+        "seasonal": "Musim dan acara khusus",
+        "live": "Siaran langsung",
+        "personal": "Pribadi",
+        "custom": "Dari data Anda sendiri"
+      }
+    },
+    "pages": {
+      "label": "Halaman",
+      "names": {
+        "home": "Halaman beranda",
+        "quran": "Al-Qur’an",
+        "knowledge": "Ilmu keislaman",
+        "hajj": "Haji dan Umrah",
+        "family": "Anak dan keluarga",
+        "ramadan": "Ramadan"
+      }
+    },
+    "hub": {
+      "title": "Bagian halaman",
+      "hint": "Halaman bertema disusun dari bagian-bagian, seperti beranda. Halaman muncul di menu begitu salah satu bagiannya memiliki konten.",
+      "ramadanHint": "Halaman Ramadan dan bagian-bagiannya hanya ditampilkan selama musim Ramadan diaktifkan di pengaturan. Selama musim itu, bagian-bagiannya juga berada di awal beranda.",
+      "quranHint": "Halaman Al-Qur’an juga mencantumkan surah yang ditandai pada item yang diterbitkan dan para qari di direktori.",
+      "open": "Buka halaman",
+      "empty": "Halaman ini belum memiliki bagian",
+      "emptyHint": "Tambahkan bagian agar halaman muncul di situs.",
+      "seasonSettings": "Pengaturan musim"
     }
   },
   "academies": {
@@ -419,7 +680,8 @@
     "courseCount": "Jumlah kursus",
     "openCourses": "Kursus akademi",
     "presentation": "Tampilan",
-    "visibleHint": "Akademi tersembunyi tidak muncul di situs publik."
+    "visibleHint": "Akademi tersembunyi tidak muncul di situs publik.",
+    "countryHint": "Akademi yang memiliki negara dicantumkan di halaman negara tersebut."
   },
   "courses": {
     "subtitle": "Kelola kursus, modul dan pelajarannya, serta penerbitannya.",
@@ -545,7 +807,9 @@
       "ContentManager": "Pengelola konten",
       "AcademyManager": "Pengelola akademi",
       "Specialist": "Ahli",
-      "Member": "Anggota"
+      "Member": "Anggota",
+      "Representative": "Perwakilan",
+      "Reviewer": "Peninjau"
     },
     "groups": {
       "Dashboard": "Dasbor",
@@ -563,7 +827,12 @@
       "Media": "Pustaka media",
       "Podcasts": "Podcast",
       "Live": "Siaran langsung",
-      "Assistant": "Asisten"
+      "Assistant": "Asisten",
+      "Feedback": "Masukan",
+      "Countries": "Negara",
+      "People": "Ulama dan pembawa acara",
+      "Representatives": "Perwakilan",
+      "Notifications": "Notifikasi"
     },
     "permissionNames": {
       "dashboard_view": "Melihat angka dasbor",
@@ -602,7 +871,19 @@
       "live_broadcast": "Mengudara dan mengakhiri siaran dari studio",
       "live_moderate": "Memoderasi komentar langsung: menghapus, menyematkan, membatasi orang, serta menyalakan atau mematikan komentar",
       "assistant_view": "Melihat pengaturan, sumber, dan penggunaan asisten",
-      "assistant_manage": "Mengelola asisten: pengaturan, sumber yang disetujui, dan pengindeksan"
+      "assistant_manage": "Mengelola asisten: pengaturan, sumber yang disetujui, dan pengindeksan",
+      "feedback_view": "Membaca masukan yang dikirim pengunjung",
+      "feedback_manage": "Menandai masukan sebagai sudah ditinjau, mengarsipkan, dan menghapusnya",
+      "countries_view": "Melihat semua negara, termasuk yang disembunyikan",
+      "countries_manage": "Mengubah halaman negara: nama, sampul, pengantar, pengumuman, dan visibilitas",
+      "people_view": "Melihat ulama dan pembawa acara dalam semua status",
+      "people_manage": "Menambah, mengubah, menerbitkan, dan menghapus profil ulama dan pembawa acara",
+      "people_verify": "Menandai ulama atau pembawa acara sebagai terverifikasi",
+      "representatives_view": "Membaca permohonan dan profil perwakilan",
+      "representatives_manage": "Memutuskan permohonan, mengubah profil perwakilan, menugaskan negara, dan menangguhkan",
+      "representatives_submit": "Mengirim konten untuk ditinjau, dalam negara yang ditugaskan",
+      "content_review": "Menyetujui konten sebelum diterbitkan atau mengembalikannya untuk diubah",
+      "notifications_send": "Mengirim pengumuman kepada semua anggota"
     }
   },
   "settings": {
@@ -618,7 +899,10 @@
       "homepage": "Beranda",
       "live": "Komentar langsung",
       "prayer": "Waktu salat",
-      "assistant": "Asisten"
+      "assistant": "Asisten",
+      "player": "Pemutar video",
+      "editorial": "Alur kerja redaksi",
+      "season": "Musim"
     },
     "labels": {
       "platform_website": "Alamat situs publik",
@@ -654,7 +938,14 @@
       "assistant_enabled": "Asisten menjawab pengunjung",
       "assistant_instructions": "Panduan tambahan yang diikuti asisten",
       "assistant_dailyLimitMember": "Pertanyaan yang boleh diajukan anggota setiap hari",
-      "assistant_dailyLimitGuest": "Pertanyaan yang boleh diajukan pengunjung setiap hari (0 menutup asisten bagi pengunjung)"
+      "assistant_dailyLimitGuest": "Pertanyaan yang boleh diajukan pengunjung setiap hari (0 menutup asisten bagi pengunjung)",
+      "homepage_maxSections": "Jumlah bagian terbanyak yang ditampilkan di halaman beranda",
+      "homepage_autoFeaturedHero": "Isi bagian atas halaman dengan konten unggulan selama tidak ada spanduk yang tampil",
+      "player_autoplayNext": "Mulai episode berikutnya secara otomatis saat sebuah episode berakhir",
+      "editorial_requireApproval": "Wajibkan persetujuan peninjau sebelum penerbitan",
+      "season_ramadan_enabled": "Musim Ramadan aktif",
+      "season_ramadan_startsAt": "Musim Ramadan dimulai pada",
+      "season_ramadan_endsAt": "Musim Ramadan berakhir pada"
     },
     "localized": {
       "title": "Teks dalam bahasa lain",
@@ -662,6 +953,13 @@
       "text": "Teks",
       "add": "Tambah",
       "allAdded": "Teks ini sudah ada dalam setiap bahasa yang diaktifkan."
+    },
+    "dateError": "Masukkan tanggal.",
+    "maintenance": {
+      "title": "Pemeliharaan",
+      "searchHint": "Indeks pencarian mengikuti setiap perubahan yang dibuat di panel kendali. Bangun ulang hanya setelah data diubah langsung di basis data.",
+      "rebuild": "Bangun ulang indeks pencarian",
+      "rebuilt": "Indeks pencarian telah dibangun ulang. Entri: {{formatted}}"
     }
   },
   "languages": {
@@ -714,7 +1012,8 @@
       "publishAt": "Terbit pada",
       "scheduleHint": "Episode tampil di situs dengan sendirinya pada waktu ini.",
       "scheduleFuture": "Pilih waktu di masa mendatang"
-    }
+    },
+    "peopleHint": "Para pembawa acara yang memiliki profil. Yang pertama ditampilkan lebih dulu."
   },
   "live": {
     "subtitle": "Siaran langsung dari kamera studio atau aliran eksternal: menjadwalkan, menampilkan di situs, merekam, dan mengubah rekaman menjadi episode.",
@@ -910,5 +1209,447 @@
     "outputTokens": "Token diterima",
     "noUsage": "Tidak ada pertanyaan pada periode ini",
     "usageHint": "Hanya angka yang disimpan di sini. Apa yang ditanyakan orang hanya terlihat oleh mereka sendiri."
+  },
+  "announcement": {
+    "subtitle": "Baris yang ditampilkan di atas menu utama situs, dalam semua bahasa.",
+    "text": "Teks pengumuman",
+    "textTitle": "Teks",
+    "appearance": "Yang ditampilkan bilah",
+    "showBadge": "Tampilkan tanda “Beta”",
+    "showFeedback": "Tampilkan tombol masukan",
+    "dismissible": "Pengunjung dapat menutup pengumuman",
+    "dismissibleHint": "Pengunjung yang menutupnya tidak melihatnya lagi sampai Anda memintanya di bawah.",
+    "active": "Tampilkan pengumuman",
+    "activeHint": "Pengumuman yang dimatikan tidak ditampilkan, apa pun jadwalnya.",
+    "showAgain": "Tampilkan lagi kepada pengunjung yang menutupnya",
+    "showAgainHint": "Centang ini jika teksnya berubah dan semua orang perlu membacanya.",
+    "preview": "Tampilannya",
+    "state": "Status",
+    "textHint": "Satu kalimat pendek paling enak dibaca. Teks yang lebih dari dua baris dipotong, dan ditampilkan utuh saat ditekan."
+  },
+  "feedback": {
+    "subtitle": "Yang ditulis pengunjung dan anggota melalui tombol masukan.",
+    "message": "Pesan",
+    "from": "Dari",
+    "visitor": "Pengunjung",
+    "page": "Halaman",
+    "received": "Diterima",
+    "statuses": {
+      "New": "Baru",
+      "Reviewed": "Sudah ditinjau",
+      "Archived": "Diarsipkan"
+    },
+    "markReviewed": "Tandai sudah ditinjau",
+    "markNew": "Tandai sebagai baru",
+    "archive": "Arsipkan",
+    "search": "Cari di pesan dan alamat",
+    "empty": "Belum ada masukan",
+    "counts": "Baru: {{new}} · Sudah ditinjau: {{reviewed}} · Diarsipkan: {{archived}}"
+  },
+  "series": {
+    "subtitle": "Serial, dokumenter berseri, dan program: musim-musimnya beserta episode tiap musim.",
+    "add": "Tambah serial",
+    "addSubtitle": "Jelaskan serialnya terlebih dahulu. Setelah disimpan, Anda menambahkan musim dan episodenya.",
+    "edit": "Ubah serial",
+    "backToList": "Kembali ke serial",
+    "backToSeries": "Kembali ke serial",
+    "empty": "Belum ada serial",
+    "emptyHint": "Tambahkan serial pertama, lalu susun episodenya ke dalam musim.",
+    "deleteBody": "Hapus serial “{{name}}”? Episodenya tetap ada di pustaka konten, tanpa serial.",
+    "draftNotice": "Serial baru disimpan sebagai draf. Pengunjung melihatnya setelah diterbitkan.",
+    "kind": "Jenis",
+    "types": {
+      "Series": "Serial",
+      "Documentary": "Serial dokumenter",
+      "Program": "Program"
+    },
+    "releaseYear": "Tahun rilis",
+    "yearRange": "Masukkan tahun antara {{from}} dan {{to}}.",
+    "sections": {
+      "basics": "Serial",
+      "pictures": "Gambar dan cuplikan",
+      "presentation": "Penyajian"
+    },
+    "poster": "Poster tegak",
+    "posterHint": "Ditampilkan pada kartu dan di samping judul. Perbandingan dua bagian lebar dan tiga bagian tinggi paling sesuai.",
+    "backdrop": "Gambar latar lebar",
+    "backdropHint": "Mengisi bagian atas halaman serial. Gambar lebar tanpa tulisan paling sesuai.",
+    "trailer": "Cuplikan",
+    "trailerHint": "Tautan ke video singkat yang memperkenalkan serial: YouTube, Vimeo, siaran, atau berkas.",
+    "featuredHint": "Serial unggulan tampil lebih dulu di bagian halaman beranda yang menampilkan serial.",
+    "seasons": {
+      "heading": "Musim",
+      "hint": "Episode adalah item pustaka konten. Di sini episode mendapat musim dan urutannya; penerbitan episode dilakukan di halamannya sendiri.",
+      "none": "Serial ini belum memiliki musim. Tambahkan satu untuk memberinya episode.",
+      "add": "Tambah musim",
+      "edit": "Ubah musim",
+      "editNamed": "Ubah musim {{number}}",
+      "removeNamed": "Hapus musim {{number}}",
+      "removeBody": "Hapus musim {{number}}? Hanya musim tanpa episode yang dapat dihapus.",
+      "name": "Musim {{number}}",
+      "number": "Nomor musim",
+      "numberInvalid": "Masukkan bilangan bulat antara 1 dan {{max}}.",
+      "numberTaken": "Serial ini sudah memiliki musim dengan nomor ini.",
+      "title": "Nama musim",
+      "titleHint": "Opsional, misalnya “Periode Makkah”."
+    },
+    "episodes": {
+      "heading": "Episode",
+      "count": "Episode: {{formatted}}",
+      "publishedOf": "{{published}} diterbitkan dari {{total}}",
+      "empty": "Musim ini belum memiliki episode.",
+      "addExisting": "Tambahkan dari pustaka konten",
+      "addNew": "Buat episode baru",
+      "pickTitle": "Tambahkan episode dari pustaka konten",
+      "addThis": "Tambahkan sebagai episode",
+      "alreadyHere": "Sudah menjadi episode serial ini",
+      "inOther": "Episode dari serial lain:",
+      "moveUp": "Pindahkan “{{name}}” satu tempat lebih awal",
+      "moveDown": "Pindahkan “{{name}}” satu tempat lebih akhir",
+      "moveTo": "Musim untuk “{{name}}”",
+      "remove": "Keluarkan “{{name}}” dari serial",
+      "videoProcessing": "Video sedang dikonversi",
+      "newNotice": "Setelah disimpan, item ini menjadi episode terakhir musim {{number}} dari",
+      "pickDone": "Selesai"
+    }
+  },
+  "countries": {
+    "subtitle": "Setiap negara memiliki halaman di situs. Pilih mana yang ditampilkan dan diunggulkan, dan tulis isi halamannya.",
+    "add": "Tambah wilayah",
+    "edit": "Ubah negara",
+    "searchLabel": "Cari menurut nama atau kode",
+    "continent": "Benua",
+    "usage": "Digunakan oleh",
+    "unused": "Belum ada",
+    "counts": {
+      "content": "Item: {{formatted}}",
+      "channels": "Saluran: {{formatted}}",
+      "people": "Profil: {{formatted}}",
+      "representatives": "Perwakilan: {{formatted}}"
+    },
+    "featuredOnly": "Hanya unggulan",
+    "feature": "Jadikan unggulan",
+    "unfeature": "Berhenti mengunggulkan",
+    "openPage": "Buka halaman negara",
+    "code": "Kode negara",
+    "codeHint": "Dua huruf Latin, seperti dalam ISO 3166-1. Tidak dapat diubah nanti.",
+    "codeFixed": "Kode tidak dapat diubah: konten dan profil merujuk padanya.",
+    "slugHint": "Bagian akhir alamat halaman. Jika dikosongkan, dibuat dari nama bahasa Inggris.",
+    "intro": "Pengantar",
+    "announcement": "Pengumuman",
+    "introAr": "Pengantar dalam bahasa Arab",
+    "announcementAr": "Pengumuman dalam bahasa Arab",
+    "announcementHint": "Pemberitahuan singkat yang ditampilkan di bagian atas halaman negara. Kosongkan jika tidak ada yang perlu diumumkan.",
+    "translationsHint": "Nama, pengantar, dan pengumuman dalam bahasa lain. Nama bahasa Inggris wajib diisi. Bahasa tanpa nama sendiri menampilkan nama negara yang dikenal peramban pengunjung.",
+    "englishNameRequired": "Masukkan nama negara dalam bahasa Inggris pada tab bahasa Inggris.",
+    "visibleHint": "Negara yang disembunyikan tidak memiliki halaman dan tidak ditawarkan dalam daftar mana pun.",
+    "featuredHint": "Negara unggulan tampil lebih dulu dan ditampilkan dengan gambar sampulnya.",
+    "orderHint": "Angka yang lebih kecil tampil lebih dulu di antara negara unggulan.",
+    "inUseNotice": "Konten, saluran, profil, atau perwakilan merujuk ke negara ini, sehingga negara dapat disembunyikan tetapi tidak dapat dihapus.",
+    "sections": {
+      "identity": "Identitas",
+      "page": "Halaman",
+      "publishing": "Tampilan"
+    }
+  },
+  "people": {
+    "subtitle": "Ulama, qari, pengajar, pembawa acara, dan tamu yang disebut pada konten. Hanya pengelola yang memutuskan siapa yang menyandang lencana terverifikasi.",
+    "add": "Tambah profil",
+    "edit": "Ubah profil",
+    "searchLabel": "Cari menurut nama atau spesialisasi",
+    "kind": "Jenis",
+    "published": "Diterbitkan",
+    "unpublished": "Tidak diterbitkan",
+    "publishedHint": "Profil yang tidak diterbitkan disimpan di panel kendali dan tidak ditampilkan di situs.",
+    "featuredHint": "Profil unggulan tampil lebih dulu di direktori.",
+    "verification": "Verifikasi",
+    "notVerified": "Belum terverifikasi",
+    "verify": "Verifikasikan",
+    "unverify": "Cabut verifikasi",
+    "verifyConfirm": "Tandai “{{name}}” sebagai terverifikasi? Lencana memberi tahu pengunjung bahwa pengelola telah memastikan siapa orang ini.",
+    "unverifyConfirm": "Cabut lencana terverifikasi dari “{{name}}”?",
+    "verifyHint": "Verifikasi adalah keputusan tersendiri: menyimpan profil tidak pernah memverifikasinya. Gunakan tindakan lencana pada sebuah baris.",
+    "verifyRestricted": "Hanya administrator yang memiliki izin verifikasi yang dapat memberikan atau mencabut lencana terverifikasi.",
+    "verificationNotice": "Lencana terverifikasi tidak diatur di sini. Administrator yang berwenang memberikannya dari daftar.",
+    "openProfile": "Buka profil publik",
+    "contentCount": "Item",
+    "followerCount": "Pengikut",
+    "bioAr": "Biografi dalam bahasa Arab",
+    "languages": "Bahasa yang dikuasai",
+    "photo": "Foto",
+    "slugHint": "Bagian akhir alamat profil. Jika dikosongkan, dibuat dari nama.",
+    "sections": {
+      "identity": "Profil",
+      "publishing": "Tampilan"
+    },
+    "picker": {
+      "search": "Ketik nama untuk menambahkan profil",
+      "full": "Tidak lebih dari {{max}} profil yang dapat disebutkan",
+      "failed": "Pencarian tidak berhasil. Coba lagi.",
+      "none": "Tidak ada profil yang cocok. Tambahkan dulu di “Ulama dan pembawa acara”.",
+      "results": "Profil yang cocok",
+      "legend": "Ulama dan pembawa acara",
+      "hint": "Orang-orang yang tampil dalam item ini. Yang pertama ditampilkan lebih dulu."
+    }
+  },
+  "representatives": {
+    "subtitle": "Permohonan untuk mewakili Fadaa Iqraa, dan para perwakilan itu sendiri. Perwakilan hanya menulis untuk negaranya; penerbitan tetap di tangan pengelola.",
+    "tabs": {
+      "applications": "Permohonan",
+      "representatives": "Perwakilan"
+    },
+    "reviewQueue": "Kiriman yang menunggu peninjauan",
+    "appoint": "Tunjuk perwakilan",
+    "edit": "Ubah perwakilan",
+    "applicant": "Pemohon",
+    "representative": "Perwakilan",
+    "submittedOn": "Dikirim pada",
+    "searchApplications": "Cari menurut nama, email, atau kota",
+    "searchRepresentatives": "Cari menurut nama, email, atau peran",
+    "noApplications": "Belum ada permohonan",
+    "noRepresentatives": "Belum ada perwakilan",
+    "reviewApplication": "Tinjau permohonan",
+    "applicationStatus": {
+      "Pending": "Menunggu",
+      "UnderReview": "Sedang dikaji",
+      "Approved": "Disetujui",
+      "Rejected": "Ditolak",
+      "Suspended": "Ditangguhkan"
+    },
+    "status": {
+      "Active": "Aktif",
+      "Suspended": "Ditangguhkan"
+    },
+    "submissions": "Kiriman",
+    "pendingCount": "Sedang ditinjau: {{formatted}}",
+    "publishedCount": "Diterbitkan: {{formatted}}",
+    "alsoCovers": "Juga mencakup",
+    "countryCount": "Negara: {{formatted}}",
+    "openProfile": "Buka profil publik",
+    "openSubmissions": "Buka kiriman perwakilan ini",
+    "suspend": "Tangguhkan",
+    "reinstate": "Aktifkan kembali",
+    "remove": "Hapus perwakilan",
+    "suspendConfirm": "Tangguhkan “{{name}}”? Profil publik disembunyikan dan akun tidak dapat lagi mengirim konten sampai diaktifkan kembali.",
+    "reinstateConfirm": "Aktifkan kembali “{{name}}”? Profil publik ditampilkan lagi dan akun dapat mengirim konten.",
+    "removeConfirm": "Hapus “{{name}}” dari daftar perwakilan? Akun tetap menjadi anggota, dan yang sudah diterbitkan tetap terbit.",
+    "application": {
+      "title": "Permohonan {{name}}",
+      "submittedAt": "Dikirim pada {{date}}",
+      "privacy": "Informasi ini bersifat pribadi. Tidak ada bagiannya yang ditampilkan di halaman publik; profil publik ditulis terpisah setelah disetujui.",
+      "account": "Akun",
+      "accountEmail": "Email akun",
+      "contactEmail": "Email kontak",
+      "motivation": "Alasan ingin mewakili Fadaa Iqraa",
+      "background": "Latar belakang profesional",
+      "experience": "Pengalaman yang relevan",
+      "contribution": "Kontribusi yang diusulkan",
+      "documents": "Dokumen pendukung",
+      "reviewNote": "Catatan peninjau",
+      "reviewedAt": "Diputuskan pada",
+      "startReview": "Mulai peninjauan",
+      "approve": "Setujui…",
+      "reject": "Tolak…",
+      "approveTitle": "Setujui permohonan",
+      "approveHint": "Persetujuan membuat profil perwakilan dan memberi akun peran perwakilan yang terbatas: akun dapat mengirim konten untuk negara-negara di bawah ini, dan tidak ada hal lain di panel kendali.",
+      "rejectTitle": "Tolak permohonan",
+      "note": "Catatan internal",
+      "noteHint": "Disimpan bersama permohonan untuk pengelola. Pemohon tidak melihatnya.",
+      "confirmApprove": "Setujui dan tunjuk",
+      "confirmReject": "Tolak permohonan"
+    },
+    "sections": {
+      "account": "Akun",
+      "profile": "Profil publik",
+      "publishing": "Kontak dan tampilan"
+    },
+    "form": {
+      "userEmail": "Email akun anggota",
+      "userEmailHint": "Anggota harus sudah memiliki akun di platform.",
+      "roleNotice": "Akun menerima peran perwakilan yang terbatas. Akun tidak menerima izin administrator.",
+      "displayName": "Nama publik",
+      "roleTitle": "Peran atau jabatan",
+      "roleTitleHint": "Contoh: Perwakilan Fadaa Iqraa di Indonesia.",
+      "homeCountry": "Negara asal",
+      "countries": "Negara yang dicakup",
+      "countriesHint": "Perwakilan hanya dapat mengirim konten untuk negara-negara ini. Negara asal selalu termasuk.",
+      "addCountry": "Tambah negara…",
+      "slugHint": "Bagian akhir alamat profil. Jika dikosongkan, dibuat dari nama publik.",
+      "bio": "Biografi",
+      "expertise": "Bidang keahlian",
+      "responsibilities": "Tanggung jawab",
+      "languages": "Bahasa yang dikuasai",
+      "photo": "Foto",
+      "publicContact": "Kontak publik",
+      "publicContactHint": "Alamat email atau tautan yang ditujukan untuk umum. Jangan pernah rincian pribadi dari permohonan.",
+      "showContact": "Tampilkan kontak di profil publik",
+      "showContactHint": "Hanya dengan persetujuan perwakilan.",
+      "contactHidden": "Kontak disimpan untuk pengelola dan tidak ditampilkan di profil publik.",
+      "verifiedHint": "Menampilkan tanda terverifikasi di samping nama perwakilan."
+    }
+  },
+  "notifications": {
+    "title": "Notifikasi",
+    "subtitle": "Kirim pengumuman kepada semua anggota dan lihat apakah notifikasi terkirim.",
+    "delivery": "Pengiriman",
+    "workerOffWarning": "Pemrosesan latar belakang dimatikan pada instalasi ini, sehingga notifikasi masuk antrean tetapi tidak dikirim. Aktifkan pengaturan Jobs:Enabled pada server.",
+    "worker": "Pemrosesan latar belakang",
+    "workerOn": "Berjalan",
+    "workerOff": "Dimatikan",
+    "email": "Email",
+    "emailOn": "Sudah diatur",
+    "emailOff": "Belum dikonfigurasi: notifikasi tetap berada di dalam situs",
+    "sentLastDay": "Notifikasi dalam 24 jam terakhir",
+    "waiting": "Pengiriman yang menunggu",
+    "failed": "Pengiriman yang gagal",
+    "announce": "Kirim pengumuman",
+    "announceHint": "Pengumuman sampai ke pusat notifikasi setiap anggota aktif yang tidak mematikan pengumuman. Setelah dikirim, pengumuman tidak dapat ditarik kembali.",
+    "announcementTitle": "Judul",
+    "announcementBody": "Teks",
+    "announcementLink": "Tautan",
+    "announcementLinkHint": "Opsional. Halaman situs ini, diawali garis miring, misalnya /live.",
+    "linkInvalid": "Masukkan halaman situs ini, diawali garis miring.",
+    "send": "Kirim ke semua anggota",
+    "queued": "Pengumuman sedang dikirim. Anggota yang akan menerimanya: {{formatted}}",
+    "history": "Pengumuman terbaru",
+    "historyEmpty": "Belum ada pengumuman yang dikirim",
+    "sentAt": "Terkirim",
+    "recipients": "Penerima",
+    "jobStatus": {
+      "Queued": "Menunggu",
+      "Running": "Sedang dikirim",
+      "Succeeded": "Tersampaikan",
+      "Failed": "Gagal"
+    }
+  },
+  "editorial": {
+    "subtitle": "Apa yang menunggu peninjauan, apa yang disetujui dan belum diterbitkan, serta apa yang diunggulkan.",
+    "summary": "Ringkasan redaksi",
+    "counts": {
+      "inReview": "Menunggu peninjauan",
+      "approved": "Disetujui, belum diterbitkan",
+      "scheduled": "Terjadwal",
+      "drafts": "Draf",
+      "featured": "Unggulan"
+    },
+    "approvalOn": "Persetujuan peninjau diperlukan sebelum sebuah item diterbitkan.",
+    "approvalOff": "Persetujuan peninjau tidak diperlukan sebelum sebuah item diterbitkan.",
+    "changeSetting": "Ubah pengaturan ini",
+    "queue": "Menunggu peninjauan",
+    "queueEmpty": "Tidak ada yang menunggu peninjauan",
+    "approvedQueue": "Disetujui dan menunggu diterbitkan",
+    "approvedEmpty": "Tidak ada item disetujui yang menunggu diterbitkan"
+  },
+  "analytics": {
+    "subtitle": "Angka yang dihitung dari apa yang tersimpan di platform, untuk periode yang Anda pilih.",
+    "period": {
+      "label": "Periode",
+      "week": "7 hari terakhir",
+      "month": "30 hari terakhir",
+      "quarter": "90 hari terakhir",
+      "year": "365 hari terakhir",
+      "custom": "Pilih hari",
+      "from": "Dari",
+      "to": "Sampai",
+      "apply": "Tampilkan",
+      "reversed": "Periode berakhir sebelum dimulai.",
+      "tooLong": "Satu periode mencakup paling banyak 366 hari.",
+      "shown": "Dari {{from}} sampai {{to}}"
+    },
+    "members": {
+      "title": "Anggota",
+      "active": "Aktif dalam periode",
+      "new": "Bergabung dalam periode"
+    },
+    "views": {
+      "title": "Tayangan dalam periode",
+      "allTime": "Semua tayangan yang pernah dihitung"
+    },
+    "watch": {
+      "title": "Waktu tonton dalam periode",
+      "hint": "Dihitung oleh pemutar video milik platform. Audio, video yang disematkan dari situs lain, podcast, dan siaran langsung tidak termasuk."
+    },
+    "library": {
+      "title": "Video yang diterbitkan",
+      "documentaries": "Dokumenter",
+      "series": "Serial",
+      "channels": "Kanal",
+      "podcasts": "Podcast"
+    },
+    "live": {
+      "title": "Sedang menonton siaran langsung",
+      "onAir": "Siaran yang mengudara"
+    },
+    "charts": {
+      "views": "Tayangan per hari",
+      "registrations": "Anggota baru per hari",
+      "summary": "Total {{total}}. Hari tertinggi: {{peak}} pada {{day}}.",
+      "none": "Tidak ada yang dihitung dalam periode ini.",
+      "table": "Tampilkan angka sebagai tabel",
+      "day": "Hari",
+      "count": "Jumlah"
+    },
+    "top": {
+      "content": "Paling banyak dilihat dalam periode",
+      "contentEmpty": "Tidak ada yang dilihat dalam periode ini.",
+      "channels": "Kanal yang paling banyak diikuti",
+      "channelsEmpty": "Belum ada kanal yang memiliki pengikut atau tayangan."
+    },
+    "columns": {
+      "views": "Tayangan",
+      "watchTime": "Waktu tonton",
+      "followers": "Pengikut",
+      "items": "Materi terbit",
+      "members": "Anggota",
+      "country": "Negara",
+      "language": "Bahasa"
+    },
+    "countries": {
+      "title": "Negara paling aktif",
+      "hint": "Menurut negara yang dibahas item dan negara yang dipilih anggota di profilnya.",
+      "empty": "Belum ada item atau anggota yang terkait dengan suatu negara."
+    },
+    "languages": {
+      "title": "Bahasa",
+      "hint": "Menurut bahasa item dan bahasa yang dipilih anggota.",
+      "empty": "Belum ada yang diterbitkan."
+    },
+    "media": {
+      "title": "Unggahan dan pemrosesan",
+      "ready": "Video siap",
+      "processing": "Sedang diproses",
+      "failed": "Pemrosesan gagal",
+      "openUploads": "Unggahan yang sedang berjalan",
+      "waitingJobs": "Tugas yang menunggu",
+      "failedJobs": "Tugas yang gagal",
+      "empty": "Belum ada video yang diunggah."
+    },
+    "applications": {
+      "title": "Permohonan perwakilan",
+      "new": "Diterima dalam periode",
+      "empty": "Belum ada permohonan yang diterima."
+    }
+  },
+  "errorCodes": {
+    "episode_in_other_series": "Item ini sudah termasuk dalam serial lain. Hapus dulu dari sana.",
+    "first_part_required": "Bagian pertama berkas harus tiba sebelum bagian lainnya. Mulai ulang unggahan.",
+    "live_camera_status": "Siaran kamera dimulai dan dihentikan dari studio.",
+    "live_external_source": "Siaran menampilkan stream eksternal. Alihkan dulu sumbernya ke kamera.",
+    "live_no_recording": "Siaran tidak memiliki rekaman yang selesai.",
+    "live_not_on_air": "Siaran tidak sedang mengudara.",
+    "live_restart_required": "Server tidak lagi menyimpan sesi ini. Mulai ulang stream.",
+    "live_session_replaced": "Siaran berlanjut dari jendela atau perangkat lain.",
+    "live_source_on_air": "Siaran sedang mengudara. Gunakan pengalih sumber untuk mengubah sumbernya.",
+    "media_not_replaceable": "Berkas audio dan video tidak dapat diganti. Unggah berkas baru dan pilih berkas itu sebagai gantinya.",
+    "media_not_video": "Hanya video yang dapat disiapkan untuk streaming.",
+    "processing_disabled": "Konversi video dimatikan di server ini.",
+    "processing_running": "Video sudah sedang disiapkan.",
+    "season_not_empty": "Musim ini masih memiliki episode. Pindahkan atau hapus dulu.",
+    "too_many_tracks": "Video telah mencapai jumlah berkas subtitel yang dapat dimilikinya.",
+    "too_many_uploads": "Terlalu banyak unggahan yang terbuka. Selesaikan atau batalkan salah satunya dulu.",
+    "track_exists": "Video sudah memiliki jenis teks ini dalam bahasa ini. Hapus dulu.",
+    "upload_busy": "Berkas sedang disatukan. Coba lagi sebentar lagi.",
+    "upload_closed": "Unggahan tidak lagi terbuka. Mulai lagi.",
+    "upload_not_assembled": "Berkas tidak dapat disatukan. Coba selesaikan unggahan sekali lagi."
   }
 }

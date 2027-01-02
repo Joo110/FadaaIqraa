@@ -1,0 +1,45 @@
+{
+  "quran": {
+    "title": "Al-Qur’an Al-Karim",
+    "subtitle": "Tilawah, tafsir, dan pelajaran, menurut surah dan qari.",
+    "channel": "Kanal Al-Qur’an"
+  },
+  "knowledge": {
+    "title": "Ilmu keislaman",
+    "subtitle": "Ceramah, pelajaran, dan program, menurut topik dan ulama."
+  },
+  "hajj": {
+    "title": "Haji dan Umrah",
+    "subtitle": "Bimbingan, pelajaran, dan liputan bagi jemaah haji."
+  },
+  "family": {
+    "title": "Anak dan keluarga",
+    "subtitle": "Konten pilihan redaksi untuk anak-anak dan seluruh keluarga."
+  },
+  "ramadan": {
+    "title": "Ramadan",
+    "subtitle": "Program dan serial untuk bulan yang diberkahi."
+  },
+  "surahs": {
+    "title": "Telusuri menurut surah",
+    "hint": "Surah yang memiliki tilawah atau pelajaran di platform.",
+    "search": "Cari surah",
+    "count": "Item: {{formatted}}",
+    "none": "Tidak ada surah yang cocok"
+  },
+  "surah": {
+    "title": "Surah {{name}}",
+    "subtitle": "Tilawah, tafsir, dan pelajaran tentang surah ini.",
+    "number": "Surah {{formatted}} dari {{total}}",
+    "empty": "Belum ada yang diterbitkan tentang surah ini",
+    "previous": "Sebelumnya",
+    "next": "Berikutnya",
+    "all": "Semua surah"
+  },
+  "reciters": {
+    "title": "Qari"
+  },
+  "scholars": {
+    "title": "Ulama"
+  }
+}

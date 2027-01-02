@@ -14,7 +14,21 @@
     "children": "Kanak-kanak",
     "events": "Acara",
     "search": "Cari",
-    "podcasts": "Podcast"
+    "podcasts": "Podcast",
+    "discover": "Terokai",
+    "documentaries": "Dokumentari",
+    "knowledge": "Ilmu Islam",
+    "channels": "Saluran",
+    "myLibrary": "Perpustakaan Saya",
+    "more": "Lagi",
+    "series": "Siri",
+    "countries": "Negara",
+    "scholars": "Ulama dan pengacara",
+    "representatives": "Wakil",
+    "world": "Di seluruh dunia",
+    "hajj": "Haji dan Umrah",
+    "family": "Kanak-kanak dan keluarga",
+    "ramadan": "Ramadan"
   },
   "account": {
     "login": "Log masuk",
@@ -25,7 +39,15 @@
     "logout": "Log keluar",
     "viewSite": "Lihat laman",
     "favorites": "Kegemaran saya",
-    "following": "Mengikuti"
+    "following": "Mengikuti",
+    "watchLater": "Tonton kemudian",
+    "history": "Sejarah tontonan",
+    "representative": "Ruang kerja wakil",
+    "people": "Ulama yang saya ikuti",
+    "library": "Gambaran keseluruhan pustaka",
+    "playlists": "Senarai main saya",
+    "notifications": "Pemberitahuan",
+    "preferences": "Keutamaan"
   },
   "footer": {
     "about": "Satu platform yang menghimpunkan siaran langsung, tontonan atas permintaan, saluran audio, akademi dan perpustakaan digital.",
@@ -34,5 +56,93 @@
     "contact": "Hubungi kami",
     "follow": "Ikuti kami",
     "rights": "Hak cipta terpelihara"
+  },
+  "menu": {
+    "discover": {
+      "title": "Semua kandungan",
+      "hint": "Semak imbas semuanya mengikut jenis, kategori dan bahasa"
+    },
+    "watch": {
+      "hint": "Video dan program visual"
+    },
+    "listen": {
+      "hint": "Kuliah audio dan tilawah"
+    },
+    "events": {
+      "hint": "Persidangan, kursus dan majlis khas"
+    },
+    "children": {
+      "hint": "Kandungan yang selamat untuk penonton cilik"
+    },
+    "sunnah": {
+      "hint": "Saluran Sunnah Nabi"
+    },
+    "academies": {
+      "hint": "Akademi khusus dan program-programnya"
+    },
+    "learn": {
+      "hint": "Kursus dengan pelajaran yang diikuti langkah demi langkah"
+    },
+    "library": {
+      "hint": "Rencana dan buku untuk dibaca"
+    },
+    "questions": {
+      "hint": "Tanya soalan dan baca soalan yang telah dijawab"
+    },
+    "favorites": {
+      "hint": "Semua yang anda simpan"
+    },
+    "watchLater": {
+      "hint": "Apa yang anda ketepikan untuk kemudian"
+    },
+    "following": {
+      "hint": "Saluran yang anda ikuti dan perkara baharu di dalamnya"
+    },
+    "myCourses": {
+      "hint": "Kursus yang anda sertai"
+    },
+    "myQuestions": {
+      "hint": "Soalan yang anda tanya"
+    },
+    "series": {
+      "hint": "Siri dan rancangan, episod demi episod"
+    },
+    "history": {
+      "hint": "Apa yang anda tonton dan tempat anda berhenti"
+    },
+    "countries": {
+      "hint": "Satu halaman untuk setiap negara: kandungan, ulama dan salurannya"
+    },
+    "scholars": {
+      "hint": "Ulama, qari, pengajar dan pengacara"
+    },
+    "representatives": {
+      "hint": "Mereka yang mewakili Fadaa Iqraa di negara masing-masing"
+    },
+    "people": {
+      "hint": "Ulama dan pengacara yang anda ikuti"
+    },
+    "libraryHome": {
+      "hint": "Semua yang anda simpan, sepintas lalu"
+    },
+    "playlists": {
+      "hint": "Senarai peribadi yang anda susun sendiri"
+    },
+    "hajj": {
+      "hint": "Panduan dan liputan untuk jemaah haji"
+    },
+    "family": {
+      "hint": "Dipilih untuk kanak-kanak dan keluarga"
+    },
+    "ramadan": {
+      "hint": "Rancangan bulan yang diberkati"
+    },
+    "knowledgeHub": {
+      "title": "Ceramah dan pelajaran",
+      "hint": "Ilmu Islam mengikut topik dan ulama"
+    }
+  },
+  "bottomBar": {
+    "label": "Navigasi pantas"
   }
 }

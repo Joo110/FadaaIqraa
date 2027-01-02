@@ -1,0 +1,45 @@
+{
+  "quran": {
+    "title": "Alƙur’ani Mai Girma",
+    "subtitle": "Karatun Alƙur’ani, tafsiri da darussa, bisa sura da bisa makaranci.",
+    "channel": "Tashar Alƙur’ani"
+  },
+  "knowledge": {
+    "title": "Ilimin Musulunci",
+    "subtitle": "Laccoci, darussa da shirye-shirye, bisa maudu'i da bisa malami."
+  },
+  "hajj": {
+    "title": "Hajji da Umara",
+    "subtitle": "Jagora, darussa da rahotanni ga alhazai."
+  },
+  "family": {
+    "title": "Yara da iyali",
+    "subtitle": "Abun ciki da editoci suka zaɓa wa yara da dukkan iyali."
+  },
+  "ramadan": {
+    "title": "Ramadan",
+    "subtitle": "Shirye-shirye da jerin shirye-shirye na wata mai albarka."
+  },
+  "surahs": {
+    "title": "Bincika bisa sura",
+    "hint": "Surorin da ke da karatu ko darussa a dandalin.",
+    "search": "Nemo sura",
+    "count": "Abubuwa: {{formatted}}",
+    "none": "Babu surar da ta dace"
+  },
+  "surah": {
+    "title": "Suratu {{name}}",
+    "subtitle": "Karatun Alƙur’ani, tafsiri da darussa game da wannan surar.",
+    "number": "Sura ta {{formatted}} cikin {{total}}",
+    "empty": "Ba a wallafa komai game da wannan surar ba tukuna",
+    "previous": "Na baya",
+    "next": "Na gaba",
+    "all": "Dukkan surori"
+  },
+  "reciters": {
+    "title": "Makaranta"
+  },
+  "scholars": {
+    "title": "Malamai"
+  }
+}

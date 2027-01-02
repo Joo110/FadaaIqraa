@@ -2,26 +2,35 @@ import { memo, useCallback, useDeferredValue, useEffect, useMemo, useRef, useSta
 import { useTranslation } from 'react-i18next';
 
 import { LiveNowSection } from '@/modules/live/components/LiveSections';
+import { usePublicSettings } from '@/modules/platform/hooks/usePlatform';
 import { DeferredSection } from '@/shared/components/DeferredSection';
 import { Seo } from '@/shared/components/Seo';
 import { ImageHold } from '@/shared/components/SmartImage';
-import { CardGridSkeleton, ErrorState } from '@/shared/ui';
+import { siteData } from '@/shared/seo/siteData';
+import { usePageIdentity } from '@/shared/seo/usePageIdentity';
+import { CardGridSkeleton, ErrorState } from '@/shared/ui/States';
 
 import { CommunitySection } from '../components/CommunitySection';
 import { ContentShowcase } from '../components/ContentShowcase';
 import { HomeRows } from '../components/HomeRows';
-import { HeroBanners } from '../components/HeroBanners';
+import { CinematicHeroPlaceholder, HeroBanners } from '../components/HeroBanners';
 import { HeroSection } from '../components/HeroSection';
+import { HomeLayoutView } from '../components/HomeSections';
 import { LearningSection } from '../components/LearningSection';
 import { PortalsSection } from '../components/PortalsSection';
 import { QuickTiles } from '../components/QuickTiles';
+import { SeasonBand } from '../components/SeasonBand';
 import { LiveSection, StationsSection } from '../components/StationsSection';
 import { useHome } from '../hooks/useHome';
+import { readLastHero, rememberHero } from '../services/heroMemory';
 import { HOME_SECTION_KEYS, isHomeSectionKey } from '../types/home.types';
 import type { HomeData, HomeSectionKey } from '../types/home.types';
 
-/** One section of the home page. A section that finds nothing to show draws nothing. */
-function HomeSectionView({ section, home }: { section: HomeSectionKey; home: HomeData }) {
+/**
+ * One built-in block of the home page. A block that finds nothing to show draws nothing. `withRows` is for an API
+ * from before the sections, whose rows belong to the content block; with sections every row is an entry of its own.
+ */
+function HomeSectionView({ section, home, withRows = false }: { section: HomeSectionKey; home: HomeData; withRows?: boolean }) {
   switch (section) {
     case 'live':
       return <LiveSection stations={home.liveStations} />;
@@ -31,8 +40,7 @@ function HomeSectionView({ section, home }: { section: HomeSectionKey; home: Hom
       return (
         <DeferredSection id="home.content" placeholderClassName="bg-deep">
           <ContentShowcase home={home} />
-          {/* The rows an administrator composed belong to this section and follow it. */}
-          <HomeRows rows={home.rows ?? []} />
+          {withRows ? <HomeRows rows={home.rows ?? []} /> : null}
         </DeferredSection>
       );
     case 'learning':
@@ -64,6 +72,11 @@ const FIRST_PICTURE_TIMEOUT_MS = 4000;
 /** Set once the picture of the first banner was shown in this session: it is in the cache from then on. */
 let firstPictureShown = false;
 
+/** For the tests, each of which is a visit of its own. */
+export function forgetFirstPicture(): void {
+  firstPictureShown = false;
+}
+
 /**
  * Whether the pictures below the banners still have to wait for the picture of the first banner. That picture is
  * the largest thing on the first screen; on a phone with a slow connection the pictures of the cards below it would
@@ -72,6 +85,9 @@ let firstPictureShown = false;
 function useFirstPictureHold(hasPicture: boolean): { hold: boolean; onFirstPicture: () => void } {
   const [released, setReleased] = useState(firstPictureShown);
   const timer = useRef<number | undefined>(undefined);
+  // Set when the picture arrived. A picture that was fetched ahead of the page can be there before the effect below
+  // has run for the first time; the long wait must not start over then.
+  const arrived = useRef(false);
   const hold = hasPicture && !released;
 
   const releaseAfter = useCallback((milliseconds: number) => {
@@ -84,13 +100,16 @@ function useFirstPictureHold(hasPicture: boolean): { hold: boolean; onFirstPictu
 
   useEffect(() => {
     if (hold) {
-      releaseAfter(FIRST_PICTURE_TIMEOUT_MS);
+      releaseAfter(arrived.current ? AFTER_FIRST_PICTURE_MS : FIRST_PICTURE_TIMEOUT_MS);
     }
 
     return () => window.clearTimeout(timer.current);
   }, [hold, releaseAfter]);
 
-  const onFirstPicture = useCallback(() => releaseAfter(AFTER_FIRST_PICTURE_MS), [releaseAfter]);
+  const onFirstPicture = useCallback(() => {
+    arrived.current = true;
+    releaseAfter(AFTER_FIRST_PICTURE_MS);
+  }, [releaseAfter]);
 
   return { hold, onFirstPicture };
 }
@@ -104,8 +123,10 @@ interface HomeState {
 
 const HOME_PENDING: HomeState = { data: undefined, isPending: true, error: null };
 
+const SOCIAL_SETTING_KEYS = ['social.youtube', 'social.x', 'social.facebook', 'social.instagram', 'social.telegram', 'social.tiktok'] as const;
+
 export function HomePage() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const home = useHome();
   const banners = home.data?.banners ?? [];
   const { hold, onFirstPicture } = useFirstPictureHold(Boolean(banners[0]?.imageUrl));
@@ -115,11 +136,38 @@ export function HomePage() {
   const body = useDeferredValue(state, HOME_PENDING);
   const { refetch } = home;
   const retry = useCallback(() => void refetch(), [refetch]);
+  // What stood here on the last visit decides what holds the place until the answer is there (see heroMemory.ts).
+  const [lastHero] = useState(readLastHero);
+
+  useEffect(() => {
+    if (home.data) {
+      rememberHero(home.data.banners);
+    }
+  }, [home.data]);
+
+  // What the site is, for search engines: its name, its search and the accounts it names as its own.
+  const identity = usePageIdentity();
+  const settings = usePublicSettings().data?.values;
+  const structuredData = useMemo(
+    () =>
+      siteData(identity.site, {
+        language: i18n.language,
+        logoUrl: `${identity.site.url}/icon-192.png`,
+        profiles: SOCIAL_SETTING_KEYS.map((key) => settings?.[key]?.trim() ?? '').filter(Boolean),
+      }),
+    [identity.site, i18n.language, settings],
+  );
 
   return (
     <>
-      <Seo title={t('brand.slogan')} description={t('meta.description')} />
-      {banners.length > 0 ? <HeroBanners banners={banners} onFirstPicture={onFirstPicture} /> : <HeroSection home={home.data} />}
+      <Seo title={t('brand.slogan')} description={t('meta.description')} structuredData={structuredData} />
+      {banners.length > 0 ? (
+        <HeroBanners banners={banners} onFirstPicture={onFirstPicture} />
+      ) : home.isPending && lastHero === 'Cinematic' ? (
+        <CinematicHeroPlaceholder />
+      ) : (
+        <HeroSection home={home.data} />
+      )}
       <ImageHold hold={hold}>
         <HomeBody home={body} onRetry={retry} />
       </ImageHold>
@@ -137,6 +185,7 @@ const HomeBody = memo(function HomeBody({ home, onRetry }: { home: HomeState; on
   return (
     <>
       <QuickTiles />
+      <SeasonBand season={data?.season} />
       {/* A broadcast that is on air is announced first, whatever sections the home page is set to show. */}
       {data ? <LiveNowSection initial={data.liveBroadcasts ?? []} action /> : null}
       {home.isPending ? (
@@ -152,8 +201,12 @@ const HomeBody = memo(function HomeBody({ home, onRetry }: { home: HomeState; on
           </div>
         </div>
       ) : (
-        // The order, and which sections appear at all, is what an administrator set in the dashboard.
-        sections.map((section) => <HomeSectionView key={section} section={section} home={data} />)
+        // The order, and which blocks and sections appear at all, is what an administrator set in the dashboard.
+        data.layout ? (
+          <HomeLayoutView layout={data.layout} renderBlock={(key) => (isHomeSectionKey(key) ? <HomeSectionView section={key} home={data} /> : null)} />
+        ) : (
+          sections.map((section) => <HomeSectionView key={section} section={section} home={data} withRows />)
+        )
       )}
       {failed ? (
         // The sections that need nothing from the home request still give the visitor somewhere to go.

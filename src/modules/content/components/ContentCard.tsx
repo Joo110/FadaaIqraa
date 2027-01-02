@@ -4,11 +4,14 @@ import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 
 import { useCurrentLanguage } from '@/i18n/useLanguages';
-import { FavoriteButton } from '@/modules/favorites/components/LibraryButtons';
+import { FavoriteButton, WatchLaterButton } from '@/modules/favorites/components/LibraryButtons';
 import { contentTextAttributes } from '@/shared/components/ContentLanguage';
+import { HighlightedText } from '@/shared/components/Highlight';
 import { PatternArt } from '@/shared/components/PatternArt';
 import { leadingImagePriority, RailImages, SmartImage } from '@/shared/components/SmartImage';
 import type { ImagePriority } from '@/shared/components/SmartImage';
+import { WatchedBar } from '@/shared/components/WatchedBar';
+import type { WatchedAmount } from '@/shared/components/WatchedBar';
 import { useFormatters } from '@/shared/hooks/useFormatters';
 import { Badge } from '@/shared/ui/Badge';
 import { cardItemClasses, cardListClasses } from '@/shared/ui/cardList';
@@ -16,6 +19,9 @@ import { cn } from '@/shared/utils/cn';
 import { formatDuration } from '@/shared/utils/format';
 
 import type { ContentSummary, ContentType } from '../types/content.types';
+
+/** What is watched or listened to, and so can be put aside for later; an article or a book is read where it is found. */
+const LATER_TYPES: ReadonlySet<ContentType> = new Set(['Video', 'Audio', 'Documentary', 'Lesson']);
 
 const TYPE_ICONS: Record<ContentType, LucideIcon> = {
   Video: Play,
@@ -36,9 +42,11 @@ export interface ContentCardProps {
   item: ContentSummary;
   tone?: 'light' | 'dark';
   imagePriority?: ImagePriority;
+  /** How far the member got in the item; drawn as a line under the picture. */
+  progress?: WatchedAmount | null;
 }
 
-export function ContentCard({ item, tone = 'light', imagePriority }: ContentCardProps) {
+export function ContentCard({ item, tone = 'light', imagePriority, progress }: ContentCardProps) {
   const { t } = useTranslation(['media', 'common']);
   const { backendCode } = useCurrentLanguage();
   const format = useFormatters();
@@ -67,6 +75,12 @@ export function ContentCard({ item, tone = 'light', imagePriority }: ContentCard
         fit={item.type === 'Book' ? 'contain' : 'cover'}
         fallback={<PatternArt tone={dark ? 'primary' : 'deep'} icon={<Icon className="size-12" />} />}
       />
+      {progress ? (
+        // As tall as the picture, so that the line lies on its lower edge whatever the width of the card.
+        <div className="pointer-events-none absolute inset-x-0 top-0 flex aspect-video items-end">
+          <WatchedBar progress={progress} />
+        </div>
+      ) : null}
       <div className="absolute start-3 top-3 flex flex-wrap gap-2">
         <Badge tone={item.type === 'LiveBroadcast' ? 'live' : 'green'} icon={<Icon aria-hidden="true" className="size-3.5" />}>
           {t(`common:enums.contentType.${item.type}`)}
@@ -81,20 +95,26 @@ export function ContentCard({ item, tone = 'light', imagePriority }: ContentCard
         <div className="flex items-start gap-2">
           <h3 {...text} className={cn('line-clamp-2 min-w-0 flex-1 text-lg font-bold leading-8', dark ? 'text-white' : 'text-primary')}>
             <Link to={`/content/${encodeURIComponent(item.slug)}`} className="after:absolute after:inset-0 after:rounded-2xl">
-              {item.title}
+              <HighlightedText text={item.title} />
             </Link>
           </h3>
+          {LATER_TYPES.has(item.type) ? <WatchLaterButton contentItemId={item.id} name={item.title} tone={tone} /> : null}
           <FavoriteButton type="Content" targetId={item.id} name={item.title} tone={tone} />
         </div>
         {item.summary ? (
           <p {...text} className={cn('line-clamp-2 text-base', dark ? 'text-on-deep-muted' : 'text-ink-muted')}>
-            {item.summary}
+            <HighlightedText text={item.summary} />
           </p>
         ) : null}
         <div className={cn('mt-auto flex flex-wrap items-center gap-x-4 gap-y-1 pt-2 text-sm font-medium', dark ? 'text-on-deep-muted' : 'text-ink-muted')}>
           <span className={dark ? 'text-gold' : 'text-primary'}>
             <bdi>{item.stationName}</bdi>
           </span>
+          {item.authorName ? (
+            <span>
+              <bdi>{item.authorName}</bdi>
+            </span>
+          ) : null}
           {date ? (
             <span className="inline-flex items-center gap-1">
               <Clock aria-hidden="true" className="size-4" />

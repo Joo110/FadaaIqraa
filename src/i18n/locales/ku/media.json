@@ -34,7 +34,8 @@
     "endedBody": "Tomara wê tune ye.",
     "recordingTitle": "Tomara weşanê",
     "openEpisode": "Beşa podkastê veke",
-    "noBroadcasts": "Niha tu weşana plankirî tune ye"
+    "noBroadcasts": "Niha tu weşana plankirî tune ye",
+    "backToLive": "Vegere weşana zindî"
   },
   "events": {
     "title": "Bûyer",
@@ -51,7 +52,49 @@
     "unavailableTitle": "Medya ne berdest e",
     "unavailableBody": "Ji bo vê naverokê hê çavkaniya lêdanê nehatiye zêdekirin.",
     "errorBody": "Ev çavkanî di gerokê de nehat lêdan.",
-    "openSource": "Çavkaniyê veke"
+    "openSource": "Çavkaniyê veke",
+    "videoTitle": "Lêdera vîdyoyê: {{title}}",
+    "loading": "Vîdyo tê barkirin…",
+    "replay": "Dîsa temaşe bike",
+    "back": "{{seconds}} çirke paş ve",
+    "forward": "{{seconds}} çirke pêş ve",
+    "volume": "Asta deng",
+    "timeOf": "{{current}} ji {{total}}",
+    "captions": "Jêrnivîs",
+    "captionsOff": "Girtî",
+    "settings": "Mîheng",
+    "speedNormal": "Asayî",
+    "quality": "Kalîte",
+    "qualityAuto": "Otomatîk",
+    "qualityAutoNow": "Xweber ({{quality}})",
+    "audio": "Zimanê deng",
+    "autoplayNext": "Beşa din bi xwe lê bide",
+    "pictureInPicture": "Wêne di nav wêne de",
+    "theatre": "Dîmena fireh",
+    "fullscreen": "Dîmendera tijî",
+    "exitFullscreen": "Ji dîmendera tijî derkeve",
+    "previousEpisode": "Beşa berê",
+    "nextEpisode": "Beşa din",
+    "resumed": "Ji vir hat domandin:",
+    "startOver": "Ji destpêkê dest pê bike",
+    "upNext": "Ya li pey",
+    "nextIn": "Di {{seconds}} de dest pê dike",
+    "playNext": "Niha lê bide",
+    "stoppedTitle": "Vîdyo sekinî",
+    "stoppedBody": "Girêdan qut bû an vîdyo nehat lêdan. Dîsa biceribîne da ku ji cihê ku lê sekinî bidomîne.",
+    "shortcuts": {
+      "title": "Kurterêyên klavyeyê",
+      "playPause": "Lê bide an rawestîne",
+      "seek": "{{seconds}} çirke paş ve an pêş ve",
+      "volume": "Bilindtir an nizmtir",
+      "mute": "Deng veke an bigire",
+      "fullscreen": "Dîmendera tijî",
+      "theatre": "Dîmena fireh",
+      "captions": "Jêrnivîsan veke an bigire",
+      "jump": "Here ser dehyeka vîdyoyê",
+      "speed": "Hêdîtir an bileztir",
+      "episodes": "Beşa din an ya berê"
+    }
   },
   "content": {
     "searchLabel": "Di naverokê de bigere",
@@ -72,7 +115,16 @@
     "openFile": "Pelê veke",
     "fileUnavailable": "Ji bo vê hêmanê hê pel nehatiye zêdekirin.",
     "latestByType": "Naveroka herî nû",
-    "featured": "Naveroka bijarte"
+    "featured": "Naveroka bijarte",
+    "activeFilters": "Fîltreyên ku girêdana we şopandiye danîne",
+    "onlyStation": "Kanal: {{name}}",
+    "people": "Beşdar",
+    "submittedBy": "Amadekar",
+    "warning": "Hişyarî",
+    "sourcesTitle": "Çavkanî û referans",
+    "references": "Çavkanî",
+    "source": "Çavkanî",
+    "surah": "Sûreya {{name}}"
   },
   "podcasts": {
     "title": "Podkast",
@@ -177,5 +229,43 @@
       "replyMissing": "Şîroveya ku hûn bersivê didin êdî tune ye."
     },
     "notStarted": "Şîrove dema ku weşan dest pê dike vedibin."
+  },
+  "discover": {
+    "title": "Keşf bike",
+    "subtitle": "Hemû katalog li cihekî: cureyekî, kategoriyekê an zimanekî hilbijêre."
+  },
+  "series": {
+    "title": "Rêzefîlm û bername",
+    "subtitle": "Rêzefîlm, belgefîlm û bername ji bo şopandina beş bi beş.",
+    "searchLabel": "Di rêzefîlman de bigere",
+    "kindLabel": "Cure",
+    "allKinds": "Hemû cure",
+    "types": {
+      "Series": "Rêzefîlm",
+      "Documentary": "Rêzebelgefîlm",
+      "Program": "Bername"
+    },
+    "empty": "Hîn tu rêzefîlm nehatiye weşandin",
+    "emptyHint": "Rêzefîlm gava ji panela kontrolê tên weşandin li vir xuya dibin.",
+    "seasonsCount": "Demsal: {{formatted}}",
+    "episodesCount": "Beş: {{formatted}}",
+    "episodes": "Beş",
+    "season": "Demsal",
+    "seasonNumber": "Demsala {{number}}",
+    "seasonEpisodes": "Beşên demsala {{number}}",
+    "episodeLabel": "Demsala {{season}}, beşa {{episode}}",
+    "watchFirst": "Beşa yekem temaşe bike",
+    "continueEpisode": "Bidomîne: demsala {{season}}, beşa {{episode}}",
+    "nextEpisode": "Ya din: demsala {{season}}, beşa {{episode}}",
+    "previousEpisode": "Beşa berê",
+    "nextEpisodeShort": "Beşa din",
+    "nowPlaying": "Niha tê lêdan",
+    "watched": "Hat temaşekirin",
+    "noEpisodes": "Hîn di vê demsalê de tu beş nehatiye weşandin",
+    "noEpisodesHint": "Beş gava tên weşandin li vir xuya dibin.",
+    "about": "Derbarê rêzefîlmê de",
+    "similar": "Rêzefîlmên wekhev",
+    "trailer": "Danasîn",
+    "trailerOf": "Danasîn: {{title}}"
   }
 }

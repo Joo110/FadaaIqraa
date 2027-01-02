@@ -34,7 +34,8 @@
     "endedBody": "Onun yazısı mövcud deyil.",
     "recordingTitle": "Yayımın yazısı",
     "openEpisode": "Podkast buraxılışını aç",
-    "noBroadcasts": "Hazırda planlaşdırılmış yayım yoxdur"
+    "noBroadcasts": "Hazırda planlaşdırılmış yayım yoxdur",
+    "backToLive": "Canlı yayıma qayıt"
   },
   "events": {
     "title": "Tədbirlər",
@@ -51,7 +52,49 @@
     "unavailableTitle": "Media əlçatan deyil",
     "unavailableBody": "Bu məzmun üçün hələ oxutma mənbəyi əlavə edilməyib.",
     "errorBody": "Bu mənbəni brauzerdə oxutmaq mümkün olmadı.",
-    "openSource": "Mənbəni aç"
+    "openSource": "Mənbəni aç",
+    "videoTitle": "Video pleyer: {{title}}",
+    "loading": "Video yüklənir…",
+    "replay": "Yenidən izlə",
+    "back": "{{seconds}} saniyə geri",
+    "forward": "{{seconds}} saniyə irəli",
+    "volume": "Səs səviyyəsi",
+    "timeOf": "{{current}} / {{total}}",
+    "captions": "Altyazılar",
+    "captionsOff": "Bağlı",
+    "settings": "Ayarlar",
+    "speedNormal": "Normal",
+    "quality": "Keyfiyyət",
+    "qualityAuto": "Avtomatik",
+    "qualityAutoNow": "Avtomatik ({{quality}})",
+    "audio": "Səs dili",
+    "autoplayNext": "Növbəti bölümü özü oxut",
+    "pictureInPicture": "Şəkil içində şəkil",
+    "theatre": "Geniş görünüş",
+    "fullscreen": "Tam ekran",
+    "exitFullscreen": "Tam ekrandan çıx",
+    "previousEpisode": "Əvvəlki bölüm",
+    "nextEpisode": "Növbəti bölüm",
+    "resumed": "Qaldığı yer:",
+    "startOver": "Əvvəldən başla",
+    "upNext": "Növbəti",
+    "nextIn": "{{seconds}} sonra başlayır",
+    "playNext": "İndi oxut",
+    "stoppedTitle": "Video dayandı",
+    "stoppedBody": "Bağlantı kəsildi və ya videonu oxutmaq mümkün olmadı. Dayandığı yerdən davam etmək üçün yenidən cəhd edin.",
+    "shortcuts": {
+      "title": "Klaviatura qısayolları",
+      "playPause": "Oxut və ya dayandır",
+      "seek": "{{seconds}} saniyə geri və ya irəli",
+      "volume": "Səsi artır və ya azalt",
+      "mute": "Səsi aç və ya söndür",
+      "fullscreen": "Tam ekran",
+      "theatre": "Geniş görünüş",
+      "captions": "Altyazıları aç və ya söndür",
+      "jump": "Videonun onda bir hissəsinə keç",
+      "speed": "Daha yavaş və ya daha sürətli",
+      "episodes": "Növbəti və ya əvvəlki bölüm"
+    }
   },
   "content": {
     "searchLabel": "Məzmunda axtar",
@@ -72,7 +115,16 @@
     "openFile": "Faylı aç",
     "fileUnavailable": "Bu element üçün hələ fayl əlavə edilməyib.",
     "latestByType": "Ən son məzmun",
-    "featured": "Seçilmiş məzmun"
+    "featured": "Seçilmiş məzmun",
+    "activeFilters": "İzlədiyiniz keçidin təyin etdiyi filtrlər",
+    "onlyStation": "Kanal: {{name}}",
+    "people": "İştirak edənlər",
+    "submittedBy": "Hazırlayan",
+    "warning": "Xəbərdarlıq",
+    "sourcesTitle": "Mənbə və istinadlar",
+    "references": "İstinadlar",
+    "source": "Mənbə",
+    "surah": "{{name}} surəsi"
   },
   "podcasts": {
     "title": "Podkast",
@@ -177,5 +229,43 @@
       "replyMissing": "Cavab verdiyiniz şərh artıq yoxdur."
     },
     "notStarted": "Şərhlər yayım başlayanda açılır."
+  },
+  "discover": {
+    "title": "Kəşf et",
+    "subtitle": "Bütün kataloq bir yerdə: növ, kateqoriya və ya dil seçin."
+  },
+  "series": {
+    "title": "Seriallar və verilişlər",
+    "subtitle": "Bölüm-bölüm izləmək üçün seriallar, sənədli filmlər və verilişlər.",
+    "searchLabel": "Seriallarda axtar",
+    "kindLabel": "Növ",
+    "allKinds": "Bütün növlər",
+    "types": {
+      "Series": "Seriallar",
+      "Documentary": "Sənədli serial",
+      "Program": "Veriliş"
+    },
+    "empty": "Hələ dərc edilmiş serial yoxdur",
+    "emptyHint": "Seriallar idarəetmə panelindən dərc edilən kimi burada görünür.",
+    "seasonsCount": "Mövsümlər: {{formatted}}",
+    "episodesCount": "Buraxılışlar: {{formatted}}",
+    "episodes": "Buraxılışlar",
+    "season": "Mövsüm",
+    "seasonNumber": "{{number}}-ci mövsüm",
+    "seasonEpisodes": "{{number}} nömrəli mövsümün bölümləri",
+    "episodeLabel": "Mövsüm {{season}}, bölüm {{episode}}",
+    "watchFirst": "İlk bölümü izlə",
+    "continueEpisode": "Davam et: mövsüm {{season}}, bölüm {{episode}}",
+    "nextEpisode": "Növbəti: mövsüm {{season}}, bölüm {{episode}}",
+    "previousEpisode": "Əvvəlki bölüm",
+    "nextEpisodeShort": "Növbəti bölüm",
+    "nowPlaying": "İndi oxudulur",
+    "watched": "İzlənilib",
+    "noEpisodes": "Bu mövsümdə hələ dərc edilmiş bölüm yoxdur",
+    "noEpisodesHint": "Bölümlər dərc edildikcə burada görünür.",
+    "about": "Serial haqqında",
+    "similar": "Oxşar seriallar",
+    "trailer": "Treyler",
+    "trailerOf": "Treyler: {{title}}"
   }
 }

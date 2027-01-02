@@ -1,5 +1,7 @@
 # FADAA IQRAA — Phase 2 implementation report
 
+> **This report belongs to the delivery of 31 December 2026** (Phase 2) and is kept for reference. The current delivery is described in [FINAL_IMPLEMENTATION_REPORT.md](FINAL_IMPLEMENTATION_REPORT.md); its section 7.5 gives the result of running the suites of this report again on the final build.
+
 Date: 31 December 2026; the checks ran on 30 and 31 December (UTC). Covers the pair `FadaaIqraa-Backend-Phase2.zip` and `FadaaIqraa-Frontend-Phase2.zip`, which replace the delivery "Final stabilisation of the Podcast and Live Studio module" of 30 December. Use them as a pair.
 
 Five features were added to the existing platform, and nothing else: favourites and channel following, the assistant, real-time comments on live broadcasts, the prayer-time bar, and sign-in with Google and Apple. The platform was not rebuilt: the stack, the architecture, the design, every earlier page, endpoint, table and row are as they were. Subscriptions, payments and donations are not part of this phase and were not touched.

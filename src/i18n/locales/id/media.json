@@ -34,7 +34,8 @@
     "endedBody": "Rekamannya tidak tersedia.",
     "recordingTitle": "Rekaman siaran",
     "openEpisode": "Buka episode podcast",
-    "noBroadcasts": "Saat ini tidak ada siaran yang dijadwalkan"
+    "noBroadcasts": "Saat ini tidak ada siaran yang dijadwalkan",
+    "backToLive": "Kembali ke siaran langsung"
   },
   "events": {
     "title": "Acara",
@@ -51,7 +52,49 @@
     "unavailableTitle": "Media tidak tersedia",
     "unavailableBody": "Belum ada sumber pemutaran yang ditambahkan untuk konten ini.",
     "errorBody": "Sumber ini tidak dapat diputar di peramban.",
-    "openSource": "Buka sumber"
+    "openSource": "Buka sumber",
+    "videoTitle": "Pemutar video: {{title}}",
+    "loading": "Memuat video…",
+    "replay": "Tonton lagi",
+    "back": "Mundur {{seconds}} detik",
+    "forward": "Maju {{seconds}} detik",
+    "volume": "Volume",
+    "timeOf": "{{current}} dari {{total}}",
+    "captions": "Subtitel",
+    "captionsOff": "Nonaktif",
+    "settings": "Pengaturan",
+    "speedNormal": "Normal",
+    "quality": "Kualitas",
+    "qualityAuto": "Otomatis",
+    "qualityAutoNow": "Otomatis ({{quality}})",
+    "audio": "Bahasa audio",
+    "autoplayNext": "Putar episode berikutnya secara otomatis",
+    "pictureInPicture": "Gambar dalam gambar",
+    "theatre": "Tampilan lebar",
+    "fullscreen": "Layar penuh",
+    "exitFullscreen": "Keluar dari layar penuh",
+    "previousEpisode": "Episode sebelumnya",
+    "nextEpisode": "Episode berikutnya",
+    "resumed": "Dilanjutkan dari",
+    "startOver": "Mulai dari awal",
+    "upNext": "Berikutnya",
+    "nextIn": "Dimulai dalam {{seconds}}",
+    "playNext": "Putar sekarang",
+    "stoppedTitle": "Video terhenti",
+    "stoppedBody": "Koneksi terputus atau video tidak dapat diputar. Coba lagi untuk melanjutkan dari tempat terhenti.",
+    "shortcuts": {
+      "title": "Pintasan papan ketik",
+      "playPause": "Putar atau jeda",
+      "seek": "Mundur atau maju {{seconds}} detik",
+      "volume": "Lebih keras atau lebih pelan",
+      "mute": "Suara nyala atau mati",
+      "fullscreen": "Layar penuh",
+      "theatre": "Tampilan lebar",
+      "captions": "Subtitel nyala atau mati",
+      "jump": "Lompat ke sepersepuluh video",
+      "speed": "Lebih lambat atau lebih cepat",
+      "episodes": "Episode berikutnya atau sebelumnya"
+    }
   },
   "content": {
     "searchLabel": "Cari dalam konten",
@@ -72,7 +115,16 @@
     "openFile": "Buka berkas",
     "fileUnavailable": "Belum ada berkas yang ditambahkan untuk item ini.",
     "latestByType": "Konten terbaru",
-    "featured": "Konten unggulan"
+    "featured": "Konten unggulan",
+    "activeFilters": "Filter yang ditetapkan oleh tautan yang Anda ikuti",
+    "onlyStation": "Kanal: {{name}}",
+    "people": "Menampilkan",
+    "submittedBy": "Disiapkan oleh",
+    "warning": "Pemberitahuan",
+    "sourcesTitle": "Sumber dan rujukan",
+    "references": "Referensi",
+    "source": "Sumber",
+    "surah": "Surah {{name}}"
   },
   "podcasts": {
     "title": "Podcast",
@@ -177,5 +229,43 @@
       "replyMissing": "Komentar yang Anda balas sudah tidak ada."
     },
     "notStarted": "Komentar dibuka saat siaran dimulai."
+  },
+  "discover": {
+    "title": "Jelajahi",
+    "subtitle": "Seluruh katalog di satu tempat: pilih jenis, kategori, atau bahasa."
+  },
+  "series": {
+    "title": "Serial dan program",
+    "subtitle": "Serial, dokumenter, dan program untuk diikuti episode demi episode.",
+    "searchLabel": "Cari serial",
+    "kindLabel": "Jenis",
+    "allKinds": "Semua jenis",
+    "types": {
+      "Series": "Serial",
+      "Documentary": "Serial dokumenter",
+      "Program": "Program"
+    },
+    "empty": "Belum ada serial yang diterbitkan",
+    "emptyHint": "Serial muncul di sini segera setelah diterbitkan dari panel kendali.",
+    "seasonsCount": "Musim: {{formatted}}",
+    "episodesCount": "Episode: {{formatted}}",
+    "episodes": "Episode",
+    "season": "Musim",
+    "seasonNumber": "Musim {{number}}",
+    "seasonEpisodes": "Episode musim {{number}}",
+    "episodeLabel": "Musim {{season}}, episode {{episode}}",
+    "watchFirst": "Tonton episode pertama",
+    "continueEpisode": "Lanjutkan: musim {{season}}, episode {{episode}}",
+    "nextEpisode": "Berikutnya: musim {{season}}, episode {{episode}}",
+    "previousEpisode": "Episode sebelumnya",
+    "nextEpisodeShort": "Episode berikutnya",
+    "nowPlaying": "Sedang diputar",
+    "watched": "Sudah ditonton",
+    "noEpisodes": "Belum ada episode yang diterbitkan di musim ini",
+    "noEpisodesHint": "Episode muncul di sini saat diterbitkan.",
+    "about": "Tentang serial",
+    "similar": "Serial serupa",
+    "trailer": "Cuplikan",
+    "trailerOf": "Cuplikan: {{title}}"
   }
 }

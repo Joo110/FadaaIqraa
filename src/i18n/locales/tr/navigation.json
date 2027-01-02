@@ -14,7 +14,21 @@
     "children": "Çocuklar",
     "events": "Etkinlikler",
     "search": "Ara",
-    "podcasts": "Podcast"
+    "podcasts": "Podcast",
+    "discover": "Keşfet",
+    "documentaries": "Belgeseller",
+    "knowledge": "İslami İlimler",
+    "channels": "Kanallar",
+    "myLibrary": "Kütüphanem",
+    "more": "Daha fazla",
+    "series": "Diziler",
+    "countries": "Ülkeler",
+    "scholars": "Âlimler ve sunucular",
+    "representatives": "Temsilciler",
+    "world": "Dünya genelinde",
+    "hajj": "Hac ve Umre",
+    "family": "Çocuk ve aile",
+    "ramadan": "Ramazan"
   },
   "account": {
     "login": "Oturum aç",
@@ -25,7 +39,15 @@
     "logout": "Oturumu kapat",
     "viewSite": "Siteyi görüntüle",
     "favorites": "Favorilerim",
-    "following": "Takip ediliyor"
+    "following": "Takip ediliyor",
+    "watchLater": "Daha sonra izle",
+    "history": "İzleme geçmişi",
+    "representative": "Temsilci çalışma alanı",
+    "people": "Takip ettiğim âlimler",
+    "library": "Kitaplığa genel bakış",
+    "playlists": "Oynatma listelerim",
+    "notifications": "Bildirimler",
+    "preferences": "Tercihler"
   },
   "footer": {
     "about": "Canlı yayını, isteğe bağlı izlemeyi, sesli kanalları, akademileri ve dijital kütüphaneleri bir araya getiren tek bir platform.",
@@ -34,5 +56,93 @@
     "contact": "Bize ulaşın",
     "follow": "Bizi takip edin",
     "rights": "Tüm hakları saklıdır"
+  },
+  "menu": {
+    "discover": {
+      "title": "Tüm içerik",
+      "hint": "Her şeye türe, kategoriye ve dile göre göz atın"
+    },
+    "watch": {
+      "hint": "Videolar ve görsel programlar"
+    },
+    "listen": {
+      "hint": "Sesli dersler ve tilavetler"
+    },
+    "events": {
+      "hint": "Konferanslar, kurslar ve özel günler"
+    },
+    "children": {
+      "hint": "Küçük izleyiciler için güvenli içerik"
+    },
+    "sunnah": {
+      "hint": "Nebevî Sünnet kanalı"
+    },
+    "academies": {
+      "hint": "Uzman akademiler ve programları"
+    },
+    "learn": {
+      "hint": "Adım adım takip edilecek derslerden oluşan kurslar"
+    },
+    "library": {
+      "hint": "Okunacak makaleler ve kitaplar"
+    },
+    "questions": {
+      "hint": "Soru sorun ve yanıtlanan soruları okuyun"
+    },
+    "favorites": {
+      "hint": "Kaydettiğiniz her şey"
+    },
+    "watchLater": {
+      "hint": "Sonrası için ayırdıklarınız"
+    },
+    "following": {
+      "hint": "Takip ettiğiniz kanallar ve yenilikleri"
+    },
+    "myCourses": {
+      "hint": "Kaydolduğunuz kurslar"
+    },
+    "myQuestions": {
+      "hint": "Sorduğunuz sorular"
+    },
+    "series": {
+      "hint": "Diziler ve programlar, bölüm bölüm"
+    },
+    "history": {
+      "hint": "İzledikleriniz ve kaldığınız yerler"
+    },
+    "countries": {
+      "hint": "Her ülke için bir sayfa: içerikleri, âlimleri ve kanalları"
+    },
+    "scholars": {
+      "hint": "Âlimler, kâriler, öğretmenler ve sunucular"
+    },
+    "representatives": {
+      "hint": "Fadaa Iqraa'yı ülkelerinde temsil eden kişiler"
+    },
+    "people": {
+      "hint": "Takip ettiğiniz âlimler ve sunucular"
+    },
+    "libraryHome": {
+      "hint": "Sakladığınız her şey, bir bakışta"
+    },
+    "playlists": {
+      "hint": "Kendi düzenlediğiniz özel listeler"
+    },
+    "hajj": {
+      "hint": "Hacılar için rehberlik ve haberler"
+    },
+    "family": {
+      "hint": "Çocuklar ve aile için seçildi"
+    },
+    "ramadan": {
+      "hint": "Mübarek ayın programları"
+    },
+    "knowledgeHub": {
+      "title": "Sohbetler ve dersler",
+      "hint": "Konuya ve âlime göre İslami ilimler"
+    }
+  },
+  "bottomBar": {
+    "label": "Hızlı gezinme"
   }
 }

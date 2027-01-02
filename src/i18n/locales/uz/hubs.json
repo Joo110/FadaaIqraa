@@ -1,0 +1,45 @@
+{
+  "quran": {
+    "title": "Qurʼoni Karim",
+    "subtitle": "Sura va qori boʻyicha tilovatlar, tafsir va darslar.",
+    "channel": "Qurʼon kanali"
+  },
+  "knowledge": {
+    "title": "Islomiy ilmlar",
+    "subtitle": "Mavzu va olim boʻyicha maʼruzalar, darslar va koʻrsatuvlar."
+  },
+  "hajj": {
+    "title": "Haj va Umra",
+    "subtitle": "Hojilar uchun yoʻl-yoʻriq, darslar va xabarlar."
+  },
+  "family": {
+    "title": "Bolalar va oila",
+    "subtitle": "Muharrirlar bolalar va butun oila uchun tanlagan kontent."
+  },
+  "ramadan": {
+    "title": "Ramazon",
+    "subtitle": "Muborak oy uchun koʻrsatuvlar va seriallar."
+  },
+  "surahs": {
+    "title": "Sura boʻyicha koʻrish",
+    "hint": "Platformada tilovati yoki darsi bor suralar.",
+    "search": "Surani topish",
+    "count": "Elementlar: {{formatted}}",
+    "none": "Mos sura yoʻq"
+  },
+  "surah": {
+    "title": "{{name}} surasi",
+    "subtitle": "Shu sura haqidagi tilovatlar, tafsir va darslar.",
+    "number": "{{total}} suradan {{formatted}}-sura",
+    "empty": "Bu sura haqida hali hech narsa nashr qilinmagan",
+    "previous": "Oldingi",
+    "next": "Keyingi",
+    "all": "Barcha suralar"
+  },
+  "reciters": {
+    "title": "Qorilar"
+  },
+  "scholars": {
+    "title": "Olimlar"
+  }
+}

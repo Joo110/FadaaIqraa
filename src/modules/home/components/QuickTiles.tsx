@@ -20,18 +20,19 @@ export function QuickTiles() {
   const { t } = useTranslation(['home', 'navigation']);
 
   return (
-    <nav aria-label={t('tiles.label')} className="relative bg-deep pb-10">
-      <ul className="container-page grid grid-cols-2 gap-3 sm:grid-cols-4 xl:grid-cols-8">
+    <nav aria-label={t('tiles.label')} className="relative bg-deep pb-8 sm:pb-10">
+      {/* One line that is swiped on a phone, where two columns of eight tiles would fill a screen and a half. */}
+      <ul className="container-page flex snap-x snap-mandatory scroll-px-4 gap-3 overflow-x-auto scrollbar-none sm:grid sm:snap-none sm:grid-cols-4 sm:overflow-visible xl:grid-cols-8">
         {TILES.map(({ key, to, icon: Icon }) => (
-          <li key={key}>
+          <li key={key} className="w-[27%] min-w-24 shrink-0 snap-start sm:w-auto sm:min-w-0">
             <Link
               to={to}
-              className="group flex h-full flex-col items-center justify-center gap-3 rounded-2xl border border-gold/30 bg-deep-raised px-3 py-5 text-center transition-colors hover:border-gold hover:bg-primary"
+              className="group flex h-full flex-col items-center justify-center gap-3 rounded-2xl border border-gold/30 bg-deep-raised px-2 py-4 text-center transition-colors hover:border-gold hover:bg-primary sm:px-3 sm:py-5"
             >
               <span className="flex size-12 items-center justify-center rounded-full bg-white/5 text-gold transition-colors group-hover:bg-gold group-hover:text-deep">
                 <Icon aria-hidden="true" className="size-6" />
               </span>
-              <span className="text-base font-bold text-white">{t(`navigation:main.${key}`)}</span>
+              <span className="text-sm font-bold text-white sm:text-base">{t(`navigation:main.${key}`)}</span>
             </Link>
           </li>
         ))}

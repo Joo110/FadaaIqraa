@@ -34,7 +34,8 @@
     "endedBody": "録画はありません。",
     "recordingTitle": "配信の録画",
     "openEpisode": "ポッドキャストのエピソードを開く",
-    "noBroadcasts": "現在、予定されている配信はありません"
+    "noBroadcasts": "現在、予定されている配信はありません",
+    "backToLive": "ライブに戻る"
   },
   "events": {
     "title": "イベント",
@@ -51,7 +52,49 @@
     "unavailableTitle": "メディアを利用できません",
     "unavailableBody": "このコンテンツには、まだ再生ソースが追加されていません。",
     "errorBody": "このソースはブラウザーで再生できませんでした。",
-    "openSource": "ソースを開く"
+    "openSource": "ソースを開く",
+    "videoTitle": "動画プレーヤー: {{title}}",
+    "loading": "動画を読み込んでいます…",
+    "replay": "もう一度見る",
+    "back": "{{seconds}} 秒戻る",
+    "forward": "{{seconds}} 秒進む",
+    "volume": "音量",
+    "timeOf": "{{current}} / {{total}}",
+    "captions": "字幕",
+    "captionsOff": "オフ",
+    "settings": "設定",
+    "speedNormal": "標準",
+    "quality": "画質",
+    "qualityAuto": "自動",
+    "qualityAutoNow": "自動 ({{quality}})",
+    "audio": "音声の言語",
+    "autoplayNext": "次のエピソードを自動再生",
+    "pictureInPicture": "ピクチャーインピクチャー",
+    "theatre": "ワイド表示",
+    "fullscreen": "全画面",
+    "exitFullscreen": "全画面を終了",
+    "previousEpisode": "前のエピソード",
+    "nextEpisode": "次のエピソード",
+    "resumed": "再開位置:",
+    "startOver": "最初から再生",
+    "upNext": "次に再生",
+    "nextIn": "{{seconds}} 後に開始",
+    "playNext": "今すぐ再生",
+    "stoppedTitle": "動画が停止しました",
+    "stoppedBody": "接続が切れたか、動画を再生できませんでした。もう一度試すと、止まったところから再開します。",
+    "shortcuts": {
+      "title": "キーボードショートカット",
+      "playPause": "再生または一時停止",
+      "seek": "{{seconds}} 秒戻る／進む",
+      "volume": "音量を上げる／下げる",
+      "mute": "音声のオン／オフ",
+      "fullscreen": "全画面",
+      "theatre": "ワイド表示",
+      "captions": "字幕のオン／オフ",
+      "jump": "動画の 10 分の 1 ごとの位置へ移動",
+      "speed": "遅く／速く",
+      "episodes": "次／前のエピソード"
+    }
   },
   "content": {
     "searchLabel": "コンテンツ内を検索",
@@ -72,7 +115,16 @@
     "openFile": "ファイルを開く",
     "fileUnavailable": "この項目にはまだファイルが追加されていません。",
     "latestByType": "最新のコンテンツ",
-    "featured": "注目のコンテンツ"
+    "featured": "注目のコンテンツ",
+    "activeFilters": "開いたリンクで設定されたフィルター",
+    "onlyStation": "チャンネル：{{name}}",
+    "people": "出演",
+    "submittedBy": "制作",
+    "warning": "注意",
+    "sourcesTitle": "出典と参考資料",
+    "references": "参考文献",
+    "source": "配信元",
+    "surah": "スーラ {{name}}"
   },
   "podcasts": {
     "title": "ポッドキャスト",
@@ -177,5 +229,43 @@
       "replyMissing": "返信先のコメントはすでに存在しません。"
     },
     "notStarted": "配信が始まるとコメントできるようになります。"
+  },
+  "discover": {
+    "title": "見つける",
+    "subtitle": "カタログ全体をひとつの場所で。種類、カテゴリ、言語を選んでください。"
+  },
+  "series": {
+    "title": "シリーズと番組",
+    "subtitle": "エピソードごとに追えるシリーズ、ドキュメンタリー、番組。",
+    "searchLabel": "シリーズを検索",
+    "kindLabel": "種類",
+    "allKinds": "すべての種類",
+    "types": {
+      "Series": "シリーズ",
+      "Documentary": "ドキュメンタリーシリーズ",
+      "Program": "番組"
+    },
+    "empty": "公開されているシリーズはまだありません",
+    "emptyHint": "管理画面から公開されると、シリーズがここに表示されます。",
+    "seasonsCount": "シーズン数: {{formatted}}",
+    "episodesCount": "エピソード：{{formatted}}",
+    "episodes": "エピソード",
+    "season": "シーズン",
+    "seasonNumber": "シーズン{{number}}",
+    "seasonEpisodes": "シーズン {{number}} のエピソード",
+    "episodeLabel": "シーズン {{season}}、第 {{episode}} 話",
+    "watchFirst": "第 1 話を見る",
+    "continueEpisode": "続きから: シーズン {{season}}、第 {{episode}} 話",
+    "nextEpisode": "次: シーズン {{season}}、第 {{episode}} 話",
+    "previousEpisode": "前のエピソード",
+    "nextEpisodeShort": "次のエピソード",
+    "nowPlaying": "再生中",
+    "watched": "視聴済み",
+    "noEpisodes": "このシーズンで公開されているエピソードはまだありません",
+    "noEpisodesHint": "エピソードは公開されるとここに表示されます。",
+    "about": "このシリーズについて",
+    "similar": "似ているシリーズ",
+    "trailer": "予告編",
+    "trailerOf": "予告編: {{title}}"
   }
 }

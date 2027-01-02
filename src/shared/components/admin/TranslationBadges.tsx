@@ -13,14 +13,24 @@ export function languageLabel(code: string | null | undefined): string {
   return getLanguages().find((language) => language.backendCode === key)?.nativeName ?? code;
 }
 
+export interface TranslationBadgesProps {
+  codes: readonly string[] | null | undefined;
+  source?: string | null;
+  /** The most translations named one by one; the rest are counted in one last badge that lists them when pointed at. */
+  max?: number;
+  className?: string;
+}
+
 /**
  * The languages an item has been translated into, as compact badges. With `source`, the original language is listed
  * first and marked, so a table row shows at a glance what exists and what is missing.
  */
-export function TranslationBadges({ codes, source, className }: { codes: readonly string[] | null | undefined; source?: string | null; className?: string }) {
+export function TranslationBadges({ codes, source, max, className }: TranslationBadgesProps) {
   const { t } = useTranslation();
   const sourceKey = source?.toLowerCase() ?? null;
   const translated = [...new Set((codes ?? []).map((code) => code.toLowerCase()))].filter((code) => code !== sourceKey);
+  const named = max !== undefined && translated.length > max ? translated.slice(0, max) : translated;
+  const rest = translated.slice(named.length);
 
   if (!sourceKey && translated.length === 0) {
     return <span className={cn('text-sm text-ink-muted', className)}>{t('translations.noneYet')}</span>;
@@ -39,13 +49,20 @@ export function TranslationBadges({ codes, source, className }: { codes: readonl
           </abbr>
         </li>
       ) : null}
-      {translated.map((code) => (
+      {named.map((code) => (
         <li key={code}>
           <abbr title={languageLabel(code)} className="inline-flex h-6 items-center rounded-md bg-mist px-1.5 text-xs font-bold uppercase text-primary no-underline" dir="ltr">
             {code}
           </abbr>
         </li>
       ))}
+      {rest.length > 0 ? (
+        <li>
+          <abbr title={rest.map(languageLabel).join(' · ')} className="inline-flex h-6 items-center rounded-md bg-mist px-1.5 text-xs font-bold text-primary no-underline" dir="ltr">
+            +{rest.length}
+          </abbr>
+        </li>
+      ) : null}
     </ul>
   );
 }

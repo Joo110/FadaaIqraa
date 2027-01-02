@@ -1,0 +1,207 @@
+{
+  "countries": {
+    "title": "Fadaa Iqraa a kowace ƙasa",
+    "subtitle": "Kowace ƙasa tana da shafinta: abun cikinta, malamanta, tashoshinta da wakilanta.",
+    "searchLabel": "Nemo ƙasa",
+    "continentLabel": "Nahiya",
+    "allContinents": "Dukkan nahiyoyi",
+    "sortLabel": "Tsari",
+    "sort": {
+      "Featured": "Waɗanda aka fifita a farko",
+      "Name": "Bisa suna",
+      "Content": "Mafi yawan abun ciki"
+    },
+    "withContentOnly": "Ƙasashe masu abun ciki kawai",
+    "featuredTitle": "Ƙasashen da aka fifita",
+    "allTitle": "Dukkan ƙasashe",
+    "count": "Ƙasashe: {{formatted}}",
+    "empty": "Babu ƙasar da ta dace",
+    "card": {
+      "content": "Abubuwa: {{formatted}}",
+      "channels": "Tashoshi: {{formatted}}",
+      "people": "Malamai: {{formatted}}",
+      "representatives": "Wakilai: {{formatted}}"
+    },
+    "mine": {
+      "label": "Ƙasarku",
+      "open": "Buɗe shafinta",
+      "forget": "Manta da zaɓina",
+      "choose": "Zaɓi ƙasarku",
+      "chooseHint": "Zaɓinku yana kusantar da abun cikin ƙasarku. Ana adana shi a wannan na'urar, da kuma a asusunku idan kun shiga.",
+      "suggest": "Kuna {{country}} ne?",
+      "suggestHint": "An ba da shawara ne daga saitunan harshen burauzarku. Ba a aika komai, kuma ba a tambayar inda kuke.",
+      "accept": "Eh, ta zama ƙasata",
+      "decline": "Ba yanzu ba"
+    }
+  },
+  "country": {
+    "title": "Fadaa Iqraa {{country}}",
+    "description": "Abun ciki, malamai, tashoshi da wakilan Fadaa Iqraa – {{country}}.",
+    "makeMine": "Ta zama ƙasata",
+    "isMine": "Ƙasarku",
+    "announcement": "Sanarwa",
+    "about": "Game da ita",
+    "languages": "Harsunan abun cikinta",
+    "stats": {
+      "content": "Abubuwan da aka wallafa",
+      "channels": "Tashoshi",
+      "people": "Malamai da masu gabatarwa",
+      "representatives": "Wakilai"
+    },
+    "statsTitle": "Ƙasar a lissafi",
+    "sections": {
+      "representatives": "Wakilai – {{country}}",
+      "channels": "Tashoshi",
+      "live": "Watsa shirye-shirye kai tsaye",
+      "content": "Abun ciki – {{country}}",
+      "series": "Jerin shirye-shirye da fina-finan gaskiya",
+      "podcasts": "Fodkas",
+      "people": "Malamai da masu gabatarwa",
+      "academies": "Cibiyoyi da makarantu"
+    },
+    "emptyTitle": "Ba a wallafa komai daga {{country}} ba tukuna",
+    "emptyBody": "Fadaa Iqraa na neman wakilai a kowace ƙasa. Kuna iya zama na farko a nan.",
+    "becomeRepresentative": "Zama wakili"
+  },
+  "people": {
+    "title": "Malamai da masu gabatarwa",
+    "subtitle": "Malamai, makaranta, masu koyarwa, masu gabatarwa da baƙi da ke bayyana a Fadaa Iqraa.",
+    "searchLabel": "Bincika bisa suna ko ƙwarewa",
+    "kindLabel": "Nau'i",
+    "allKinds": "Kowa",
+    "allCountries": "Dukkan ƙasashe",
+    "languageLabel": "Yana magana da",
+    "allLanguages": "Kowane harshe",
+    "verifiedOnly": "Bayanan da aka tabbatar kawai",
+    "sortLabel": "Tsari",
+    "sort": {
+      "Featured": "Waɗanda aka fifita a farko",
+      "Name": "Bisa suna",
+      "Latest": "Sababbi",
+      "Followers": "Mafi yawan mabiya"
+    },
+    "empty": "Babu bayanan mutane tukuna",
+    "emptyHint": "Bayanan mutane suna bayyana a nan yayin da editoci ke ƙara su.",
+    "card": {
+      "content": "Abubuwa: {{formatted}}"
+    },
+    "verifiedHint": "Hukumar gudanarwar Fadaa Iqraa ta tabbatar",
+    "about": "Tarihin rayuwa",
+    "noBio": "Ba a ƙara tarihin rayuwa ba tukuna.",
+    "speaks": "Harsuna",
+    "channels": "Yana bayyana a",
+    "work": "Laccoci da abun ciki",
+    "series": "Jerin shirye-shirye",
+    "podcasts": "Fodkas",
+    "stats": {
+      "content": "Abubuwa",
+      "series": "Jerin shirye-shirye",
+      "podcasts": "Fodkas"
+    },
+    "statsTitle": "Bayanin a lissafi",
+    "followed": {
+      "title": "Malaman da nake bi",
+      "subtitle": "Bayanan mutanen da kuke bi, na baya-bayan nan a farko.",
+      "empty": "Ba ku bin kowa tukuna",
+      "emptyHint": "Buɗe kundin sunaye ku bi malaman da kuke son ci gaba da bibiyar aikinsu.",
+      "browse": "Buɗe kundin sunaye"
+    }
+  },
+  "representatives": {
+    "title": "Wakilan Fadaa Iqraa na Duniya",
+    "subtitle": "Mutanen da ke wakiltar Fadaa Iqraa a ƙasashensu kuma suke kusantar da saƙonta ga al'ummominsu.",
+    "searchLabel": "Bincika bisa suna, birni ko matsayi",
+    "empty": "Babu wakilai tukuna",
+    "emptyHint": "Wakilai suna bayyana a nan bayan hukumar gudanarwa ta naɗa su.",
+    "applyCta": "Nemi zama wakili",
+    "applyTeaser": "Kuna son wakiltar Fadaa Iqraa a ƙasarku?",
+    "profile": {
+      "about": "Game da ita",
+      "expertise": "Fannonin ƙwarewa",
+      "responsibilities": "Nauyin aiki",
+      "contact": "Tuntuɓa",
+      "countries": "Ƙasashe",
+      "languages": "Harsuna",
+      "channels": "Tashoshi",
+      "content": "Abun cikin da aka wallafa",
+      "noBio": "Ba a ƙara tarihin rayuwa ba tukuna."
+    },
+    "apply": {
+      "title": "Nemi wakiltar Fadaa Iqraa",
+      "subtitle": "Ku ba mu labarin kanku. Hukumar gudanarwa tana karanta kowace buƙata kuma tana ba da amsa.",
+      "privacy": "Abin da kuka rubuta a nan hukumar gudanarwa ce kaɗai ke karantawa. Babu wani abu daga ciki da ke bayyana a shafin jama'a.",
+      "email": "Imel na tuntuɓa",
+      "languages": "Harsunan da kuke magana da su",
+      "background": "Tarihin aiki",
+      "experience": "Ƙwarewar da ta dace",
+      "motivation": "Me ya sa kuke son wakiltar Fadaa Iqraa?",
+      "contribution": "Me kuke ba da shawarar bayarwa?",
+      "documents": "Hanyar haɗi zuwa takardun tallafi",
+      "documentsHint": "Ba dole ba ne: hanyar haɗi zuwa takardar tarihin aiki ko babban fayil na takardu.",
+      "send": "Aika buƙatar",
+      "sent": "An aika buƙatarku",
+      "withdraw": "Janye buƙatar",
+      "withdrawn": "An janye buƙatarku",
+      "withdrawConfirm": "A janye buƙatarku? Kuna iya sake nema daga baya.",
+      "statusTitle": "Buƙatarku",
+      "submittedAt": "An aika a ranar {{date}}",
+      "status": {
+        "Pending": "Ana jiran dubawa",
+        "UnderReview": "Ana dubawa",
+        "Approved": "An amince",
+        "Rejected": "Ba a karɓa ba",
+        "Suspended": "An dakatar"
+      },
+      "statusBody": {
+        "Pending": "Hukumar gudanarwa ta karɓi buƙatarku kuma za ta karanta ta.",
+        "UnderReview": "Hukumar gudanarwa tana duba buƙatarku.",
+        "Approved": "Kuna wakiltar Fadaa Iqraa. Buɗe wurin aikinku don rubutu ga ƙasashenku.",
+        "Rejected": "Ba a karɓi wannan buƙatar ba. Kuna iya aika sabuwa.",
+        "Suspended": "An dakatar da aikinku na wakili. Tuntuɓi hukumar gudanarwa don ƙarin bayani."
+      },
+      "openWorkspace": "Buɗe wurin aikina"
+    },
+    "workspace": {
+      "title": "Wurin aikin wakili",
+      "subtitle": "Ku rubuta ga ƙasashen da kuke wakilta. Hukumar gudanarwa tana duba abin da kuka aika kuma tana wallafa shi.",
+      "countries": "Ƙasashenku",
+      "publicProfile": "Bayanina na jama'a",
+      "new": "Sabon daftari",
+      "edit": "Gyara daftarin",
+      "empty": "Ba ku rubuta komai ba tukuna",
+      "emptyHint": "Fara da daftari. Zai kasance naku har sai kun aika shi don dubawa.",
+      "status": {
+        "Draft": "Daftari",
+        "InReview": "Ana bita",
+        "Published": "An wallafa",
+        "Archived": "An adana a taska",
+        "Approved": "An amince"
+      },
+      "counts": {
+        "drafts": "Daftarori",
+        "inReview": "Ana bita",
+        "published": "An wallafa"
+      },
+      "submit": "Aika don bita",
+      "withdraw": "Karɓo daga dubawa",
+      "view": "Duba a shafin",
+      "statusChanged": "An sabunta yanayin",
+      "deleteConfirm": "A goge daftarin “{{name}}”? Ba za a iya dawo da shi ba.",
+      "suspended": "An dakatar da aikinku na wakili, don haka ba abin da za a iya canzawa a yanzu.",
+      "notRepresentative": "Wannan shafin na wakilan Fadaa Iqraa ne.",
+      "lockedHint": "Ba za a iya canza abin da ake dubawa ba. A fara karɓo shi.",
+      "listLabel": "Abubuwan da kuka aika",
+      "form": {
+        "kind": "Nau'i",
+        "channel": "Tasha",
+        "channelHint": "Tashar da ake wallafa abun a kanta. Hukumar gudanarwa na iya canza ta.",
+        "thumbnail": "Hanyar haɗin hoto",
+        "media": "Hanyar haɗin bidiyo ko sauti",
+        "mediaHint": "Hanyar haɗi zuwa YouTube, Vimeo ko fayil na midiya.",
+        "minutes": "Tsawon lokaci da mintuna",
+        "notice": "Daftari zai kasance naku har sai kun aika shi don dubawa. Hukumar gudanarwa ce ke yanke abin da za a wallafa."
+      },
+      "approvedHint": "Wani mai dubawa ya amince da wannan abun. Yana jiran a wallafa shi."
+    }
+  }
+}

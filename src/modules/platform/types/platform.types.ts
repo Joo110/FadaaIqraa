@@ -16,9 +16,14 @@ export interface PublicSettings {
   languageCode: string;
   defaultLanguage: ContentLanguage | null;
   supportedLanguages: ContentLanguage[];
+  /** The keys of the themed pages that have something to show. An API from before those pages does not send it. */
+  hubs?: string[];
+  /** The season that is on now, if any. */
+  season?: { key: string; startsAt: string | null; endsAt: string | null } | null;
 }
 
-export type SettingValueType = 'Text' | 'Url' | 'Email' | 'Number' | 'Boolean' | 'Color';
+/** `Date` is a day without a time, written as year-month-day. */
+export type SettingValueType = 'Text' | 'Url' | 'Email' | 'Number' | 'Boolean' | 'Color' | 'Date';
 
 export interface Setting {
   key: string;

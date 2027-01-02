@@ -34,7 +34,8 @@
     "endedBody": "Snimak nije dostupan.",
     "recordingTitle": "Snimak prijenosa",
     "openEpisode": "Otvori epizodu podcasta",
-    "noBroadcasts": "Trenutno nema zakazanih prijenosa"
+    "noBroadcasts": "Trenutno nema zakazanih prijenosa",
+    "backToLive": "Nazad na prijenos uživo"
   },
   "events": {
     "title": "Događaji",
@@ -51,7 +52,49 @@
     "unavailableTitle": "Medijski sadržaj nije dostupan",
     "unavailableBody": "Za ovaj sadržaj još nije dodan izvor reprodukcije.",
     "errorBody": "Ovaj izvor nije moguće reproducirati u pregledniku.",
-    "openSource": "Otvori izvor"
+    "openSource": "Otvori izvor",
+    "videoTitle": "Video plejer: {{title}}",
+    "loading": "Video se učitava…",
+    "replay": "Gledaj ponovo",
+    "back": "Nazad {{seconds}} sekundi",
+    "forward": "Naprijed {{seconds}} sekundi",
+    "volume": "Jačina zvuka",
+    "timeOf": "{{current}} od {{total}}",
+    "captions": "Titlovi",
+    "captionsOff": "Isključeno",
+    "settings": "Postavke",
+    "speedNormal": "Normalno",
+    "quality": "Kvalitet",
+    "qualityAuto": "Automatski",
+    "qualityAutoNow": "Automatski ({{quality}})",
+    "audio": "Jezik zvuka",
+    "autoplayNext": "Sam reprodukuj sljedeću epizodu",
+    "pictureInPicture": "Slika u slici",
+    "theatre": "Široki prikaz",
+    "fullscreen": "Cijeli ekran",
+    "exitFullscreen": "Izađi iz cijelog ekrana",
+    "previousEpisode": "Prethodna epizoda",
+    "nextEpisode": "Sljedeća epizoda",
+    "resumed": "Nastavljeno od",
+    "startOver": "Kreni od početka",
+    "upNext": "Slijedi",
+    "nextIn": "Počinje za {{seconds}}",
+    "playNext": "Pusti sada",
+    "stoppedTitle": "Video se zaustavio",
+    "stoppedBody": "Veza je prekinuta ili se video nije mogao reprodukovati. Pokušajte ponovo da nastavite tamo gdje je stalo.",
+    "shortcuts": {
+      "title": "Prečice na tastaturi",
+      "playPause": "Pusti ili pauziraj",
+      "seek": "Nazad ili naprijed {{seconds}} sekundi",
+      "volume": "Glasnije ili tiše",
+      "mute": "Zvuk uključen ili isključen",
+      "fullscreen": "Cijeli ekran",
+      "theatre": "Široki prikaz",
+      "captions": "Titlovi uključeni ili isključeni",
+      "jump": "Skoči na desetinu videa",
+      "speed": "Sporije ili brže",
+      "episodes": "Sljedeća ili prethodna epizoda"
+    }
   },
   "content": {
     "searchLabel": "Pretražite sadržaj",
@@ -72,7 +115,16 @@
     "openFile": "Otvori datoteku",
     "fileUnavailable": "Za ovaj element još nije dodana datoteka.",
     "latestByType": "Najnoviji sadržaj",
-    "featured": "Istaknuti sadržaj"
+    "featured": "Istaknuti sadržaj",
+    "activeFilters": "Filteri postavljeni vezom koju ste otvorili",
+    "onlyStation": "Kanal: {{name}}",
+    "people": "Učestvuju",
+    "submittedBy": "Pripremio",
+    "warning": "Napomena",
+    "sourcesTitle": "Izvor i reference",
+    "references": "Reference",
+    "source": "Izvor",
+    "surah": "Sura {{name}}"
   },
   "podcasts": {
     "title": "Podcast",
@@ -177,5 +229,43 @@
       "replyMissing": "Komentar na koji odgovarate više ne postoji."
     },
     "notStarted": "Komentari se otvaraju kada prijenos počne."
+  },
+  "discover": {
+    "title": "Otkrijte",
+    "subtitle": "Cijeli katalog na jednom mjestu: odaberite vrstu, kategoriju ili jezik."
+  },
+  "series": {
+    "title": "Serije i emisije",
+    "subtitle": "Serije, dokumentarci i emisije koje se prate epizodu po epizodu.",
+    "searchLabel": "Pretraži serije",
+    "kindLabel": "Vrsta",
+    "allKinds": "Sve vrste",
+    "types": {
+      "Series": "Serije",
+      "Documentary": "Dokumentarna serija",
+      "Program": "Emisija"
+    },
+    "empty": "Još nema objavljenih serija",
+    "emptyHint": "Serije se ovdje pojavljuju čim se objave s kontrolne ploče.",
+    "seasonsCount": "Sezone: {{formatted}}",
+    "episodesCount": "Epizode: {{formatted}}",
+    "episodes": "Epizode",
+    "season": "Sezona",
+    "seasonNumber": "Sezona {{number}}",
+    "seasonEpisodes": "Epizode sezone {{number}}",
+    "episodeLabel": "Sezona {{season}}, epizoda {{episode}}",
+    "watchFirst": "Gledaj prvu epizodu",
+    "continueEpisode": "Nastavi: sezona {{season}}, epizoda {{episode}}",
+    "nextEpisode": "Sljedeće: sezona {{season}}, epizoda {{episode}}",
+    "previousEpisode": "Prethodna epizoda",
+    "nextEpisodeShort": "Sljedeća epizoda",
+    "nowPlaying": "Trenutno se reprodukuje",
+    "watched": "Pogledano",
+    "noEpisodes": "U ovoj sezoni još nema objavljenih epizoda",
+    "noEpisodesHint": "Epizode se ovdje pojavljuju kako se objavljuju.",
+    "about": "O seriji",
+    "similar": "Slične serije",
+    "trailer": "Najava",
+    "trailerOf": "Najava: {{title}}"
   }
 }

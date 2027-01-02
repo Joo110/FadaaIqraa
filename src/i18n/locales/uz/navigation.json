@@ -14,7 +14,21 @@
     "children": "Bolalar",
     "events": "Tadbirlar",
     "search": "Qidirish",
-    "podcasts": "Podkast"
+    "podcasts": "Podkast",
+    "discover": "Kashf etish",
+    "documentaries": "Hujjatli filmlar",
+    "knowledge": "Islomiy ilmlar",
+    "channels": "Kanallar",
+    "myLibrary": "Kutubxonam",
+    "more": "Yana",
+    "series": "Seriallar",
+    "countries": "Mamlakatlar",
+    "scholars": "Olimlar va boshlovchilar",
+    "representatives": "Vakillar",
+    "world": "Dunyo boʻylab",
+    "hajj": "Haj va Umra",
+    "family": "Bolalar va oila",
+    "ramadan": "Ramazon"
   },
   "account": {
     "login": "Kirish",
@@ -25,7 +39,15 @@
     "logout": "Chiqish",
     "viewSite": "Saytni koʻrish",
     "favorites": "Sevimlilarim",
-    "following": "Kuzatilmoqda"
+    "following": "Kuzatilmoqda",
+    "watchLater": "Keyinroq koʻrish",
+    "history": "Koʻrish tarixi",
+    "representative": "Vakilning ish maydoni",
+    "people": "Men kuzatayotgan olimlar",
+    "library": "Kutubxona umumiy koʻrinishi",
+    "playlists": "Pleylistlarim",
+    "notifications": "Bildirishnomalar",
+    "preferences": "Afzalliklar"
   },
   "footer": {
     "about": "Jonli efir, istalgan vaqtda tomosha qilish, audio kanallar, akademiyalar va raqamli kutubxonalarni birlashtirgan yagona platforma.",
@@ -34,5 +56,93 @@
     "contact": "Biz bilan bogʻlanish",
     "follow": "Bizni kuzatib boring",
     "rights": "Barcha huquqlar himoyalangan"
+  },
+  "menu": {
+    "discover": {
+      "title": "Barcha kontent",
+      "hint": "Hammasini tur, toifa va til boʻyicha koʻrib chiqing"
+    },
+    "watch": {
+      "hint": "Videolar va koʻrsatuvlar"
+    },
+    "listen": {
+      "hint": "Audio maʼruzalar va tilovatlar"
+    },
+    "events": {
+      "hint": "Anjumanlar, kurslar va munosabatlar"
+    },
+    "children": {
+      "hint": "Yosh tomoshabinlar uchun xavfsiz kontent"
+    },
+    "sunnah": {
+      "hint": "Paygʻambar sunnati kanali"
+    },
+    "academies": {
+      "hint": "Ixtisoslashgan akademiyalar va ularning dasturlari"
+    },
+    "learn": {
+      "hint": "Bosqichma-bosqich oʻrganiladigan darslardan iborat kurslar"
+    },
+    "library": {
+      "hint": "Oʻqish uchun maqolalar va kitoblar"
+    },
+    "questions": {
+      "hint": "Savol bering va javob berilgan savollarni oʻqing"
+    },
+    "favorites": {
+      "hint": "Saqlagan barcha narsalaringiz"
+    },
+    "watchLater": {
+      "hint": "Keyinga olib qoʻyganlaringiz"
+    },
+    "following": {
+      "hint": "Siz kuzatayotgan kanallar va ulardagi yangiliklar"
+    },
+    "myCourses": {
+      "hint": "Siz yozilgan kurslar"
+    },
+    "myQuestions": {
+      "hint": "Siz bergan savollar"
+    },
+    "series": {
+      "hint": "Seriallar va koʻrsatuvlar, epizodma-epizod"
+    },
+    "history": {
+      "hint": "Koʻrganlaringiz va toʻxtagan joylaringiz"
+    },
+    "countries": {
+      "hint": "Har bir mamlakat uchun sahifa: uning kontenti, olimlari va kanallari"
+    },
+    "scholars": {
+      "hint": "Olimlar, qorilar, oʻqituvchilar va boshlovchilar"
+    },
+    "representatives": {
+      "hint": "Fadaa Iqraa ni oʻz mamlakatlarida vakillik qiladigan kishilar"
+    },
+    "people": {
+      "hint": "Siz kuzatayotgan olimlar va boshlovchilar"
+    },
+    "libraryHome": {
+      "hint": "Saqlaganlaringizning hammasi bir qarashda"
+    },
+    "playlists": {
+      "hint": "Oʻzingiz tartiblaydigan shaxsiy roʻyxatlar"
+    },
+    "hajj": {
+      "hint": "Hojilar uchun yoʻl-yoʻriq va xabarlar"
+    },
+    "family": {
+      "hint": "Bolalar va oila uchun tanlangan"
+    },
+    "ramadan": {
+      "hint": "Muborak oy koʻrsatuvlari"
+    },
+    "knowledgeHub": {
+      "title": "Maʼruzalar va darslar",
+      "hint": "Mavzu va olim boʻyicha islomiy ilmlar"
+    }
+  },
+  "bottomBar": {
+    "label": "Tezkor navigatsiya"
   }
 }

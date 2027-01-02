@@ -8,6 +8,7 @@ import { PatternArt } from '@/shared/components/PatternArt';
 import { leadingImagePriority, RailImages, SmartImage } from '@/shared/components/SmartImage';
 import type { ImagePriority } from '@/shared/components/SmartImage';
 import { useFormatters } from '@/shared/hooks/useFormatters';
+import { VerifiedMark } from '@/shared/components/VerifiedMark';
 import { Badge } from '@/shared/ui/Badge';
 import { cardItemClasses, cardListClasses } from '@/shared/ui/cardList';
 import { cn } from '@/shared/utils/cn';
@@ -95,6 +96,7 @@ export function StationCard({ station, categoryName, tone = 'dark', imagePriorit
             <Link to={`/stations/${station.slug}`} className="after:absolute after:inset-0 after:rounded-2xl">
               {name}
             </Link>
+            {station.isVerified ? <VerifiedMark label={t('common:badges.verifiedChannel')} className="mt-1.5 size-5" /> : null}
           </h3>
           <FavoriteButton type="Station" targetId={station.id} name={name} tone={tone} />
         </div>

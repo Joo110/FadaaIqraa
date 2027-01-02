@@ -63,6 +63,38 @@
     "next": "Nächstes Banner",
     "pause": "Automatischen Wechsel anhalten",
     "play": "Automatischen Wechsel fortsetzen",
-    "more": "Mehr erfahren"
+    "more": "Mehr erfahren",
+    "choose": "Banner auswählen"
+  },
+  "sections": {
+    "rank": "Nummer {{formatted}}",
+    "more": "Weitere Bereiche anzeigen"
+  },
+  "country": {
+    "title": "Aus: {{country}}",
+    "open": "Seite des Landes öffnen",
+    "empty": "Für dieses Land wurde noch nichts veröffentlicht: {{country}}"
+  },
+  "recommended": {
+    "reasons": {
+      "followedPerson": "Von einem Gelehrten, dem Sie folgen",
+      "followedChannel": "Weil Sie {{subject}} folgen",
+      "followedChannelPlain": "Von einem Kanal, dem Sie folgen",
+      "series": "Aus einer Serie, die Sie gerade ansehen",
+      "interest": "Weil Sie {{subject}} gewählt haben",
+      "interestPlain": "Zu einem Thema, das Sie gewählt haben",
+      "history": "Weil Sie {{subject}} ansehen",
+      "historyPlain": "Ähnlich wie das, was Sie angesehen haben",
+      "country": "Aus: {{country}}",
+      "countryPlain": "Aus Ihrem Land",
+      "popular": "Beliebt bei Fadaa Iqraa"
+    }
+  },
+  "season": {
+    "ramadan": {
+      "title": "Ramadan Mubarak",
+      "body": "Sendungen und Serien, ausgewählt für den gesegneten Monat.",
+      "open": "Die Ramadan-Seite"
+    }
   }
 }

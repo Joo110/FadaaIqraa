@@ -63,6 +63,38 @@
     "next": "Baneri tjetër",
     "pause": "Ndalo ndërrimin automatik",
     "play": "Vazhdo ndërrimin automatik",
-    "more": "Mësoni më shumë"
+    "more": "Mësoni më shumë",
+    "choose": "Zgjidhni një baner"
+  },
+  "sections": {
+    "rank": "Numri {{formatted}}",
+    "more": "Shfaq më shumë seksione"
+  },
+  "country": {
+    "title": "Nga: {{country}}",
+    "open": "Hap faqen e shtetit",
+    "empty": "Ende nuk është publikuar asgjë për këtë shtet: {{country}}"
+  },
+  "recommended": {
+    "reasons": {
+      "followedPerson": "Nga një dijetar që ndiqni",
+      "followedChannel": "Sepse ndiqni {{subject}}",
+      "followedChannelPlain": "Nga një kanal që ndiqni",
+      "series": "Nga një serial që po shikoni",
+      "interest": "Sepse zgjodhët {{subject}}",
+      "interestPlain": "Nga një temë që zgjodhët",
+      "history": "Sepse shikoni {{subject}}",
+      "historyPlain": "E ngjashme me atë që keni shikuar",
+      "country": "Nga: {{country}}",
+      "countryPlain": "Nga vendi juaj",
+      "popular": "Popullore në Fadaa Iqraa"
+    }
+  },
+  "season": {
+    "ramadan": {
+      "title": "Ramazan Mubarek",
+      "body": "Programe dhe seriale të zgjedhura për muajin e bekuar.",
+      "open": "Faqja e Ramazanit"
+    }
   }
 }

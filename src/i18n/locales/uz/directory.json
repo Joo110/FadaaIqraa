@@ -1,0 +1,207 @@
+{
+  "countries": {
+    "title": "Har bir mamlakatda Fadaa Iqraa",
+    "subtitle": "Har bir mamlakatning oʻz sahifasi bor: uning kontenti, olimlari, kanallari va vakillari.",
+    "searchLabel": "Mamlakatni qidirish",
+    "continentLabel": "Qitʼa",
+    "allContinents": "Barcha qitʼalar",
+    "sortLabel": "Tartib",
+    "sort": {
+      "Featured": "Avval tanlanganlar",
+      "Name": "Nomi boʻyicha",
+      "Content": "Eng koʻp kontent"
+    },
+    "withContentOnly": "Faqat kontenti bor mamlakatlar",
+    "featuredTitle": "Tanlangan mamlakatlar",
+    "allTitle": "Barcha mamlakatlar",
+    "count": "Mamlakatlar: {{formatted}}",
+    "empty": "Mos mamlakat topilmadi",
+    "card": {
+      "content": "Elementlar: {{formatted}}",
+      "channels": "Kanallar: {{formatted}}",
+      "people": "Olimlar: {{formatted}}",
+      "representatives": "Vakillar: {{formatted}}"
+    },
+    "mine": {
+      "label": "Mamlakatingiz",
+      "open": "Uning sahifasini ochish",
+      "forget": "Tanlovimni unutish",
+      "choose": "Mamlakatingizni tanlang",
+      "chooseHint": "Tanlovingiz mamlakatingiz kontentini sizga yaqinlashtiradi. U shu qurilmada, tizimga kirgan boʻlsangiz, hisobingizda ham saqlanadi.",
+      "suggest": "Siz shu mamlakatdamisiz: {{country}}?",
+      "suggestHint": "Brauzeringizning til sozlamalari asosida taklif qilindi. Hech narsa yuborilmaydi va joylashuvingiz soʻralmaydi.",
+      "accept": "Ha, mening mamlakatim boʻlsin",
+      "decline": "Hozir emas"
+    }
+  },
+  "country": {
+    "title": "Fadaa Iqraa {{country}}",
+    "description": "Fadaa Iqraa kontenti, olimlari, kanallari va vakillari – {{country}}.",
+    "makeMine": "Mening mamlakatim boʻlsin",
+    "isMine": "Mamlakatingiz",
+    "announcement": "Eʼlon",
+    "about": "Haqida",
+    "languages": "Kontentining tillari",
+    "stats": {
+      "content": "Chop etilgan materiallar",
+      "channels": "Kanallar",
+      "people": "Olimlar va boshlovchilar",
+      "representatives": "Vakillar"
+    },
+    "statsTitle": "Mamlakat raqamlarda",
+    "sections": {
+      "representatives": "Vakillar – {{country}}",
+      "channels": "Kanallar",
+      "live": "Jonli efirlar",
+      "content": "Kontent – {{country}}",
+      "series": "Seriallar va hujjatli filmlar",
+      "podcasts": "Podkastlar",
+      "people": "Olimlar va boshlovchilar",
+      "academies": "Muassasalar va akademiyalar"
+    },
+    "emptyTitle": "Bu mamlakat uchun hali hech narsa nashr qilinmagan: {{country}}",
+    "emptyBody": "Fadaa Iqraa har bir mamlakatda vakillar izlamoqda. Bu yerda birinchi boʻlishingiz mumkin.",
+    "becomeRepresentative": "Vakil boʻling"
+  },
+  "people": {
+    "title": "Olimlar va boshlovchilar",
+    "subtitle": "Fadaa Iqraa da chiqadigan olimlar, qorilar, oʻqituvchilar, boshlovchilar va mehmonlar.",
+    "searchLabel": "Ism yoki mutaxassislik boʻyicha qidirish",
+    "kindLabel": "Turi",
+    "allKinds": "Hamma",
+    "allCountries": "Barcha mamlakatlar",
+    "languageLabel": "Soʻzlashadigan tili",
+    "allLanguages": "Istalgan til",
+    "verifiedOnly": "Faqat tasdiqlangan profillar",
+    "sortLabel": "Tartib",
+    "sort": {
+      "Featured": "Avval tanlanganlar",
+      "Name": "Nomi boʻyicha",
+      "Latest": "Eng yangilari",
+      "Followers": "Eng koʻp kuzatilganlar"
+    },
+    "empty": "Hali profillar yoʻq",
+    "emptyHint": "Profillar muharrirlar qoʻshgani sari shu yerda paydo boʻladi.",
+    "card": {
+      "content": "Elementlar: {{formatted}}"
+    },
+    "verifiedHint": "Fadaa Iqraa maʼmuriyati tomonidan tasdiqlangan",
+    "about": "Tarjimai hol",
+    "noBio": "Hali tarjimai hol qoʻshilmagan.",
+    "speaks": "Tillar",
+    "channels": "Ishtirok etgan kontent",
+    "work": "Maʼruzalar va kontent",
+    "series": "Seriallar",
+    "podcasts": "Podkastlar",
+    "stats": {
+      "content": "Elementlar",
+      "series": "Seriallar",
+      "podcasts": "Podkastlar"
+    },
+    "statsTitle": "Profil raqamlarda",
+    "followed": {
+      "title": "Men kuzatayotgan olimlar",
+      "subtitle": "Siz kuzatayotgan profillar, eng yangisi birinchi.",
+      "empty": "Siz hali hech kimni kuzatmayapsiz",
+      "emptyHint": "Katalogni oching va faoliyatini kuzatmoqchi boʻlgan olimlarni kuzating.",
+      "browse": "Katalogni ochish"
+    }
+  },
+  "representatives": {
+    "title": "Fadaa Iqraa global vakillari",
+    "subtitle": "Fadaa Iqraa ni oʻz mamlakatlarida namoyon etadigan va uning xabarini jamoalariga yaqinlashtiradigan kishilar.",
+    "searchLabel": "Ism, shahar yoki vazifa boʻyicha qidirish",
+    "empty": "Hali vakillar yoʻq",
+    "emptyHint": "Vakillar maʼmuriyat tayinlaganidan soʻng shu yerda paydo boʻladi.",
+    "applyCta": "Vakil boʻlish uchun ariza bering",
+    "applyTeaser": "Fadaa Iqraa ni oʻz mamlakatingizda namoyon etishni xohlaysizmi?",
+    "profile": {
+      "about": "Haqida",
+      "expertise": "Mutaxassislik sohalari",
+      "responsibilities": "Masʼuliyatlar",
+      "contact": "Aloqa",
+      "countries": "Mamlakatlar",
+      "languages": "Tillar",
+      "channels": "Kanallar",
+      "content": "Nashr qilingan kontent",
+      "noBio": "Hali tarjimai hol qoʻshilmagan."
+    },
+    "apply": {
+      "title": "Fadaa Iqraa vakili boʻlish uchun ariza",
+      "subtitle": "Oʻzingiz haqingizda soʻzlab bering. Maʼmuriyat har bir arizani oʻqiydi va javob beradi.",
+      "privacy": "Bu yerda yozganlaringizni faqat maʼmuriyat oʻqiydi. Ularning hech biri ochiq sahifada koʻrinmaydi.",
+      "email": "Aloqa uchun e-pochta",
+      "languages": "Siz soʻzlashadigan tillar",
+      "background": "Kasbiy tajriba",
+      "experience": "Tegishli tajriba",
+      "motivation": "Nega Fadaa Iqraa vakili boʻlishni xohlaysiz?",
+      "contribution": "Qanday hissa qoʻshishni taklif qilasiz?",
+      "documents": "Tasdiqlovchi hujjatlarga havola",
+      "documentsHint": "Ixtiyoriy: rezyume yoki hujjatlar jildiga havola.",
+      "send": "Arizani yuborish",
+      "sent": "Arizangiz yuborildi",
+      "withdraw": "Arizani qaytarib olish",
+      "withdrawn": "Arizangiz qaytarib olindi",
+      "withdrawConfirm": "Arizangiz qaytarib olinsinmi? Keyinroq yana ariza berishingiz mumkin.",
+      "statusTitle": "Arizangiz",
+      "submittedAt": "Yuborilgan sana: {{date}}",
+      "status": {
+        "Pending": "Koʻrib chiqilishi kutilmoqda",
+        "UnderReview": "Oʻrganilmoqda",
+        "Approved": "Tasdiqlangan",
+        "Rejected": "Qabul qilinmadi",
+        "Suspended": "Toʻxtatilgan"
+      },
+      "statusBody": {
+        "Pending": "Maʼmuriyat arizangizni oldi va uni oʻqiydi.",
+        "UnderReview": "Maʼmuriyat arizangizni koʻrib chiqmoqda.",
+        "Approved": "Siz Fadaa Iqraa vakilisiz. Mamlakatlaringiz uchun yozish uchun ish maydoningizni oching.",
+        "Rejected": "Bu ariza qabul qilinmadi. Yangisini yuborishingiz mumkin.",
+        "Suspended": "Vakil sifatidagi faoliyatingiz toʻxtatilgan. Tafsilotlar uchun maʼmuriyatga murojaat qiling."
+      },
+      "openWorkspace": "Ish maydonimni ochish"
+    },
+    "workspace": {
+      "title": "Vakilning ish maydoni",
+      "subtitle": "Oʻzingiz vakil boʻlgan mamlakatlar uchun yozing. Maʼmuriyat yuborganlaringizni koʻrib chiqadi va nashr qiladi.",
+      "countries": "Mamlakatlaringiz",
+      "publicProfile": "Ochiq profilim",
+      "new": "Yangi qoralama",
+      "edit": "Qoralamani tahrirlash",
+      "empty": "Siz hali hech narsa yozmagansiz",
+      "emptyHint": "Qoralamadan boshlang. Koʻrib chiqishga yubormaguningizcha u sizniki boʻlib qoladi.",
+      "status": {
+        "Draft": "Qoralama",
+        "InReview": "Koʻrib chiqilmoqda",
+        "Published": "Nashr qilingan",
+        "Archived": "Arxivlangan",
+        "Approved": "Tasdiqlangan"
+      },
+      "counts": {
+        "drafts": "Qoralamalar",
+        "inReview": "Koʻrib chiqilmoqda",
+        "published": "Nashr qilingan"
+      },
+      "submit": "Koʻrib chiqishga yuborish",
+      "withdraw": "Koʻrib chiqishdan qaytarib olish",
+      "view": "Saytda koʻrish",
+      "statusChanged": "Holat yangilandi",
+      "deleteConfirm": "“{{name}}” qoralamasi oʻchirilsinmi? Uni qaytarib boʻlmaydi.",
+      "suspended": "Vakil sifatidagi faoliyatingiz toʻxtatilgan, shuning uchun hozircha hech narsani oʻzgartirib boʻlmaydi.",
+      "notRepresentative": "Bu sahifa Fadaa Iqraa vakillari uchun.",
+      "lockedHint": "Koʻrib chiqilayotgan materialni oʻzgartirib boʻlmaydi. Avval uni qaytarib oling.",
+      "listLabel": "Yuborgan materiallaringiz",
+      "form": {
+        "kind": "Turi",
+        "channel": "Kanal",
+        "channelHint": "Element nashr qilinadigan kanal. Maʼmuriyat uni oʻzgartirishi mumkin.",
+        "thumbnail": "Rasm havolasi",
+        "media": "Video yoki audio havolasi",
+        "mediaHint": "YouTube, Vimeo yoki media fayliga havola.",
+        "minutes": "Davomiyligi (daqiqada)",
+        "notice": "Qoralama koʻrib chiqishga yubormaguningizcha sizniki boʻlib qoladi. Nima nashr qilinishini maʼmuriyat hal qiladi."
+      },
+      "approvedHint": "Koʻrib chiquvchi bu elementni tasdiqladi. U nashr qilinishini kutmoqda."
+    }
+  }
+}

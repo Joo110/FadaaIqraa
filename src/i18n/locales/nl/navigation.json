@@ -14,7 +14,21 @@
     "children": "Kinderen",
     "events": "Evenementen",
     "search": "Zoeken",
-    "podcasts": "Podcast"
+    "podcasts": "Podcast",
+    "discover": "Ontdekken",
+    "documentaries": "Documentaires",
+    "knowledge": "Islamitische kennis",
+    "channels": "Kanalen",
+    "myLibrary": "Mijn bibliotheek",
+    "more": "Meer",
+    "series": "Series",
+    "countries": "Landen",
+    "scholars": "Geleerden en presentatoren",
+    "representatives": "Vertegenwoordigers",
+    "world": "Over de hele wereld",
+    "hajj": "Hadj en Oemra",
+    "family": "Kinderen en gezin",
+    "ramadan": "Ramadan"
   },
   "account": {
     "login": "Aanmelden",
@@ -25,7 +39,15 @@
     "logout": "Afmelden",
     "viewSite": "Site bekijken",
     "favorites": "Mijn favorieten",
-    "following": "Volgend"
+    "following": "Volgend",
+    "watchLater": "Later bekijken",
+    "history": "Kijkgeschiedenis",
+    "representative": "Werkruimte voor vertegenwoordigers",
+    "people": "Geleerden die ik volg",
+    "library": "Overzicht van de bibliotheek",
+    "playlists": "Mijn afspeellijsten",
+    "notifications": "Meldingen",
+    "preferences": "Voorkeuren"
   },
   "footer": {
     "about": "Eén platform dat live-uitzendingen, kijken op aanvraag, audiokanalen, academies en digitale bibliotheken samenbrengt.",
@@ -34,5 +56,93 @@
     "contact": "Contact",
     "follow": "Volg ons",
     "rights": "Alle rechten voorbehouden"
+  },
+  "menu": {
+    "discover": {
+      "title": "Alle inhoud",
+      "hint": "Blader door alles op soort, categorie en taal"
+    },
+    "watch": {
+      "hint": "Video’s en beeldprogramma’s"
+    },
+    "listen": {
+      "hint": "Audiolezingen en recitaties"
+    },
+    "events": {
+      "hint": "Conferenties, cursussen en gelegenheden"
+    },
+    "children": {
+      "hint": "Veilige inhoud voor jonge kijkers"
+    },
+    "sunnah": {
+      "hint": "Het kanaal van de profetische Soenna"
+    },
+    "academies": {
+      "hint": "Gespecialiseerde academies en hun programma’s"
+    },
+    "learn": {
+      "hint": "Cursussen met lessen om stap voor stap te volgen"
+    },
+    "library": {
+      "hint": "Artikelen en boeken om te lezen"
+    },
+    "questions": {
+      "hint": "Stel een vraag en lees de vragen die zijn beantwoord"
+    },
+    "favorites": {
+      "hint": "Alles wat u hebt opgeslagen"
+    },
+    "watchLater": {
+      "hint": "Wat u voor later opzij hebt gezet"
+    },
+    "following": {
+      "hint": "De kanalen die u volgt en wat daar nieuw is"
+    },
+    "myCourses": {
+      "hint": "De cursussen waarvoor u zich hebt ingeschreven"
+    },
+    "myQuestions": {
+      "hint": "De vragen die u hebt gesteld"
+    },
+    "series": {
+      "hint": "Series en programma's, aflevering voor aflevering"
+    },
+    "history": {
+      "hint": "Wat u hebt bekeken en waar u was gebleven"
+    },
+    "countries": {
+      "hint": "Een pagina voor elk land: de inhoud, geleerden en kanalen ervan"
+    },
+    "scholars": {
+      "hint": "Geleerden, recitatoren, docenten en presentatoren"
+    },
+    "representatives": {
+      "hint": "De mensen die Fadaa Iqraa in hun land vertegenwoordigen"
+    },
+    "people": {
+      "hint": "De geleerden en presentatoren die u volgt"
+    },
+    "libraryHome": {
+      "hint": "Alles wat u bewaart, in één oogopslag"
+    },
+    "playlists": {
+      "hint": "Privélijsten die u zelf ordent"
+    },
+    "hajj": {
+      "hint": "Begeleiding en verslaggeving voor pelgrims"
+    },
+    "family": {
+      "hint": "Gekozen voor kinderen en het gezin"
+    },
+    "ramadan": {
+      "hint": "Programma's van de gezegende maand"
+    },
+    "knowledgeHub": {
+      "title": "Lezingen en lessen",
+      "hint": "Islamitische kennis per onderwerp en per geleerde"
+    }
+  },
+  "bottomBar": {
+    "label": "Snelle navigatie"
   }
 }

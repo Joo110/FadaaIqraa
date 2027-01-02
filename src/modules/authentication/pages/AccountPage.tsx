@@ -1,10 +1,11 @@
 import { zodResolver } from '@hookform/resolvers/zod';
-import { BookOpenText, CircleHelp, Heart, LayoutDashboard, Rss, ShieldCheck } from 'lucide-react';
+import { BookOpenText, CircleHelp, Heart, LayoutDashboard, LibraryBig, Rss, ShieldCheck } from 'lucide-react';
 import { useCallback, useMemo } from 'react';
 import { Controller, useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 import { z } from 'zod';
 
+import { CountrySelect } from '@/modules/countries';
 import { useLibraryCounts } from '@/modules/favorites/hooks/useLibrary';
 import { ImageUploadField } from '@/modules/mediaLibrary';
 import { useContentLanguages } from '@/modules/platform/hooks/usePlatform';
@@ -113,7 +114,14 @@ function ProfileForm({ user }: { user: CurrentUser }) {
           error={errors.phoneNumber?.message}
           {...register('phoneNumber')}
         />
-        <TextField label={t('common:fields.country')} autoComplete="country-name" maxLength={FIELD_LIMITS.short} error={errors.country?.message} {...register('country')} />
+        <CountrySelect
+          label={t('common:fields.country')}
+          autoComplete="country"
+          emptyLabel={t('common:fields.noCountry')}
+          hint={t('account.countryHint')}
+          error={errors.country?.message}
+          {...register('country')}
+        />
         <SelectField
           label={t('common:fields.preferredLanguage')}
           placeholder={t('fields.languageDefault')}
@@ -260,6 +268,9 @@ export function AccountPage() {
         ))}
         actions={
           <>
+            <LinkButton to="/account/library" variant="outlineLight" icon={<LibraryBig aria-hidden="true" className="size-5" />}>
+              {t('navigation:main.myLibrary')}
+            </LinkButton>
             <LinkButton to="/account/courses" variant="outlineLight" icon={<BookOpenText aria-hidden="true" className="size-5" />}>
               {t('navigation:account.myCourses')}
             </LinkButton>

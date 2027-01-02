@@ -14,7 +14,21 @@
     "children": "子ども",
     "events": "イベント",
     "search": "検索",
-    "podcasts": "ポッドキャスト"
+    "podcasts": "ポッドキャスト",
+    "discover": "見つける",
+    "documentaries": "ドキュメンタリー",
+    "knowledge": "イスラームの知識",
+    "channels": "チャンネル",
+    "myLibrary": "マイライブラリ",
+    "more": "もっと見る",
+    "series": "シリーズ",
+    "countries": "国",
+    "scholars": "学者と司会者",
+    "representatives": "代表者",
+    "world": "世界各地",
+    "hajj": "ハッジとウムラ",
+    "family": "子どもと家族",
+    "ramadan": "ラマダーン"
   },
   "account": {
     "login": "ログイン",
@@ -25,7 +39,15 @@
     "logout": "ログアウト",
     "viewSite": "サイトを見る",
     "favorites": "お気に入り",
-    "following": "フォロー中"
+    "following": "フォロー中",
+    "watchLater": "あとで見る",
+    "history": "視聴履歴",
+    "representative": "代表者のワークスペース",
+    "people": "フォロー中の学者",
+    "library": "ライブラリの概要",
+    "playlists": "マイ再生リスト",
+    "notifications": "通知",
+    "preferences": "設定"
   },
   "footer": {
     "about": "ライブ配信、オンデマンド視聴、音声チャンネル、アカデミー、デジタル図書館をひとつにまとめたプラットフォーム。",
@@ -34,5 +56,93 @@
     "contact": "お問い合わせ",
     "follow": "フォローする",
     "rights": "無断転載を禁じます"
+  },
+  "menu": {
+    "discover": {
+      "title": "すべてのコンテンツ",
+      "hint": "種類、カテゴリ、言語ですべてを探す"
+    },
+    "watch": {
+      "hint": "動画と映像番組"
+    },
+    "listen": {
+      "hint": "音声講義と朗誦"
+    },
+    "events": {
+      "hint": "会議、コース、行事"
+    },
+    "children": {
+      "hint": "小さな視聴者のための安全なコンテンツ"
+    },
+    "sunnah": {
+      "hint": "預言者のスンナのチャンネル"
+    },
+    "academies": {
+      "hint": "専門アカデミーとそのプログラム"
+    },
+    "learn": {
+      "hint": "レッスンを一歩ずつ進めるコース"
+    },
+    "library": {
+      "hint": "読むための記事と書籍"
+    },
+    "questions": {
+      "hint": "質問する、回答済みの質問を読む"
+    },
+    "favorites": {
+      "hint": "保存したものすべて"
+    },
+    "watchLater": {
+      "hint": "あとで見るために取っておいたもの"
+    },
+    "following": {
+      "hint": "フォロー中のチャンネルとその新着"
+    },
+    "myCourses": {
+      "hint": "登録したコース"
+    },
+    "myQuestions": {
+      "hint": "あなたが投稿した質問"
+    },
+    "series": {
+      "hint": "シリーズと番組をエピソードごとに"
+    },
+    "history": {
+      "hint": "視聴したものと止めた位置"
+    },
+    "countries": {
+      "hint": "国ごとのページ: その国のコンテンツ、学者、チャンネル"
+    },
+    "scholars": {
+      "hint": "学者、朗誦者、教師、司会者"
+    },
+    "representatives": {
+      "hint": "それぞれの国で Fadaa Iqraa を代表する人たち"
+    },
+    "people": {
+      "hint": "フォロー中の学者と司会者"
+    },
+    "libraryHome": {
+      "hint": "保存しているものをひと目で"
+    },
+    "playlists": {
+      "hint": "自分で並べ替える非公開リスト"
+    },
+    "hajj": {
+      "hint": "巡礼者のための案内とレポート"
+    },
+    "family": {
+      "hint": "子どもと家族向けに選ばれたもの"
+    },
+    "ramadan": {
+      "hint": "祝福された月の番組"
+    },
+    "knowledgeHub": {
+      "title": "講演と講義",
+      "hint": "トピック別・学者別のイスラームの知識"
+    }
+  },
+  "bottomBar": {
+    "label": "クイックナビゲーション"
   }
 }

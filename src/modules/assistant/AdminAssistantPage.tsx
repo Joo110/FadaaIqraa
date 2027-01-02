@@ -20,7 +20,7 @@ import type { BadgeTone, Column } from '@/shared/ui';
 import { KNOWLEDGE_STATUSES } from './assistant.types';
 import type { AssistantAdminStatus, AssistantProviderTest, AssistantSettings, KnowledgeSource, KnowledgeSourceStatus, SaveKnowledgeSource } from './assistant.types';
 import { assistantAdminService } from './assistantService';
-import { assistantKeys } from './useAssistant';
+import { assistantKeys } from './useAssistantStatus';
 
 const adminKeys = {
   status: ['admin', 'assistant', 'status'] as const,

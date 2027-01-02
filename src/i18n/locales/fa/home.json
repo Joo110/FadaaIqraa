@@ -63,6 +63,38 @@
     "next": "بنر بعدی",
     "pause": "توقف جابه‌جایی خودکار",
     "play": "ادامهٔ جابه‌جایی خودکار",
-    "more": "بیشتر بدانید"
+    "more": "بیشتر بدانید",
+    "choose": "انتخاب بنر"
+  },
+  "sections": {
+    "rank": "شمارهٔ {{formatted}}",
+    "more": "نمایش بخش‌های بیشتر"
+  },
+  "country": {
+    "title": "از {{country}}",
+    "open": "باز کردن صفحهٔ کشور",
+    "empty": "هنوز چیزی از {{country}} منتشر نشده است"
+  },
+  "recommended": {
+    "reasons": {
+      "followedPerson": "از عالمی که دنبال می‌کنید",
+      "followedChannel": "چون {{subject}} را دنبال می‌کنید",
+      "followedChannelPlain": "از شبکه‌ای که دنبال می‌کنید",
+      "series": "از سریالی که تماشا می‌کنید",
+      "interest": "چون {{subject}} را برگزیده‌اید",
+      "interestPlain": "از موضوعی که برگزیده‌اید",
+      "history": "چون {{subject}} را تماشا می‌کنید",
+      "historyPlain": "همانند آنچه تماشا کرده‌اید",
+      "country": "از {{country}}",
+      "countryPlain": "از کشور شما",
+      "popular": "پرطرفدار در فضاء إقرأ"
+    }
+  },
+  "season": {
+    "ramadan": {
+      "title": "رمضان مبارک",
+      "body": "برنامه‌ها و سریال‌های برگزیده برای ماه مبارک.",
+      "open": "صفحهٔ رمضان"
+    }
   }
 }

@@ -14,7 +14,8 @@
       "broadcast": "채널과 콘텐츠",
       "learning": "학습",
       "community": "질문과 답변",
-      "administration": "관리"
+      "administration": "관리",
+      "directory": "국가와 인물"
     },
     "collapseSidebar": "사이드바 접기",
     "expandSidebar": "사이드바 펼치기"
@@ -42,7 +43,16 @@
     "podcasts": "팟캐스트",
     "podcastCategories": "팟캐스트 카테고리",
     "live": "라이브 방송",
-    "assistant": "도우미"
+    "assistant": "도우미",
+    "announcement": "공지 표시줄",
+    "feedback": "방문자 의견",
+    "series": "시리즈",
+    "countries": "국가",
+    "people": "학자와 진행자",
+    "representatives": "대표",
+    "editorial": "편집 검토",
+    "notifications": "알림",
+    "analytics": "보고서"
   },
   "dashboard": {
     "subtitle": "플랫폼 데이터베이스의 실시간 수치.",
@@ -144,7 +154,9 @@
     "linksHint": "채널 페이지에 표시되는 선택 링크입니다.",
     "website": "웹사이트",
     "hidesSubchannels": "메인 채널을 숨기면 하위 채널과 그 콘텐츠도 방문자에게 숨겨집니다.",
-    "subchannels": "하위 채널"
+    "subchannels": "하위 채널",
+    "countryHint": "국가가 지정된 채널은 해당 국가 페이지에 표시됩니다.",
+    "verifiedHint": "채널 이름 옆에 인증 표시를 보여 줍니다."
   },
   "categories": {
     "add": "분류 추가",
@@ -201,7 +213,9 @@
       "media": "미디어",
       "schedule": "일정",
       "rights": "권리와 표시",
-      "seo": "검색 엔진"
+      "seo": "검색 엔진",
+      "people": "인물과 국가",
+      "editorial": "출처와 참고 자료"
     },
     "actions": {
       "submit": "검토 요청",
@@ -211,8 +225,59 @@
       "archive": "보관",
       "restore": "보관함에서 복원",
       "feature": "추천으로 지정",
-      "unfeature": "추천 해제"
-    }
+      "unfeature": "추천 해제",
+      "approve": "승인",
+      "requestChanges": "수정 요청"
+    },
+    "libraryVideo": "동영상 파일",
+    "libraryVideoHint": "이 기기에서 동영상을 업로드하거나 미디어 라이브러리에서 선택하세요. 어떤 연결에서도 잘 재생되도록 여러 크기로 변환됩니다.",
+    "libraryAudio": "오디오 파일",
+    "libraryAudioHint": "이 기기에서 녹음을 업로드하거나 미디어 라이브러리에서 선택하세요.",
+    "externalMedia": "다른 곳에 보관된 미디어 링크",
+    "externalMediaHint": "위에서 파일을 선택하지 않은 경우에만: YouTube 또는 Vimeo 주소, 스트림(.m3u8) 또는 파일 직접 링크.",
+    "episodeOf": "시즌 {{season}} 에피소드 {{episode}} – 시리즈:",
+    "videoProcessing": "동영상 변환 중: {{percent}}%",
+    "videoProcessingNotice": "이 항목의 동영상은 아직 변환 중입니다. 변환이 끝나는 대로 게시할 수 있으며, 이 페이지가 자동으로 확인합니다.",
+    "videoFailedNotice": "이 항목의 동영상 변환에 실패하여 게시할 수 없습니다. 아래 파일 세부 정보를 열어 원인을 확인하고 다시 변환하거나 다른 파일을 선택하세요.",
+    "countryHint": "이 항목이 다루는 국가 또는 출처 국가입니다. 해당 국가 페이지에 표시됩니다.",
+    "submittedBy": "대표 {{name}} 님이 보냈습니다.",
+    "fromRepresentative": "대표 {{name}} 님 제공",
+    "source": "소스",
+    "sourceRepresentatives": "대표가 보낸 항목",
+    "sourceEditors": "편집진이 추가한 항목",
+    "oneRepresentative": "한 대표가 보낸 항목만 표시됩니다.",
+    "showAll": "모두 표시",
+    "review": {
+      "approveTitle": "이 항목 승인",
+      "requestChangesTitle": "수정을 위해 돌려보내기",
+      "note": "메모",
+      "noteOptionalHint": "선택 사항. 항목의 게시 기록에 보관됩니다.",
+      "noteRequiredHint": "무엇을 바꿔야 하는지 적어 주세요. 작성자는 게시 기록에서 이 메모를 읽습니다.",
+      "approvalNeeded": "이 항목을 게시하려면 검토자의 승인이 필요합니다.",
+      "history": "게시 기록",
+      "steps": {
+        "Submitted": "검토 요청됨",
+        "Approved": "승인됨",
+        "ChangesRequested": "수정 요청됨",
+        "Published": "게시됨",
+        "Scheduled": "게시 예약됨",
+        "Unpublished": "게시 취소됨",
+        "Archived": "보관됨",
+        "Restored": "보관함에서 복원됨",
+        "Withdrawn": "검토에서 회수됨"
+      }
+    },
+    "sourceName": "소스",
+    "sourceNameHint": "자료의 출처: 제작자, 발행처 또는 원래 채널.",
+    "sourceUrl": "출처 링크",
+    "contentWarning": "시청자 안내",
+    "contentWarningHint": "항목 위에 표시됩니다. 예를 들어 어린이에게 적합하지 않은 장면이 있을 때 사용합니다.",
+    "references": "종교적 근거",
+    "referencesHint": "항목이 근거로 삼는 구절, 하디스, 서적을 방문자가 읽게 될 그대로 적습니다. 출처에 있는 그대로 정확히 쓰세요.",
+    "surah": "수라",
+    "surahHint": "하나의 수라에 관한 낭송, 타프시르 또는 강의에 사용합니다. 항목은 꾸란 페이지에서 해당 수라 아래에 표시됩니다.",
+    "noSurah": "수라 없음",
+    "featuredOnly": "추천만"
   },
   "media": {
     "subtitle": "플랫폼에 업로드된 이미지입니다. 업로드, 검색, 교체하고 사용하지 않는 이미지를 삭제할 수 있습니다.",
@@ -258,7 +323,8 @@
       "HeroBanner": "메인 배너",
       "Podcast": "팟캐스트",
       "PodcastEpisode": "에피소드",
-      "LiveBroadcast": "생방송"
+      "LiveBroadcast": "생방송",
+      "Series": "시리즈"
     },
     "copyUrl": "주소 복사",
     "copied": "주소를 복사했습니다",
@@ -298,7 +364,17 @@
       "changeFile": "파일 변경",
       "removeFile": "파일 제거",
       "noFile": "선택한 파일이 없습니다",
-      "externalFile": "외부 주소"
+      "externalFile": "외부 주소",
+      "missing": "선택한 파일이 더 이상 미디어 라이브러리에 없습니다. 다른 파일을 선택하세요.",
+      "uploading": "업로드 중: {{percent}}%",
+      "uploadHint": "양식을 계속 작성할 수 있습니다. 관리 화면의 다른 페이지를 열어도 업로드는 계속됩니다.",
+      "emptyAudio": "아직 선택한 녹음이 없습니다. 이 기기에서 업로드하거나 여기에 끌어다 놓으세요.",
+      "emptyVideo": "아직 선택한 동영상이 없습니다. 이 기기에서 업로드하거나 여기에 끌어다 놓으세요.",
+      "emptyReadOnly": "선택한 파일이 없습니다.",
+      "processing": "동영상을 변환하는 중입니다. 항목은 지금 저장할 수 있으며 변환이 끝나면 게시할 수 있습니다.",
+      "failed": "이 동영상의 변환에 실패했습니다:",
+      "uploadOther": "다른 파일 업로드",
+      "details": "파일 정보"
     },
     "crop": {
       "title": "이미지 자르기",
@@ -329,10 +405,75 @@
     "fileDetails": "파일 정보",
     "duration": "재생 시간",
     "fileUploaded": "파일을 업로드했습니다",
-    "fileDeleteInUse": "사용 중인 파일은 삭제할 수 없습니다. 먼저 이 파일을 재생하는 에피소드에서 제거하세요."
+    "fileDeleteInUse": "사용 중인 파일은 삭제할 수 없습니다. 먼저 이 파일을 재생하는 에피소드에서 제거하세요.",
+    "uploads": {
+      "title": "업로드",
+      "titleActive": "업로드 중: {{formatted}}",
+      "waiting": "차례를 기다리는 중",
+      "paused": "{{percent}}%에서 일시 중지됨",
+      "finishing": "파일을 합치는 중…",
+      "done": "업로드됨",
+      "cancelled": "취소됨",
+      "sent": "{{total}} 중 {{sent}}",
+      "speed": "초당 {{speed}}",
+      "remaining": "약 {{time}} 남음",
+      "resumed": "멈춘 곳에서 이어서 진행됨",
+      "pause": "{{name}} 업로드 일시 중지",
+      "resume": "{{name}} 업로드 계속",
+      "retry": "{{name}} 업로드 다시 시도",
+      "cancel": "{{name}} 업로드 취소",
+      "dismiss": "{{name}}을(를) 목록에서 빼기",
+      "progressOf": "{{name}} 업로드 진행 상황",
+      "expand": "업로드 보기",
+      "collapse": "업로드 숨기기",
+      "tooMany": "끝나지 않은 업로드가 너무 많습니다. 그중 하나를 끝내거나 취소한 뒤 다시 시도하세요.",
+      "closed": "이 업로드는 종료되었거나 만료되었습니다. 다시 시작하세요.",
+      "tooLarge": "파일이 서버에서 허용하는 크기보다 큽니다."
+    },
+    "video": {
+      "converting": "동영상 변환 중",
+      "convertingCount": "변환 중인 동영상: {{formatted}}. 준비되면 여기에 자동으로 표시됩니다.",
+      "statusProcessing": "변환 중 {{percent}}%",
+      "statusFailed": "변환 실패",
+      "statusReady": "재생 준비 완료",
+      "statusOriginal": "원본 파일",
+      "conversionHint": "업로드 후 동영상은 최대 {{height}}p까지의 크기로 변환됩니다",
+      "noConversionHint": "동영상은 업로드된 그대로 보관됩니다",
+      "requeued": "동영상이 변환 대기열에 추가되었습니다",
+      "convert": "스트리밍용으로 변환",
+      "convertAgain": "다시 변환",
+      "processing": "변환 중: {{percent}}%",
+      "progressLabel": "변환 진행 상황",
+      "processingHint": "동영상을 여러 크기로 변환하고 있습니다. 이 페이지를 떠나도 작업은 자동으로 계속됩니다.",
+      "failed": "변환에 실패했습니다:",
+      "ready": "다음 크기로 재생할 수 있습니다:",
+      "original": "이 동영상은 업로드된 그대로 보관되며 한 가지 크기로 재생됩니다. 변환하면 느린 연결에서도 잘 재생됩니다.",
+      "originalNoConversion": "이 동영상은 업로드된 그대로 보관됩니다. 이 서버에서는 변환이 꺼져 있습니다.",
+      "poster": "포스터 이미지",
+      "posterHint": "동영상이 시작되기 전에 표시되는 정지 화면입니다. 동영상에서 가져온 장면 중 하나를 선택하세요.",
+      "posterChoose": "정지 화면 {{number}}을(를) 포스터로 사용",
+      "tracks": "자막",
+      "noTracks": "아직 추가된 자막이 없습니다.",
+      "trackKinds": {
+        "Subtitles": "번역",
+        "Captions": "청각 장애인을 위한 자막"
+      },
+      "trackDefault": "기본으로 표시됨",
+      "trackRemove": "자막 삭제: {{name}}",
+      "trackKind": "종류",
+      "trackLabel": "플레이어에 표시할 이름",
+      "trackLabelHint": "비워 두면 언어 이름이 사용됩니다.",
+      "trackDefaultField": "기본으로 표시",
+      "trackUpload": "자막 파일 업로드",
+      "trackFormats": "WebVTT (.vtt) 또는 SubRip (.srt), 최대 {{size}}.",
+      "trackUnreadable": "읽을 수 있는 자막 파일이 아닙니다.",
+      "trackExists": "이 동영상에는 이 언어로 된 같은 종류의 자막이 이미 있습니다. 먼저 삭제하세요.",
+      "trackLimit": "이 동영상은 자막 파일 최대 개수에 도달했습니다.",
+      "trackTooLarge": "자막 파일이 {{size}}보다 큽니다."
+    }
   },
   "home": {
-    "subtitle": "메인 배너와 홈 페이지 섹션의 순서 및 일정.",
+    "subtitle": "메인 배너, 홈 페이지 순서, 그리고 페이지를 채우는 섹션입니다.",
     "banners": {
       "title": "메인 배너",
       "hint": "배너는 여기에 표시된 순서대로 홈 페이지 상단에 나타납니다. 표시 중인 배너가 없으면 기본 머리글이 표시됩니다.",
@@ -346,7 +487,27 @@
       "watchUrl": "“지금 보기” 버튼 링크",
       "moreUrl": "“자세히 보기” 버튼 링크",
       "linkHint": "이 사이트에서 /로 시작하는 경로 또는 https로 시작하는 전체 링크. 버튼을 숨기려면 비워 두세요.",
-      "links": "채널과 버튼"
+      "links": "채널과 버튼",
+      "layout": "레이아웃",
+      "layouts": {
+        "Cinematic": "시네마틱: 이미지가 페이지 상단을 가득 채웁니다",
+        "Split": "클래식: 테두리가 있는 이미지 옆에 텍스트"
+      },
+      "mobileImage": "휴대폰용 이미지",
+      "mobileImageHint": "좁은 화면용 세로 이미지입니다. 없으면 기본 이미지가 사용됩니다.",
+      "previewVideo": "미리보기 동영상 링크",
+      "previewVideoHint": "짧은 무음 클립입니다. 넓은 화면에서만, 배너가 잠시 표시된 뒤에 불러오며 페이지를 열 때는 불러오지 않습니다.",
+      "featured": "배너가 소개하는 대상",
+      "featuredHint": "게시된 항목이나 라이브 방송을 연결하세요. 해당 항목의 정보와 즐겨찾기 및 “나중에 보기” 버튼이 배너에 표시되며, 항목이 공개되지 않은 동안에는 배너가 숨겨집니다.",
+      "featuredNothing": "없음: 자체 링크가 있는 배너",
+      "featuredContent": "콘텐츠 항목",
+      "featuredBroadcast": "라이브 방송",
+      "chosen": "선택한 항목",
+      "choose": "선택",
+      "chooseItem": "“{{title}}” 선택",
+      "clearItem": "선택한 항목 제거",
+      "broadcast": "방송",
+      "itemRequired": "배너가 소개할 항목을 선택하세요."
     },
     "schedule": {
       "title": "일정",
@@ -369,8 +530,6 @@
     "enable": "켜기",
     "disable": "끄기",
     "sections": {
-      "title": "홈 페이지 섹션",
-      "hint": "화살표로 섹션을 정렬하고, 표시하지 않을 섹션은 끄거나 일정을 설정하세요. 표시할 내용이 없는 섹션은 방문자에게 보이지 않습니다.",
       "names": {
         "live": "지금 라이브",
         "stations": "채널",
@@ -381,35 +540,137 @@
       }
     },
     "rows": {
-      "title": "콘텐츠 행",
-      "hint": "콘텐츠 모음 아래에 여기 표시된 순서대로 나타나는 추가 행입니다. 보여 줄 것이 없는 행은 방문자에게 표시되지 않으며, 콘텐츠 모음을 끄면 이 행들도 함께 숨겨집니다.",
-      "add": "행 추가",
-      "edit": "행 편집",
-      "empty": "아직 행이 없습니다",
-      "content": "행의 내용",
-      "selection": "행을 채우는 방법",
+      "content": "섹션 내용",
+      "selection": "섹션을 채우는 방식",
       "selections": {
         "Manual": "직접 선택",
         "Latest": "최신 콘텐츠, 자동",
-        "Popular": "가장 많이 본 콘텐츠, 자동"
+        "Popular": "가장 많이 본 콘텐츠, 자동",
+        "Trending": "인기 급상승: 최근 며칠간 가장 많이 본 콘텐츠",
+        "Featured": "추천 콘텐츠",
+        "LiveNow": "지금 방송 중인 라이브 방송",
+        "UpcomingLive": "예정된 라이브 방송",
+        "LiveReplays": "라이브 방송 다시보기",
+        "Podcasts": "팟캐스트",
+        "PodcastEpisodes": "최신 팟캐스트 에피소드",
+        "Favorites": "개인: 회원의 즐겨찾기",
+        "FollowedChannels": "개인: 회원이 팔로우하는 채널의 새 콘텐츠",
+        "WatchLater": "개인: 회원의 “나중에 보기” 목록",
+        "ContinueWatching": "이어 보기(회원별)",
+        "Series": "시리즈와 프로그램",
+        "Recommended": "회원을 위한 추천",
+        "FromCountry": "방문자의 국가에서"
       },
       "contentType": "콘텐츠 유형",
       "allTypes": "모든 유형",
       "allStations": "모든 채널",
       "itemCount": "항목 수",
-      "itemCountHint": "1부터 50까지. 직접 선택한 행은 항목 중 최대 이 수만큼 표시합니다.",
-      "items": "행의 항목",
+      "itemCountHint": "1~50. 직접 선택한 섹션은 항목을 최대 이 수만큼 표시합니다.",
+      "items": "섹션 항목",
       "itemsHint": "게시된 콘텐츠에서 검색해 표시할 항목을 추가한 다음 화살표로 순서를 정하세요.",
       "search": "게시된 콘텐츠 검색",
       "addShort": "추가",
-      "addItem": "“{{title}}”을(를) 행에 추가",
+      "addItem": "“{{title}}”을(를) 섹션에 추가",
       "added": "추가됨",
-      "removeItem": "“{{title}}”을(를) 행에서 제거",
+      "removeItem": "“{{title}}”을(를) 섹션에서 제거",
       "noItems": "아직 선택한 항목이 없습니다",
       "notPublished": "게시되지 않음: 방문자에게 보이지 않습니다",
       "shownCount": "지금 표시되는 항목: {{formatted}}",
-      "emptyNow": "지금은 보여 줄 것이 없어 방문자에게 이 행이 보이지 않습니다.",
-      "activeHint": "꺼진 행은 일정과 관계없이 방문자에게 표시되지 않습니다."
+      "emptyNow": "지금은 표시할 내용이 없어 방문자에게 이 섹션이 보이지 않습니다.",
+      "activeHint": "꺼진 섹션은 일정과 관계없이 방문자에게 표시되지 않습니다.",
+      "style": "카드 스타일",
+      "styles": {
+        "Standard": "기본 카드",
+        "Cinematic": "넓은 시네마틱 스틸",
+        "Poster": "세로형 포스터",
+        "Featured": "큰 추천 카드",
+        "Ranked": "번호 목록"
+      },
+      "filters": "목록 좁히기",
+      "allCategories": "모든 분류",
+      "contentLanguage": "콘텐츠 언어",
+      "allLanguages": "모든 언어",
+      "age": "시청 연령",
+      "anyAge": "전체",
+      "children": "모든 연령의 어린이",
+      "rights": "권리",
+      "anyRights": "전체",
+      "minDuration": "최소 길이(분)",
+      "maxDuration": "최대 길이(분)",
+      "durationOrder": "최대 길이는 최소 길이보다 짧을 수 없습니다.",
+      "periodDays": "집계 기간(일)",
+      "periodHint": "최근 며칠간의 조회수로 순서가 정해집니다. 1~90.",
+      "podcastCategory": "팟캐스트 및 방송 분류",
+      "personalHint": "이 섹션은 로그인한 각 회원의 목록으로 채워지며 방문자에게는 표시되지 않습니다.",
+      "sectionTitle": "섹션"
+    },
+    "audience": {
+      "title": "표시 대상",
+      "languages": "인터페이스 언어",
+      "languagesHint": "모든 언어에서 표시하려면 아무것도 선택하지 마세요."
+    },
+    "layout": {
+      "title": "홈 페이지 순서",
+      "hint": "블록과 섹션이 방문자에게 보이는 순서대로 나열됩니다. 줄을 끌거나 화살표를 사용해 옮기세요. 표시할 내용이 없는 섹션은 자동으로 페이지에서 빠지며, 바로 위 목록과 같은 내용의 자동 목록도 마찬가지입니다.",
+      "block": "기본 제공 블록",
+      "drag": "끌어서 “{{name}}” 이동",
+      "addSection": "섹션 추가",
+      "editSection": "섹션 편집",
+      "addRecommended": "권장 섹션 추가",
+      "recommendedHint": "대부분의 방문자가 기대하는 섹션(추천, 인기 급상승, 최근 추가, 라이브, 팟캐스트, 개인 섹션)을 다른 모든 것 위에 추가합니다. 이미 있는 섹션은 건너뜁니다.",
+      "recommendedAdded": "추가된 섹션: {{formatted}}",
+      "recommendedNone": "권장 섹션이 모두 이미 페이지에 있습니다",
+      "settings": "페이지 설정",
+      "maxSections": "표시할 최대 섹션 수",
+      "maxSectionsHint": "1~40. 이 수를 넘는 섹션은 표시되지 않으며, 기본 제공 블록과 개인 섹션은 세지 않습니다.",
+      "autoFeatured": "표시되는 배너가 없을 때 페이지 상단을 추천 콘텐츠로 채우기",
+      "autoFeaturedHint": "이미지가 있는 추천 항목이 시네마틱 배너로 표시됩니다. 기본 화면을 유지하려면 끄세요.",
+      "empty": "아직 섹션이 없습니다"
+    },
+    "templates": {
+      "title": "섹션 선택",
+      "hint": "템플릿에는 규칙, 카드 스타일, 모든 언어의 제목이 포함되어 있습니다. 나중에 모두 변경할 수 있습니다.",
+      "custom": "빈 섹션으로 시작",
+      "add": "추가",
+      "added": "페이지에 있음",
+      "recommended": "권장",
+      "needs": {
+        "category": "분류를 선택하세요",
+        "station": "채널을 선택하세요",
+        "language": "언어를 선택하세요",
+        "items": "추가한 뒤에 항목을 선택합니다."
+      },
+      "groups": {
+        "discovery": "탐색",
+        "library": "콘텐츠 유형별",
+        "documentary": "다큐멘터리",
+        "audience": "시청자층",
+        "seasonal": "시즌 및 기념 행사",
+        "live": "생방송",
+        "personal": "개인",
+        "custom": "내 데이터에서"
+      }
+    },
+    "pages": {
+      "label": "페이지",
+      "names": {
+        "home": "홈 페이지",
+        "quran": "꾸란",
+        "knowledge": "이슬람 지식",
+        "hajj": "핫즈와 움라",
+        "family": "어린이와 가족",
+        "ramadan": "라마단"
+      }
+    },
+    "hub": {
+      "title": "페이지 섹션",
+      "hint": "테마 페이지는 홈 페이지처럼 섹션으로 구성됩니다. 섹션 중 하나에 콘텐츠가 생기면 바로 메뉴에 표시됩니다.",
+      "ramadanHint": "라마단 페이지와 그 섹션은 설정에서 라마단 시즌이 켜져 있는 동안에만 표시됩니다. 시즌 동안에는 해당 섹션이 홈 페이지 맨 앞에도 표시됩니다.",
+      "quranHint": "꾸란 페이지에는 게시된 항목에 지정된 수라와 목록에 있는 낭송가도 표시됩니다.",
+      "open": "페이지 열기",
+      "empty": "이 페이지에는 아직 섹션이 없습니다",
+      "emptyHint": "페이지가 사이트에 표시되도록 섹션을 추가하세요.",
+      "seasonSettings": "시즌 설정"
     }
   },
   "academies": {
@@ -419,7 +680,8 @@
     "courseCount": "강좌 수",
     "openCourses": "아카데미 강좌",
     "presentation": "표시",
-    "visibleHint": "숨긴 아카데미는 공개 사이트에 표시되지 않습니다."
+    "visibleHint": "숨긴 아카데미는 공개 사이트에 표시되지 않습니다.",
+    "countryHint": "국가가 지정된 아카데미는 해당 국가 페이지에 표시됩니다."
   },
   "courses": {
     "subtitle": "강좌와 그 단원, 수업, 게시를 관리합니다.",
@@ -545,7 +807,9 @@
       "ContentManager": "콘텐츠 관리자",
       "AcademyManager": "아카데미 관리자",
       "Specialist": "전문가",
-      "Member": "회원"
+      "Member": "회원",
+      "Representative": "대표",
+      "Reviewer": "검토자"
     },
     "groups": {
       "Dashboard": "대시보드",
@@ -563,7 +827,12 @@
       "Media": "미디어 라이브러리",
       "Podcasts": "팟캐스트",
       "Live": "라이브 방송",
-      "Assistant": "도우미"
+      "Assistant": "도우미",
+      "Feedback": "의견",
+      "Countries": "국가",
+      "People": "학자와 진행자",
+      "Representatives": "대표",
+      "Notifications": "알림"
     },
     "permissionNames": {
       "dashboard_view": "대시보드 수치 조회",
@@ -602,7 +871,19 @@
       "live_broadcast": "스튜디오에서 방송 시작 및 종료",
       "live_moderate": "생방송 댓글 관리: 삭제, 고정, 사용자 제한, 댓글 켜기 또는 끄기",
       "assistant_view": "도우미의 설정, 출처 및 사용 현황 보기",
-      "assistant_manage": "도우미 관리: 설정, 승인된 출처 및 색인"
+      "assistant_manage": "도우미 관리: 설정, 승인된 출처 및 색인",
+      "feedback_view": "방문자가 보낸 의견 읽기",
+      "feedback_manage": "의견을 검토됨으로 표시, 보관 및 삭제",
+      "countries_view": "숨긴 국가를 포함한 모든 국가 보기",
+      "countries_manage": "국가 페이지 편집: 이름, 표지, 소개, 공지, 표시 여부",
+      "people_view": "모든 상태의 학자와 진행자 보기",
+      "people_manage": "학자와 진행자의 프로필 추가, 편집, 게시, 삭제",
+      "people_verify": "학자 또는 진행자를 인증됨으로 표시",
+      "representatives_view": "대표 지원서와 프로필 읽기",
+      "representatives_manage": "지원서 결정, 대표 프로필 편집, 국가 배정, 정지",
+      "representatives_submit": "배정된 국가 범위 안에서 콘텐츠를 검토 요청",
+      "content_review": "게시 전에 콘텐츠를 승인하거나 수정을 위해 돌려보내기",
+      "notifications_send": "모든 회원에게 공지 보내기"
     }
   },
   "settings": {
@@ -618,7 +899,10 @@
       "homepage": "홈 화면",
       "live": "생방송 댓글",
       "prayer": "예배 시간",
-      "assistant": "도우미"
+      "assistant": "도우미",
+      "player": "동영상 플레이어",
+      "editorial": "편집 작업 흐름",
+      "season": "시즌"
     },
     "labels": {
       "platform_website": "공개 웹사이트 주소",
@@ -654,7 +938,14 @@
       "assistant_enabled": "도우미가 방문자에게 답변",
       "assistant_instructions": "도우미가 따르는 추가 지침",
       "assistant_dailyLimitMember": "회원이 하루에 할 수 있는 질문 수",
-      "assistant_dailyLimitGuest": "방문자가 하루에 할 수 있는 질문 수(0이면 방문자는 도우미를 사용할 수 없음)"
+      "assistant_dailyLimitGuest": "방문자가 하루에 할 수 있는 질문 수(0이면 방문자는 도우미를 사용할 수 없음)",
+      "homepage_maxSections": "홈 페이지에 표시할 최대 섹션 수",
+      "homepage_autoFeaturedHero": "표시되는 배너가 없을 때 페이지 상단을 추천 콘텐츠로 채우기",
+      "player_autoplayNext": "에피소드가 끝나면 다음 에피소드를 자동으로 시작",
+      "editorial_requireApproval": "게시 전에 검토자의 승인 필수",
+      "season_ramadan_enabled": "라마단 시즌이 켜져 있습니다",
+      "season_ramadan_startsAt": "라마단 시즌 시작일",
+      "season_ramadan_endsAt": "라마단 시즌 종료일"
     },
     "localized": {
       "title": "다른 언어의 텍스트",
@@ -662,6 +953,13 @@
       "text": "텍스트",
       "add": "추가",
       "allAdded": "이 텍스트는 활성화된 모든 언어에 이미 있습니다."
+    },
+    "dateError": "날짜를 입력하세요.",
+    "maintenance": {
+      "title": "유지 관리",
+      "searchHint": "검색 색인은 관리 화면에서 이루어진 모든 변경을 따라갑니다. 데이터베이스에서 데이터를 직접 변경한 뒤에만 다시 만드세요.",
+      "rebuild": "검색 색인 다시 만들기",
+      "rebuilt": "검색 색인을 다시 만들었습니다. 항목 수: {{formatted}}"
     }
   },
   "languages": {
@@ -714,7 +1012,8 @@
       "publishAt": "게시 시각",
       "scheduleHint": "에피소드는 이 시각에 사이트에 자동으로 표시됩니다.",
       "scheduleFuture": "미래의 시각을 선택하세요"
-    }
+    },
+    "peopleHint": "프로필이 있는 진행자입니다. 첫 번째 사람이 먼저 표시됩니다."
   },
   "live": {
     "subtitle": "스튜디오 카메라 또는 외부 스트림을 통한 라이브 방송: 예약, 사이트 표시, 녹화, 녹화본의 에피소드 전환을 관리합니다.",
@@ -910,5 +1209,447 @@
     "outputTokens": "받은 토큰",
     "noUsage": "이 기간에는 질문이 없습니다",
     "usageHint": "여기에는 숫자만 보관됩니다. 질문 내용은 본인만 볼 수 있습니다."
+  },
+  "announcement": {
+    "subtitle": "사이트 기본 메뉴 위에 모든 언어로 표시되는 한 줄입니다.",
+    "text": "공지 문구",
+    "textTitle": "텍스트",
+    "appearance": "표시줄에 표시할 내용",
+    "showBadge": "“베타” 표시 보이기",
+    "showFeedback": "의견 버튼 보이기",
+    "dismissible": "방문자가 공지를 닫을 수 있음",
+    "dismissibleHint": "공지를 닫은 방문자에게는 아래에서 다시 표시하도록 요청하기 전까지 보이지 않습니다.",
+    "active": "공지 표시",
+    "activeHint": "꺼진 공지는 일정과 관계없이 표시되지 않습니다.",
+    "showAgain": "닫은 방문자에게 다시 표시",
+    "showAgainHint": "문구가 바뀌어 모두가 읽어야 할 때 선택하세요.",
+    "preview": "표시 모습",
+    "state": "상태",
+    "textHint": "짧은 한 문장이 가장 잘 읽힙니다. 두 줄을 넘는 문구는 잘리며, 누르면 전체가 표시됩니다."
+  },
+  "feedback": {
+    "subtitle": "방문자와 회원이 의견 버튼으로 작성한 내용입니다.",
+    "message": "메시지",
+    "from": "보낸 사람",
+    "visitor": "방문자",
+    "page": "페이지",
+    "received": "접수 시각",
+    "statuses": {
+      "New": "새로 추가",
+      "Reviewed": "검토됨",
+      "Archived": "보관됨"
+    },
+    "markReviewed": "검토됨으로 표시",
+    "markNew": "새 의견으로 표시",
+    "archive": "보관",
+    "search": "메시지와 주소에서 검색",
+    "empty": "아직 의견이 없습니다",
+    "counts": "새 의견: {{new}} · 검토됨: {{reviewed}} · 보관됨: {{archived}}"
+  },
+  "series": {
+    "subtitle": "시리즈, 여러 편으로 된 다큐멘터리, 프로그램: 각 시즌과 시즌별 에피소드.",
+    "add": "시리즈 추가",
+    "addSubtitle": "먼저 시리즈를 설명하세요. 저장한 뒤 시즌과 에피소드를 추가합니다.",
+    "edit": "시리즈 편집",
+    "backToList": "시리즈 목록으로 돌아가기",
+    "backToSeries": "시리즈 목록으로 돌아가기",
+    "empty": "아직 시리즈가 없습니다",
+    "emptyHint": "첫 시리즈를 추가한 다음 에피소드를 시즌에 배치하세요.",
+    "deleteBody": "시리즈 “{{name}}”을(를) 삭제할까요? 에피소드는 시리즈 없이 콘텐츠 라이브러리에 남습니다.",
+    "draftNotice": "새 시리즈는 초안으로 저장됩니다. 게시한 뒤에 방문자에게 보입니다.",
+    "kind": "종류",
+    "types": {
+      "Series": "시리즈",
+      "Documentary": "다큐멘터리 시리즈",
+      "Program": "프로그램"
+    },
+    "releaseYear": "공개 연도",
+    "yearRange": "{{from}}에서 {{to}} 사이의 연도를 입력하세요.",
+    "sections": {
+      "basics": "시리즈",
+      "pictures": "이미지와 예고편",
+      "presentation": "표시 방식"
+    },
+    "poster": "세로 포스터",
+    "posterHint": "카드와 제목 옆에 표시됩니다. 가로 2, 세로 3 비율이 가장 잘 맞습니다.",
+    "backdrop": "넓은 배경 이미지",
+    "backdropHint": "시리즈 페이지 상단을 채웁니다. 글자가 없는 넓은 이미지가 가장 잘 맞습니다.",
+    "trailer": "예고편",
+    "trailerHint": "시리즈를 소개하는 짧은 동영상 링크: YouTube, Vimeo, 스트림 또는 파일.",
+    "featuredHint": "추천 시리즈는 홈 페이지의 시리즈 목록 섹션에서 먼저 표시됩니다.",
+    "seasons": {
+      "heading": "시즌",
+      "hint": "에피소드는 콘텐츠 라이브러리의 항목입니다. 여기서 시즌과 순서를 지정하며, 에피소드 게시는 해당 페이지에서 합니다.",
+      "none": "이 시리즈에는 아직 시즌이 없습니다. 에피소드를 넣으려면 시즌을 추가하세요.",
+      "add": "시즌 추가",
+      "edit": "시즌 편집",
+      "editNamed": "시즌 {{number}} 편집",
+      "removeNamed": "시즌 {{number}} 삭제",
+      "removeBody": "시즌 {{number}}을(를) 삭제할까요? 에피소드가 없는 시즌만 삭제할 수 있습니다.",
+      "name": "시즌 {{number}}",
+      "number": "시즌 번호",
+      "numberInvalid": "1에서 {{max}} 사이의 정수를 입력하세요.",
+      "numberTaken": "이 시리즈에는 이 번호의 시즌이 이미 있습니다.",
+      "title": "시즌 이름",
+      "titleHint": "선택 사항, 예: “메카 시대”."
+    },
+    "episodes": {
+      "heading": "에피소드",
+      "count": "에피소드: {{formatted}}",
+      "publishedOf": "{{total}}개 중 {{published}}개 게시됨",
+      "empty": "이 시즌에는 아직 에피소드가 없습니다.",
+      "addExisting": "콘텐츠 라이브러리에서 추가",
+      "addNew": "새 에피소드 만들기",
+      "pickTitle": "콘텐츠 라이브러리에서 에피소드 추가",
+      "addThis": "에피소드로 추가",
+      "alreadyHere": "이미 이 시리즈의 에피소드입니다",
+      "inOther": "다른 시리즈의 에피소드:",
+      "moveUp": "“{{name}}”을(를) 한 칸 앞으로 이동",
+      "moveDown": "“{{name}}”을(를) 한 칸 뒤로 이동",
+      "moveTo": "“{{name}}”의 시즌",
+      "remove": "“{{name}}”을(를) 시리즈에서 빼기",
+      "videoProcessing": "동영상 변환 중",
+      "newNotice": "저장하면 이 항목은 다음 시리즈의 시즌 {{number}} 마지막 에피소드가 됩니다:",
+      "pickDone": "완료되었습니다"
+    }
+  },
+  "countries": {
+    "subtitle": "모든 국가는 사이트에 페이지가 있습니다. 표시할 국가와 추천할 국가를 고르고 페이지 내용을 작성하세요.",
+    "add": "지역 추가",
+    "edit": "국가 편집",
+    "searchLabel": "이름 또는 코드로 검색",
+    "continent": "대륙",
+    "usage": "사용 중인 곳",
+    "unused": "아직 없습니다",
+    "counts": {
+      "content": "항목: {{formatted}}",
+      "channels": "채널: {{formatted}}",
+      "people": "프로필: {{formatted}}",
+      "representatives": "대표: {{formatted}}"
+    },
+    "featuredOnly": "추천만",
+    "feature": "추천으로 지정",
+    "unfeature": "추천 해제",
+    "openPage": "국가 페이지 열기",
+    "code": "국가 코드",
+    "codeHint": "ISO 3166-1과 같은 라틴 문자 두 글자입니다. 나중에 변경할 수 없습니다.",
+    "codeFixed": "코드는 변경할 수 없습니다. 콘텐츠와 프로필이 이 코드를 참조합니다.",
+    "slugHint": "페이지 주소의 끝부분입니다. 비워 두면 영어 이름으로 만들어집니다.",
+    "intro": "소개",
+    "announcement": "공지",
+    "introAr": "아랍어 소개",
+    "announcementAr": "아랍어 공지",
+    "announcementHint": "국가 페이지 상단에 표시되는 짧은 공지입니다. 알릴 내용이 없으면 비워 두세요.",
+    "translationsHint": "다른 언어로 된 이름, 소개, 공지입니다. 영어 이름은 필수입니다. 자체 이름이 없는 언어에서는 방문자의 브라우저가 알고 있는 국가 이름이 표시됩니다.",
+    "englishNameRequired": "영어 탭에 국가의 영어 이름을 입력하세요.",
+    "visibleHint": "숨긴 국가는 페이지가 없으며 어떤 목록에도 나오지 않습니다.",
+    "featuredHint": "추천 국가는 먼저 표시되며 표지 이미지와 함께 나옵니다.",
+    "orderHint": "추천 국가 중에서는 작은 숫자가 먼저 표시됩니다.",
+    "inUseNotice": "콘텐츠, 채널, 프로필 또는 대표가 이 국가를 참조하므로 숨길 수는 있지만 삭제할 수는 없습니다.",
+    "sections": {
+      "identity": "기본 정보",
+      "page": "페이지",
+      "publishing": "표시"
+    }
+  },
+  "people": {
+    "subtitle": "콘텐츠에 이름이 표시되는 학자, 낭송가, 교사, 진행자, 게스트입니다. 인증 배지를 누가 받을지는 운영진만 결정합니다.",
+    "add": "프로필 추가",
+    "edit": "프로필 편집",
+    "searchLabel": "이름 또는 전문 분야로 검색",
+    "kind": "종류",
+    "published": "게시됨",
+    "unpublished": "게시되지 않음",
+    "publishedHint": "게시되지 않은 프로필은 관리 화면에 보관되며 사이트에는 표시되지 않습니다.",
+    "featuredHint": "추천 프로필은 목록에서 먼저 표시됩니다.",
+    "verification": "인증",
+    "notVerified": "인증되지 않음",
+    "verify": "인증하기",
+    "unverify": "인증 해제",
+    "verifyConfirm": "“{{name}}”을(를) 인증됨으로 표시할까요? 배지는 운영진이 본인임을 확인했다는 것을 방문자에게 알립니다.",
+    "unverifyConfirm": "“{{name}}”의 인증 배지를 제거할까요?",
+    "verifyHint": "인증은 별도의 결정입니다. 프로필을 저장해도 인증되지 않습니다. 행에 있는 배지 작업을 사용하세요.",
+    "verifyRestricted": "인증 권한이 있는 관리자만 인증 배지를 부여하거나 제거할 수 있습니다.",
+    "verificationNotice": "인증 배지는 여기에서 설정하지 않습니다. 권한이 있는 관리자가 목록에서 부여합니다.",
+    "openProfile": "공개 프로필 열기",
+    "contentCount": "항목",
+    "followerCount": "팔로워",
+    "bioAr": "아랍어 약력",
+    "languages": "구사 언어",
+    "photo": "사진",
+    "slugHint": "프로필 주소의 끝부분입니다. 비워 두면 이름으로 만들어집니다.",
+    "sections": {
+      "identity": "프로필",
+      "publishing": "표시"
+    },
+    "picker": {
+      "search": "이름을 입력해 프로필을 추가하세요",
+      "full": "프로필은 {{max}}개까지만 지정할 수 있습니다",
+      "failed": "검색하지 못했습니다. 다시 시도하세요.",
+      "none": "일치하는 프로필이 없습니다. 먼저 “학자와 진행자”에서 추가하세요.",
+      "results": "일치하는 프로필",
+      "legend": "학자와 진행자",
+      "hint": "이 항목에 출연하는 사람들입니다. 첫 번째 사람이 먼저 표시됩니다."
+    }
+  },
+  "representatives": {
+    "subtitle": "Fadaa Iqraa 대표 지원서와 대표 목록입니다. 대표는 담당 국가에 대해서만 글을 쓰며, 게시는 운영진이 맡습니다.",
+    "tabs": {
+      "applications": "지원서",
+      "representatives": "대표"
+    },
+    "reviewQueue": "검토 대기 중인 제출물",
+    "appoint": "대표 임명",
+    "edit": "대표 편집",
+    "applicant": "지원자",
+    "representative": "대표",
+    "submittedOn": "보낸 날짜",
+    "searchApplications": "이름, 이메일 또는 도시로 검색",
+    "searchRepresentatives": "이름, 이메일 또는 역할로 검색",
+    "noApplications": "아직 지원서가 없습니다",
+    "noRepresentatives": "아직 대표가 없습니다",
+    "reviewApplication": "지원서 검토",
+    "applicationStatus": {
+      "Pending": "대기 중",
+      "UnderReview": "검토 진행 중",
+      "Approved": "승인됨",
+      "Rejected": "반려됨",
+      "Suspended": "정지됨"
+    },
+    "status": {
+      "Active": "활성",
+      "Suspended": "정지됨"
+    },
+    "submissions": "제출물",
+    "pendingCount": "검토 중: {{formatted}}",
+    "publishedCount": "게시됨: {{formatted}}",
+    "alsoCovers": "추가 담당 국가",
+    "countryCount": "국가: {{formatted}}",
+    "openProfile": "공개 프로필 열기",
+    "openSubmissions": "이 대표가 보낸 제출물 열기",
+    "suspend": "정지",
+    "reinstate": "복귀",
+    "remove": "대표에서 제외",
+    "suspendConfirm": "“{{name}}”을(를) 정지할까요? 공개 프로필이 숨겨지고, 복귀할 때까지 계정에서 콘텐츠를 보낼 수 없습니다.",
+    "reinstateConfirm": "“{{name}}”을(를) 복귀시킬까요? 공개 프로필이 다시 표시되고 계정에서 콘텐츠를 보낼 수 있습니다.",
+    "removeConfirm": "“{{name}}”을(를) 대표에서 제외할까요? 계정의 회원 자격은 유지되며 이미 게시된 내용은 그대로 게시됩니다.",
+    "application": {
+      "title": "{{name}} 님의 지원서",
+      "submittedAt": "{{date}}에 보냄",
+      "privacy": "이 정보는 비공개입니다. 공개 페이지에는 전혀 표시되지 않으며, 공개 프로필은 승인 후 따로 작성됩니다.",
+      "account": "계정",
+      "accountEmail": "계정 이메일",
+      "contactEmail": "연락용 이메일",
+      "motivation": "Fadaa Iqraa를 대표하려는 이유",
+      "background": "경력",
+      "experience": "관련 경험",
+      "contribution": "제안하는 기여",
+      "documents": "증빙 자료",
+      "reviewNote": "검토자 메모",
+      "reviewedAt": "결정일",
+      "startReview": "검토 시작",
+      "approve": "승인…",
+      "reject": "거절…",
+      "approveTitle": "지원서 승인",
+      "approveHint": "승인하면 대표 프로필이 만들어지고 계정에 제한된 대표 역할이 부여됩니다. 아래 국가에 대한 콘텐츠를 보낼 수 있으며 관리 화면에서 그 밖의 작업은 할 수 없습니다.",
+      "rejectTitle": "지원서 거절",
+      "note": "내부 메모",
+      "noteHint": "운영진을 위해 지원서와 함께 보관됩니다. 지원자에게는 보이지 않습니다.",
+      "confirmApprove": "승인 후 임명",
+      "confirmReject": "지원서 거절"
+    },
+    "sections": {
+      "account": "계정",
+      "profile": "공개 프로필",
+      "publishing": "연락처 및 표시"
+    },
+    "form": {
+      "userEmail": "회원 계정의 이메일",
+      "userEmailHint": "회원은 이미 플랫폼에 계정이 있어야 합니다.",
+      "roleNotice": "계정에 제한된 대표 역할이 부여됩니다. 관리자 권한은 부여되지 않습니다.",
+      "displayName": "공개 이름",
+      "roleTitle": "역할 또는 직함",
+      "roleTitleHint": "예: Fadaa Iqraa 인도네시아 대표.",
+      "homeCountry": "본국",
+      "countries": "담당 국가",
+      "countriesHint": "대표는 이 국가들에 대해서만 콘텐츠를 보낼 수 있습니다. 본국은 항상 포함됩니다.",
+      "addCountry": "국가 추가…",
+      "slugHint": "프로필 주소의 끝부분입니다. 비워 두면 공개 이름으로 만들어집니다.",
+      "bio": "약력",
+      "expertise": "전문 분야",
+      "responsibilities": "담당 업무",
+      "languages": "구사 언어",
+      "photo": "사진",
+      "publicContact": "공개 연락처",
+      "publicContactHint": "일반에 공개할 이메일 주소 또는 링크입니다. 지원서의 개인 정보는 절대 입력하지 마세요.",
+      "showContact": "공개 프로필에 연락처 표시",
+      "showContactHint": "대표의 동의가 있을 때만.",
+      "contactHidden": "연락처는 운영진을 위해 보관되며 공개 프로필에는 표시되지 않습니다.",
+      "verifiedHint": "대표 이름 옆에 인증 표시를 보여 줍니다."
+    }
+  },
+  "notifications": {
+    "title": "알림",
+    "subtitle": "모든 회원에게 공지를 보내고 알림이 전달되고 있는지 확인하세요.",
+    "delivery": "전달",
+    "workerOffWarning": "이 설치 환경에서는 백그라운드 처리가 꺼져 있어 알림이 대기열에 쌓이기만 하고 전달되지 않습니다. 서버의 Jobs:Enabled 설정을 켜세요.",
+    "worker": "백그라운드 처리",
+    "workerOn": "실행 중",
+    "workerOff": "꺼짐",
+    "email": "이메일",
+    "emailOn": "설정됨",
+    "emailOff": "구성되지 않음: 알림이 사이트 안에만 표시됩니다",
+    "sentLastDay": "최근 24시간의 알림",
+    "waiting": "대기 중인 전달",
+    "failed": "실패한 전달",
+    "announce": "공지 보내기",
+    "announceHint": "공지는 공지를 끄지 않은 모든 활성 회원의 알림 센터에 전달됩니다. 보낸 뒤에는 취소할 수 없습니다.",
+    "announcementTitle": "제목",
+    "announcementBody": "텍스트",
+    "announcementLink": "링크",
+    "announcementLinkHint": "선택 사항. 슬래시로 시작하는 이 사이트의 페이지(예: /live).",
+    "linkInvalid": "슬래시로 시작하는 이 사이트의 페이지를 입력하세요.",
+    "send": "모든 회원에게 보내기",
+    "queued": "공지를 보내는 중입니다. 받을 회원 수: {{formatted}}",
+    "history": "최근 공지",
+    "historyEmpty": "아직 보낸 공지가 없습니다",
+    "sentAt": "보냄",
+    "recipients": "받는 사람",
+    "jobStatus": {
+      "Queued": "대기 중",
+      "Running": "전달 중",
+      "Succeeded": "전달됨",
+      "Failed": "실패"
+    }
+  },
+  "editorial": {
+    "subtitle": "검토를 기다리는 항목, 승인되었지만 아직 게시되지 않은 항목, 추천 항목.",
+    "summary": "편집 개요",
+    "counts": {
+      "inReview": "검토 대기 중",
+      "approved": "승인됨, 아직 게시되지 않음",
+      "scheduled": "예약됨",
+      "drafts": "초안",
+      "featured": "추천"
+    },
+    "approvalOn": "항목을 게시하기 전에 검토자의 승인이 필요합니다.",
+    "approvalOff": "항목을 게시하기 전에 검토자의 승인이 필요하지 않습니다.",
+    "changeSetting": "이 설정 변경",
+    "queue": "검토 대기 중",
+    "queueEmpty": "검토를 기다리는 항목이 없습니다",
+    "approvedQueue": "승인되어 게시 대기 중",
+    "approvedEmpty": "승인되어 게시를 기다리는 항목이 없습니다"
+  },
+  "analytics": {
+    "subtitle": "선택한 기간에 대해 플랫폼에 저장된 데이터로 집계한 수치입니다.",
+    "period": {
+      "label": "기간",
+      "week": "최근 7일",
+      "month": "최근 30일",
+      "quarter": "최근 90일",
+      "year": "최근 365일",
+      "custom": "날짜 선택",
+      "from": "보낸 사람",
+      "to": "종료일",
+      "apply": "표시",
+      "reversed": "기간이 시작되기도 전에 끝납니다.",
+      "tooLong": "기간은 최대 366일까지입니다.",
+      "shown": "{{from}}부터 {{to}}까지"
+    },
+    "members": {
+      "title": "회원",
+      "active": "기간 중 활동한 회원",
+      "new": "기간 중 가입한 회원"
+    },
+    "views": {
+      "title": "기간 중 조회수",
+      "allTime": "지금까지 집계된 전체 조회수"
+    },
+    "watch": {
+      "title": "기간 중 시청 시간",
+      "hint": "플랫폼 자체 동영상 플레이어로 집계합니다. 오디오, 다른 사이트에서 삽입된 동영상, 팟캐스트, 생방송은 포함되지 않습니다."
+    },
+    "library": {
+      "title": "게시된 동영상",
+      "documentaries": "다큐멘터리",
+      "series": "시리즈",
+      "channels": "채널",
+      "podcasts": "팟캐스트"
+    },
+    "live": {
+      "title": "지금 생방송 시청 중",
+      "onAir": "방송 중인 생방송"
+    },
+    "charts": {
+      "views": "일별 조회수",
+      "registrations": "일별 신규 회원",
+      "summary": "총 {{total}}. 가장 많은 날: {{day}}에 {{peak}}.",
+      "none": "이 기간에 집계된 것이 없습니다.",
+      "table": "수치를 표로 보기",
+      "day": "날짜",
+      "count": "건수"
+    },
+    "top": {
+      "content": "기간 중 가장 많이 본 콘텐츠",
+      "contentEmpty": "이 기간에 조회된 것이 없습니다.",
+      "channels": "팔로워가 가장 많은 채널",
+      "channelsEmpty": "아직 팔로워나 조회수가 있는 채널이 없습니다."
+    },
+    "columns": {
+      "views": "조회수",
+      "watchTime": "시청 시간",
+      "followers": "팔로워",
+      "items": "게시된 항목",
+      "members": "회원",
+      "country": "국가",
+      "language": "언어"
+    },
+    "countries": {
+      "title": "가장 활발한 국가",
+      "hint": "항목이 다루는 국가와 회원이 프로필에서 선택한 국가를 기준으로 합니다.",
+      "empty": "아직 국가와 연결된 항목이나 회원이 없습니다."
+    },
+    "languages": {
+      "title": "언어",
+      "hint": "항목의 언어와 회원이 선택한 언어를 기준으로 합니다.",
+      "empty": "아직 게시된 것이 없습니다."
+    },
+    "media": {
+      "title": "업로드 및 처리",
+      "ready": "준비된 동영상",
+      "processing": "처리 중",
+      "failed": "처리 실패",
+      "openUploads": "진행 중인 업로드",
+      "waitingJobs": "대기 중인 작업",
+      "failedJobs": "실패한 작업",
+      "empty": "아직 업로드된 동영상이 없습니다."
+    },
+    "applications": {
+      "title": "대표 지원서",
+      "new": "기간 중 접수됨",
+      "empty": "아직 접수된 지원서가 없습니다."
+    }
+  },
+  "errorCodes": {
+    "episode_in_other_series": "이 항목은 이미 다른 시리즈에 속해 있습니다. 먼저 그 시리즈에서 제거하세요.",
+    "first_part_required": "파일의 첫 부분이 다른 부분보다 먼저 도착해야 합니다. 업로드를 다시 시작하세요.",
+    "live_camera_status": "카메라 방송은 스튜디오에서 시작하고 중지합니다.",
+    "live_external_source": "이 방송은 외부 스트림을 보여 주고 있습니다. 먼저 소스를 카메라로 전환하세요.",
+    "live_no_recording": "이 방송에는 완료된 녹화본이 없습니다.",
+    "live_not_on_air": "이 방송은 지금 방송 중이 아닙니다.",
+    "live_restart_required": "서버에 이 세션이 더 이상 없습니다. 스트림을 다시 시작하세요.",
+    "live_session_replaced": "방송이 다른 창이나 기기에서 계속되고 있습니다.",
+    "live_source_on_air": "이 방송은 지금 방송 중입니다. 소스를 바꾸려면 소스 전환을 사용하세요.",
+    "media_not_replaceable": "오디오 및 동영상 파일은 교체할 수 없습니다. 새 파일을 업로드한 뒤 대신 선택하세요.",
+    "media_not_video": "동영상만 스트리밍용으로 준비할 수 있습니다.",
+    "processing_disabled": "이 서버에서는 동영상 변환이 꺼져 있습니다.",
+    "processing_running": "이 동영상은 이미 준비 중입니다.",
+    "season_not_empty": "이 시즌에 아직 에피소드가 있습니다. 먼저 옮기거나 제거하세요.",
+    "too_many_tracks": "이 동영상은 넣을 수 있는 자막 파일 수에 도달했습니다.",
+    "too_many_uploads": "열려 있는 업로드가 너무 많습니다. 먼저 하나를 완료하거나 취소하세요.",
+    "track_exists": "이 동영상에는 이 언어로 된 같은 종류의 텍스트가 이미 있습니다. 먼저 제거하세요.",
+    "upload_busy": "파일을 합치는 중입니다. 잠시 후 다시 시도하세요.",
+    "upload_closed": "이 업로드는 더 이상 열려 있지 않습니다. 다시 시작하세요.",
+    "upload_not_assembled": "파일을 합치지 못했습니다. 업로드를 다시 완료해 보세요."
   }
 }

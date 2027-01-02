@@ -1,0 +1,121 @@
+{
+  "library": {
+    "title": "La mia libreria",
+    "subtitle": "Tutto ciò che hai salvato, segui e hai iniziato, in un unico posto.",
+    "shelvesLabel": "Che cosa contiene la mia libreria",
+    "shelves": {
+      "inProgress": "In corso",
+      "watchLater": "Guarda più tardi",
+      "favorites": "Preferiti",
+      "playlists": "Playlist",
+      "history": "Visto",
+      "following": "Canali seguiti",
+      "people": "Studiosi seguiti"
+    },
+    "empty": "La tua libreria è vuota",
+    "emptyHint": "Salva un elemento, segui un canale o inizia a guardare, e comparirà qui.",
+    "continueWatching": "Continua a guardare",
+    "recommended": "Consigliati per te",
+    "recommendedHint": "Scelti in base a ciò che segui, guardi e hai selezionato come argomenti."
+  },
+  "playlists": {
+    "title": "Le mie playlist",
+    "subtitle": "Elenchi privati che organizzi tu. Solo tu puoi vederli.",
+    "empty": "Ancora nessuna playlist",
+    "emptyHint": "Crea una playlist, poi aggiungi video e lezioni dalle loro pagine.",
+    "name": "Nome della playlist",
+    "nameHint": "Un nome che non usi già per un'altra playlist.",
+    "rename": "Rinomina",
+    "delete": "Elimina la playlist",
+    "deleteBody": "Eliminare la playlist «{{name}}»? Gli elementi in sé non vengono eliminati.",
+    "noItems": "Questa playlist è vuota",
+    "noItemsHint": "Apri un video o una lezione e premi «Salva in una playlist».",
+    "position": "N. {{formatted}}",
+    "moveUp": "Sposta su",
+    "moveDown": "Sposta giù",
+    "removeItem": "Rimuovi dalla playlist"
+  },
+  "recommendations": {
+    "title": "Consigliati per te",
+    "subtitle": "Ogni elemento indica perché viene suggerito. Le regole sono semplici e le controlli tu.",
+    "manage": "Preferenze dei consigli",
+    "empty": "Ancora niente da consigliare",
+    "emptyHint": "Segui canali o studiosi, oppure scegli degli argomenti nelle tue preferenze."
+  },
+  "preferences": {
+    "title": "Preferenze",
+    "subtitle": "Scegli che cosa ti viene consigliato e quali notifiche ricevi.",
+    "recommendations": "Consigli",
+    "recommendationsHint": "I consigli seguono regole fisse: ciò che segui, gli argomenti che scegli, le tue lingue, il tuo paese e, se lo consenti, ciò che hai guardato.",
+    "languages": "Lingue dei contenuti",
+    "languagesHint": "Consiglia contenuti in queste lingue. Non sceglierne nessuna per tutte le lingue. Fino a {{formatted}}.",
+    "topics": "Argomenti",
+    "topicsHint": "Argomenti di cui vuoi vedere di più. Fino a {{formatted}}.",
+    "country": "Paese",
+    "countryHint": "Ti vengono suggeriti contenuti del tuo paese. Questa scelta viene salvata subito.",
+    "noCountry": "Nessun paese",
+    "useHistory": "Usa ciò che ho guardato",
+    "useHistoryHint": "Suggerisci elementi simili a quelli che hai guardato. Disattiva per tenere la cronologia di visione fuori dai consigli.",
+    "saveRecommendations": "Salva le preferenze dei consigli",
+    "seeRecommendations": "Vedi i miei consigli",
+    "notifications": "Notifiche",
+    "notificationsHint": "Ricevi avvisi solo per ciò che attivi qui.",
+    "kinds": "Avvisami per",
+    "notify": {
+      "series": {
+        "label": "Nuovi episodi",
+        "hint": "Delle serie che hai salvato."
+      },
+      "channels": {
+        "label": "Nuovi contenuti dai canali",
+        "hint": "Dai canali che segui."
+      },
+      "people": {
+        "label": "Nuovi contenuti dagli studiosi",
+        "hint": "Dagli studiosi e dai conduttori che segui."
+      },
+      "reminders": {
+        "label": "Promemoria delle trasmissioni",
+        "hint": "Quando inizia una trasmissione per cui hai chiesto un promemoria."
+      },
+      "allLive": {
+        "label": "Tutte le dirette",
+        "hint": "Quando una trasmissione viene programmata o inizia."
+      },
+      "documentaries": {
+        "label": "Nuovi documentari",
+        "hint": "Ogni volta che viene pubblicato un documentario."
+      },
+      "announcements": {
+        "label": "Annunci della piattaforma",
+        "hint": "Notizie importanti da Fadaa Iqraa."
+      },
+      "applications": {
+        "label": "Candidatura a rappresentante",
+        "hint": "Quando la tua candidatura a rappresentare Fadaa Iqraa riceve risposta."
+      }
+    },
+    "delivery": "Come mi arrivano",
+    "email": {
+      "label": "Anche via e-mail",
+      "hint": "Una breve e-mail per ogni notifica, all'indirizzo del tuo account.",
+      "unavailable": "Le notifiche via e-mail non sono ancora disponibili su questa piattaforma."
+    },
+    "inAppNote": "Le notifiche compaiono sempre sotto la campanella in cima al sito.",
+    "saveNotifications": "Salva le preferenze di notifica"
+  },
+  "notifications": {
+    "title": "Notifiche",
+    "subtitle": "Novità su ciò che segui, hai salvato e di cui hai chiesto un promemoria.",
+    "tabs": {
+      "all": "Tutti",
+      "unread": "Non lette"
+    },
+    "markRead": "Segna come letta",
+    "deleteRead": "Elimina le notifiche lette",
+    "deleteReadBody": "Eliminare tutte le notifiche che hai letto? Quelle non lette vengono conservate.",
+    "settings": "Preferenze di notifica",
+    "noUnread": "Hai letto tutto",
+    "emptyHint": "Segui un canale o uno studioso, salva una serie o imposta un promemoria per una trasmissione per ricevere gli avvisi qui."
+  }
+}

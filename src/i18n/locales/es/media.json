@@ -34,7 +34,8 @@
     "endedBody": "No hay ninguna grabación disponible.",
     "recordingTitle": "Grabación de la emisión",
     "openEpisode": "Abrir el episodio del pódcast",
-    "noBroadcasts": "No hay emisiones programadas en este momento"
+    "noBroadcasts": "No hay emisiones programadas en este momento",
+    "backToLive": "Volver al directo"
   },
   "events": {
     "title": "Eventos",
@@ -51,7 +52,49 @@
     "unavailableTitle": "Contenido multimedia no disponible",
     "unavailableBody": "Todavía no se ha añadido una fuente de reproducción para este contenido.",
     "errorBody": "Esta fuente no se pudo reproducir en el navegador.",
-    "openSource": "Abrir la fuente"
+    "openSource": "Abrir la fuente",
+    "videoTitle": "Reproductor de vídeo: {{title}}",
+    "loading": "Cargando el vídeo…",
+    "replay": "Ver de nuevo",
+    "back": "Retroceder {{seconds}} segundos",
+    "forward": "Avanzar {{seconds}} segundos",
+    "volume": "Volumen",
+    "timeOf": "{{current}} de {{total}}",
+    "captions": "Subtítulos",
+    "captionsOff": "Desactivada",
+    "settings": "Configuración",
+    "speedNormal": "Normal",
+    "quality": "Calidad",
+    "qualityAuto": "Automático",
+    "qualityAutoNow": "Automática ({{quality}})",
+    "audio": "Idioma del audio",
+    "autoplayNext": "Reproducir el siguiente episodio automáticamente",
+    "pictureInPicture": "Imagen en imagen",
+    "theatre": "Vista amplia",
+    "fullscreen": "Pantalla completa",
+    "exitFullscreen": "Salir de la pantalla completa",
+    "previousEpisode": "Episodio anterior",
+    "nextEpisode": "Episodio siguiente",
+    "resumed": "Reanudado desde",
+    "startOver": "Empezar desde el principio",
+    "upNext": "A continuación",
+    "nextIn": "Empieza en {{seconds}}",
+    "playNext": "Reproducir ahora",
+    "stoppedTitle": "El vídeo se detuvo",
+    "stoppedBody": "Se perdió la conexión o no se pudo reproducir el vídeo. Vuelve a intentarlo para continuar desde donde se detuvo.",
+    "shortcuts": {
+      "title": "Atajos de teclado",
+      "playPause": "Reproducir o pausar",
+      "seek": "Retroceder o avanzar {{seconds}} segundos",
+      "volume": "Más alto o más bajo",
+      "mute": "Activar o silenciar el sonido",
+      "fullscreen": "Pantalla completa",
+      "theatre": "Vista amplia",
+      "captions": "Mostrar u ocultar los subtítulos",
+      "jump": "Saltar a una décima parte del vídeo",
+      "speed": "Más lento o más rápido",
+      "episodes": "Episodio siguiente o anterior"
+    }
   },
   "content": {
     "searchLabel": "Buscar en el contenido",
@@ -72,7 +115,16 @@
     "openFile": "Abrir archivo",
     "fileUnavailable": "Todavía no se ha añadido ningún archivo para este elemento.",
     "latestByType": "Contenido más reciente",
-    "featured": "Contenido destacado"
+    "featured": "Contenido destacado",
+    "activeFilters": "Filtros definidos por el enlace que seguiste",
+    "onlyStation": "Canal: {{name}}",
+    "people": "Con la participación de",
+    "submittedBy": "Preparado por",
+    "warning": "Aviso",
+    "sourcesTitle": "Fuente y referencias",
+    "references": "Referencias",
+    "source": "Fuente",
+    "surah": "Sura {{name}}"
   },
   "podcasts": {
     "title": "Pódcast",
@@ -177,5 +229,43 @@
       "replyMissing": "El comentario al que respondes ya no existe."
     },
     "notStarted": "Los comentarios se abren cuando empieza la transmisión."
+  },
+  "discover": {
+    "title": "Descubrir",
+    "subtitle": "Todo el catálogo en un solo lugar: elige un tipo, una categoría o un idioma."
+  },
+  "series": {
+    "title": "Series y programas",
+    "subtitle": "Series, documentales y programas para seguir episodio a episodio.",
+    "searchLabel": "Buscar en las series",
+    "kindLabel": "Tipo",
+    "allKinds": "Todos los tipos",
+    "types": {
+      "Series": "Series",
+      "Documentary": "Serie documental",
+      "Program": "Programa"
+    },
+    "empty": "Aún no hay series publicadas",
+    "emptyHint": "Las series aparecen aquí en cuanto se publican desde el panel de control.",
+    "seasonsCount": "Temporadas: {{formatted}}",
+    "episodesCount": "Episodios: {{formatted}}",
+    "episodes": "Episodios",
+    "season": "Temporada",
+    "seasonNumber": "Temporada {{number}}",
+    "seasonEpisodes": "Episodios de la temporada {{number}}",
+    "episodeLabel": "Temporada {{season}}, episodio {{episode}}",
+    "watchFirst": "Ver el primer episodio",
+    "continueEpisode": "Continuar: temporada {{season}}, episodio {{episode}}",
+    "nextEpisode": "Siguiente: temporada {{season}}, episodio {{episode}}",
+    "previousEpisode": "Episodio anterior",
+    "nextEpisodeShort": "Episodio siguiente",
+    "nowPlaying": "Reproduciendo ahora",
+    "watched": "Visto",
+    "noEpisodes": "Aún no hay episodios publicados en esta temporada",
+    "noEpisodesHint": "Los episodios aparecen aquí a medida que se publican.",
+    "about": "Sobre la serie",
+    "similar": "Series similares",
+    "trailer": "Tráiler",
+    "trailerOf": "Tráiler: {{title}}"
   }
 }

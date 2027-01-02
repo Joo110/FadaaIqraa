@@ -1,8 +1,8 @@
 # FADAA IQRAA — completed and remaining features
 
-Status on 31 December 2026 for the pair `FadaaIqraa-Backend-Phase2.zip` and `FadaaIqraa-Frontend-Phase2.zip`, after the round "Phase 2: five features".
+Status on 2 January 2027 for the pair `FadaaIqraa-Backend-Final.zip` and `FadaaIqraa-Frontend-Final.zip`: the platform expansion is complete, Phases A to F.
 
-The first section below is this delivery; its full account is `docs/PHASE2_IMPLEMENTATION_REPORT.md`. The second is the delivery before it. Section 2 is the delivery of 29 December (Phase 1 stabilisation, podcasts and live studio), requirement by requirement. Sections 3 and 4 are the earlier deliveries. Sections 5 to 7 are what is left.
+The first section below is this delivery, Phases C to F; its full account is `docs/FINAL_IMPLEMENTATION_REPORT.md`, and the plan of the six phases with its checklist is in `docs/EXPANSION_PLAN.md` and `docs/EXPANSION_PROGRESS.md`. The second section is Phase B (`docs/EXPANSION_PHASE_B_REPORT.md`), the third Phase 2 (`docs/PHASE2_IMPLEMENTATION_REPORT.md`), the fourth the delivery before that. Section 2 is the delivery of 29 December (Phase 1 stabilisation, podcasts and live studio), requirement by requirement. Sections 3 and 4 are the earlier deliveries. Sections 5 to 7 are what is left.
 
 How to read the "Checked by" column:
 
@@ -14,7 +14,55 @@ How to read the "Checked by" column:
 
 A requirement without a letter was implemented and not exercised by a check of its own; the text says so. "Tested" always means: tested with the means named in the verification report, which has the limits of a machine without camera, phone or screen.
 
-## This delivery (31 December 2026): Phase 2, five features
+## This delivery (2 January 2027): platform expansion, Phases C to F
+
+The four remaining phases of the brief "Global Premium Platform Expansion" were built one after the other inside the existing project and are delivered together. Nothing was rebuilt; no page, endpoint, table or row of the Phase B delivery was removed, and every earlier API answer still carries the fields it carried before.
+
+| Part | State | What it is | Not built, or different from the brief |
+| --- | --- | --- | --- |
+| **C. Video upload** | Complete | A file is chosen or dropped in the media library and sent in parts with progress, speed and time left; it can be paused, cancelled, retried and continued after an interruption. Large files do not pass through memory or the database | The parts travel through the API to the storage; the browser does not write to the bucket directly |
+| **C. Conversion** | Complete | A background job turns a video into an HLS stream in every size from 240p up to the size of the original (1080p by default, 2160p when configured), with a poster and stills to choose from. A video is "ready" only after its stream was read back. MKV is accepted | One audio track per video; no pictures over the seek bar; no DRM |
+| **C. Series** | Complete | Series, documentaries and programmes with seasons and episodes: dashboard pages, a public list and a page per series with a trailer, a season selector, the episodes and similar series; favourites for a series | No collections and no tags. Production company and director are not fields of their own: people are linked as scholars, reciters, teachers, presenters or guests |
+| **C. Player** | Complete | Own controls: play, seek, volume, speed, size of the stream (automatic or chosen), subtitles, a wide view, full screen, picture in picture where the browser has it, keyboard keys, touch. It remembers where a member stopped, offers to resume, announces the next episode with a countdown that can be cancelled | Picture in picture was not exercised in the headless browser |
+| **C. Watch progress** | Complete | Continue watching on the home page and in the library, a history that can be cleared item by item or whole | — |
+| **D. Countries** | Complete | 249 countries as data, managed in the dashboard; an Explore page with search and continents; a page per country with its introduction, announcement, channels, content, series, podcasts, broadcasts, scholars, representatives and academies; a preferred country the visitor chooses | No interactive world map. No automatic suggestion of a country: nothing asks for a location |
+| **D. Scholars and presenters** | Complete | A directory with profiles, search and filters; work linked to a person; follow; verification by an authorised administrator only | — |
+| **D. Representatives** | Complete | A public page and profiles; an application form; review in the dashboard with the statuses of the brief; a limited role scoped to assigned countries; submissions that an administrator publishes | Supporting documents are links, not uploads. Representatives do not publish announcements themselves. Their profile text is not translated |
+| **D. Channels** | Complete | Verified mark, country, About with figures and links, subchannels, series, content in sections, related channels | No playlists of a channel; podcasts and broadcasts are not tied to a channel |
+| **E. Search** | Complete | One index with Arabic normalisation over content, channels, courses, questions, podcasts, episodes, series, people, countries, representatives, sections and broadcasts; suggestions while typing; recent and trending searches; ten filters; correction of a misspelled word; highlighting; pages | Member playlists are private and are not searched. The index is a table read with pattern matching, not a search engine |
+| **E. Personal library** | Complete | One page for favourites, watch later, continue watching, history, followed channels and scholars, saved series and playlists; private playlists; preferences for recommendations and notifications | No downloads |
+| **E. Recommendations** | Complete | Simple rules with a stated reason for each item (followed channel or scholar, saved series, chosen sections and languages, history, country, popularity); two personal sections of the home page | No AI call is involved |
+| **E. Notifications** | Complete on the site and by e-mail | A bell with the unread count, a notification page, mark as read, preferences per kind; reminders for upcoming broadcasts; announcements from the dashboard; e-mail when the server is configured and the member chose it | **Web push was not built** |
+| **E. Editorial workflow** | Complete | Draft, under review, approved, scheduled, published, unpublished (back to draft), archived; approval by a reviewer as a condition when switched on; a history per item; source, warning, references and surah on an item | Availability by country is not enforced: an item has a country of origin only |
+| **E. Islamic content pages** | Complete | A Quran page with the 114 surahs, and pages for knowledge, Hajj and Umrah, family, and Ramadan that administrators compose from sections; a Ramadan season that leads the home page between two dates | The pages are composed by administrators; nothing is filled in automatically |
+| **F. Reports** | Complete | Members, active members, registrations, views, watch time, most viewed items, most followed channels, countries, languages, uploads and conversions, applications, for a chosen period; all from the database | Watch time is counted from this version on, by the platform's own player; active members are counted from this version on |
+| **F. Search engines** | Complete | Titles and descriptions per page, Open Graph and Twitter tags, canonical and alternate links per language, structured data, sitemaps, `robots.txt`, private pages kept out; a page of tags for programs that draw link previews | Link previews need one optional rule at the web server (setup guide, 8.3) |
+| **F. Performance** | Measured | The scripts of the first screen, the first paint of every page and the texts of a page were reworked after measuring; the numbers are in `docs/PERFORMANCE.md` of the frontend and in the report, section 8 | No load test was run. Nothing here claims a number of simultaneous users |
+
+**At the first start of this version** a database of Phase B gets four more sections on its home page, each once; `Seed__Home__ApplyRecommendedLayout=false` for that start keeps the page as it is (setup guide, 2.6). The 249 countries, the new permissions and the roles `Representative` and `Reviewer`, the new settings and the search index of the existing content are added at that start as well.
+
+In numbers: 29 new tables and 27 new columns in four migrations that drop nothing; 118 new endpoints (390 in all) and two health addresses; 1,059 new interface texts in each of the 30 languages (2,843 in all); backend tests 545 unit and 196 integration, the latter on SQLite and on SQL Server 2022; 906 frontend tests in 85 files; 70 scripted browser steps for these phases and the regression of the earlier deliveries on the final build; every page opened in 30 languages; and the upgrade of a Phase B database with data, three ways, without a lost row (report, sections 5 and 7).
+
+## The delivery before it (1 January 2027): platform expansion, Phase B
+
+The brief "Global Premium Platform Expansion" is built in six phases (A: inspection and plan; B: home page, announcement, navigation, cards, home management; C: media and series; D: countries, representatives, people, channels; E: discovery and the member; F: performance, SEO, final checks). Phases A and B were done with that delivery; Phases C to F are the section above.
+
+| Part of Phase B | State | Left to a later phase |
+| --- | --- | --- |
+| Beta announcement bar with a feedback form and its two dashboard pages | Complete | Notifying someone of new feedback (E) |
+| Cinematic hero: two layouts, phone picture, featured item or broadcast, on-demand preview clip, language targeting | Complete for the data that exists | Country of origin and presenter on a banner (D); uploading and processing preview clips (C) |
+| Home page sections: 13 rules, 5 card styles, filters, 33 templates, schedule, language targeting, empty and repeated lists left out, a cap, sections that arrive while the visitor scrolls | Complete | Targeting by country (D) |
+| Cards and rails for content, channels, podcasts, episodes and broadcasts | Complete | Series, scholar and country cards; watch progress on cards (C, D) |
+| Navigation: nine entries, three panels, a bottom bar on phones, a Discover page | Complete | The entries "Countries" and "Scholars" (D) |
+| Watch later: button, list, personal section | Complete | History, playlists, continue watching (C, E) |
+| Management of the home page: one list with drag and drop, keys and buttons; templates; page settings | Complete | — |
+| The first screen: the announcement, the banners and the sections are drawn with the page instead of after it; measured against the Phase 2 delivery (report, sections 3.8 and 8.2) | Complete for what this phase adds | The performance work of the whole platform, and the list pages on a phone (F) |
+
+**At the first start of this version the home page is arranged once** with the fifteen recommended sections; your blocks keep their order and state, your rows stay, and the content showcase moves to the end, switched off. `Seed__Home__ApplyRecommendedLayout=false` for that start keeps the page as it is (report, section 2).
+
+In numbers: 5 new tables and 18 new columns in one migration; 18 new endpoints (272 in all); 178 new interface texts in each of the 30 languages (1,784 in all); 40 new backend unit tests and 12 new integration tests (349 and 170 in all, the latter on SQLite and on SQL Server 2022); 112 new frontend tests (704 in all); 24 scripted browser steps for this phase; the regression of the earlier deliveries on the final build; and the upgrade of a Phase 2 database with data, three ways, without a lost row (report, sections 5.3 and 7).
+
+## Before that (31 December 2026): Phase 2, five features
 
 Five features were added to the platform, and nothing else: no page, endpoint, table or row of the earlier deliveries was removed or changed in meaning, and subscriptions, payments and donations were not touched. `docs/PHASE2_IMPLEMENTATION_REPORT.md` lists every point of the brief with what was done and how it was checked, the files, the migration, the 45 new endpoints, the test results in four separate groups (tested, simulated, needs your credentials, not tested), the configuration of the AI provider, of Google and of Apple, and the deployment steps.
 
@@ -30,7 +78,7 @@ Until an AI provider and the client ids are configured, the assistant's button a
 
 In numbers: 14 new tables and 3 new columns in one migration that only adds; 45 new endpoints (254 in all) and one WebSocket hub; 366 new interface texts in each of the 30 languages; 13 new backend unit tests and 34 new integration tests (309 and 158 in all, the latter on SQLite and on SQL Server 2022); 80 new frontend tests (592 in all); 59 scripted browser steps for the five features; and the whole regression of the earlier deliveries on the final build (report, 6.6).
 
-## The delivery before it (30 December 2026): final stabilisation of the Podcast and Live Studio
+## Earlier (30 December 2026): final stabilisation of the Podcast and Live Studio
 
 The module of 29 December, made steadier, measured and checked harder. Nothing else was added: there is no new page, no new setting and no change to the database (no migration). The one new function is the one you asked for, podcasts in the site-wide search. The verification report has the figures behind every line of this section.
 
@@ -442,25 +490,26 @@ Running on SQL Server, the first item of this list in the previous delivery, is 
 6. Smaller items marked "partly" in section 4: a blurred preview while an image loads, infinite scrolling instead of pages, a content category on the banner, separate rows for featured, latest and popular videos on a channel page.
 7. A decision on the renewal window of 30 seconds (3.1). It is a setting; nothing has to be built.
 
-## 6. Not started: the other features of the plan
+## 6. Not started: the other features of the earlier enhancement plan
 
-In the order of the enhancement brief. Done since that brief: favourites and following, the assistant with references, comments on live broadcasts, the prayer-time bar, sign-in with Google and Apple (this delivery).
+In the order of the enhancement brief of December. Done since that brief: favourites and following, the assistant with references, comments on live broadcasts, the prayer-time bar, sign-in with Google and Apple (Phase 2); and with the expansion: profiles of scholars and presenters, advanced search, subtitles in several languages, reminders for broadcasts, reports, countries and representatives, the performance pass.
 
-**Phase 2** — subscription packages; supporter programme; payment management and a payment provider. These were excluded from this round by instruction.
+**Phase 2** — subscription packages; supporter programme; payment management and a payment provider. These were excluded by instruction.
 
-**Phase 3** — learning paths; lecturer profiles; advanced search; audio library; the remaining live streaming improvements (a programme guide and reminders; scheduling is part of this delivery).
+**Phase 3** — learning paths; an audio library of its own; a programme guide for live broadcasts.
 
-**Phase 4** — search in video transcripts; multilingual subtitles; competitions; achievements; certificates. Voice for the assistant.
+**Phase 4** — search in video transcripts; competitions; achievements; certificates. Voice for the assistant.
 
-**Phase 5** — Kids Mode; interactive global map; partnerships and institutions; analytics and reporting; a final performance pass.
+**Phase 5** — Kids Mode as a protected mode (the family page exists; a locked mode for children does not); an interactive global map; partnerships and institutions.
 
-## 7. Open items from before the enhancement plan
+## 7. Open items
 
-Unchanged by this version, listed so they are not forgotten:
+Listed so they are not forgotten:
 
-- Password recovery and email verification (no email sender in the backend). Because addresses are not verified by the platform, an account with a password is never linked automatically to a Google or Apple identity with the same address; its owner links it by hand from the account page.
+- Password recovery and verification of e-mail addresses. The platform can now send e-mail (notifications), but neither flow was built. Because addresses are not verified by the platform, an account with a password is never linked automatically to a Google or Apple identity with the same address; its owner links it by hand from the account page.
 - Sessions in HttpOnly cookies. The backend returns tokens in the response body, so the frontend keeps the refresh token in `sessionStorage`; the frontend README explains the risk and the change needed.
-- Per-user notifications.
-- Upload of the video, audio and documents of the *content* module (the items of stations and academies). Those are still addresses; podcast episodes are the first place where audio and video files are uploaded.
-- Full-text search.
-- Tests in browsers other than Chrome, on real phones, and with a screen reader.
+- Web push notifications.
+- Uploading directly from the browser to the bucket; more than one audio track per video; pictures over the seek bar; DRM; downloads.
+- A search engine behind the search (the index is a table in SQL Server).
+- A load test, and tests in browsers other than Chrome, on real phones, and with a screen reader.
+- Review of the 28 machine-drafted interface translations by native speakers.

@@ -1,0 +1,207 @@
+{
+  "countries": {
+    "title": "Fadaa Iqraa në çdo shtet",
+    "subtitle": "Çdo shtet ka faqen e vet: përmbajtjen, dijetarët, kanalet dhe përfaqësuesit e tij.",
+    "searchLabel": "Kërko një shtet",
+    "continentLabel": "Kontinenti",
+    "allContinents": "Të gjitha kontinentet",
+    "sortLabel": "Renditja",
+    "sort": {
+      "Featured": "Të veçuarat së pari",
+      "Name": "Sipas emrit",
+      "Content": "Më shumë përmbajtje"
+    },
+    "withContentOnly": "Vetëm shtetet me përmbajtje",
+    "featuredTitle": "Shtete të veçuara",
+    "allTitle": "Të gjitha shtetet",
+    "count": "Shtete: {{formatted}}",
+    "empty": "Asnjë shtet nuk përputhet",
+    "card": {
+      "content": "Elemente: {{formatted}}",
+      "channels": "Kanale: {{formatted}}",
+      "people": "Dijetarë: {{formatted}}",
+      "representatives": "Përfaqësues: {{formatted}}"
+    },
+    "mine": {
+      "label": "Shteti juaj",
+      "open": "Hap faqen e tij",
+      "forget": "Harro zgjedhjen time",
+      "choose": "Zgjidhni shtetin tuaj",
+      "chooseHint": "Zgjedhja juaj ju afron përmbajtjen e shtetit tuaj. Ajo ruhet në këtë pajisje dhe, kur jeni të identifikuar, në llogarinë tuaj.",
+      "suggest": "A jeni në këtë shtet: {{country}}?",
+      "suggestHint": "Sugjeruar nga cilësimet e gjuhës së shfletuesit tuaj. Nuk dërgohet asgjë dhe vendndodhja juaj nuk kërkohet.",
+      "accept": "Po, bëje shtetin tim",
+      "decline": "Jo tani"
+    }
+  },
+  "country": {
+    "title": "Fadaa Iqraa {{country}}",
+    "description": "Përmbajtja, dijetarët, kanalet dhe përfaqësuesit e Fadaa Iqraa – {{country}}.",
+    "makeMine": "Bëje shtetin tim",
+    "isMine": "Shteti juaj",
+    "announcement": "Njoftim",
+    "about": "Rreth",
+    "languages": "Gjuhët e përmbajtjes së tij",
+    "stats": {
+      "content": "Materiale të botuara",
+      "channels": "Kanale",
+      "people": "Dijetarë dhe prezantues",
+      "representatives": "Përfaqësues"
+    },
+    "statsTitle": "Shteti në shifra",
+    "sections": {
+      "representatives": "Përfaqësues – {{country}}",
+      "channels": "Kanale",
+      "live": "Transmetime të drejtpërdrejta",
+      "content": "Përmbajtje – {{country}}",
+      "series": "Seriale dhe dokumentarë",
+      "podcasts": "Podkaste",
+      "people": "Dijetarë dhe prezantues",
+      "academies": "Institucione dhe akademi"
+    },
+    "emptyTitle": "Ende nuk është publikuar asgjë për këtë shtet: {{country}}",
+    "emptyBody": "Fadaa Iqraa kërkon përfaqësues në çdo shtet. Ju mund të jeni i pari këtu.",
+    "becomeRepresentative": "Bëhuni përfaqësues"
+  },
+  "people": {
+    "title": "Dijetarë dhe prezantues",
+    "subtitle": "Dijetarë, recitues, mësues, prezantues dhe të ftuar që shfaqen në Fadaa Iqraa.",
+    "searchLabel": "Kërko sipas emrit ose specializimit",
+    "kindLabel": "Lloji",
+    "allKinds": "Të gjithë",
+    "allCountries": "Të gjitha shtetet",
+    "languageLabel": "Flet",
+    "allLanguages": "Çdo gjuhë",
+    "verifiedOnly": "Vetëm profile të verifikuara",
+    "sortLabel": "Renditja",
+    "sort": {
+      "Featured": "Të veçuarat së pari",
+      "Name": "Sipas emrit",
+      "Latest": "Më të rejat",
+      "Followers": "Më të ndjekurit"
+    },
+    "empty": "Ende nuk ka profile",
+    "emptyHint": "Profilet shfaqen këtu ndërsa redaktorët i shtojnë.",
+    "card": {
+      "content": "Elemente: {{formatted}}"
+    },
+    "verifiedHint": "Verifikuar nga administrata e Fadaa Iqraa",
+    "about": "Biografia",
+    "noBio": "Ende nuk është shtuar biografi.",
+    "speaks": "Gjuhë",
+    "channels": "Shfaqet në",
+    "work": "Ligjërata dhe përmbajtje",
+    "series": "Seriale",
+    "podcasts": "Podkaste",
+    "stats": {
+      "content": "Elemente",
+      "series": "Seriale",
+      "podcasts": "Podkaste"
+    },
+    "statsTitle": "Profili në shifra",
+    "followed": {
+      "title": "Dijetarët që ndjek",
+      "subtitle": "Profilet që ndiqni, më të rejat së pari.",
+      "empty": "Ende nuk ndiqni askënd",
+      "emptyHint": "Hapni drejtorinë dhe ndiqni dijetarët, punën e të cilëve doni ta ndiqni.",
+      "browse": "Hap drejtorinë"
+    }
+  },
+  "representatives": {
+    "title": "Përfaqësuesit globalë të Fadaa Iqraa",
+    "subtitle": "Njerëzit që përfaqësojnë Fadaa Iqraa në shtetet e tyre dhe ua afrojnë mesazhin e tij komuniteteve të tyre.",
+    "searchLabel": "Kërko sipas emrit, qytetit ose rolit",
+    "empty": "Ende nuk ka përfaqësues",
+    "emptyHint": "Përfaqësuesit shfaqen këtu pasi administrata t'i emërojë.",
+    "applyCta": "Apliko për t'u bërë përfaqësues",
+    "applyTeaser": "Dëshironi të përfaqësoni Fadaa Iqraa në shtetin tuaj?",
+    "profile": {
+      "about": "Rreth",
+      "expertise": "Fushat e ekspertizës",
+      "responsibilities": "Përgjegjësitë",
+      "contact": "Kontakt",
+      "countries": "Shtete",
+      "languages": "Gjuhë",
+      "channels": "Kanale",
+      "content": "Përmbajtje e publikuar",
+      "noBio": "Ende nuk është shtuar biografi."
+    },
+    "apply": {
+      "title": "Apliko për të përfaqësuar Fadaa Iqraa",
+      "subtitle": "Na tregoni për veten. Administrata e lexon çdo aplikim dhe i përgjigjet.",
+      "privacy": "Çfarë shkruani këtu lexohet vetëm nga administrata. Asgjë prej saj nuk shfaqet në një faqe publike.",
+      "email": "E-mail kontakti",
+      "languages": "Gjuhët që flisni",
+      "background": "Formimi profesional",
+      "experience": "Përvoja përkatëse",
+      "motivation": "Pse dëshironi të përfaqësoni Fadaa Iqraa?",
+      "contribution": "Çfarë propozoni të kontribuoni?",
+      "documents": "Lidhje drejt dokumenteve mbështetëse",
+      "documentsHint": "Opsionale: një lidhje drejt një CV-je ose një dosjeje me dokumente.",
+      "send": "Dërgo aplikimin",
+      "sent": "Aplikimi juaj u dërgua",
+      "withdraw": "Tërhiq aplikimin",
+      "withdrawn": "Aplikimi juaj u tërhoq",
+      "withdrawConfirm": "Të tërhiqet aplikimi juaj? Mund të aplikoni sërish më vonë.",
+      "statusTitle": "Aplikimi juaj",
+      "submittedAt": "Dërguar më {{date}}",
+      "status": {
+        "Pending": "Në pritje të shqyrtimit",
+        "UnderReview": "Nën shqyrtim",
+        "Approved": "Miratuar",
+        "Rejected": "Nuk u pranua",
+        "Suspended": "Pezulluar"
+      },
+      "statusBody": {
+        "Pending": "Administrata e ka marrë aplikimin tuaj dhe do ta lexojë.",
+        "UnderReview": "Administrata po e shqyrton aplikimin tuaj.",
+        "Approved": "Ju përfaqësoni Fadaa Iqraa. Hapni hapësirën tuaj të punës për të shkruar për shtetet tuaja.",
+        "Rejected": "Ky aplikim nuk u pranua. Mund të dërgoni një të ri.",
+        "Suspended": "Puna juaj si përfaqësues është pezulluar. Kontaktoni administratën për hollësi."
+      },
+      "openWorkspace": "Hap hapësirën time të punës"
+    },
+    "workspace": {
+      "title": "Hapësira e përfaqësuesit",
+      "subtitle": "Shkruani për shtetet që përfaqësoni. Administrata shqyrton çfarë dërgoni dhe e publikon.",
+      "countries": "Shtetet tuaja",
+      "publicProfile": "Profili im publik",
+      "new": "Skicë e re",
+      "edit": "Redakto skicën",
+      "empty": "Ende nuk keni shkruar asgjë",
+      "emptyHint": "Filloni me një skicë. Ajo mbetet e juaja derisa ta dërgoni për shqyrtim.",
+      "status": {
+        "Draft": "Skicë",
+        "InReview": "Në shqyrtim",
+        "Published": "I publikuar",
+        "Archived": "I arkivuar",
+        "Approved": "Miratuar"
+      },
+      "counts": {
+        "drafts": "Skica",
+        "inReview": "Në shqyrtim",
+        "published": "I publikuar"
+      },
+      "submit": "Dërgoje për shqyrtim",
+      "withdraw": "Tërhiq nga shqyrtimi",
+      "view": "Shiko në faqe",
+      "statusChanged": "Gjendja u përditësua",
+      "deleteConfirm": "Të fshihet skica “{{name}}”? Ajo nuk mund të rikthehet.",
+      "suspended": "Puna juaj si përfaqësues është pezulluar, prandaj për momentin asgjë nuk mund të ndryshohet.",
+      "notRepresentative": "Kjo faqe është për përfaqësuesit e Fadaa Iqraa.",
+      "lockedHint": "Një dorëzim në shqyrtim nuk mund të ndryshohet. Tërhiqeni së pari.",
+      "listLabel": "Dorëzimet tuaja",
+      "form": {
+        "kind": "Lloji",
+        "channel": "Kanal",
+        "channelHint": "Kanali në të cilin publikohet elementi. Administrata mund ta ndryshojë.",
+        "thumbnail": "Lidhja e figurës",
+        "media": "Lidhje video ose audio",
+        "mediaHint": "Një lidhje drejt YouTube, Vimeo ose një skedari media.",
+        "minutes": "Kohëzgjatja në minuta",
+        "notice": "Një skicë mbetet e juaja derisa ta dërgoni për shqyrtim. Administrata vendos çfarë publikohet."
+      },
+      "approvedHint": "Një shqyrtues e ka miratuar këtë element. Ai pret të publikohet."
+    }
+  }
+}

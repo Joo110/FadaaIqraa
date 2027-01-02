@@ -7,10 +7,16 @@ const EXTENSIONS: Readonly<Record<MediaFileType, readonly string[]>> = {
   Video: ['.mp4', '.m4v', '.webm', '.mov', '.ogv'],
 };
 
+/**
+ * A Matroska file is taken where videos are converted: the stream made from it plays everywhere, while the file
+ * itself plays in few browsers.
+ */
+const CONVERTED_ONLY_EXTENSIONS: readonly string[] = ['.mkv'];
+
 /** What a file input is told to offer for each type. */
 export const MEDIA_FILE_ACCEPT: Readonly<Record<MediaFileType, string>> = {
   Audio: ['audio/*', ...EXTENSIONS.Audio].join(','),
-  Video: ['video/mp4', 'video/webm', 'video/quicktime', 'video/ogg', ...EXTENSIONS.Video].join(','),
+  Video: ['video/mp4', 'video/webm', 'video/quicktime', 'video/ogg', 'video/x-matroska', ...EXTENSIONS.Video, ...CONVERTED_ONLY_EXTENSIONS].join(','),
 };
 
 export type MediaFileProblem = 'type' | 'size';
@@ -19,17 +25,24 @@ export type MediaFileProblem = 'type' | 'size';
  * A first check in the browser, so an obviously wrong file is refused before a long upload starts. Browsers name the
  * same format in different ways, so the extension counts as much as the type; the API reads the content itself.
  */
-export function checkMediaFile(file: Pick<File, 'name' | 'type' | 'size'>, type: MediaFileType, limits: MediaLimits = FALLBACK_LIMITS): MediaFileProblem | null {
+export function checkMediaFile(
+  file: Pick<File, 'name' | 'type' | 'size'>,
+  type: MediaFileType,
+  limits: MediaLimits = FALLBACK_LIMITS,
+  /** The largest size to accept; a file sent in parts may be far larger than one sent in a single request. */
+  maxBytes: number = limits.maxFileUploadBytes,
+): MediaFileProblem | null {
   const name = file.name.toLowerCase();
   const accepted = type === 'Audio' ? limits.acceptedAudioTypes : limits.acceptedVideoTypes;
+  const matroska = type === 'Video' && (CONVERTED_ONLY_EXTENSIONS.some((extension) => name.endsWith(extension)) || file.type === 'video/x-matroska');
   const knownType = accepted.includes(file.type) || file.type.startsWith(type === 'Audio' ? 'audio/' : 'video/');
   const knownExtension = EXTENSIONS[type].some((extension) => name.endsWith(extension));
 
-  if (!knownType && !knownExtension) {
+  if (matroska ? !limits.videoProcessing : !knownType && !knownExtension) {
     return 'type';
   }
 
-  return file.size > limits.maxFileUploadBytes ? 'size' : null;
+  return file.size > maxBytes ? 'size' : null;
 }
 
 const DURATION_TIMEOUT_MS = 8000;

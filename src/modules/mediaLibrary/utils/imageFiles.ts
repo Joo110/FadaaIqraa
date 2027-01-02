@@ -13,6 +13,11 @@ export const FALLBACK_LIMITS: MediaLimits = {
   maxFileUploadBytes: 500 * 1024 * 1024,
   acceptedAudioTypes: ['audio/mpeg', 'audio/mp4', 'audio/aac', 'audio/ogg', 'audio/wav', 'audio/flac', 'audio/webm'],
   acceptedVideoTypes: ['video/mp4', 'video/webm', 'video/quicktime', 'video/ogg'],
+  maxChunkedUploadBytes: 10 * 1024 * 1024 * 1024,
+  chunkBytes: 8 * 1024 * 1024,
+  videoProcessing: true,
+  maxVideoHeight: 1080,
+  maxTextTrackBytes: 2 * 1024 * 1024,
 };
 
 export type ImageFileProblem = 'type' | 'size';

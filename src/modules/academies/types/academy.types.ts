@@ -15,6 +15,7 @@ export interface AcademySummary {
   coverImageUrl: string | null;
   displayOrder: number;
   publishedCourseCount: number;
+  countryCode?: string | null;
 }
 
 export interface AcademyDetails {
@@ -34,6 +35,7 @@ export interface AcademyDetails {
   coverImageUrl: string | null;
   displayOrder: number;
   courses: CourseSummary[];
+  countryCode?: string | null;
 }
 
 export interface AdminAcademy {
@@ -56,6 +58,7 @@ export interface AdminAcademy {
   createdAt: string;
   updatedAt: string | null;
   translations: ProfileTranslation[];
+  countryCode?: string | null;
 }
 
 export interface SaveAcademyRequest {
@@ -69,4 +72,5 @@ export interface SaveAcademyRequest {
   isVisible: boolean;
   displayOrder: number;
   translations: ProfileTranslation[];
+  countryCode?: string | null;
 }

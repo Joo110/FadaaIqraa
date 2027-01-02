@@ -14,7 +14,21 @@
     "children": "Watoto",
     "events": "Matukio",
     "search": "Tafuta",
-    "podcasts": "Podikasti"
+    "podcasts": "Podikasti",
+    "discover": "Gundua",
+    "documentaries": "Filamu za hali halisi",
+    "knowledge": "Elimu ya Kiislamu",
+    "channels": "Chaneli",
+    "myLibrary": "Maktaba Yangu",
+    "more": "Zaidi",
+    "series": "Mifululizo",
+    "countries": "Nchi",
+    "scholars": "Wanazuoni na watangazaji",
+    "representatives": "Wawakilishi",
+    "world": "Duniani kote",
+    "hajj": "Hija na Umra",
+    "family": "Watoto na familia",
+    "ramadan": "Ramadhani"
   },
   "account": {
     "login": "Ingia",
@@ -25,7 +39,15 @@
     "logout": "Toka",
     "viewSite": "Tazama tovuti",
     "favorites": "Vipendwa vyangu",
-    "following": "Unafuata"
+    "following": "Unafuata",
+    "watchLater": "Tazama baadaye",
+    "history": "Historia ya kutazama",
+    "representative": "Eneo la kazi la mwakilishi",
+    "people": "Wanazuoni ninaowafuata",
+    "library": "Muhtasari wa maktaba",
+    "playlists": "Orodha zangu za kucheza",
+    "notifications": "Arifa",
+    "preferences": "Mapendeleo"
   },
   "footer": {
     "about": "Jukwaa moja linalokusanya matangazo ya moja kwa moja, kutazama unapotaka, chaneli za sauti, akademia na maktaba za kidijitali.",
@@ -34,5 +56,93 @@
     "contact": "Wasiliana nasi",
     "follow": "Tufuate",
     "rights": "Haki zote zimehifadhiwa"
+  },
+  "menu": {
+    "discover": {
+      "title": "Maudhui yote",
+      "hint": "Vinjari kila kitu kwa aina, kategoria na lugha"
+    },
+    "watch": {
+      "hint": "Video na vipindi vya kuona"
+    },
+    "listen": {
+      "hint": "Mihadhara ya sauti na visomo"
+    },
+    "events": {
+      "hint": "Makongamano, kozi na minasaba"
+    },
+    "children": {
+      "hint": "Maudhui salama kwa watazamaji wadogo"
+    },
+    "sunnah": {
+      "hint": "Chaneli ya Sunnah ya Mtume"
+    },
+    "academies": {
+      "hint": "Akademia maalumu na programu zake"
+    },
+    "learn": {
+      "hint": "Kozi zenye masomo ya kufuata hatua kwa hatua"
+    },
+    "library": {
+      "hint": "Makala na vitabu vya kusoma"
+    },
+    "questions": {
+      "hint": "Uliza, na usome maswali yaliyojibiwa"
+    },
+    "favorites": {
+      "hint": "Kila kitu ulichohifadhi"
+    },
+    "watchLater": {
+      "hint": "Ulichoweka kando kwa ajili ya baadaye"
+    },
+    "following": {
+      "hint": "Chaneli unazofuata na mapya yaliyomo"
+    },
+    "myCourses": {
+      "hint": "Kozi ulizojiandikisha"
+    },
+    "myQuestions": {
+      "hint": "Maswali uliyouliza"
+    },
+    "series": {
+      "hint": "Mifululizo na programu, kipindi baada ya kipindi"
+    },
+    "history": {
+      "hint": "Ulichotazama na ulipoishia"
+    },
+    "countries": {
+      "hint": "Ukurasa kwa kila nchi: maudhui yake, wanazuoni wake na chaneli zake"
+    },
+    "scholars": {
+      "hint": "Wanazuoni, wasomaji wa Qurani, walimu na watangazaji"
+    },
+    "representatives": {
+      "hint": "Watu wanaowakilisha Fadaa Iqraa katika nchi zao"
+    },
+    "people": {
+      "hint": "Wanazuoni na watangazaji unaowafuata"
+    },
+    "libraryHome": {
+      "hint": "Kila unachohifadhi, kwa mtazamo mmoja"
+    },
+    "playlists": {
+      "hint": "Orodha za faragha unazozipanga mwenyewe"
+    },
+    "hajj": {
+      "hint": "Mwongozo na taarifa kwa mahujaji"
+    },
+    "family": {
+      "hint": "Zilizochaguliwa kwa watoto na familia"
+    },
+    "ramadan": {
+      "hint": "Vipindi vya mwezi mtukufu"
+    },
+    "knowledgeHub": {
+      "title": "Mihadhara na masomo",
+      "hint": "Elimu ya Kiislamu kwa mada na kwa mwanazuoni"
+    }
+  },
+  "bottomBar": {
+    "label": "Urambazaji wa haraka"
   }
 }

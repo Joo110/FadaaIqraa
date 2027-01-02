@@ -5,6 +5,7 @@ import { Link, Outlet, ScrollRestoration, useLocation } from 'react-router-dom';
 
 import { findLanguage } from '@/i18n/languages';
 import { AssistantWidget } from '@/modules/assistant/AssistantWidget';
+import { UploadTray } from '@/modules/mediaLibrary/uploads/UploadTray';
 import { AdminTrailProvider } from '@/shared/components/admin/AdminTrail';
 import type { AdminTrail } from '@/shared/components/admin/AdminTrail';
 import { FormNotice } from '@/shared/components/admin/FormSection';
@@ -128,6 +129,7 @@ export function AdminLayout() {
           </ErrorBoundary>
         </main>
       </div>
+      <UploadTray />
       <AssistantWidget />
       <ScrollRestoration />
     </div>

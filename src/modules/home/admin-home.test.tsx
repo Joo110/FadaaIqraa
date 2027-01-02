@@ -20,8 +20,11 @@ function lastBody(mock: MockAdapter, method: 'post' | 'put', suffix: string): un
 }
 
 function names(list: HTMLElement): string[] {
-  return Array.from(list.children).map((item) => item.querySelector('.text-lg')?.textContent ?? '');
+  return Array.from(list.children).map((item) => item.querySelector('.font-bold.text-primary')?.textContent ?? '');
 }
+
+const BLOCK_NAMES = ['البث المباشر الآن', 'المحطات', 'عرض المحتوى (المميز والأحدث والأكثر مشاهدة)', 'الأكاديميات والدورات', 'أبواب المعرفة', 'يسألونك والمجتمع'];
+const blockEntry = (key: string) => ({ kind: 'block', key });
 
 describe('home page management', () => {
   let mock: MockAdapter;
@@ -128,6 +131,12 @@ describe('home page management', () => {
       stationId: 'station-2',
       watchUrl: '/stations/quran-kareem',
       moreUrl: 'https://example.org/lessons',
+      layout: 'Cinematic',
+      mobileImageUrl: null,
+      previewVideoUrl: null,
+      contentItemId: null,
+      liveBroadcastId: null,
+      targetLanguages: [],
       startsAt: new Date('2027-03-10T08:00').toISOString(),
       endsAt: new Date('2027-04-10T08:00').toISOString(),
       isActive: true,
@@ -187,34 +196,182 @@ describe('home page management', () => {
     await waitFor(() => expect(within(list).queryByText('حملة منتهية')).not.toBeInTheDocument());
   });
 
-  it('reorders the sections of the page and sends the whole list each time', async () => {
+  it('features a published item on a cinematic banner, with a phone picture, a preview and its languages', async () => {
     signInAs(mock, users.superAdmin);
     finishApiMock(mock);
     const { user } = renderApp('/admin/home');
 
-    const list = await screen.findByRole('list', { name: 'أقسام الصفحة الرئيسية' });
+    await user.click(await screen.findByRole('button', { name: 'إضافة لافتة' }));
+    const dialog = screen.getByRole('dialog', { name: 'إضافة لافتة' });
+
+    expect(within(dialog).getByLabelText('طريقة العرض')).toHaveValue('Cinematic');
+    await user.type(within(dialog).getByLabelText(/^العنوان\s?\*?$/), 'وثائقي الموسم');
+    await user.type(within(dialog).getByLabelText('رابط فيديو المعاينة'), 'https://cdn.example.org/preview.mp4');
+
+    // Nothing is searched until the administrator says the banner features a content item.
+    expect(mock.history.get.some((entry) => entry.url === '/admin/content')).toBe(false);
+    await user.selectOptions(within(dialog).getByLabelText('ما تعرضه اللافتة'), 'content');
+    await user.click(within(dialog).getByRole('button', { name: 'حفظ' }));
+    expect(await within(dialog).findByRole('alert')).toHaveTextContent('اختر العنصر الذي تعرضه اللافتة.');
+    expect(mock.history.post.filter((entry) => entry.url === '/admin/home/banners')).toHaveLength(0);
+
+    await user.click(await within(dialog).findByRole('button', { name: 'اختيار «شرح الأربعين النووية»' }));
+    expect(within(dialog).getByText('العنصر المختار')).toBeInTheDocument();
+    expect(within(dialog).getByRole('button', { name: 'اختيار «شرح الأربعين النووية»' })).toBeDisabled();
+
+    const languages = within(dialog).getByRole('group', { name: 'لغات الواجهة' });
+    await user.click(within(languages).getByRole('checkbox', { name: 'English' }));
+    await user.click(within(languages).getByRole('checkbox', { name: 'Français' }));
+    await user.click(within(dialog).getByRole('button', { name: 'حفظ' }));
+
+    expect(await screen.findByText('تم الحفظ بنجاح')).toBeInTheDocument();
+    expect(lastBody(mock, 'post', '/admin/home/banners')).toMatchObject({
+      titleAr: 'وثائقي الموسم',
+      layout: 'Cinematic',
+      previewVideoUrl: 'https://cdn.example.org/preview.mp4',
+      mobileImageUrl: null,
+      contentItemId: 'content-2',
+      liveBroadcastId: null,
+      targetLanguages: ['en', 'fr'],
+    });
+  });
+
+  it('features a live broadcast instead, and keeps the classic layout of an older banner', async () => {
+    signInAs(mock, users.superAdmin);
+    finishApiMock(mock);
+    const { user } = renderApp('/admin/home');
+
+    const row = (await screen.findByText('موسم الحج')).closest('li') as HTMLElement;
+    await user.click(within(row).getByRole('button', { name: 'تعديل' }));
+    const dialog = screen.getByRole('dialog', { name: 'تعديل اللافتة' });
+
+    expect(within(dialog).getByLabelText('طريقة العرض')).toHaveValue('Split');
+    await user.selectOptions(within(dialog).getByLabelText('ما تعرضه اللافتة'), 'broadcast');
+    await waitFor(() => expect(within(within(dialog).getByLabelText(/^البث/)).getAllByRole('option').length).toBeGreaterThan(1));
+    await user.selectOptions(within(dialog).getByLabelText(/^البث/), 'broadcast-1');
+    await user.click(within(dialog).getByRole('button', { name: 'حفظ' }));
+
+    await waitFor(() => expect(screen.queryByRole('dialog', { name: 'تعديل اللافتة' })).not.toBeInTheDocument());
+    expect(lastBody(mock, 'put', '/admin/home/banners/hajj')).toMatchObject({ layout: 'Split', contentItemId: null, liveBroadcastId: 'broadcast-1', targetLanguages: [] });
+  });
+
+  it('lists the blocks of the page in one order and moves one with its arrows', async () => {
+    signInAs(mock, users.superAdmin);
+    finishApiMock(mock);
+    const { user } = renderApp('/admin/home');
+
+    const list = await screen.findByRole('list', { name: 'ترتيب الصفحة الرئيسية' });
     await within(list).findByText('المحطات');
 
-    expect(names(list)).toEqual(['البث المباشر الآن', 'المحطات', 'عرض المحتوى (المميز والأحدث والأكثر مشاهدة)', 'الأكاديميات والدورات', 'أبواب المعرفة', 'يسألونك والمجتمع']);
+    expect(names(list)).toEqual(BLOCK_NAMES);
 
     const stationsRow = within(list).getByText('المحطات').closest('li') as HTMLElement;
+    expect(within(stationsRow).getByText('عنصر ثابت')).toBeInTheDocument();
     await user.click(within(stationsRow).getByRole('button', { name: 'تحريك لأعلى' }));
 
     await waitFor(() =>
-      expect(lastBody(mock, 'put', '/admin/home/sections')).toEqual({
-        items: ['stations', 'live', 'content', 'learning', 'portals', 'community'].map((key) => ({ key, isEnabled: true, startsAt: null, endsAt: null })),
-      }),
+      expect(lastBody(mock, 'put', '/admin/home/layout/order')).toEqual({ entries: ['stations', 'live', 'content', 'learning', 'portals', 'community'].map(blockEntry) }),
     );
     await waitFor(() => expect(names(list)[0]).toBe('المحطات'));
-    expect(home.sections.map((section) => section.key)).toEqual(['stations', 'live', 'content', 'learning', 'portals', 'community']);
+    expect(home.order.slice(0, 2)).toEqual(['block:stations', 'block:live']);
   });
 
-  it('switches a section off and on, and schedules it', async () => {
+  it('moves a line with the arrow keys on its handle', async () => {
     signInAs(mock, users.superAdmin);
     finishApiMock(mock);
     const { user } = renderApp('/admin/home');
 
-    const list = await screen.findByRole('list', { name: 'أقسام الصفحة الرئيسية' });
+    const list = await screen.findByRole('list', { name: 'ترتيب الصفحة الرئيسية' });
+    const handle = await within(list).findByRole('button', { name: 'اسحب لتحريك «أبواب المعرفة»' });
+
+    handle.focus();
+    await user.keyboard('{ArrowUp}');
+
+    await waitFor(() =>
+      expect(lastBody(mock, 'put', '/admin/home/layout/order')).toEqual({ entries: ['live', 'stations', 'content', 'portals', 'learning', 'community'].map(blockEntry) }),
+    );
+    await waitFor(() => expect(names(list)[3]).toBe('أبواب المعرفة'));
+    // The handle went with its line, so the next key press moves the same line again.
+    expect(within(list).getByRole('button', { name: 'اسحب لتحريك «أبواب المعرفة»' })).toHaveFocus();
+  });
+
+  it('adds the recommended sections above everything else, once', async () => {
+    signInAs(mock, users.superAdmin);
+    finishApiMock(mock);
+    const { user } = renderApp('/admin/home');
+
+    const list = await screen.findByRole('list', { name: 'ترتيب الصفحة الرئيسية' });
+    await within(list).findByText('المحطات');
+
+    await user.click(screen.getByRole('button', { name: 'إضافة الأقسام المقترحة' }));
+
+    expect(await screen.findByText('أقسام أُضيفت: 4')).toBeInTheDocument();
+    await waitFor(() => expect(names(list).slice(0, 5)).toEqual(['مختارات مميزة', 'الرائج الآن', 'يبث الآن', 'مفضلتي', 'البث المباشر الآن']));
+
+    const favorites = within(list).getByText('مفضلتي').closest('li') as HTMLElement;
+    expect(within(favorites).getByText('شخصي: مفضلة العضو')).toBeInTheDocument();
+    // A personal section has no count of its own: it is filled from the lists of each member.
+    expect(within(favorites).queryByText(/العناصر الظاهرة الآن/)).not.toBeInTheDocument();
+    expect(within(favorites).queryByText('لا شيء يُعرض الآن، فلا يظهر هذا القسم للزوار.')).not.toBeInTheDocument();
+
+    await user.click(screen.getByRole('button', { name: 'إضافة الأقسام المقترحة' }));
+    expect(await screen.findByText('كل الأقسام المقترحة موجودة في الصفحة')).toBeInTheDocument();
+    expect(home.rows).toHaveLength(4);
+  });
+
+  it('adds a section from a template, asking only for what the template needs', async () => {
+    signInAs(mock, users.superAdmin);
+    finishApiMock(mock);
+    const { user } = renderApp('/admin/home');
+
+    await user.click(await screen.findByRole('button', { name: 'إضافة قسم' }));
+    const dialog = await screen.findByRole('dialog', { name: 'اختر قسماً' });
+    const discovery = await within(dialog).findByRole('region', { name: 'الاكتشاف' });
+
+    expect(within(discovery).getAllByRole('listitem').map((item) => item.querySelector('.text-lg')?.textContent)).toEqual(['مختارات مميزة', 'الرائج الآن']);
+    await user.click(within(discovery).getByRole('button', { name: 'إضافة: الرائج الآن' }));
+
+    await waitFor(() => expect(lastBody(mock, 'post', '/admin/home/rows/from-template')).toEqual({ key: 'trending', categoryId: null, stationId: null, contentLanguage: null }));
+    expect(await within(within(discovery).getByText('الرائج الآن').closest('li') as HTMLElement).findByText('في الصفحة')).toBeInTheDocument();
+
+    // A template about a category waits for the category.
+    const custom = within(dialog).getByRole('region', { name: 'من بياناتك' });
+    const add = within(custom).getByRole('button', { name: 'إضافة: من تصنيف تختاره' });
+
+    expect(add).toBeDisabled();
+    await waitFor(() => expect(within(within(custom).getByLabelText('اختر التصنيف')).getAllByRole('option').length).toBeGreaterThan(1));
+    await user.selectOptions(within(custom).getByLabelText('اختر التصنيف'), 'category-seerah');
+    await user.click(add);
+
+    await waitFor(() => expect(lastBody(mock, 'post', '/admin/home/rows/from-template')).toEqual({ key: 'category', categoryId: 'category-seerah', stationId: null, contentLanguage: null }));
+
+    await user.click(within(dialog).getAllByRole('button', { name: 'إغلاق' }).at(-1) as HTMLElement);
+    const list = screen.getByRole('list', { name: 'ترتيب الصفحة الرئيسية' });
+    await waitFor(() => expect(names(list).slice(-2)).toEqual(['الرائج الآن', 'السيرة النبوية']));
+  });
+
+  it('opens the editor of a section whose items are chosen by hand as soon as it is added', async () => {
+    signInAs(mock, users.superAdmin);
+    finishApiMock(mock);
+    const { user } = renderApp('/admin/home');
+
+    await user.click(await screen.findByRole('button', { name: 'إضافة قسم' }));
+    const dialog = await screen.findByRole('dialog', { name: 'اختر قسماً' });
+
+    await user.click(await within(dialog).findByRole('button', { name: 'إضافة: مختارات رمضان' }));
+
+    const editor = await screen.findByRole('dialog', { name: 'تعديل القسم' });
+    expect(within(editor).getByLabelText('طريقة ملء القسم')).toHaveValue('Manual');
+    expect(within(editor).getByLabelText('شكل البطاقات')).toHaveValue('Poster');
+    expect(within(editor).getByText('لم تُختر عناصر بعد')).toBeInTheDocument();
+  });
+
+  it('switches a block off and on, and schedules it', async () => {
+    signInAs(mock, users.superAdmin);
+    finishApiMock(mock);
+    const { user } = renderApp('/admin/home');
+
+    const list = await screen.findByRole('list', { name: 'ترتيب الصفحة الرئيسية' });
     const row = () => within(list).getByText('أبواب المعرفة').closest('li') as HTMLElement;
     await within(list).findByText('أبواب المعرفة');
 
@@ -241,6 +398,40 @@ describe('home page management', () => {
     expect(home.sections.find((section) => section.key === 'portals')).toMatchObject({ isEnabled: true, startsAt: new Date('2031-01-10T08:00').toISOString(), endsAt: null });
     expect(await within(row()).findByText('مجدولة')).toBeInTheDocument();
     expect(within(row()).getByText(/^من /)).toBeInTheDocument();
+    // The blocks kept their places while one of them was changed.
+    expect(home.order).toEqual(['live', 'stations', 'content', 'learning', 'portals', 'community'].map((key) => `block:${key}`));
+  });
+
+  it('sets how many sections the page shows and whether featured content fills the hero', async () => {
+    signInAs(mock, users.superAdmin);
+    finishApiMock(mock);
+    const { user } = renderApp('/admin/home');
+
+    const max = await screen.findByLabelText(/أقصى عدد للأقسام الظاهرة/);
+    const save = within(max.closest('form') as HTMLElement).getByRole('button', { name: 'حفظ' });
+
+    expect(max).toHaveValue(12);
+    expect(save).toBeDisabled();
+
+    await user.clear(max);
+    await user.type(max, '90');
+    expect(save).toBeDisabled();
+    expect(within(max.closest('form') as HTMLElement).getByRole('alert')).toHaveTextContent('من 1 إلى 40');
+
+    await user.clear(max);
+    await user.type(max, '8');
+    await user.click(screen.getByRole('checkbox', { name: /املأ الواجهة بالمحتوى المميز/ }));
+    await user.click(save);
+
+    expect(await screen.findByText('تم الحفظ بنجاح')).toBeInTheDocument();
+    expect(lastBody(mock, 'put', '/admin/settings')).toEqual({
+      settings: [
+        { key: 'homepage.maxSections', value: '8' },
+        { key: 'homepage.autoFeaturedHero', value: 'true' },
+      ],
+    });
+    await waitFor(() => expect(screen.getByLabelText(/أقصى عدد للأقسام الظاهرة/)).toHaveValue(8));
+    expect(home).toMatchObject({ maxSections: 8, autoFeaturedHero: true });
   });
 
   it('lets a viewer look without changing anything', async () => {
@@ -250,11 +441,15 @@ describe('home page management', () => {
 
     const banners = await screen.findByRole('list', { name: 'اللافتات الرئيسية' });
     await within(banners).findByText('ختمة رمضان');
-    const sections = await screen.findByRole('list', { name: 'أقسام الصفحة الرئيسية' });
-    await within(sections).findByText('المحطات');
+    const layout = await screen.findByRole('list', { name: 'ترتيب الصفحة الرئيسية' });
+    await within(layout).findByText('المحطات');
 
     expect(screen.queryByRole('button', { name: 'إضافة لافتة' })).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'إضافة قسم' })).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'إضافة الأقسام المقترحة' })).not.toBeInTheDocument();
     expect(within(banners).queryByRole('button')).not.toBeInTheDocument();
-    expect(within(sections).queryByRole('button')).not.toBeInTheDocument();
+    expect(within(layout).queryByRole('button')).not.toBeInTheDocument();
+    expect(screen.getByLabelText(/أقصى عدد للأقسام الظاهرة/)).toBeDisabled();
+    expect(screen.queryByRole('button', { name: 'حفظ' })).not.toBeInTheDocument();
   });
 });

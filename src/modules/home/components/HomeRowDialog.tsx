@@ -5,11 +5,14 @@ import { useForm, useWatch } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 import { z } from 'zod';
 
-import { CONTENT_TYPES, isContentType } from '@/modules/content';
+import { useRegisteredLanguages } from '@/i18n/useLanguages';
+import { AGE_GROUPS, CONTENT_TYPES, isContentType, RIGHTS_TYPES, useContentCategories } from '@/modules/content';
 import type { ContentType } from '@/modules/content';
 import { useAdminContentList } from '@/modules/content/hooks/useAdminContent';
+import { usePodcastCategories } from '@/modules/podcasts/hooks/usePodcasts';
 import { useStationOptions } from '@/modules/stations/hooks/useAdminStations';
-import { FormSection } from '@/shared/components/admin/FormSection';
+import { FormNotice, FormSection } from '@/shared/components/admin/FormSection';
+import { TargetLanguagesField } from '@/shared/components/admin/TargetLanguagesField';
 import { TranslationsField } from '@/shared/components/admin/TranslationsEditor';
 import { useServerFieldErrors } from '@/shared/hooks/useApiMutation';
 import { useDebouncedValue } from '@/shared/hooks/useDebouncedValue';
@@ -21,8 +24,8 @@ import { toTranslationFormValues, toTranslationPayload, translationsSchema } fro
 import { FIELD_LIMITS } from '@/shared/utils/validation';
 
 import { useSaveHomeRow } from '../hooks/useAdminHome';
-import { HOME_ROW_MAX_ITEMS, HOME_ROW_SELECTIONS } from '../types/home.types';
-import type { AdminHomeRow, AdminHomeRowItem, HomeRowSelection } from '../types/home.types';
+import { CATEGORY_RULES, CONTENT_RULES, HOME_ROW_MAX_ITEMS, HOME_ROW_MAX_PERIOD_DAYS, HOME_ROW_SELECTIONS, HOME_ROW_STYLES, PERSONAL_RULES, SERIES_RULE } from '../types/home.types';
+import type { AdminHomeRow, AdminHomeRowItem, HomeRowSelection, HomeRowStyle } from '../types/home.types';
 
 import { endsAfterStart, ScheduleFields } from './ScheduleFields';
 
@@ -41,6 +44,25 @@ function toChosen(item: AdminHomeRowItem): ChosenItem {
 
 function isSelection(value: string): value is HomeRowSelection {
   return (HOME_ROW_SELECTIONS as readonly string[]).includes(value);
+}
+
+function isStyle(value: string): value is HomeRowStyle {
+  return (HOME_ROW_STYLES as readonly string[]).includes(value);
+}
+
+/** The choice that stands for "any child", next to the single age groups. */
+const ANY_CHILD = 'children';
+const DEFAULT_PERIOD_DAYS = 7;
+
+/** A duration field holds whole minutes or nothing; the API counts seconds. */
+function minutesToSeconds(value: string): number | null {
+  const minutes = Number.parseInt(value, 10);
+
+  return Number.isFinite(minutes) && minutes >= 0 ? minutes * 60 : null;
+}
+
+function secondsToMinutes(value: number | null | undefined): string {
+  return value === null || value === undefined ? '' : String(Math.round(value / 60));
 }
 
 /** The list of a row that is composed by hand: search the published content, add, order and remove. */
@@ -149,15 +171,26 @@ function ItemPicker({ items, onChange }: { items: ChosenItem[]; onChange: (items
   );
 }
 
-export function HomeRowDialog({ row, onClose }: { row: AdminHomeRow | null; onClose: () => void }) {
+export interface HomeRowDialogProps {
+  row: AdminHomeRow | null;
+  /** The page a new section is placed on; the home page when left out. An existing section stays where it is. */
+  page?: string;
+  onClose: () => void;
+}
+
+export function HomeRowDialog({ row, page = 'home', onClose }: HomeRowDialogProps) {
   const { t } = useTranslation(['admin', 'common']);
   const rules = useValidationRules();
   const messages = useValidationMessages();
   const translationFields = useTranslationFields().name;
   const applyFieldErrors = useServerFieldErrors();
   const stations = useStationOptions();
+  const categories = useContentCategories();
+  const podcastCategories = usePodcastCategories();
+  const languages = useRegisteredLanguages();
   const save = useSaveHomeRow();
   const [items, setItems] = useState<ChosenItem[]>(() => (row?.items ?? []).map(toChosen));
+  const [targetLanguages, setTargetLanguages] = useState<string[]>(row?.targetLanguages ?? []);
 
   const schema = useMemo(
     () =>
@@ -168,12 +201,25 @@ export function HomeRowDialog({ row, onClose }: { row: AdminHomeRow | null; onCl
           selection: z.string(),
           contentType: z.string(),
           stationId: rules.optionalId(),
+          style: z.string(),
+          categoryId: rules.optionalId(),
+          contentLanguage: z.string(),
+          age: z.string(),
+          rightsType: z.string(),
+          minMinutes: z.string().regex(/^\d{0,5}$/, messages.number),
+          maxMinutes: z.string().regex(/^\d{0,5}$/, messages.number),
+          periodDays: rules.positiveInt().max(HOME_ROW_MAX_PERIOD_DAYS, t('home.rows.periodHint')),
+          podcastCategoryId: rules.optionalId(),
           itemCount: rules.positiveInt().max(HOME_ROW_MAX_ITEMS, t('home.rows.itemCountHint')),
           startsAt: z.string(),
           endsAt: z.string(),
           isActive: z.boolean(),
         })
-        .refine((values) => endsAfterStart(values.startsAt, values.endsAt), { path: ['endsAt'], message: t('common:validation.endBeforeStart') }),
+        .refine((values) => endsAfterStart(values.startsAt, values.endsAt), { path: ['endsAt'], message: t('common:validation.endBeforeStart') })
+        .refine((values) => values.minMinutes === '' || values.maxMinutes === '' || Number(values.maxMinutes) >= Number(values.minMinutes), {
+          path: ['maxMinutes'],
+          message: t('home.rows.durationOrder'),
+        }),
     [rules, messages, translationFields, t],
   );
 
@@ -193,6 +239,15 @@ export function HomeRowDialog({ row, onClose }: { row: AdminHomeRow | null; onCl
       selection: row?.selection ?? 'Latest',
       contentType: row?.contentType ?? '',
       stationId: row?.stationId ?? '',
+      style: row?.style ?? 'Standard',
+      categoryId: row?.categoryId ?? '',
+      contentLanguage: row?.contentLanguage ?? '',
+      age: row?.childrenOnly ? ANY_CHILD : (row?.ageGroup ?? ''),
+      rightsType: row?.rightsType ?? '',
+      minMinutes: secondsToMinutes(row?.minDurationSeconds),
+      maxMinutes: secondsToMinutes(row?.maxDurationSeconds),
+      periodDays: row?.periodDays ?? DEFAULT_PERIOD_DAYS,
+      podcastCategoryId: row?.podcastCategoryId ?? '',
       itemCount: row?.itemCount ?? 12,
       startsAt: toDateInputValue(row?.startsAt),
       endsAt: toDateInputValue(row?.endsAt),
@@ -203,6 +258,15 @@ export function HomeRowDialog({ row, onClose }: { row: AdminHomeRow | null; onCl
   const [titleAr, selectionValue] = useWatch({ control, name: ['titleAr', 'selection'] });
   const selection: HomeRowSelection = isSelection(selectionValue) ? selectionValue : 'Latest';
   const manual = selection === 'Manual';
+  // A section of series is narrowed by channel, category, language and age; the filters of single items do not apply to it.
+  const ofSeries = selection === SERIES_RULE;
+  const ofItems = CONTENT_RULES.includes(selection);
+  const filtered = ofItems || ofSeries;
+  const byCategory = CATEGORY_RULES.includes(selection);
+  const personal = !manual && !filtered && !byCategory;
+  // A themed page is the same for every visitor, so the rules that are filled per person are not offered on it.
+  const onHub = (row?.page ?? page) !== 'home';
+  const offeredRules = onHub ? HOME_ROW_SELECTIONS.filter((value) => !PERSONAL_RULES.includes(value)) : HOME_ROW_SELECTIONS;
 
   const onSubmit = handleSubmit((values) => {
     save.mutate(
@@ -212,13 +276,26 @@ export function HomeRowDialog({ row, onClose }: { row: AdminHomeRow | null; onCl
           titleAr: values.titleAr,
           selection,
           // What does not apply to the chosen way of filling the row is not sent as if it did.
-          contentType: !manual && isContentType(values.contentType) ? values.contentType : null,
-          stationId: manual ? null : emptyToNull(values.stationId),
+          contentType: ofItems && isContentType(values.contentType) ? values.contentType : null,
+          stationId: filtered ? emptyToNull(values.stationId) : null,
+          style: ofSeries ? 'Poster' : byCategory || !isStyle(values.style) ? 'Standard' : values.style,
+          categoryId: filtered ? emptyToNull(values.categoryId) : null,
+          contentLanguage: filtered ? emptyToNull(values.contentLanguage) : null,
+          ageGroup: filtered ? (AGE_GROUPS.find((group) => group === values.age) ?? null) : null,
+          childrenOnly: filtered && values.age === ANY_CHILD,
+          rightsType: ofItems ? (RIGHTS_TYPES.find((type) => type === values.rightsType) ?? null) : null,
+          minDurationSeconds: ofItems ? minutesToSeconds(values.minMinutes) : null,
+          maxDurationSeconds: ofItems ? minutesToSeconds(values.maxMinutes) : null,
+          periodDays: selection === 'Trending' ? values.periodDays : null,
+          podcastCategoryId: byCategory ? emptyToNull(values.podcastCategoryId) : null,
+          targetLanguages,
           itemCount: values.itemCount,
           contentItemIds: manual ? items.map((item) => item.contentItemId) : [],
           startsAt: fromDateInputValue(values.startsAt),
           endsAt: fromDateInputValue(values.endsAt),
           isActive: values.isActive,
+          // The home page is where a section goes when no page is named, so only a themed page is named.
+          page: row || page === 'home' ? undefined : page,
           translations: toTranslationPayload(values.translations, ['name']),
         },
       },
@@ -227,10 +304,10 @@ export function HomeRowDialog({ row, onClose }: { row: AdminHomeRow | null; onCl
   });
 
   return (
-    <Dialog open onClose={onClose} title={row ? t('home.rows.edit') : t('home.rows.add')} size="lg">
+    <Dialog open onClose={onClose} title={row ? t('home.layout.editSection') : t('home.layout.addSection')} size="lg">
       <form noValidate onSubmit={(event) => void onSubmit(event)} className="flex min-h-0 flex-1 flex-col">
         <DialogBody className="flex flex-col gap-8">
-          <FormSection title={t('home.rows.title')}>
+          <FormSection title={t('home.rows.sectionTitle')}>
             <TextField label={t('common:fields.title')} required maxLength={FIELD_LIMITS.name} error={errors.titleAr?.message} containerClassName="sm:col-span-2" {...register('titleAr')} />
           </FormSection>
 
@@ -239,30 +316,33 @@ export function HomeRowDialog({ row, onClose }: { row: AdminHomeRow | null; onCl
           <FormSection title={t('home.rows.content')}>
             <SelectField
               label={t('home.rows.selection')}
-              options={HOME_ROW_SELECTIONS.map((value) => ({ value, label: t(`home.rows.selections.${value}`) }))}
+              options={offeredRules.map((value) => ({ value, label: t(`home.rows.selections.${value}`) }))}
               error={errors.selection?.message}
               containerClassName="sm:col-span-2"
               {...register('selection')}
             />
-            {manual ? (
-              <ItemPicker items={items} onChange={setItems} />
-            ) : (
-              <>
-                <SelectField
-                  label={t('home.rows.contentType')}
-                  placeholder={t('home.rows.allTypes')}
-                  options={CONTENT_TYPES.map((value) => ({ value, label: t(`common:enums.contentType.${value}`) }))}
-                  error={errors.contentType?.message}
-                  {...register('contentType')}
-                />
-                <SelectField
-                  label={t('common:fields.station')}
-                  placeholder={t('home.rows.allStations')}
-                  options={(stations.data ?? []).map((station) => ({ value: station.id, label: station.name }))}
-                  error={errors.stationId?.message}
-                  {...register('stationId')}
-                />
-              </>
+            {manual ? <ItemPicker items={items} onChange={setItems} /> : null}
+            {personal ? (
+              <FormNotice tone="info" className="sm:col-span-2">
+                {t('home.rows.personalHint')}
+              </FormNotice>
+            ) : null}
+            {byCategory ? (
+              <SelectField
+                label={t('home.rows.podcastCategory')}
+                placeholder={t('home.rows.allCategories')}
+                options={(podcastCategories.data ?? []).map((category) => ({ value: category.id, label: category.name }))}
+                error={errors.podcastCategoryId?.message}
+                containerClassName="sm:col-span-2"
+                {...register('podcastCategoryId')}
+              />
+            ) : ofSeries ? null : (
+              <SelectField
+                label={t('home.rows.style')}
+                options={HOME_ROW_STYLES.map((value) => ({ value, label: t(`home.rows.styles.${value}`) }))}
+                error={errors.style?.message}
+                {...register('style')}
+              />
             )}
             <TextField
               label={t('home.rows.itemCount')}
@@ -277,9 +357,81 @@ export function HomeRowDialog({ row, onClose }: { row: AdminHomeRow | null; onCl
             />
           </FormSection>
 
+          {filtered ? (
+            <FormSection title={t('home.rows.filters')}>
+              {ofItems ? (
+                <SelectField
+                  label={t('home.rows.contentType')}
+                  placeholder={t('home.rows.allTypes')}
+                  options={CONTENT_TYPES.map((value) => ({ value, label: t(`common:enums.contentType.${value}`) }))}
+                  error={errors.contentType?.message}
+                  {...register('contentType')}
+                />
+              ) : null}
+              <SelectField
+                label={t('common:fields.station')}
+                placeholder={t('home.rows.allStations')}
+                options={(stations.data ?? []).map((station) => ({ value: station.id, label: station.name }))}
+                error={errors.stationId?.message}
+                {...register('stationId')}
+              />
+              <SelectField
+                label={t('common:fields.category')}
+                placeholder={t('home.rows.allCategories')}
+                options={(categories.data ?? []).map((category) => ({ value: category.id, label: category.name }))}
+                error={errors.categoryId?.message}
+                {...register('categoryId')}
+              />
+              <SelectField
+                label={t('home.rows.contentLanguage')}
+                placeholder={t('home.rows.allLanguages')}
+                options={languages.map((language) => ({ value: language.backendCode, label: language.nativeName }))}
+                error={errors.contentLanguage?.message}
+                {...register('contentLanguage')}
+              />
+              <SelectField
+                label={t('home.rows.age')}
+                placeholder={t('home.rows.anyAge')}
+                options={[{ value: ANY_CHILD, label: t('home.rows.children') }, ...AGE_GROUPS.map((value) => ({ value, label: t(`common:enums.ageGroup.${value}`) }))]}
+                error={errors.age?.message}
+                {...register('age')}
+              />
+              {ofItems ? (
+                <>
+                  <SelectField
+                    label={t('home.rows.rights')}
+                    placeholder={t('home.rows.anyRights')}
+                    options={RIGHTS_TYPES.map((value) => ({ value, label: t(`common:enums.rightsType.${value}`) }))}
+                    error={errors.rightsType?.message}
+                    {...register('rightsType')}
+                  />
+                  <TextField label={t('home.rows.minDuration')} inputMode="numeric" dir="ltr" error={errors.minMinutes?.message} {...register('minMinutes')} />
+                  <TextField label={t('home.rows.maxDuration')} inputMode="numeric" dir="ltr" error={errors.maxMinutes?.message} {...register('maxMinutes')} />
+                </>
+              ) : null}
+              {selection === 'Trending' ? (
+                <TextField
+                  label={t('home.rows.periodDays')}
+                  type="number"
+                  inputMode="numeric"
+                  min={1}
+                  max={HOME_ROW_MAX_PERIOD_DAYS}
+                  required
+                  hint={t('home.rows.periodHint')}
+                  error={errors.periodDays?.message}
+                  {...register('periodDays', { valueAsNumber: true })}
+                />
+              ) : null}
+            </FormSection>
+          ) : null}
+
           <FormSection title={t('home.schedule.title')}>
             <ScheduleFields startsAt={register('startsAt')} endsAt={register('endsAt')} errors={errors} />
             <CheckboxField label={t('home.active')} description={t('home.rows.activeHint')} className="sm:col-span-2" {...register('isActive')} />
+          </FormSection>
+
+          <FormSection title={t('home.audience.title')}>
+            <TargetLanguagesField value={targetLanguages} onChange={setTargetLanguages} className="sm:col-span-2" />
           </FormSection>
         </DialogBody>
         <DialogFooter>

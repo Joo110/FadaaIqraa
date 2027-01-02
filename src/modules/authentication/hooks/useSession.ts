@@ -1,5 +1,6 @@
 import { useMemo, useSyncExternalStore } from 'react';
 
+import { MEMBER_PERMISSIONS } from '../constants/permissions';
 import { sessionStore } from '../store/sessionStore';
 import type { SessionState } from '../types/auth.types';
 
@@ -22,7 +23,7 @@ export function usePermissions(): PermissionChecker {
     return {
       has: (code) => granted.has(code),
       hasAny: (codes) => codes.some((code) => granted.has(code)),
-      isStaff: granted.size > 0,
+      isStaff: [...granted].some((code) => !MEMBER_PERMISSIONS.has(code)),
     };
   }, [user]);
 }

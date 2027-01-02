@@ -63,6 +63,38 @@
     "next": "Sepanduk seterusnya",
     "pause": "Jeda pertukaran automatik",
     "play": "Sambung pertukaran automatik",
-    "more": "Ketahui lebih lanjut"
+    "more": "Ketahui lebih lanjut",
+    "choose": "Pilih sepanduk"
+  },
+  "sections": {
+    "rank": "Nombor {{formatted}}",
+    "more": "Tunjukkan lebih banyak bahagian"
+  },
+  "country": {
+    "title": "Dari {{country}}",
+    "open": "Buka halaman negara",
+    "empty": "Belum ada apa-apa diterbitkan dari {{country}}"
+  },
+  "recommended": {
+    "reasons": {
+      "followedPerson": "Daripada ulama yang anda ikuti",
+      "followedChannel": "Kerana anda mengikuti {{subject}}",
+      "followedChannelPlain": "Daripada saluran yang anda ikuti",
+      "series": "Daripada siri yang sedang anda tonton",
+      "interest": "Kerana anda memilih {{subject}}",
+      "interestPlain": "Daripada topik yang anda pilih",
+      "history": "Kerana anda menonton {{subject}}",
+      "historyPlain": "Serupa dengan apa yang anda tonton",
+      "country": "Dari {{country}}",
+      "countryPlain": "Dari negara anda",
+      "popular": "Popular di Fadaa Iqraa"
+    }
+  },
+  "season": {
+    "ramadan": {
+      "title": "Ramadan Mubarak",
+      "body": "Rancangan dan siri yang dipilih untuk bulan yang diberkati.",
+      "open": "Halaman Ramadan"
+    }
   }
 }

@@ -14,7 +14,21 @@
     "children": "儿童",
     "events": "活动",
     "search": "搜索",
-    "podcasts": "播客"
+    "podcasts": "播客",
+    "discover": "发现",
+    "documentaries": "纪录片",
+    "knowledge": "伊斯兰知识",
+    "channels": "频道",
+    "myLibrary": "我的资料库",
+    "more": "更多",
+    "series": "系列",
+    "countries": "国家",
+    "scholars": "学者和主持人",
+    "representatives": "代表",
+    "world": "世界各地",
+    "hajj": "朝觐与副朝",
+    "family": "儿童与家庭",
+    "ramadan": "斋月"
   },
   "account": {
     "login": "登录",
@@ -25,7 +39,15 @@
     "logout": "退出登录",
     "viewSite": "查看网站",
     "favorites": "我的收藏",
-    "following": "已关注"
+    "following": "已关注",
+    "watchLater": "稍后观看",
+    "history": "观看历史",
+    "representative": "代表工作区",
+    "people": "我关注的学者",
+    "library": "我的库概览",
+    "playlists": "我的播放列表",
+    "notifications": "通知",
+    "preferences": "偏好设置"
   },
   "footer": {
     "about": "一个平台，汇集直播、点播观看、音频频道、学院和数字图书馆。",
@@ -34,5 +56,93 @@
     "contact": "联系我们",
     "follow": "关注我们",
     "rights": "版权所有"
+  },
+  "menu": {
+    "discover": {
+      "title": "全部内容",
+      "hint": "按类型、分类和语言浏览全部内容"
+    },
+    "watch": {
+      "hint": "视频和影像节目"
+    },
+    "listen": {
+      "hint": "音频讲座和诵读"
+    },
+    "events": {
+      "hint": "会议、课程和纪念活动"
+    },
+    "children": {
+      "hint": "适合小观众的安全内容"
+    },
+    "sunnah": {
+      "hint": "先知圣训频道"
+    },
+    "academies": {
+      "hint": "专业学院及其课程"
+    },
+    "learn": {
+      "hint": "按课时循序渐进的课程"
+    },
+    "library": {
+      "hint": "可供阅读的文章和书籍"
+    },
+    "questions": {
+      "hint": "提问，并阅读已获解答的问题"
+    },
+    "favorites": {
+      "hint": "您保存的全部内容"
+    },
+    "watchLater": {
+      "hint": "您留待稍后观看的内容"
+    },
+    "following": {
+      "hint": "您关注的频道及其新动态"
+    },
+    "myCourses": {
+      "hint": "您报名的课程"
+    },
+    "myQuestions": {
+      "hint": "您提出的问题"
+    },
+    "series": {
+      "hint": "系列和节目，一集一集地看"
+    },
+    "history": {
+      "hint": "您看过的内容和停下的位置"
+    },
+    "countries": {
+      "hint": "每个国家一个页面：该国的内容、学者和频道"
+    },
+    "scholars": {
+      "hint": "学者、诵读者、教师和主持人"
+    },
+    "representatives": {
+      "hint": "在各自国家代表 Fadaa Iqraa 的人士"
+    },
+    "people": {
+      "hint": "您关注的学者和主持人"
+    },
+    "libraryHome": {
+      "hint": "您保存的一切，一目了然"
+    },
+    "playlists": {
+      "hint": "由您自己整理的私密列表"
+    },
+    "hajj": {
+      "hint": "为朝觐者提供的指引和报道"
+    },
+    "family": {
+      "hint": "为儿童和家庭挑选"
+    },
+    "ramadan": {
+      "hint": "吉庆之月的节目"
+    },
+    "knowledgeHub": {
+      "title": "讲座与讲课",
+      "hint": "按主题和学者浏览伊斯兰知识"
+    }
+  },
+  "bottomBar": {
+    "label": "快捷导航"
   }
 }

@@ -1,0 +1,207 @@
+{
+  "countries": {
+    "title": "Hər ölkədə Fadaa Iqraa",
+    "subtitle": "Hər ölkənin öz səhifəsi var: məzmunu, alimləri, kanalları və nümayəndələri.",
+    "searchLabel": "Ölkə axtar",
+    "continentLabel": "Qitə",
+    "allContinents": "Bütün qitələr",
+    "sortLabel": "Sıralama",
+    "sort": {
+      "Featured": "Əvvəlcə seçilmişlər",
+      "Name": "Ada görə",
+      "Content": "Ən çox məzmun"
+    },
+    "withContentOnly": "Yalnız məzmunu olan ölkələr",
+    "featuredTitle": "Seçilmiş ölkələr",
+    "allTitle": "Bütün ölkələr",
+    "count": "Ölkələr: {{formatted}}",
+    "empty": "Uyğun ölkə yoxdur",
+    "card": {
+      "content": "Elementlər: {{formatted}}",
+      "channels": "Kanallar: {{formatted}}",
+      "people": "Alimlər: {{formatted}}",
+      "representatives": "Nümayəndələr: {{formatted}}"
+    },
+    "mine": {
+      "label": "Ölkəniz",
+      "open": "Səhifəsini aç",
+      "forget": "Seçimimi unut",
+      "choose": "Ölkənizi seçin",
+      "chooseHint": "Seçiminiz ölkənizin məzmununu sizə yaxınlaşdırır. O, bu cihazda, daxil olduğunuz halda isə hesabınızda saxlanılır.",
+      "suggest": "Bu ölkədəsiniz: {{country}}?",
+      "suggestHint": "Brauzerinizin dil ayarlarına əsasən təklif olunub. Heç nə göndərilmir və məkanınız soruşulmur.",
+      "accept": "Bəli, ölkəm olsun",
+      "decline": "İndi yox"
+    }
+  },
+  "country": {
+    "title": "Fadaa Iqraa {{country}}",
+    "description": "Fadaa Iqraa-nın məzmunu, alimləri, kanalları və nümayəndələri – {{country}}.",
+    "makeMine": "Ölkəm olsun",
+    "isMine": "Ölkəniz",
+    "announcement": "Elan",
+    "about": "Haqqında",
+    "languages": "Məzmununun dilləri",
+    "stats": {
+      "content": "Dərc olunmuş materiallar",
+      "channels": "Kanallar",
+      "people": "Alimlər və aparıcılar",
+      "representatives": "Nümayəndələr"
+    },
+    "statsTitle": "Ölkə rəqəmlərdə",
+    "sections": {
+      "representatives": "Nümayəndələr – {{country}}",
+      "channels": "Kanallar",
+      "live": "Canlı yayımlar",
+      "content": "Məzmun – {{country}}",
+      "series": "Seriallar və sənədli filmlər",
+      "podcasts": "Podkastlar",
+      "people": "Alimlər və aparıcılar",
+      "academies": "Qurumlar və akademiyalar"
+    },
+    "emptyTitle": "Bu ölkə üçün hələ heç nə dərc edilməyib: {{country}}",
+    "emptyBody": "Fadaa Iqraa hər ölkədə nümayəndə axtarır. Burada ilk siz ola bilərsiniz.",
+    "becomeRepresentative": "Nümayəndə olun"
+  },
+  "people": {
+    "title": "Alimlər və aparıcılar",
+    "subtitle": "Fadaa Iqraa-da çıxış edən alimlər, qarilər, müəllimlər, aparıcılar və qonaqlar.",
+    "searchLabel": "Ada və ya ixtisasa görə axtar",
+    "kindLabel": "Növ",
+    "allKinds": "Hamı",
+    "allCountries": "Bütün ölkələr",
+    "languageLabel": "Danışdığı dil",
+    "allLanguages": "İstənilən dil",
+    "verifiedOnly": "Yalnız təsdiqlənmiş profillər",
+    "sortLabel": "Sıralama",
+    "sort": {
+      "Featured": "Əvvəlcə seçilmişlər",
+      "Name": "Ada görə",
+      "Latest": "Ən yenilər",
+      "Followers": "Ən çox izlənilənlər"
+    },
+    "empty": "Hələ profil yoxdur",
+    "emptyHint": "Profillər redaktorlar əlavə etdikcə burada görünür.",
+    "card": {
+      "content": "Elementlər: {{formatted}}"
+    },
+    "verifiedHint": "Fadaa Iqraa rəhbərliyi tərəfindən təsdiqlənib",
+    "about": "Tərcümeyi-hal",
+    "noBio": "Hələ tərcümeyi-hal əlavə edilməyib.",
+    "speaks": "Dillər",
+    "channels": "İştirak etdiyi məzmun",
+    "work": "Mühazirələr və məzmun",
+    "series": "Seriallar",
+    "podcasts": "Podkastlar",
+    "stats": {
+      "content": "Elementlər",
+      "series": "Seriallar",
+      "podcasts": "Podkastlar"
+    },
+    "statsTitle": "Profil rəqəmlərdə",
+    "followed": {
+      "title": "İzlədiyim alimlər",
+      "subtitle": "İzlədiyiniz profillər, ən yenisi əvvəldə.",
+      "empty": "Hələ heç kimi izləmirsiniz",
+      "emptyHint": "Kataloqu açın və fəaliyyətini izləmək istədiyiniz alimləri izləyin.",
+      "browse": "Kataloqu aç"
+    }
+  },
+  "representatives": {
+    "title": "Fadaa Iqraa-nın qlobal nümayəndələri",
+    "subtitle": "Fadaa Iqraa-nı öz ölkələrində təmsil edən və onun mesajını icmalarına yaxınlaşdıran insanlar.",
+    "searchLabel": "Ada, şəhərə və ya vəzifəyə görə axtar",
+    "empty": "Hələ nümayəndə yoxdur",
+    "emptyHint": "Nümayəndələr rəhbərlik tərəfindən təyin edildikdən sonra burada görünür.",
+    "applyCta": "Nümayəndə olmaq üçün müraciət edin",
+    "applyTeaser": "Fadaa Iqraa-nı ölkənizdə təmsil etmək istəyirsiniz?",
+    "profile": {
+      "about": "Haqqında",
+      "expertise": "İxtisas sahələri",
+      "responsibilities": "Vəzifələr",
+      "contact": "Əlaqə",
+      "countries": "Ölkələr",
+      "languages": "Dillər",
+      "channels": "Kanallar",
+      "content": "Dərc edilmiş məzmun",
+      "noBio": "Hələ tərcümeyi-hal əlavə edilməyib."
+    },
+    "apply": {
+      "title": "Fadaa Iqraa-nı təmsil etmək üçün müraciət",
+      "subtitle": "Özünüz haqqında danışın. Rəhbərlik hər müraciəti oxuyur və cavablandırır.",
+      "privacy": "Burada yazdıqlarınızı yalnız rəhbərlik oxuyur. Onların heç biri açıq səhifədə görünmür.",
+      "email": "Əlaqə e-poçtu",
+      "languages": "Danışdığınız dillər",
+      "background": "Peşə təcrübəsi",
+      "experience": "Müvafiq təcrübə",
+      "motivation": "Nə üçün Fadaa Iqraa-nı təmsil etmək istəyirsiniz?",
+      "contribution": "Hansı töhfəni verməyi təklif edirsiniz?",
+      "documents": "Təsdiqedici sənədlərə keçid",
+      "documentsHint": "İstəyə bağlı: CV-yə və ya sənədlər qovluğuna keçid.",
+      "send": "Müraciəti göndər",
+      "sent": "Müraciətiniz göndərildi",
+      "withdraw": "Müraciəti geri götür",
+      "withdrawn": "Müraciətiniz geri götürüldü",
+      "withdrawConfirm": "Müraciətiniz geri götürülsün? Sonra yenidən müraciət edə bilərsiniz.",
+      "statusTitle": "Müraciətiniz",
+      "submittedAt": "Göndərilmə tarixi: {{date}}",
+      "status": {
+        "Pending": "Baxılmasını gözləyir",
+        "UnderReview": "Baxılır",
+        "Approved": "Təsdiqləndi",
+        "Rejected": "Qəbul edilmədi",
+        "Suspended": "Dayandırılıb"
+      },
+      "statusBody": {
+        "Pending": "Rəhbərlik müraciətinizi alıb və oxuyacaq.",
+        "UnderReview": "Rəhbərlik müraciətinizə baxır.",
+        "Approved": "Siz Fadaa Iqraa-nı təmsil edirsiniz. Ölkələriniz üçün yazmaq üçün iş sahənizi açın.",
+        "Rejected": "Bu müraciət qəbul edilmədi. Yenisini göndərə bilərsiniz.",
+        "Suspended": "Nümayəndə kimi fəaliyyətiniz dayandırılıb. Təfərrüat üçün rəhbərliklə əlaqə saxlayın."
+      },
+      "openWorkspace": "İş sahəmi aç"
+    },
+    "workspace": {
+      "title": "Nümayəndənin iş sahəsi",
+      "subtitle": "Təmsil etdiyiniz ölkələr üçün yazın. Rəhbərlik göndərdiklərinizə baxır və dərc edir.",
+      "countries": "Ölkələriniz",
+      "publicProfile": "Açıq profilim",
+      "new": "Yeni qaralama",
+      "edit": "Qaralamanı redaktə et",
+      "empty": "Hələ heç nə yazmamısınız",
+      "emptyHint": "Qaralama ilə başlayın. Baxışa göndərənə qədər o sizindir.",
+      "status": {
+        "Draft": "Qaralama",
+        "InReview": "Yoxlanılır",
+        "Published": "Dərc edilib",
+        "Archived": "Arxivləşdirilib",
+        "Approved": "Təsdiqləndi"
+      },
+      "counts": {
+        "drafts": "Qaralamalar",
+        "inReview": "Yoxlanılır",
+        "published": "Dərc edilib"
+      },
+      "submit": "Yoxlamaya göndər",
+      "withdraw": "Baxışdan geri götür",
+      "view": "Saytda bax",
+      "statusChanged": "Vəziyyət yeniləndi",
+      "deleteConfirm": "“{{name}}” qaralaması silinsin? Onu geri qaytarmaq olmayacaq.",
+      "suspended": "Nümayəndə kimi fəaliyyətiniz dayandırılıb, ona görə hələlik heç nə dəyişdirilə bilməz.",
+      "notRepresentative": "Bu səhifə Fadaa Iqraa nümayəndələri üçündür.",
+      "lockedHint": "Baxışda olan təqdimat dəyişdirilə bilməz. Əvvəlcə geri götürün.",
+      "listLabel": "Təqdimatlarınız",
+      "form": {
+        "kind": "Növ",
+        "channel": "Kanal",
+        "channelHint": "Elementin dərc olunduğu kanal. Rəhbərlik onu dəyişə bilər.",
+        "thumbnail": "Şəkil keçidi",
+        "media": "Video və ya audio keçidi",
+        "mediaHint": "YouTube, Vimeo və ya media faylına keçid.",
+        "minutes": "Müddət (dəqiqə ilə)",
+        "notice": "Qaralama baxışa göndərənə qədər sizindir. Nəyin dərc ediləcəyinə rəhbərlik qərar verir."
+      },
+      "approvedHint": "Baxan şəxs bu elementi təsdiqləyib. Dərc edilməyi gözləyir."
+    }
+  }
+}

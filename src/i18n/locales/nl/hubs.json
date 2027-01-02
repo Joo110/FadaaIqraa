@@ -1,0 +1,45 @@
+{
+  "quran": {
+    "title": "De Heilige Koran",
+    "subtitle": "Recitaties, tafsir en lessen, per soera en per recitator.",
+    "channel": "Het Korankanaal"
+  },
+  "knowledge": {
+    "title": "Islamitische kennis",
+    "subtitle": "Lezingen, lessen en programma's, per onderwerp en per geleerde."
+  },
+  "hajj": {
+    "title": "Hadj en Oemra",
+    "subtitle": "Begeleiding, lessen en verslaggeving voor pelgrims."
+  },
+  "family": {
+    "title": "Kinderen en gezin",
+    "subtitle": "Inhoud die de redactie heeft gekozen voor kinderen en het hele gezin."
+  },
+  "ramadan": {
+    "title": "Ramadan",
+    "subtitle": "Programma's en series voor de gezegende maand."
+  },
+  "surahs": {
+    "title": "Bladeren per soera",
+    "hint": "De soera's waarvan er recitaties of lessen op het platform staan.",
+    "search": "Een soera zoeken",
+    "count": "Items: {{formatted}}",
+    "none": "Geen soera komt overeen"
+  },
+  "surah": {
+    "title": "Soera {{name}}",
+    "subtitle": "Recitaties, tafsir en lessen over deze soera.",
+    "number": "Soera {{formatted}} van {{total}}",
+    "empty": "Er is nog niets over deze soera gepubliceerd",
+    "previous": "Vorige",
+    "next": "Volgende",
+    "all": "Alle soera's"
+  },
+  "reciters": {
+    "title": "Recitatoren"
+  },
+  "scholars": {
+    "title": "Geleerden"
+  }
+}

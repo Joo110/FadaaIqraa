@@ -63,6 +63,38 @@
     "next": "Bannera paşê",
     "pause": "Guherîna otomatîk rawestîne",
     "play": "Guherîna otomatîk bidomîne",
-    "more": "Zêdetir bizane"
+    "more": "Zêdetir bizane",
+    "choose": "Bannerekê hilbijêre"
+  },
+  "sections": {
+    "rank": "Hejmar {{formatted}}",
+    "more": "Beşên zêdetir nîşan bide"
+  },
+  "country": {
+    "title": "Ji {{country}}",
+    "open": "Rûpela welêt veke",
+    "empty": "Hîn ji bo vî welatî tiştek nehatiye weşandin: {{country}}"
+  },
+  "recommended": {
+    "reasons": {
+      "followedPerson": "Ji alimekî ku hûn dişopînin",
+      "followedChannel": "Ji ber ku hûn {{subject}} dişopînin",
+      "followedChannelPlain": "Ji kanaleke ku hûn dişopînin",
+      "series": "Ji rêzefîlmeke ku hûn temaşe dikin",
+      "interest": "Ji ber ku we {{subject}} hilbijartiye",
+      "interestPlain": "Ji mijareke ku we hilbijartiye",
+      "history": "Ji ber ku hûn {{subject}} temaşe dikin",
+      "historyPlain": "Dişibe tiştên ku we temaşe kirine",
+      "country": "Ji {{country}}",
+      "countryPlain": "Ji welatê we",
+      "popular": "Li Fadaa Iqraa populer e"
+    }
+  },
+  "season": {
+    "ramadan": {
+      "title": "Remezan pîroz be",
+      "body": "Bername û rêzefîlmên ji bo meha pîroz hatine hilbijartin.",
+      "open": "Rûpela Remezanê"
+    }
   }
 }

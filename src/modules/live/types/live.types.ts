@@ -48,6 +48,7 @@ export interface LiveBroadcast {
   viewers: number;
   /** Whether viewers may comment on this broadcast. */
   chatEnabled: boolean;
+  countryCode?: string | null;
 }
 
 export interface AdminLiveBroadcast extends LiveBroadcast {
@@ -84,6 +85,7 @@ export interface LiveBroadcastListQuery extends PagedQuery {
   search?: string;
   category?: string;
   categoryId?: string;
+  country?: string;
 }
 
 export interface AdminLiveBroadcastListQuery extends PagedQuery {
@@ -91,6 +93,7 @@ export interface AdminLiveBroadcastListQuery extends PagedQuery {
   source?: BroadcastSource;
   search?: string;
   categoryId?: string;
+  country?: string;
 }
 
 export interface SaveLiveBroadcastRequest {
@@ -106,6 +109,7 @@ export interface SaveLiveBroadcastRequest {
   recordingEnabled: boolean;
   chatEnabled: boolean;
   translations: CategoryTranslation[];
+  countryCode?: string | null;
 }
 
 /** What the API hands the studio when a camera broadcast starts or resumes. */

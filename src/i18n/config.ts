@@ -14,7 +14,7 @@ import arNavigation from './locales/ar/navigation.json';
 import arQuestions from './locales/ar/questions.json';
 import arStations from './locales/ar/stations.json';
 
-export const NAMESPACES = ['common', 'navigation', 'home', 'stations', 'academies', 'library', 'media', 'questions', 'auth', 'admin'] as const;
+export const NAMESPACES = ['common', 'navigation', 'home', 'stations', 'academies', 'library', 'media', 'questions', 'auth', 'admin', 'directory', 'member', 'hubs'] as const;
 
 export type Namespace = (typeof NAMESPACES)[number];
 
@@ -36,9 +36,20 @@ export const arabicResources = {
 } as const;
 
 /** The shape of every dictionary, the lazily loaded one included; this is what `t()` is typed against. */
-export type TranslationResources = typeof arabicResources & { admin: typeof import('./locales/ar/admin.json') };
+export type TranslationResources = typeof arabicResources & {
+  admin: typeof import('./locales/ar/admin.json');
+  /** Countries, scholars and representatives: pages most visits never open, so their texts load with them. */
+  directory: typeof import('./locales/ar/directory.json');
+  /** The library, the playlists, the preferences and the notifications of a signed-in member. */
+  member: typeof import('./locales/ar/member.json');
+  /** The themed pages: Quran, knowledge, Hajj and Umrah, family and Ramadan. */
+  hubs: typeof import('./locales/ar/hubs.json');
+};
 
 const LANGUAGE_STORAGE_KEY = 'fadaa-iqraa.language';
+
+/** The query parameter with which a link opens the site in a language: `…/series?lang=tr`. The API reads the same name. */
+export const LANGUAGE_PARAMETER = 'lang';
 
 /**
  * Every `locales/<code>/<namespace>.json` file in the project. Adding a folder is all it takes to give a language an
@@ -105,6 +116,56 @@ function storeLanguage(code: string): void {
   }
 }
 
+/**
+ * The language a link asked for (`?lang=tr`), taken out of the address bar: a reload or a copied address then follows
+ * the reader's own choice again. `public/boot.js` has read the same parameter for the request it sends early.
+ */
+function takeAddressLanguage(): string | null {
+  try {
+    const address = new URL(window.location.href);
+    const asked = address.searchParams.get(LANGUAGE_PARAMETER);
+
+    if (asked === null) {
+      return null;
+    }
+
+    address.searchParams.delete(LANGUAGE_PARAMETER);
+    window.history.replaceState(window.history.state, '', `${address.pathname}${address.search}${address.hash}`);
+
+    return asked.trim() || null;
+  } catch {
+    return null;
+  }
+}
+
+/** What the link asked for, as it was written. A language that only the server knows is resolved once the server has answered. */
+let askedByAddress = takeAddressLanguage();
+/** The language the page was opened in through its address, while the interface is still in it. */
+let addressLanguage: string | null = null;
+
+function startLanguage(): string {
+  const asked = resolveLanguage(askedByAddress);
+
+  if (!asked) {
+    return readStoredLanguage();
+  }
+
+  // Following a link into a language is a choice like any other: the pages opened from there stay in it.
+  askedByAddress = null;
+  addressLanguage = asked.code;
+  storeLanguage(asked.code);
+
+  return asked.code;
+}
+
+/**
+ * The language this page was opened in by a link that names one, or `null`. The page then is the page of that
+ * language and says so in its canonical address; once the reader picks a language themselves it no longer is.
+ */
+export function languageFromAddress(): string | null {
+  return addressLanguage;
+}
+
 /** Puts the language, its direction and its script on `<html>`, which is what the layout and the fonts key off. */
 function applyDocumentLanguage(code: string): void {
   const active = findLanguage(code);
@@ -119,16 +180,30 @@ function fallbackChain(code: string): string[] {
   return fallbackLanguages(code);
 }
 
+/** The groups of texts the home page shows, besides those of the menu. */
+const HOME_NAMESPACES: readonly Namespace[] = ['home', 'media', 'stations', 'academies', 'questions'];
+
+/**
+ * The groups of texts asked for at the start. The home page is part of the application, so when a visit starts
+ * there its texts are asked for together with those of the menu, not one round of requests later. In Arabic they
+ * are part of the application and nothing is asked for at all.
+ */
+function startNamespaces(): Namespace[] {
+  const atHome = typeof window !== 'undefined' && window.location.pathname === '/';
+
+  return atHome ? ['common', 'navigation', ...HOME_NAMESPACES] : ['common', 'navigation'];
+}
+
 void i18n
   .use(lazyBackend)
   .use(initReactI18next)
   .init({
-    lng: readStoredLanguage(),
+    lng: startLanguage(),
     fallbackLng: fallbackChain,
     // The set of languages is not fixed at build time: the server can add one. `changeLanguage` below is the gate.
     supportedLngs: false,
     load: 'currentOnly',
-    ns: ['common', 'navigation'],
+    ns: startNamespaces(),
     defaultNS: 'common',
     resources: { ar: arabicResources },
     partialBundledLanguages: true,
@@ -145,6 +220,23 @@ applyDocumentLanguage(i18n.language);
 // The server can change the direction of a language, so the document follows the registry as well as the selection.
 subscribeToLanguages(() => applyDocumentLanguage(i18n.language));
 
+/**
+ * Asks for groups of interface texts in the language of the moment, before a page needs them. A page is fetched
+ * when its address is opened; its texts can travel at the same time instead of after it. It never fails: a group
+ * that did not arrive is asked for again by the page that shows it.
+ */
+export async function loadTexts(namespaces: readonly Namespace[]): Promise<void> {
+  if (namespaces.length === 0) {
+    return;
+  }
+
+  try {
+    await i18n.loadNamespaces([...namespaces]);
+  } catch {
+    // The page asks again when it is drawn.
+  }
+}
+
 /** Switches the interface language. Codes that do not name a registered language are ignored. */
 export async function changeLanguage(code: string): Promise<void> {
   const target = resolveLanguage(code);
@@ -156,6 +248,8 @@ export async function changeLanguage(code: string): Promise<void> {
   // Stored here, on a deliberate choice, and not on every change of language: at start-up the stored choice may name
   // a language that only the server knows, and it must survive until the server has been asked.
   storeLanguage(target.code);
+  askedByAddress = null;
+  addressLanguage = null;
 
   if (target.code !== i18n.language) {
     await i18n.changeLanguage(target.code);
@@ -174,6 +268,21 @@ export function currentLanguageCode(): string {
  */
 export function syncLanguagesWithServer(languages: readonly RemoteLanguage[]): void {
   registerRemoteLanguages(languages, BUNDLED_LANGUAGE_CODES);
+
+  // A link asked for a language the registry did not know at start-up: now that the server has answered it may.
+  const asked = resolveLanguage(askedByAddress);
+
+  if (asked) {
+    askedByAddress = null;
+    addressLanguage = asked.code;
+    storeLanguage(asked.code);
+
+    if (asked.code !== i18n.language) {
+      void i18n.changeLanguage(asked.code);
+    }
+
+    return;
+  }
 
   const stored = resolveLanguage(readRawStoredLanguage());
 

@@ -2,11 +2,14 @@ import { Radio } from 'lucide-react';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { Pagination, SectionHeading } from '@/shared/ui';
+import { RailImages } from '@/shared/components/SmartImage';
+import { Pagination } from '@/shared/ui/Navigation';
+import { Rail } from '@/shared/ui/Rail';
+import { SectionHeading } from '@/shared/ui/SectionHeading';
 
 import { useBroadcasts, useLiveNow } from '../hooks/useLive';
 import type { LiveBroadcast } from '../types/live.types';
-import { BroadcastGrid } from './BroadcastCard';
+import { BroadcastCard, BroadcastGrid } from './BroadcastCard';
 
 /**
  * The broadcasts that are on air, on the dark ground of the home page and the live page. It draws nothing while there
@@ -21,25 +24,34 @@ export function LiveNowSection({ initial, action = false, bare = false }: { init
     return null;
   }
 
-  const content = (
-    <>
-      <SectionHeading
-        tone="dark"
-        title={t('live.nowTitle')}
-        icon={<Radio aria-hidden="true" className="size-7 text-live" />}
-        action={action ? { label: t('home:live.browse'), to: '/live' } : undefined}
-      />
-      <BroadcastGrid broadcasts={broadcasts} tone="dark" rail leading />
-    </>
-  );
+  const icon = <Radio aria-hidden="true" className="size-7 text-live" />;
 
+  // The live page lists them in a grid among its other lists; the home page gives them one line that moves sideways.
   if (bare) {
-    return <div className="flex flex-col gap-6">{content}</div>;
+    return (
+      <div className="flex flex-col gap-6">
+        <SectionHeading tone="dark" title={t('live.nowTitle')} icon={icon} action={action ? { label: t('home:live.browse'), to: '/live' } : undefined} />
+        <BroadcastGrid broadcasts={broadcasts} tone="dark" rail leading />
+      </div>
+    );
   }
 
   return (
     <section className="border-y border-gold/20 bg-deep py-10 sm:py-12">
-      <div className="container-page flex flex-col gap-6">{content}</div>
+      <div className="container-page">
+        <RailImages rail>
+          <Rail
+            title={t('live.nowTitle')}
+            icon={icon}
+            moreUrl={action ? '/live' : null}
+            moreLabel={t('home:live.browse')}
+            items={broadcasts}
+            itemKey={(broadcast) => broadcast.id}
+          >
+            {(broadcast) => <BroadcastCard broadcast={broadcast} tone="dark" />}
+          </Rail>
+        </RailImages>
+      </div>
     </section>
   );
 }

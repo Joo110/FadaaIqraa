@@ -14,7 +14,8 @@
       "broadcast": "Kanallar ve içerik",
       "learning": "Öğrenim",
       "community": "Sorular ve cevaplar",
-      "administration": "Yönetim"
+      "administration": "Yönetim",
+      "directory": "Ülkeler ve kişiler"
     },
     "collapseSidebar": "Kenar çubuğunu daralt",
     "expandSidebar": "Kenar çubuğunu genişlet"
@@ -42,7 +43,16 @@
     "podcasts": "Podcastler",
     "podcastCategories": "Podcast kategorileri",
     "live": "Canlı yayınlar",
-    "assistant": "Asistan"
+    "assistant": "Asistan",
+    "announcement": "Duyuru çubuğu",
+    "feedback": "Ziyaretçi geri bildirimleri",
+    "series": "Diziler",
+    "countries": "Ülkeler",
+    "people": "Âlimler ve sunucular",
+    "representatives": "Temsilciler",
+    "editorial": "Editoryal inceleme",
+    "notifications": "Bildirimler",
+    "analytics": "Raporlar"
   },
   "dashboard": {
     "subtitle": "Platform veritabanından canlı rakamlar.",
@@ -144,7 +154,9 @@
     "linksHint": "Kanal sayfasında gösterilen isteğe bağlı bağlantılar.",
     "website": "Web sitesi",
     "hidesSubchannels": "Bir ana kanalı gizlemek, alt kanallarını ve içeriklerini de ziyaretçilerden gizler.",
-    "subchannels": "Alt kanallar"
+    "subchannels": "Alt kanallar",
+    "countryHint": "Ülkesi belirtilen kanal o ülkenin sayfasında listelenir.",
+    "verifiedHint": "Kanal adının yanında doğrulama işaretini gösterir."
   },
   "categories": {
     "add": "Kategori ekle",
@@ -201,7 +213,9 @@
       "media": "Medya",
       "schedule": "Tarihler",
       "rights": "Haklar ve görünüm",
-      "seo": "Arama motorları"
+      "seo": "Arama motorları",
+      "people": "Kişiler ve ülke",
+      "editorial": "Kaynak ve referanslar"
     },
     "actions": {
       "submit": "İncelemeye gönder",
@@ -211,8 +225,59 @@
       "archive": "Arşivle",
       "restore": "Arşivden geri yükle",
       "feature": "Öne çıkar",
-      "unfeature": "Öne çıkarmayı kaldır"
-    }
+      "unfeature": "Öne çıkarmayı kaldır",
+      "approve": "Onayla",
+      "requestChanges": "Değişiklik iste"
+    },
+    "libraryVideo": "Video dosyası",
+    "libraryVideoHint": "Videoyu bu cihazdan yükleyin veya medya kitaplığından birini seçin. Her bağlantıda iyi oynatılsın diye birkaç boyuta dönüştürülür.",
+    "libraryAudio": "Ses dosyası",
+    "libraryAudioHint": "Kaydı bu cihazdan yükleyin veya medya kitaplığından birini seçin.",
+    "externalMedia": "Başka yerde tutulan medyaya bağlantı",
+    "externalMediaHint": "Yalnızca yukarıda dosya seçilmediyse: bir YouTube veya Vimeo adresi, bir akış (.m3u8) ya da bir dosyaya doğrudan bağlantı.",
+    "episodeOf": "{{season}}. sezon, {{episode}}. bölüm – dizi:",
+    "videoProcessing": "Video dönüştürülüyor: %{{percent}}",
+    "videoProcessingNotice": "Bu öğenin videosu hâlâ dönüştürülüyor. Dönüştürme biter bitmez yayımlanabilir; bu sayfa bunu kendiliğinden izler.",
+    "videoFailedNotice": "Bu öğenin videosunun dönüştürülmesi başarısız oldu, bu yüzden yayımlanamıyor. Nedenini görmek ve yeniden dönüştürmek için aşağıdaki dosya ayrıntılarını açın veya başka bir dosya seçin.",
+    "countryHint": "Bunun ilgili olduğu veya geldiği ülke. Öğe o ülkenin sayfasında listelenir.",
+    "submittedBy": "Temsilci {{name}} tarafından gönderildi.",
+    "fromRepresentative": "Temsilci {{name}} tarafından",
+    "source": "Kaynak",
+    "sourceRepresentatives": "Temsilcilerin gönderdikleri",
+    "sourceEditors": "Editörlerin ekledikleri",
+    "oneRepresentative": "Yalnızca bir temsilcinin gönderdikleri gösteriliyor.",
+    "showAll": "Tümünü göster",
+    "review": {
+      "approveTitle": "Bu öğeyi onayla",
+      "requestChangesTitle": "Değişiklik için geri gönder",
+      "note": "Not",
+      "noteOptionalHint": "İsteğe bağlı. Öğenin yayın geçmişinde saklanır.",
+      "noteRequiredHint": "Nelerin değişmesi gerektiğini yazın. Yazar bu notu yayın geçmişinde okur.",
+      "approvalNeeded": "Bu öğenin yayımlanabilmesi için bir inceleyicinin onaylaması gerekir.",
+      "history": "Yayın geçmişi",
+      "steps": {
+        "Submitted": "İncelemeye gönderildi",
+        "Approved": "Onaylandı",
+        "ChangesRequested": "Değişiklik istendi",
+        "Published": "Yayımlandı",
+        "Scheduled": "Yayımlanmak üzere planlandı",
+        "Unpublished": "Yayından kaldırıldı",
+        "Archived": "Arşivlendi",
+        "Restored": "Arşivden geri yüklendi",
+        "Withdrawn": "İncelemeden geri alındı"
+      }
+    },
+    "sourceName": "Kaynak",
+    "sourceNameHint": "Materyalin kime atfedildiği: yapımcı, yayıncı veya asıl kanal.",
+    "sourceUrl": "Kaynağın bağlantısı",
+    "contentWarning": "İzleyiciler için uyarı",
+    "contentWarningHint": "Öğenin üzerinde gösterilir; örneğin çocuklara uygun olmayan sahneler içerdiğinde.",
+    "references": "Dinî referanslar",
+    "referencesHint": "Öğenin dayandığı ayetler, hadisler ve kitaplar; ziyaretçilerin okuyacağı şekilde. Bunları kaynaklarında geçtiği gibi aynen yazın.",
+    "surah": "Sure",
+    "surahHint": "Tek bir sureyle ilgili tilavet, tefsir veya ders için. Öğe bu durumda Kur’an sayfasında o surenin altında listelenir.",
+    "noSurah": "Sure yok",
+    "featuredOnly": "Yalnızca öne çıkanlar"
   },
   "media": {
     "subtitle": "Platforma yüklenen görseller: yükleyin, arayın, değiştirin ve kullanılmayanları silin.",
@@ -258,7 +323,8 @@
       "HeroBanner": "Ana afiş",
       "Podcast": "Podcast",
       "PodcastEpisode": "Bölüm",
-      "LiveBroadcast": "Canlı yayın"
+      "LiveBroadcast": "Canlı yayın",
+      "Series": "Diziler"
     },
     "copyUrl": "Adresi kopyala",
     "copied": "Adres kopyalandı",
@@ -298,7 +364,17 @@
       "changeFile": "Dosyayı değiştir",
       "removeFile": "Dosyayı kaldır",
       "noFile": "Dosya seçilmedi",
-      "externalFile": "Harici adres"
+      "externalFile": "Harici adres",
+      "missing": "Seçilen dosya artık medya kitaplığında değil. Başka bir dosya seçin.",
+      "uploading": "Yükleniyor: %{{percent}}",
+      "uploadHint": "Formu doldurmaya devam edebilirsiniz. Yönetim panelinin başka bir sayfasını açsanız da yükleme sürer.",
+      "emptyAudio": "Henüz kayıt seçilmedi. Bu cihazdan bir kayıt yükleyin veya buraya bırakın.",
+      "emptyVideo": "Henüz video seçilmedi. Bu cihazdan bir video yükleyin veya buraya bırakın.",
+      "emptyReadOnly": "Dosya seçilmedi.",
+      "processing": "Video dönüştürülüyor. Öğe şimdi kaydedilebilir, dönüştürme bitince yayımlanabilir.",
+      "failed": "Bu videonun dönüştürülmesi başarısız oldu:",
+      "uploadOther": "Başka bir dosya yükle",
+      "details": "Dosya ayrıntıları"
     },
     "crop": {
       "title": "Görseli kırp",
@@ -329,10 +405,75 @@
     "fileDetails": "Dosya ayrıntıları",
     "duration": "Süre",
     "fileUploaded": "Dosya yüklendi",
-    "fileDeleteInUse": "Kullanımdaki bir dosya silinemez. Önce onu oynatan bölümlerden kaldırın."
+    "fileDeleteInUse": "Kullanımdaki bir dosya silinemez. Önce onu oynatan bölümlerden kaldırın.",
+    "uploads": {
+      "title": "Yüklemeler",
+      "titleActive": "Yükleniyor: {{formatted}}",
+      "waiting": "Sırasını bekliyor",
+      "paused": "%{{percent}} değerinde duraklatıldı",
+      "finishing": "Dosya birleştiriliyor…",
+      "done": "Yüklendi",
+      "cancelled": "İptal edildi",
+      "sent": "{{sent}} / {{total}}",
+      "speed": "saniyede {{speed}}",
+      "remaining": "yaklaşık {{time}} kaldı",
+      "resumed": "kaldığı yerden devam etti",
+      "pause": "{{name}} yüklemesini duraklat",
+      "resume": "{{name}} yüklemesini sürdür",
+      "retry": "{{name}} yüklemesini yeniden dene",
+      "cancel": "{{name}} yüklemesini iptal et",
+      "dismiss": "{{name}} öğesini listeden çıkar",
+      "progressOf": "{{name}} yüklemesinin ilerlemesi",
+      "expand": "Yüklemeleri göster",
+      "collapse": "Yüklemeleri gizle",
+      "tooMany": "Çok fazla tamamlanmamış yükleme var. Birini bitirin veya iptal edin, sonra yeniden deneyin.",
+      "closed": "Bu yükleme kapatıldı veya süresi doldu. Yeniden başlatın.",
+      "tooLarge": "Dosya, sunucunun kabul ettiğinden büyük."
+    },
+    "video": {
+      "converting": "Videolar dönüştürülüyor",
+      "convertingCount": "Dönüştürülen videolar: {{formatted}}. Burada kendiliğinden hazır olarak görünürler.",
+      "statusProcessing": "Dönüştürülüyor %{{percent}}",
+      "statusFailed": "Dönüştürme başarısız oldu",
+      "statusReady": "Oynatmaya hazır",
+      "statusOriginal": "Özgün dosya",
+      "conversionHint": "yüklemeden sonra video {{height}}p'ye kadar boyutlara dönüştürülür",
+      "noConversionHint": "videolar yüklendiği gibi saklanır",
+      "requeued": "Video dönüştürme sırasına alındı",
+      "convert": "Akış için dönüştür",
+      "convertAgain": "Yeniden dönüştür",
+      "processing": "Dönüştürülüyor: %{{percent}}",
+      "progressLabel": "Dönüştürmenin ilerlemesi",
+      "processingHint": "Video birkaç boyuta dönüştürülüyor. Bu sayfadan ayrılabilirsiniz; işlem kendiliğinden sürer.",
+      "failed": "Dönüştürme başarısız oldu:",
+      "ready": "Şu boyutlarda oynatmaya hazır:",
+      "original": "Bu video yüklendiği gibi saklanıyor ve tek boyutta oynatılıyor. Dönüştürülürse yavaş bağlantılarda da iyi oynatılır.",
+      "originalNoConversion": "Bu video yüklendiği gibi saklanıyor. Bu sunucuda dönüştürme kapalı.",
+      "poster": "Kapak görseli",
+      "posterHint": "Video başlamadan önce gösterilen kare. Videodan alınan anlardan birini seçin.",
+      "posterChoose": "{{number}}. kareyi kapak olarak kullan",
+      "tracks": "Altyazılar",
+      "noTracks": "Henüz altyazı eklenmedi.",
+      "trackKinds": {
+        "Subtitles": "Çeviri",
+        "Captions": "İşitme güçlüğü olanlar için altyazı"
+      },
+      "trackDefault": "Varsayılan olarak gösterilir",
+      "trackRemove": "Altyazıları kaldır: {{name}}",
+      "trackKind": "Tür",
+      "trackLabel": "Oynatıcıdaki ad",
+      "trackLabelHint": "Boş bırakılırsa dilin adı kullanılır.",
+      "trackDefaultField": "Varsayılan olarak göster",
+      "trackUpload": "Altyazı dosyası yükle",
+      "trackFormats": "WebVTT (.vtt) veya SubRip (.srt), en fazla {{size}}.",
+      "trackUnreadable": "Dosya okunabilir bir altyazı dosyası değil.",
+      "trackExists": "Bu videoda bu dilde bu türde altyazı zaten var. Önce onu kaldırın.",
+      "trackLimit": "Bu video en fazla altyazı dosyası sayısına ulaştı.",
+      "trackTooLarge": "Altyazı dosyası {{size}} boyutundan büyük."
+    }
   },
   "home": {
-    "subtitle": "Ana afişler ile ana sayfa bölümlerinin sırası ve zamanlaması.",
+    "subtitle": "Ana afişler, ana sayfanın sırası ve onu dolduran bölümler.",
     "banners": {
       "title": "Ana afişler",
       "hint": "Afişler ana sayfanın üstünde burada gösterilen sırayla görünür. Gösterilen afiş yoksa varsayılan üst bölüm görüntülenir.",
@@ -346,7 +487,27 @@
       "watchUrl": "“Şimdi izle” düğmesinin bağlantısı",
       "moreUrl": "“Daha fazla bilgi” düğmesinin bağlantısı",
       "linkHint": "Bu sitede / ile başlayan bir yol veya https ile başlayan tam bir bağlantı. Düğmeyi gizlemek için boş bırakın.",
-      "links": "Kanal ve düğmeler"
+      "links": "Kanal ve düğmeler",
+      "layout": "Düzen",
+      "layouts": {
+        "Cinematic": "Sinematik: görsel sayfanın üst kısmını doldurur",
+        "Split": "Klasik: çerçeveli bir görselin yanında metin"
+      },
+      "mobileImage": "Telefonlar için görsel",
+      "mobileImageHint": "Dar ekranlar için dikey bir görsel. Yoksa ana görsel kullanılır.",
+      "previewVideo": "Önizleme videosunun bağlantısı",
+      "previewVideoHint": "Kısa ve sessiz bir klip. Yalnızca geniş ekranlarda, afiş bir süre gösterildikten sonra yüklenir; sayfa açılırken asla yüklenmez.",
+      "featured": "Afişin öne çıkardığı şey",
+      "featuredHint": "Yayımlanmış bir öğeyi veya canlı yayını bağlayın: ayrıntıları ile favori ve “Daha sonra izle” düğmeleri afişte görünür; öğe herkese açık değilken afiş gizlenir.",
+      "featuredNothing": "Hiçbiri: kendi bağlantıları olan bir afiş",
+      "featuredContent": "Bir içerik öğesi",
+      "featuredBroadcast": "Bir canlı yayın",
+      "chosen": "Seçilen öğe",
+      "choose": "Seç",
+      "chooseItem": "“{{title}}” öğesini seç",
+      "clearItem": "Seçilen öğeyi kaldır",
+      "broadcast": "Yayın",
+      "itemRequired": "Afişin öne çıkaracağı öğeyi seçin."
     },
     "schedule": {
       "title": "Zamanlama",
@@ -369,8 +530,6 @@
     "enable": "Aç",
     "disable": "Kapat",
     "sections": {
-      "title": "Ana sayfa bölümleri",
-      "hint": "Bölümleri oklarla sıralayın, görünmemesi gerekenleri kapatın veya zamanlayın. Gösterecek bir şeyi olmayan bölüm ziyaretçilere gösterilmez.",
       "names": {
         "live": "Şimdi canlı",
         "stations": "Kanallar",
@@ -381,35 +540,137 @@
       }
     },
     "rows": {
-      "title": "İçerik satırları",
-      "hint": "İçerik vitrininin altında, burada gösterilen sırayla yer alan ek satırlar. Gösterecek bir şeyi olmayan satır ziyaretçilere gösterilmez; içerik vitrinini kapatmak bu satırları da gizler.",
-      "add": "Satır ekle",
-      "edit": "Satırı düzenle",
-      "empty": "Henüz satır yok",
-      "content": "Satırın içeriği",
-      "selection": "Satırın nasıl doldurulacağı",
+      "content": "Bölümün içeriği",
+      "selection": "Bölüm nasıl doldurulur",
       "selections": {
         "Manual": "Elle seçilmiş",
         "Latest": "En yeni içerik, otomatik",
-        "Popular": "En çok izlenen içerik, otomatik"
+        "Popular": "En çok izlenen içerik, otomatik",
+        "Trending": "Gündemde: son günlerde en çok izlenenler",
+        "Featured": "Öne çıkan içerikler",
+        "LiveNow": "Şu anda yayında olan canlı yayınlar",
+        "UpcomingLive": "Yaklaşan canlı yayınlar",
+        "LiveReplays": "Canlı yayın tekrarları",
+        "Podcasts": "Podcastler",
+        "PodcastEpisodes": "En yeni podcast bölümleri",
+        "Favorites": "Kişisel: üyenin favorileri",
+        "FollowedChannels": "Kişisel: üyenin takip ettiği kanallardan yenilikler",
+        "WatchLater": "Kişisel: üyenin “Daha sonra izle” listesi",
+        "ContinueWatching": "İzlemeye devam et (üyenin kendi listesi)",
+        "Series": "Diziler ve programlar",
+        "Recommended": "Üye için önerilenler",
+        "FromCountry": "Ziyaretçinin ülkesinden"
       },
       "contentType": "İçerik türü",
       "allTypes": "Tüm türler",
       "allStations": "Tüm kanallar",
       "itemCount": "Öğe sayısı",
-      "itemCountHint": "1 ile 50 arasında. Elle seçilmiş bir satır, öğelerinden en fazla bu kadarını gösterir.",
-      "items": "Satırın öğeleri",
+      "itemCountHint": "1 ile 50 arasında. Elle seçilen bir bölüm, öğelerinden en fazla bu kadarını gösterir.",
+      "items": "Bölümün öğeleri",
       "itemsHint": "Yayımlanmış içerikte arayın, görünmesi gerekenleri ekleyin, sonra oklarla sıralayın.",
       "search": "Yayımlanmış içerikte ara",
       "addShort": "Ekle",
-      "addItem": "“{{title}}” öğesini satıra ekle",
+      "addItem": "“{{title}}” öğesini bölüme ekle",
       "added": "Eklendi",
-      "removeItem": "“{{title}}” öğesini satırdan kaldır",
+      "removeItem": "“{{title}}” öğesini bölümden kaldır",
       "noItems": "Henüz öğe seçilmedi",
       "notPublished": "Yayımlanmadı: ziyaretçiler görmez",
       "shownCount": "Şu anda gösterilen öğeler: {{formatted}}",
-      "emptyNow": "Şu anda gösterilecek bir şey yok; bu yüzden ziyaretçiler bu satırı görmüyor.",
-      "activeHint": "Kapatılmış bir satır, zamanlaması ne olursa olsun ziyaretçilere gösterilmez."
+      "emptyNow": "Şu anda gösterilecek bir şey yok, bu yüzden ziyaretçiler bu bölümü görmüyor.",
+      "activeHint": "Kapalı bir bölüm, zamanlaması ne olursa olsun ziyaretçilere gösterilmez.",
+      "style": "Kart stili",
+      "styles": {
+        "Standard": "Standart kartlar",
+        "Cinematic": "Geniş sinematik kareler",
+        "Poster": "Dikey posterler",
+        "Featured": "Büyük öne çıkan kartlar",
+        "Ranked": "Numaralı liste"
+      },
+      "filters": "Listeyi daralt",
+      "allCategories": "Tüm kategoriler",
+      "contentLanguage": "İçerik dili",
+      "allLanguages": "Tüm diller",
+      "age": "İzleyici yaşı",
+      "anyAge": "Herkes",
+      "children": "Her yaştan çocuklar",
+      "rights": "Haklar",
+      "anyRights": "Tümü",
+      "minDuration": "En kısa süre (dakika)",
+      "maxDuration": "En uzun süre (dakika)",
+      "durationOrder": "En uzun süre, en kısa süreden kısa olamaz.",
+      "periodDays": "Sayılan gün sayısı",
+      "periodHint": "Sıralamayı son günlerin görüntülenmeleri belirler. 1 ile 90 arasında.",
+      "podcastCategory": "Podcast ve yayın kategorisi",
+      "personalHint": "Bu bölüm, oturum açan her üyenin kendi listelerinden doldurulur ve ziyaretçilere gösterilmez.",
+      "sectionTitle": "Bölüm"
+    },
+    "audience": {
+      "title": "Kimler görür",
+      "languages": "Arayüz dilleri",
+      "languagesHint": "Her dilde göstermek için hiçbirini işaretlemeyin."
+    },
+    "layout": {
+      "title": "Ana sayfanın sırası",
+      "hint": "Bloklar ve bölümler, ziyaretçilerin gördüğü sırayla. Bir satırı taşımak için sürükleyin veya oklarını kullanın. Gösterecek bir şeyi olmayan bölüm sayfadan kendiliğinden çıkarılır; üstündeki listeyi tekrarlayan otomatik liste de öyle.",
+      "block": "Yerleşik blok",
+      "drag": "“{{name}}” öğesini taşımak için sürükleyin",
+      "addSection": "Bölüm ekle",
+      "editSection": "Bölümü düzenle",
+      "addRecommended": "Önerilen bölümleri ekle",
+      "recommendedHint": "Çoğu ziyaretçinin beklediği bölümleri (öne çıkanlar, gündemdekiler, yeni eklenenler, canlı, podcastler ve kişisel bölümler) diğer her şeyin üstüne ekler. Zaten var olan bölümler atlanır.",
+      "recommendedAdded": "Eklenen bölümler: {{formatted}}",
+      "recommendedNone": "Önerilen bölümlerin tümü zaten sayfada",
+      "settings": "Sayfa ayarları",
+      "maxSections": "Gösterilecek en fazla bölüm",
+      "maxSectionsHint": "1 ile 40 arasında. Bu sayıdan sonraki bölümler gösterilmez; yerleşik bloklar ve kişisel bölümler sayılmaz.",
+      "autoFeatured": "Hiçbir afiş gösterilmezken karşılama alanını öne çıkan içerikle doldur",
+      "autoFeaturedHint": "Görseli olan öne çıkan öğeler sinematik afiş olarak gösterilir. Varsayılan karşılama alanını korumak için kapatın.",
+      "empty": "Henüz bölüm yok"
+    },
+    "templates": {
+      "title": "Bir bölüm seçin",
+      "hint": "Her şablon kendi kuralı, kart stili ve her dildeki başlığıyla gelir. Sonradan her şey değiştirilebilir.",
+      "custom": "Boş bir bölümle başla",
+      "add": "Ekle",
+      "added": "Sayfada",
+      "recommended": "Önerilen",
+      "needs": {
+        "category": "Kategoriyi seçin",
+        "station": "Kanalı seçin",
+        "language": "Dili seçin",
+        "items": "Öğelerini ekledikten sonra seçersiniz."
+      },
+      "groups": {
+        "discovery": "Keşif",
+        "library": "İçerik türüne göre",
+        "documentary": "Belgeseller",
+        "audience": "İzleyici kitleleri",
+        "seasonal": "Mevsimler ve özel günler",
+        "live": "Canlı yayın",
+        "personal": "Kişisel",
+        "custom": "Kendi verilerinizden"
+      }
+    },
+    "pages": {
+      "label": "Sayfa",
+      "names": {
+        "home": "Ana sayfa",
+        "quran": "Kur’an",
+        "knowledge": "İslami ilimler",
+        "hajj": "Hac ve Umre",
+        "family": "Çocuk ve aile",
+        "ramadan": "Ramazan"
+      }
+    },
+    "hub": {
+      "title": "Sayfanın bölümleri",
+      "hint": "Tematik bir sayfa, ana sayfa gibi bölümlerden oluşur. Bölümlerinden biri içerik kazandığı anda menüde görünür.",
+      "ramadanHint": "Ramazan sayfası ve bölümleri yalnızca ayarlarda Ramazan sezonu açıkken gösterilir. Sezon boyunca bölümleri ana sayfanın da başında yer alır.",
+      "quranHint": "Kur’an sayfası ayrıca yayımlanmış öğelerin etiketlendiği sureleri ve rehberdeki kârileri listeler.",
+      "open": "Sayfayı aç",
+      "empty": "Bu sayfanın henüz bölümü yok",
+      "emptyHint": "Sayfanın sitede görünmesi için bir bölüm ekleyin.",
+      "seasonSettings": "Sezon ayarları"
     }
   },
   "academies": {
@@ -419,7 +680,8 @@
     "courseCount": "Kurs sayısı",
     "openCourses": "Akademinin kursları",
     "presentation": "Görünüm",
-    "visibleHint": "Gizli bir akademi herkese açık sitede görünmez."
+    "visibleHint": "Gizli bir akademi herkese açık sitede görünmez.",
+    "countryHint": "Ülkesi belirtilen akademi o ülkenin sayfasında listelenir."
   },
   "courses": {
     "subtitle": "Kursları, modüllerini ve derslerini ve bunların yayımlanmasını yönetin.",
@@ -545,7 +807,9 @@
       "ContentManager": "İçerik yöneticisi",
       "AcademyManager": "Akademi yöneticisi",
       "Specialist": "Uzman",
-      "Member": "Üye"
+      "Member": "Üye",
+      "Representative": "Temsilci",
+      "Reviewer": "İnceleyici"
     },
     "groups": {
       "Dashboard": "Bilgi panosu",
@@ -563,7 +827,12 @@
       "Media": "Medya kitaplığı",
       "Podcasts": "Podcastler",
       "Live": "Canlı yayınlar",
-      "Assistant": "Asistan"
+      "Assistant": "Asistan",
+      "Feedback": "Geri bildirim",
+      "Countries": "Ülkeler",
+      "People": "Âlimler ve sunucular",
+      "Representatives": "Temsilciler",
+      "Notifications": "Bildirimler"
     },
     "permissionNames": {
       "dashboard_view": "Pano rakamlarını görüntüleme",
@@ -602,7 +871,19 @@
       "live_broadcast": "Stüdyodan yayına geçme ve yayını bitirme",
       "live_moderate": "Canlı yorumları yönetme: silme, sabitleme, kişileri kısıtlama ve yorumları açıp kapatma",
       "assistant_view": "Asistanın ayarlarını, kaynaklarını ve kullanımını görüntüleme",
-      "assistant_manage": "Asistanı yönetme: ayarlar, onaylı kaynaklar ve dizinleme"
+      "assistant_manage": "Asistanı yönetme: ayarlar, onaylı kaynaklar ve dizinleme",
+      "feedback_view": "Ziyaretçilerin gönderdiği geri bildirimleri okuma",
+      "feedback_manage": "Geri bildirimi incelendi olarak işaretleme, arşivleme ve silme",
+      "countries_view": "Gizli olanlar dahil tüm ülkeleri görüntüleme",
+      "countries_manage": "Ülke sayfalarını düzenleme: adlar, kapak, tanıtım, duyuru ve görünürlük",
+      "people_view": "Âlimleri ve sunucuları her durumda görüntüleme",
+      "people_manage": "Âlim ve sunucu profillerini ekleme, düzenleme, yayımlama ve silme",
+      "people_verify": "Bir âlimi veya sunucuyu doğrulanmış olarak işaretleme",
+      "representatives_view": "Temsilci başvurularını ve profillerini okuma",
+      "representatives_manage": "Başvuruları karara bağlama, temsilci profillerini düzenleme, ülke atama ve askıya alma",
+      "representatives_submit": "Atanan ülkeler kapsamında içeriği incelemeye gönderme",
+      "content_review": "İçeriği yayımlanmadan önce onaylama veya değişiklik için geri gönderme",
+      "notifications_send": "Tüm üyelere duyuru gönderme"
     }
   },
   "settings": {
@@ -618,7 +899,10 @@
       "homepage": "Ana sayfa",
       "live": "Canlı yorumlar",
       "prayer": "Namaz vakitleri",
-      "assistant": "Asistan"
+      "assistant": "Asistan",
+      "player": "Video oynatıcı",
+      "editorial": "Editoryal iş akışı",
+      "season": "Sezonlar"
     },
     "labels": {
       "platform_website": "Herkese açık site adresi",
@@ -654,7 +938,14 @@
       "assistant_enabled": "Asistan ziyaretçilere yanıt verir",
       "assistant_instructions": "Asistanın uyduğu ek yönergeler",
       "assistant_dailyLimitMember": "Bir üyenin günde sorabileceği soru sayısı",
-      "assistant_dailyLimitGuest": "Bir ziyaretçinin günde sorabileceği soru sayısı (0, asistanı ziyaretçilere kapatır)"
+      "assistant_dailyLimitGuest": "Bir ziyaretçinin günde sorabileceği soru sayısı (0, asistanı ziyaretçilere kapatır)",
+      "homepage_maxSections": "Ana sayfada gösterilecek en fazla bölüm",
+      "homepage_autoFeaturedHero": "Hiçbir afiş gösterilmezken karşılama alanını öne çıkan içerikle doldur",
+      "player_autoplayNext": "Bir bölüm bitince sonraki bölümü kendiliğinden başlat",
+      "editorial_requireApproval": "Yayımlamadan önce inceleyici onayı iste",
+      "season_ramadan_enabled": "Ramazan sezonu açık",
+      "season_ramadan_startsAt": "Ramazan sezonunun başlangıcı",
+      "season_ramadan_endsAt": "Ramazan sezonunun bitişi"
     },
     "localized": {
       "title": "Başka dillerdeki metinler",
@@ -662,6 +953,13 @@
       "text": "Metin",
       "add": "Ekle",
       "allAdded": "Bu metin, etkin olan her dilde zaten mevcut."
+    },
+    "dateError": "Bir tarih girin.",
+    "maintenance": {
+      "title": "Bakım",
+      "searchHint": "Arama dizini, yönetim panelinde yapılan her değişikliği izler. Yalnızca veriler doğrudan veritabanında değiştirildikten sonra yeniden oluşturun.",
+      "rebuild": "Arama dizinini yeniden oluştur",
+      "rebuilt": "Arama dizini yeniden oluşturuldu. Kayıt sayısı: {{formatted}}"
     }
   },
   "languages": {
@@ -714,7 +1012,8 @@
       "publishAt": "Yayım zamanı",
       "scheduleHint": "Bölüm bu saatte sitede kendiliğinden görünür.",
       "scheduleFuture": "Gelecekte bir zaman seçin"
-    }
+    },
+    "peopleHint": "Profili olan sunucular. İlk sıradaki önce gösterilir."
   },
   "live": {
     "subtitle": "Stüdyo kamerasından veya harici bir akıştan canlı yayınlar: zamanlama, sitede gösterme, kaydetme ve kayıtları bölüme dönüştürme.",
@@ -910,5 +1209,447 @@
     "outputTokens": "Alınan jetonlar",
     "noUsage": "Bu dönemde soru yok",
     "usageHint": "Burada yalnızca sayılar tutulur. İnsanların ne sorduğunu yalnızca kendileri görür."
+  },
+  "announcement": {
+    "subtitle": "Sitenin ana menüsünün üstünde gösterilen satır, her dilde.",
+    "text": "Duyuru metni",
+    "textTitle": "Metin",
+    "appearance": "Çubukta gösterilenler",
+    "showBadge": "“Beta” işaretini göster",
+    "showFeedback": "Geri bildirim düğmesini göster",
+    "dismissible": "Ziyaretçiler duyuruyu kapatabilir",
+    "dismissibleHint": "Duyuruyu kapatan ziyaretçi, siz aşağıdan istemedikçe onu yeniden görmez.",
+    "active": "Duyuruyu göster",
+    "activeHint": "Kapalı bir duyuru, zamanlaması ne olursa olsun gösterilmez.",
+    "showAgain": "Kapatan ziyaretçilere yeniden göster",
+    "showAgainHint": "Metin değiştiyse ve herkesin okuması gerekiyorsa bunu işaretleyin.",
+    "preview": "Nasıl görünüyor",
+    "state": "Durum",
+    "textHint": "Kısa bir cümle en iyi şekilde okunur. İki satırı aşan metin kesilir ve üzerine basıldığında tamamı gösterilir."
+  },
+  "feedback": {
+    "subtitle": "Ziyaretçilerin ve üyelerin geri bildirim düğmesiyle yazdıkları.",
+    "message": "Mesaj",
+    "from": "Gönderen",
+    "visitor": "Ziyaretçi",
+    "page": "Sayfa",
+    "received": "Alındı",
+    "statuses": {
+      "New": "Yeni",
+      "Reviewed": "İncelendi",
+      "Archived": "Arşivlendi"
+    },
+    "markReviewed": "İncelendi olarak işaretle",
+    "markNew": "Yeni olarak işaretle",
+    "archive": "Arşivle",
+    "search": "Mesajlarda ve adreslerde ara",
+    "empty": "Henüz geri bildirim yok",
+    "counts": "Yeni: {{new}} · İncelenen: {{reviewed}} · Arşivlenen: {{archived}}"
+  },
+  "series": {
+    "subtitle": "Diziler, bölümlü belgeseller ve programlar: sezonları ve her sezonun bölümleri.",
+    "add": "Dizi ekle",
+    "addSubtitle": "Önce diziyi tanımlayın. Kaydettikten sonra sezonlarını ve bölümlerini eklersiniz.",
+    "edit": "Diziyi düzenle",
+    "backToList": "Dizilere dön",
+    "backToSeries": "Dizilere dön",
+    "empty": "Henüz dizi yok",
+    "emptyHint": "İlk diziyi ekleyin, ardından bölümlerini sezonlara yerleştirin.",
+    "deleteBody": "“{{name}}” dizisi silinsin mi? Bölümleri, dizisiz olarak içerik kitaplığında kalır.",
+    "draftNotice": "Yeni dizi taslak olarak kaydedilir. Ziyaretçiler onu yayımlandıktan sonra görür.",
+    "kind": "Tür",
+    "types": {
+      "Series": "Diziler",
+      "Documentary": "Belgesel dizisi",
+      "Program": "Program"
+    },
+    "releaseYear": "Yayın yılı",
+    "yearRange": "{{from}} ile {{to}} arasında bir yıl girin.",
+    "sections": {
+      "basics": "Dizi",
+      "pictures": "Görseller ve fragman",
+      "presentation": "Sunum"
+    },
+    "poster": "Dikey afiş",
+    "posterHint": "Kartlarda ve başlığın yanında gösterilir. En uygunu, iki birim genişliğe üç birim yükseklik oranıdır.",
+    "backdrop": "Geniş arka plan görseli",
+    "backdropHint": "Dizi sayfasının üst kısmını doldurur. En uygunu, üzerinde yazı olmayan geniş bir görseldir.",
+    "trailer": "Fragman",
+    "trailerHint": "Diziyi tanıtan kısa bir videoya bağlantı: YouTube, Vimeo, bir akış veya bir dosya.",
+    "featuredHint": "Öne çıkan diziler, ana sayfanın dizileri listeleyen bölümlerinde önce gelir.",
+    "seasons": {
+      "heading": "Sezonlar",
+      "hint": "Bölümler, içerik kitaplığının öğeleridir. Burada sezonlarını ve sıralarını alırlar; bir bölümün yayımlanması kendi sayfasında yapılır.",
+      "none": "Bu dizinin henüz sezonu yok. Bölüm verebilmek için bir sezon ekleyin.",
+      "add": "Sezon ekle",
+      "edit": "Sezonu düzenle",
+      "editNamed": "{{number}}. sezonu düzenle",
+      "removeNamed": "{{number}}. sezonu sil",
+      "removeBody": "{{number}}. sezon silinsin mi? Yalnızca bölümü olmayan bir sezon silinebilir.",
+      "name": "Sezon {{number}}",
+      "number": "Sezon numarası",
+      "numberInvalid": "1 ile {{max}} arasında bir tam sayı girin.",
+      "numberTaken": "Dizide bu numarayla bir sezon zaten var.",
+      "title": "Sezonun adı",
+      "titleHint": "İsteğe bağlı, örneğin “Mekke dönemi”."
+    },
+    "episodes": {
+      "heading": "Bölümler",
+      "count": "Bölümler: {{formatted}}",
+      "publishedOf": "{{total}} bölümden {{published}} tanesi yayımlandı",
+      "empty": "Bu sezonun henüz bölümü yok.",
+      "addExisting": "İçerik kitaplığından ekle",
+      "addNew": "Yeni bölüm oluştur",
+      "pickTitle": "İçerik kitaplığından bölüm ekle",
+      "addThis": "Bölüm olarak ekle",
+      "alreadyHere": "Zaten bu dizinin bir bölümü",
+      "inOther": "Başka bir dizinin bölümü:",
+      "moveUp": "“{{name}}” öğesini bir sıra öne al",
+      "moveDown": "“{{name}}” öğesini bir sıra sona al",
+      "moveTo": "“{{name}}” için sezon",
+      "remove": "“{{name}}” öğesini diziden çıkar",
+      "videoProcessing": "Video dönüştürülüyor",
+      "newNotice": "Kaydedildikten sonra bu öğe şu dizinin {{number}}. sezonunun son bölümü olur:",
+      "pickDone": "Tamamlandı"
+    }
+  },
+  "countries": {
+    "subtitle": "Her ülkenin sitede bir sayfası vardır. Hangilerinin gösterileceğini ve öne çıkarılacağını seçin, sayfalarında ne yazacağını belirleyin.",
+    "add": "Bölge ekle",
+    "edit": "Ülkeyi düzenle",
+    "searchLabel": "Ada veya koda göre ara",
+    "continent": "Kıta",
+    "usage": "Kullanan",
+    "unused": "Henüz yok",
+    "counts": {
+      "content": "Öğeler: {{formatted}}",
+      "channels": "Kanallar: {{formatted}}",
+      "people": "Profiller: {{formatted}}",
+      "representatives": "Temsilciler: {{formatted}}"
+    },
+    "featuredOnly": "Yalnızca öne çıkanlar",
+    "feature": "Öne çıkar",
+    "unfeature": "Öne çıkarmayı bırak",
+    "openPage": "Ülkenin sayfasını aç",
+    "code": "Ülke kodu",
+    "codeHint": "ISO 3166-1'deki gibi iki Latin harfi. Daha sonra değiştirilemez.",
+    "codeFixed": "Kod değiştirilemez: içerikler ve profiller ona başvuruyor.",
+    "slugHint": "Sayfa adresinin sonu. Boş bırakılırsa İngilizce addan oluşturulur.",
+    "intro": "Tanıtım",
+    "announcement": "Duyuru",
+    "introAr": "Arapça tanıtım",
+    "announcementAr": "Arapça duyuru",
+    "announcementHint": "Ülke sayfasının üstünde gösterilen kısa bir not. Duyurulacak bir şey yoksa boş bırakın.",
+    "translationsHint": "Diğer dillerdeki ad, tanıtım ve duyuru. İngilizce ad zorunludur. Kendi adı olmayan bir dilde, ziyaretçinin tarayıcısının ülke için bildiği ad gösterilir.",
+    "englishNameRequired": "Ülkenin İngilizce adını İngilizce sekmesine girin.",
+    "visibleHint": "Gizli bir ülkenin sayfası yoktur ve hiçbir listede sunulmaz.",
+    "featuredHint": "Öne çıkan ülkeler önce gelir ve kapak görselleriyle gösterilir.",
+    "orderHint": "Öne çıkan ülkeler arasında küçük sayılar önce gelir.",
+    "inUseNotice": "İçerikler, kanallar, profiller veya temsilciler bu ülkeye başvuruyor; bu yüzden gizlenebilir ama silinemez.",
+    "sections": {
+      "identity": "Kimlik",
+      "page": "Sayfa",
+      "publishing": "Görünüm"
+    }
+  },
+  "people": {
+    "subtitle": "İçeriklerde adı geçen âlimler, kâriler, öğretmenler, sunucular ve konuklar. Doğrulama rozetini kimin taşıyacağına yalnızca yönetim karar verir.",
+    "add": "Profil ekle",
+    "edit": "Profili düzenle",
+    "searchLabel": "Ada veya uzmanlığa göre ara",
+    "kind": "Tür",
+    "published": "Yayımlandı",
+    "unpublished": "Yayımlanmadı",
+    "publishedHint": "Yayımlanmamış bir profil yönetim panelinde tutulur ve sitede gösterilmez.",
+    "featuredHint": "Öne çıkan profiller rehberde önce gelir.",
+    "verification": "Doğrulama",
+    "notVerified": "Doğrulanmadı",
+    "verify": "Doğrula",
+    "unverify": "Doğrulamayı kaldır",
+    "verifyConfirm": "“{{name}}” doğrulanmış olarak işaretlensin mi? Rozet, ziyaretçilere yönetimin bu kişinin kim olduğunu teyit ettiğini bildirir.",
+    "unverifyConfirm": "“{{name}}” profilinden doğrulama rozeti kaldırılsın mı?",
+    "verifyHint": "Doğrulama ayrı bir karardır: bir profili kaydetmek onu asla doğrulamaz. Satırdaki rozet işlemini kullanın.",
+    "verifyRestricted": "Doğrulama rozetini yalnızca doğrulama yetkisi olan yöneticiler verebilir veya kaldırabilir.",
+    "verificationNotice": "Doğrulama rozeti burada ayarlanmaz. Yetkili bir yönetici onu listeden verir.",
+    "openProfile": "Herkese açık profili aç",
+    "contentCount": "Öğeler",
+    "followerCount": "Takipçiler",
+    "bioAr": "Arapça özgeçmiş",
+    "languages": "Konuştuğu diller",
+    "photo": "Fotoğraf",
+    "slugHint": "Profil adresinin sonu. Boş bırakılırsa addan oluşturulur.",
+    "sections": {
+      "identity": "Profil",
+      "publishing": "Görünüm"
+    },
+    "picker": {
+      "search": "Profil eklemek için bir ad yazın",
+      "full": "En fazla {{max}} profil belirtilebilir",
+      "failed": "Arama çalışmadı. Yeniden deneyin.",
+      "none": "Eşleşen profil yok. Önce “Âlimler ve sunucular” bölümünden ekleyin.",
+      "results": "Eşleşen profiller",
+      "legend": "Âlimler ve sunucular",
+      "hint": "Bu öğede yer alan kişiler. İlk sıradaki önce gösterilir."
+    }
+  },
+  "representatives": {
+    "subtitle": "Fadaa Iqraa'yı temsil etme başvuruları ve temsilcilerin kendileri. Bir temsilci yalnızca kendi ülkeleri için yazar; yayımlama yönetimde kalır.",
+    "tabs": {
+      "applications": "Başvurular",
+      "representatives": "Temsilciler"
+    },
+    "reviewQueue": "İnceleme bekleyen gönderiler",
+    "appoint": "Temsilci ata",
+    "edit": "Temsilciyi düzenle",
+    "applicant": "Başvuran",
+    "representative": "Temsilci",
+    "submittedOn": "Gönderilme tarihi",
+    "searchApplications": "Ada, e-postaya veya şehre göre ara",
+    "searchRepresentatives": "Ada, e-postaya veya göreve göre ara",
+    "noApplications": "Henüz başvuru yok",
+    "noRepresentatives": "Henüz temsilci yok",
+    "reviewApplication": "Başvuruyu incele",
+    "applicationStatus": {
+      "Pending": "Bekliyor",
+      "UnderReview": "İnceleniyor",
+      "Approved": "Onaylandı",
+      "Rejected": "Reddedildi",
+      "Suspended": "Askıya alındı"
+    },
+    "status": {
+      "Active": "Etkin",
+      "Suspended": "Askıya alındı"
+    },
+    "submissions": "Gönderiler",
+    "pendingCount": "İncelemede: {{formatted}}",
+    "publishedCount": "Yayımlanan: {{formatted}}",
+    "alsoCovers": "Ayrıca kapsadığı ülkeler",
+    "countryCount": "Ülkeler: {{formatted}}",
+    "openProfile": "Herkese açık profili aç",
+    "openSubmissions": "Bu temsilcinin gönderdiklerini aç",
+    "suspend": "Askıya al",
+    "reinstate": "Yeniden etkinleştir",
+    "remove": "Temsilciyi kaldır",
+    "suspendConfirm": "“{{name}}” askıya alınsın mı? Herkese açık profil gizlenir ve hesap yeniden etkinleştirilene kadar içerik gönderemez.",
+    "reinstateConfirm": "“{{name}}” yeniden etkinleştirilsin mi? Herkese açık profil tekrar gösterilir ve hesap içerik gönderebilir.",
+    "removeConfirm": "“{{name}}” temsilciler arasından kaldırılsın mı? Hesap üyeliğini korur ve daha önce yayımlananlar yayında kalır.",
+    "application": {
+      "title": "{{name}} adlı kişinin başvurusu",
+      "submittedAt": "Gönderilme tarihi: {{date}}",
+      "privacy": "Bu bilgiler özeldir. Hiçbiri herkese açık bir sayfada gösterilmez; herkese açık profil onaydan sonra ayrıca yazılır.",
+      "account": "Hesap",
+      "accountEmail": "Hesabın e-postası",
+      "contactEmail": "İletişim e-postası",
+      "motivation": "Fadaa Iqraa'yı neden temsil etmek istiyor",
+      "background": "Mesleki geçmiş",
+      "experience": "İlgili deneyim",
+      "contribution": "Önerilen katkı",
+      "documents": "Destekleyici belgeler",
+      "reviewNote": "İnceleyenin notu",
+      "reviewedAt": "Karar tarihi",
+      "startReview": "İncelemeyi başlat",
+      "approve": "Onayla…",
+      "reject": "Reddet…",
+      "approveTitle": "Başvuruyu onayla",
+      "approveHint": "Onay, temsilci profilini oluşturur ve hesaba sınırlı temsilci rolünü verir: hesap aşağıdaki ülkeler için içerik gönderebilir, yönetim panelinde başka hiçbir şey yapamaz.",
+      "rejectTitle": "Başvuruyu reddet",
+      "note": "İç not",
+      "noteHint": "Yönetim için başvuruyla birlikte saklanır. Başvuru sahibi bunu görmez.",
+      "confirmApprove": "Onayla ve ata",
+      "confirmReject": "Başvuruyu reddet"
+    },
+    "sections": {
+      "account": "Hesap",
+      "profile": "Herkese açık profil",
+      "publishing": "İletişim ve görünüm"
+    },
+    "form": {
+      "userEmail": "Üyenin hesap e-postası",
+      "userEmailHint": "Üyenin platformda zaten bir hesabı olmalıdır.",
+      "roleNotice": "Hesap sınırlı temsilci rolünü alır. Yönetici yetkileri almaz.",
+      "displayName": "Herkese açık ad",
+      "roleTitle": "Görev veya unvan",
+      "roleTitleHint": "Örneğin: Fadaa Iqraa'nın Endonezya Temsilcisi.",
+      "homeCountry": "Kendi ülkesi",
+      "countries": "Kapsanan ülkeler",
+      "countriesHint": "Temsilci yalnızca bu ülkeler için içerik gönderebilir. Kendi ülkesi her zaman dahildir.",
+      "addCountry": "Ülke ekle…",
+      "slugHint": "Profil adresinin sonu. Boş bırakılırsa herkese açık addan oluşturulur.",
+      "bio": "Özgeçmiş",
+      "expertise": "Uzmanlık alanları",
+      "responsibilities": "Sorumluluklar",
+      "languages": "Konuştuğu diller",
+      "photo": "Fotoğraf",
+      "publicContact": "Herkese açık iletişim",
+      "publicContactHint": "Kamuya yönelik bir e-posta adresi veya bağlantı. Başvurudaki özel bilgiler asla kullanılmaz.",
+      "showContact": "İletişimi herkese açık profilde göster",
+      "showContactHint": "Yalnızca temsilcinin onayıyla.",
+      "contactHidden": "İletişim bilgisi yönetim için saklanır ve herkese açık profilde gösterilmez.",
+      "verifiedHint": "Temsilcinin adının yanında doğrulama işaretini gösterir."
+    }
+  },
+  "notifications": {
+    "title": "Bildirimler",
+    "subtitle": "Tüm üyelere bir duyuru gönderin ve bildirimlerin teslim edilip edilmediğini görün.",
+    "delivery": "Teslimat",
+    "workerOffWarning": "Bu kurulumda arka plan işleyicisi kapalı olduğundan bildirimler sıraya alınıyor ancak teslim edilmiyor. Sunucunun Jobs:Enabled ayarını açın.",
+    "worker": "Arka plan işleyicisi",
+    "workerOn": "Çalışıyor",
+    "workerOff": "Kapalı",
+    "email": "E-posta",
+    "emailOn": "Ayarlandı",
+    "emailOff": "Yapılandırılmadı: bildirimler site içinde kalır",
+    "sentLastDay": "Son 24 saatteki bildirimler",
+    "waiting": "Bekleyen teslimatlar",
+    "failed": "Başarısız teslimatlar",
+    "announce": "Duyuru gönder",
+    "announceHint": "Duyuru, duyuruları kapatmamış her etkin üyenin bildirim merkezine ulaşır. Gönderildikten sonra geri alınamaz.",
+    "announcementTitle": "Başlık",
+    "announcementBody": "Metin",
+    "announcementLink": "Bağlantı",
+    "announcementLinkHint": "İsteğe bağlı. Bu sitenin eğik çizgiyle başlayan bir sayfası, örneğin /live.",
+    "linkInvalid": "Bu sitenin eğik çizgiyle başlayan bir sayfasını girin.",
+    "send": "Tüm üyelere gönder",
+    "queued": "Duyuru yolda. Alacak üye sayısı: {{formatted}}",
+    "history": "Son duyurular",
+    "historyEmpty": "Henüz duyuru gönderilmedi",
+    "sentAt": "Gönderildi",
+    "recipients": "Alıcılar",
+    "jobStatus": {
+      "Queued": "Bekliyor",
+      "Running": "Teslim ediliyor",
+      "Succeeded": "Teslim edildi",
+      "Failed": "Başarısız"
+    }
+  },
+  "editorial": {
+    "subtitle": "İnceleme bekleyenler, onaylanıp henüz yayımlanmamış olanlar ve öne çıkarılanlar.",
+    "summary": "Editoryal genel bakış",
+    "counts": {
+      "inReview": "İnceleme bekliyor",
+      "approved": "Onaylandı, henüz yayımlanmadı",
+      "scheduled": "Zamanlandı",
+      "drafts": "Taslaklar",
+      "featured": "Öne çıkan"
+    },
+    "approvalOn": "Bir öğe yayımlanmadan önce inceleyici onayı gerekir.",
+    "approvalOff": "Bir öğe yayımlanmadan önce inceleyici onayı gerekmez.",
+    "changeSetting": "Bu ayarı değiştir",
+    "queue": "İnceleme bekliyor",
+    "queueEmpty": "İnceleme bekleyen bir şey yok",
+    "approvedQueue": "Onaylandı ve yayımlanmayı bekliyor",
+    "approvedEmpty": "Onaylanmış olup yayımlanmayı bekleyen bir şey yok"
+  },
+  "analytics": {
+    "subtitle": "Seçtiğiniz dönem için platformda kayıtlı verilerden hesaplanan sayılar.",
+    "period": {
+      "label": "Dönem",
+      "week": "Son 7 gün",
+      "month": "Son 30 gün",
+      "quarter": "Son 90 gün",
+      "year": "Son 365 gün",
+      "custom": "Günleri seç",
+      "from": "Gönderen",
+      "to": "Bitiş",
+      "apply": "Göster",
+      "reversed": "Dönem başlamadan bitiyor.",
+      "tooLong": "Bir dönem en fazla 366 günü kapsar.",
+      "shown": "{{from}} – {{to}}"
+    },
+    "members": {
+      "title": "Üyeler",
+      "active": "Dönemde etkin olanlar",
+      "new": "Dönemde katılanlar"
+    },
+    "views": {
+      "title": "Dönemdeki görüntülenmeler",
+      "allTime": "Bugüne kadar sayılan tüm görüntülenmeler"
+    },
+    "watch": {
+      "title": "Dönemdeki izlenme süresi",
+      "hint": "Platformun kendi video oynatıcısı tarafından sayılır. Ses kayıtları, başka sitelerden gömülen videolar, podcast'ler ve canlı yayınlar dahil değildir."
+    },
+    "library": {
+      "title": "Yayımlanan videolar",
+      "documentaries": "Belgeseller",
+      "series": "Diziler",
+      "channels": "Kanallar",
+      "podcasts": "Podcastler"
+    },
+    "live": {
+      "title": "Şu anda canlı izleyenler",
+      "onAir": "Yayındaki canlı yayınlar"
+    },
+    "charts": {
+      "views": "Günlük görüntülenme",
+      "registrations": "Günlük yeni üye",
+      "summary": "Toplam {{total}}. En yüksek gün: {{day}} tarihinde {{peak}}.",
+      "none": "Bu dönemde hiçbir şey sayılmadı.",
+      "table": "Sayıları tablo olarak göster",
+      "day": "Gün",
+      "count": "Sayı"
+    },
+    "top": {
+      "content": "Dönemde en çok görüntülenenler",
+      "contentEmpty": "Bu dönemde hiçbir şey görüntülenmedi.",
+      "channels": "En çok takip edilen kanallar",
+      "channelsEmpty": "Henüz hiçbir kanalın takipçisi veya görüntülenmesi yok."
+    },
+    "columns": {
+      "views": "Görüntülenme",
+      "watchTime": "İzlenme süresi",
+      "followers": "Takipçiler",
+      "items": "Yayımlanan öğeler",
+      "members": "Üyeler",
+      "country": "Ülke",
+      "language": "Dil"
+    },
+    "countries": {
+      "title": "En etkin ülkeler",
+      "hint": "Öğenin ilgili olduğu ülkeye ve üyelerin profillerinde seçtiği ülkeye göre.",
+      "empty": "Henüz hiçbir öğe veya üye bir ülkeyle ilişkilendirilmedi."
+    },
+    "languages": {
+      "title": "Diller",
+      "hint": "Öğelerin diline ve üyelerin seçtiği dile göre.",
+      "empty": "Henüz hiçbir şey yayımlanmadı."
+    },
+    "media": {
+      "title": "Yüklemeler ve işleme",
+      "ready": "Hazır videolar",
+      "processing": "İşleniyor",
+      "failed": "İşleme başarısız",
+      "openUploads": "Süren yüklemeler",
+      "waitingJobs": "Bekleyen işler",
+      "failedJobs": "Başarısız işler",
+      "empty": "Henüz video yüklenmedi."
+    },
+    "applications": {
+      "title": "Temsilci başvuruları",
+      "new": "Dönemde alınanlar",
+      "empty": "Henüz başvuru alınmadı."
+    }
+  },
+  "errorCodes": {
+    "episode_in_other_series": "Bu öğe zaten başka bir diziye ait. Önce oradan kaldırın.",
+    "first_part_required": "Dosyanın ilk parçası diğerlerinden önce ulaşmalıdır. Yüklemeyi yeniden başlatın.",
+    "live_camera_status": "Kamera yayını stüdyodan başlatılır ve durdurulur.",
+    "live_external_source": "Yayın harici bir akış gösteriyor. Önce kaynağını kameraya çevirin.",
+    "live_no_recording": "Yayının tamamlanmış bir kaydı yok.",
+    "live_not_on_air": "Yayın şu anda yayında değil.",
+    "live_restart_required": "Sunucu bu oturumu artık tutmuyor. Akışı yeniden başlatın.",
+    "live_session_replaced": "Yayın başka bir pencereden veya cihazdan devam ediyor.",
+    "live_source_on_air": "Yayın şu anda yayında. Kaynağını değiştirmek için kaynak anahtarını kullanın.",
+    "media_not_replaceable": "Ses ve video dosyaları değiştirilemez. Yeni dosyayı yükleyin ve onun yerine onu seçin.",
+    "media_not_video": "Yalnızca bir video akış için hazırlanabilir.",
+    "processing_disabled": "Video dönüştürme bu sunucuda kapalı.",
+    "processing_running": "Video zaten hazırlanıyor.",
+    "season_not_empty": "Sezonda hâlâ bölümler var. Önce onları taşıyın veya kaldırın.",
+    "too_many_tracks": "Video, taşıyabileceği altyazı dosyası sayısına ulaştı.",
+    "too_many_uploads": "Çok fazla yükleme açık. Önce birini tamamlayın veya iptal edin.",
+    "track_exists": "Videoda bu dilde bu tür bir metin zaten var. Önce onu kaldırın.",
+    "upload_busy": "Dosya birleştiriliyor. Birazdan yeniden deneyin.",
+    "upload_closed": "Yükleme artık açık değil. Yeniden başlatın.",
+    "upload_not_assembled": "Dosya birleştirilemedi. Yüklemeyi yeniden tamamlamayı deneyin."
   }
 }

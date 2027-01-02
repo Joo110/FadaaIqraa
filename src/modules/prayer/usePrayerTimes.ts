@@ -5,7 +5,7 @@ import type { PlayOutcome } from './adhanPlayer';
 import { addDays, civilDate, computeDay, currentPrayer, effectiveMethod, nextPrayer, startOfDay } from './calculation';
 import type { PrayerMoment } from './calculation';
 import type { City } from './locations';
-import { browserTimeZone, guessFromTimeZone, loadCities, locationFromCity, locationFromPosition } from './locations';
+import { browserTimeZone, distanceKm, guessFromTimeZone, loadCities, locationFromCity, locationFromPosition } from './locations';
 import { prayerStorage } from './preferences';
 import type { CivilDate, MethodId, PrayerDay, PrayerLocation, PrayerPreferences } from './prayer.types';
 
@@ -47,6 +47,154 @@ export interface PrayerTimesState {
   locate: () => Promise<LocateOutcome>;
   playAdhan: () => Promise<PlayOutcome>;
   stopAdhan: () => void;
+}
+
+/**
+ * The governorates of Egypt with their outlines, so the bar can name the governorate of a position without sending
+ * the position anywhere. From Natural Earth (public domain), simplified to a few hundred metres and written in the
+ * "encoded polyline" format with three decimals.
+ */
+const GOVERNORATES: [ar: string, en: string, outline: string[]][] = [
+  ['شمال سيناء', 'North Sinai', ['u}{@o{aApLcDlTkH|Ck@rAC`@K|@s@tAPx@?dByBZUvSkGpCOjKeDlEs@hCBn@MpB}@qBbYoAxFkBfFeCtKoF~NcEzf@TdPwAp@uKVyDd@mFhB}FvDa@J{EHuTpAkDBGoDa@sCsCiIL?T~@fAlBN`Aj@lBd@hD?_BJ?LZ?{@GWQK?KHA@[cAyB[gBMSPq@JTJ?YcAO??t@K?IYFa@j@q@f@K?ZRaA?_@SYM?MZK?]_BMFu@U?Lh@t@JJLKDfAQnAE}@gByA[aBg@{@?a@J??t@L?NWpB}A`@~@MB@HJ?Ra@XQ\\@`@T_@mBBaAK?MX?LL??JM?c@iBS[?ONNLOM]XW?Mg@@A]KpAMyEe@NGw@c@?L]Eg@l@uBJqCNe@M?Jm@CaA{A{KcCaKiDqHjAq@', 'k|{@_e`AJ{@Vu@z@uAYj@sBtHGx@@}@', 'u~{@mr_AYs@^yHHb@YtDNbAE^Nt@nBnF\\h@]UkBqF']], // SIN
+  ['أسوان', 'Aswan', ['u}i@mo|@?vBqHoBq@Ak@Pg@j@WjAXjAr@p@jDzAq@d@mAjBQPk@Ly@Ui@]k@u@c@aBSgEu@aCq@eAgDkC}@]mAOkBJuB`@_AD}@Us@c@q@w@[gB?m@j@kDAk@wG{RQqAHq@hB}C?{C\\e@v@i@BSGUmDoB}E}@kB_AsD{@iEaBgGsF_AS_@@c@LIR^dHEfEMpASj@UN]FeDs@mFu@}BaBg@k@a@eAk@gHSo@UKY?y@b@sA|Cc@f@}@Lw@E}@M{@m@W{AB_CMiAg@cAu@i@{AWe@?kB\\iFWcDPwDGoAIaDkAkAQoBVkBd@cE`BiF\\uBt@yAjAq@dAuA`Do@eAQIgCEm@OxGuKvAiAjBeArBg@tBQjGEfAMvL_Ft@?nBl@nF`Eb@P|Ch@fCPtIw@l@SnAm@jDgAf@_@hAeB`Ak@dFSt@H|@h@rABxDk@|C{Ax@IfAR|DpArA|AnBr@z@t@ZJVCf@a@jAiCt@mC`@c@l@YfAiAxGaBp@CVFFd@Mh@yA`CyC~CYn@Q~AVbDG|@k@dAiBlBMVAf@`@Zz@RpAbAjDG|@Ph@X|@r@vIlKf@hAXxAN~AEhCq@vBgBdBcAzAUj@Bj@`@`@j@TrI`CvB~A`AdBZhD|BbBNTlEhM^l@p@l@']], // ASN
+  ['البحر الأحمر', 'Red Sea', ['u}i@yo~@?j_AmBy@q@m@_@m@mEiMOU}BcB[iDaAeBwB_BsIaCk@Ua@a@Ck@Tk@bA{AfBeBp@wBDiCO_BYyAg@iAwImK}@s@i@Y}@QkDFqAcA{@Sa@[@g@LWhBmBj@eAF}@WcDP_BXo@xC_DxAaCN}@IQWGq@ByG`BgAhAm@Xa@b@u@lCkAhCg@`@WB[K{@u@oBs@sA}A}DqAgASy@H}CzAyDj@sAC}@i@u@IeFRaAj@iAdBg@^kDfAoAl@m@RuIv@gCQ}Ci@c@QoFaEoBm@u@?wL~EgALkGDuBPsBf@kBdAwAhAyGtKu@~@}@j@y@TuC`@eC?iBk@kDaDkEmFm@e@_EeBs@QeBMyEViCp@mChBy@dAo@vAi@zCG|BT`DnDrKJz@oFrE{At@m@f@[v@m@zDo@xAYXeBnAu@^oCXkDtBaA^kAvAqEnIoKtEeAl@qCxCaBlCo@^qA\\w@j@cAdBc@~BkAhEiBbEeAj@qAXkFC_Ec@kCF}DbAsFZoA\\qEtB}Eb@oAQeCy@iDkByPmAwCs@cAi@}CeCcDsByDkDmEaBkBBsAG|CqCl@w@pBiAhAoAx@aBrEeW`@uAc@qG@_EuFkS]y@[wBA_E~@Gv@h@FTPDRM`CLdB_BpAOp@u@dBqAJgAh@k@z@[pI_Bt@sBbAiAb@QT{@r@S`By@LQJ@?L~@yAj@e@h@B`@]h@KxCuCh@U\\{@~@MTcAfAaATk@v@BPe@EU\\QPk@RyArBmCtAk@f@e@zAk@tB_@?f@k@VaAlC?Ll@Pb@Qz@{@l@USw@BMv@Hn@^t@kAv@a@J?cAbA?Nh@O?Ne@J@`@Zf@`@TTo@~ByA\\Lf@?x@wBV]pAMdA}@~B[ZMv@aAjBgE`@Y`B?ZXtBWZSr@gAj@c@`@OC\\^?ZMp@g@rB}@n@mARI~AOTN@^Yf@d@V|@BpBKvBf@x@QT[`@aBZS|@SlA_At@]nDcA~EqC~IgDdBmAjDkAdE{CpAc@rDeC|AyAvHkD|A[rAo@dBUv@c@bBuAlBk@rA{@rAW`LgG~@Gt@UlAgAnBG`AOVOnAiBx@c@tDy@rBgAT[`@Az@`@v@AZqAjDaBzDoGl@i@`EiAt@u@bBkACa@w@`@CSf@g@Tw@bAgAv@]x@C`@}@I}@n@oCZ]xAi@j@c@PLmAfAAZj@dB]lAE|AMd@y@x@WhAJPl@Zz@L~AMnC^r@ODe@XOh@FdBG~FJtB\\\\GtA}@xAo@^E~A@hFq@rC{A`CcAtDYdBu@~AsAZu@{BpA@g@PY~@]pB[R_@vB}At@kAd@kBd@y@j@oHn@yC`@w@tAaBn@_@zAIz@a@|A{BV{@_@D?Il@i@v@HrAa@v@gC|@mB|AwB`DuDPe@A]_@QXq@X[rAk@dAkBNm@`BEh@Z']], // BA
+  ['مطروح', 'Matrouh', ['a{u@ixo@wbA?sBLkB`@}IdDeARmAB_EQqA\\wCdBqALiBa@sADuJjDcCjAmAAkGsCwAgAu@}@wCsBeAg@iBWiC}@mBSuCw@cAKoAZaDtAeBX{BdAg@LuEn@cD?gDRiA?}@WcFeIiDgAeAw@sA}BnCU~@Uh@c@LoC`@mAIcCPcAQc@OkBqAcIkBwJKyAFcE|DuW`AaQX_AAkCx@oCTqA?{AYkBh@{@L}@Xu@d@}BJgCJq@R_@Q_@GG?uCJ[LMLBf@SRW^CvB{@~@gBz@{GSk@l@cBQuBaBiFCa@JS\\Id@CxAg@pAM\\{@J_B?gJj@aBC{@XgDm@_CEm@De@|@mBBaBbCyKn@mBDo@JKfAUFMfD_KKaII{@mFwPcAiBe@sA`i@u@hD}AbUah@|Xro@zb@rg@jGrKjJpp@t@rCxA|AhAv@~q@~Y@nqC']], // MT
+  ['الوادي الجديد', 'New Valley', ['qys@ixo@se@?AucJbA`@lAFt@E|@U`JyDl@a@~FgHr@aB`AwDn@eAzA}AdNsGrHuGnC}Dl\\cYlG}Hr@gBNaA@w@MaBm@oDaEmMWqCLsA^g@f@]|@ObABz@XxC~AtBTrAb@z@r@bErGv@x@x@d@~@FnGgA~Gs@fA]v@e@f@i@bC}DtAaDp@eAxAkAtBu@hF]bEaBjBe@nBWjAP`DjAnAHvDFbDQhFVjB]d@?zAVt@h@\\j@V`BBlDNl@`@`@XJtBR|@Mb@g@rA}Cx@c@X?TJRn@j@fH`@dAf@j@|B`BlFt@dDr@\\GTORk@LqADgE_@eHHSbAOb@Ft@\\lDnD~@p@hE`BrDz@jB~@|E|@lDnBFTCRw@h@]d@?zCiB|CIp@PpAvGzR@j@k@jD?l@NjA`@v@nA~@|@T~@EtBa@jBKlAN|@\\fDjCp@dAt@`CJtCRbBj@jA`Av@x@Tj@Md@e@x@wAp@e@fEfBNZAtfK']], // WAD
+  ['السويس', 'Suez', ['{dy@ww~@q@t@Qf@SIW]w@?g@XeAnASWSJEMo@l@O_@u@??JdA\\f@YXC?NWBMNATLXK`@Td@d@`@`@Pb@@\\KR[Hm@Xb@nFdEzAx@^JpA@`@HZZN?h@k@dAa@RUlA}B|A{A^_Ar@w@x@o@d@SrB[|@[b@Yn@DbEu@@~DZvB\\x@tFjSA~Db@pGa@tAao@_C{AFsDMyKh@aEr@qBBUqUJkDj@uATcD]mA_AmAWoAE_AV{JxDe@tKWvAq@']], // SUZ
+  ['جنوب سيناء', 'South Sinai', ['arx@kccA`@r@lAj@FXDOH?P\\JDHGHZNMrAbAXh@`@VHNf@OpA^dB?VHl@x@z@Ht@\\pC?j@Wl@@j@lAb@Lt@KtBA`@t@x@K\\?TJf@YTRn@CVRl@Lx@n@zAZhBnAbAZ@H|@Yd@V`AtALKJXXNnBX`@ZfA`@x@BdAYl@NrBsA`C^v@Vv@a@lC`@LOLbAn@TLXZJRnALOzAb@PR?LWb@JLj@JTPXORXNd@Dr@h@M?gAL??LL?f@[MZJA@KL??Ly@j@y@jA[~E[n@oCbCCZiBjCAXNVs@XJLqAlBa@RU|@q@As@~Ac@?}@~@k@T]C[\\?JN??L[VgB`@OHHLyBpAiCdG_BbAw@|@K?sA~BQRy@^_@l@OKN??OaALC`@XNZc@I`@WRuBR}An@qDaAi@b@g@H[n@c@J}BNc@UsBV[WYLUV@Je@NEPFRWRk@hAgAb@a@h@m@`@KZ[JqAxA_@jAq@bAkBb@Uj@OLwAj@iAGa@FUt@}@~A?MMFM^MKM??J`@NTO?ZiAO}AAoAVg@|@c@KuAJyAYa@@e@JeA|@YFwFuKUePbE{f@nF_OdCuKjBgFnAyF']], // JS
+  ['بورسعيد', 'Port Said', ['qb|@a_~@b@sC^EXSP]J}@|@{@|AyBrAy@fAoBTcAjDCaHdQHh@oBDuAOa@He@`@QBMWUt@']], // PTS
+  ['الدقهلية', 'Dakahlia', ['{a|@eb}@MHTmAj@IRu@b@q@_@MWY^HVI?XL??YLNLAO[NMO??M\\HPGAQ]ICWq@eAJk@?ZL?J[Y[L[t@LK[ZFJRr@M\\h@L?Ce@WQ?KXCh@nABx@j@dA^jDGh@LbAAl@`CrAjBhBjAh@p@~AfACtAzAPx@E`AFp@AfCPfALPf@\\bADxEm@f@Hl@l@Ij@PdAc@rA{A]u@AqC\\OBITeCTm@`@a@qA[B[b@Mg@SXo@g@W@_@NYCSQSaAaAQY@CDZjBMn@KJgDe@HUc@gAE_@QFk@l@Q@mAY}BHwCCkCVgAp@o@Ma@q@cAqCVy@t@qApAoEJ_Bn@Vv@pAb@`@PBHQPeBp@GBk@Xs@`@WDSQ_@s@AM}@j@OHD\\KFDKn@\\LNe@TBRZJfAr@Kh@b@H`@j@KFMAWqAoBWs@QyAc@}@']], // DK
+  ['الشرقية', 'Sharqia', ['}u{@{w}@KF?i@]HKWJA@YUFMOAU`@UFYCy@Wo@c@Uc@B]d@@s@lBCTr@LfA', 'qx{@gr}@VQDQL?J`@\\PJYIS@a@FML??LL?Xk@?[MWK??\\MRg@PXyAp@a@d@_Az@Sp@B\\J~@x@jAZ|B`AjA@hBYr@RlAh@tCdCv@|@Zt@V`E?tA[`CHHh@G~@_Ap@SfAEnE{@hHpNsD~Kc@b@yBp@qAhAc@Pe@n@w@AeAYa@Co@_@]s@qAyAg@IyEl@cAEg@]MQQgA@gCGq@DaAQy@uA{AgABq@_BkAi@kBiBaCsA@m@McAFi@_@kDk@eACy@']], // SHR
+  ['الإسماعيلية', 'Ismailia', ['ou{@}w}@?EMFQkDm@eD`HeQtTqApDCbAMdG{DlFiBWzJD~@VnA~@lA\\lAUbDk@tAKjDTpUuEvAiItAg@h@m@^SAIIZaC?uAWaE[u@w@}@uCeCaC}@iBXkAA}BaAkA[_Ay@w@OsARe@~@']], // IS
+  ['دمياط', 'Damietta', ['}f|@et}@Gt@WVg@hA?Vq@Pa@b@As@kDvCOx@ZRMZX?KZf@J?g@THn@]XD?ML??LZM?Lk@RKn@OGJV^JASKGLg@J??LZGLo@N`@On@HABPZ]\\ZVDJQ@i@L?M`ALZKL?L`@LVYFX^KVt@ZBPKDUIU~@\\b@|@PxAVr@pAnB@VGLk@JIa@i@c@s@JKgAS[UCOd@]MJ]?QGEOJWE]FMF?JLp@r@@P^ERa@VYr@Cj@q@FQdBURi@g@w@qAo@W?q@kAmHuAsDUgA@mAZ_AlAe@fA_Ax@YrA_BPiA']], // DT
+  ['كفر الشيخ', 'Kafr El Sheikh', ['gl|@{jz@c@t@y@\\c@KdA_CT{@FiAIuA_AyGuDqQL?~@vEtBbGp@tALt@l@jAVjCf@\\L?Hu@I[N]Cw@Mu@SW_@QHg@x@aA?Kc@Ma@][e@Qo@`@kAKiAJWBNHADYIa@e@}@CLWMXcALM[_@g@UQJc@g@_@AGKFgBP_@XI@QCOUSOb@Ie@m@d@q@nAc@~AAxAYcAUiDD_Ap@wDbBaGbApCl@x@b@DfAq@jCWvCB|BIlAXPAj@m@PGD^b@fAg@r@Ef@Hl@`@j@O`AChBPNpA@hAXNPL^FnCVz@NDHT?z@Lx@i@hC@Ld@P]Tg@p@aA?oAx@m@|AsBzAYp@[TELLf@?b@sAR?LL?MZK?s@i@e@Ii@Cc@FWR]p@\\PO^u@PSl@wA@WR']], // KFS
+  ['البحيرة', 'Beheira', ['ib|@cxy@RkAFiAd@v@H@DOLVNGVi@i@sATHJI@Y_AeANKi@O?Kd@CNWaA[M\\X|AK??[M?LvCM?OkAa@eA_ByB{@i@oA[sAGeAN?MjA[XYJiAVSvAARm@t@QN_@]Q\\q@VSb@Gh@Bd@Hr@h@J?LO?KM??MrAS?c@Mg@DMZUXq@rB{Al@}APO|@i@`A?f@q@\\ULVjAq@^It@j@RDNaAh@E^NZl@KyAJQP@VlAz@l@VCF[Gm@`@I|@l@R[TKpBGp@M`@WPi@L?T`@`@EHI@k@v@Jf@ZxAg@hAP\\C`@y@TKTzAZJZKtU~[pCnAcU`h@iD|AyFuBqAyAcCeIk@gA{@aAyCgB}Bv@_BzAsD`Cc@Lm@DaC{Au@PSf@]Re@DOMk@qBuA}C_Au@']], // BH
+  ['الإسكندرية', 'Alexandria', ['cq{@{xx@e@i@yDeHs@_@Ju@Wy@gA}AUPHVc@Y?OTK?M}AsBYu@o@g@Ok@c@o@CLK?Ww@v@Df@}@LB`ErB~@t@tA|Cj@pBNLd@E\\SRg@t@Q`CzAl@Eb@MrDaC~A{A|Bw@xCfBz@`Aj@fAbCdIpAxAxFtB']], // ALX
+  ['القاهرة', 'Cairo', ['o`z@}g}@pBC`Es@xKi@rDLl@xf@YPaA[iA?sAN_Ct@qAfAc@HuEa@s@sCm@UFw@a@oAMaBKsHiHqN']], // C
+  ['الجيزة', 'Giza', ['mdw@iby@lVbIfH|FfElHlL|[~AlCdCbBrGnC?~qA_r@_ZiAw@yA}Au@sCkJqp@kGsK{b@sg@}Xso@qCoAuU_\\Nc@g@_AJu@FMz@EZMVeALO|AQTWHkAWk@?a@|AyCd@k@JYFmAV]d@GtE`@b@IpAgA~Bu@rAOhA?`AZXQm@yf@zAG`o@~BcE~UiAfCcBdBwAr@m@v@}CpCe@Gi@DaAh@c@`AOx@ClCqPnCoBrCl@bLfDbLzDhJdBpCxWd\\vNpA']], // GZ
+  ['المنيا', 'Minya', ['g`u@y}v@sGoCeCcB_BmCmL}[gEmHgH}FmVcIk@w~@`@c@~AyHpOhAhDjBpDdAx@@~Ei@xDkBnA]rF[|DcAjCG~Db@TtEk@hCLdCSt@cAa@']], // MN
+  ['الفيوم', 'Faiyum', ['olx@{v{@dAnAdClAlApApCbB`CfClAfDjE~XF~AsAbCkCdZyWe\\eBqC{DiJgDcLm@cLnBsC']], // FYM
+  ['بني سويف', 'Beni Suef', ['_rw@wez@G_BkE_YmAgDaCgCqCcBmAqAeCmAeAoABmCNy@b@aAl@_@f@OnCNjBC`DfAnAr@tCpCbDrB|CdCbAh@|Ad@`BP_BxHa@b@j@v~@yCq@wNqAjCeZ']], // BNS
+  ['المنوفية', 'Monufia', ['c_z@ir{@IjAUV}APMNWdA[L{@DSbAf@~@Ob@[J[KU{AUJa@x@]BiAQyAf@g@[w@KAj@IHa@DUa@M?Qh@a@Vq@LsABa@gAIgBY_AAm@FS`@a@F_@T[?oAOq@jAu@FCEg@FgARs@R[ZMtBiCFXWh@b@Nn@Oz@`Bb@AXdATP`@@r@ROJIb@bAKVf@I|@ZUx@iAjBDLMvAEfBcA}AxC?`@']], // MNF
+  ['القليوبية', 'Qalyubia', ['{}y@su|@JrHL`Bb@zAKd@v@f@j@fCe@FMH]zBe@j@oAz@oBLMLkBEy@hA[TH}@Wg@cAJHc@NKs@Sa@AUQYeAc@@{@aBo@Nc@OVi@GYYTm@Eb@sAQeAHk@`A~AXT|Bf@v@@d@o@b@QpAiAxBq@b@c@']], // KB
+  ['الغربية', 'Gharbia', ['o|z@gp{@UZG^a@`@Ih@\\vANzBZr@s@NSZ}@m@a@HFl@GZWB{@m@WmAQAKPJxAg@w@i@GSFO`ASEu@k@_@HkAp@MWe@QAMh@iCMy@?{@IUOEW{@GoCM_@OQiAYqAAQOBiBNaAa@k@Im@Dg@f@s@EV~ALbATJKLo@[kBBEXA`APR`ARPXB^OVAn@f@RYLf@Zc@ZC`@pAl@a@rAGp@MHU`Da@t@@zA\\l@DWh@sBrBSr@GfADf@sAx@Np@']], // GH
+  ['سوهاج', 'Sohag', ['e`r@{_~@AZu@xAg@f@yAx@UXCVP^r@l@LXTnCTh@`AnAm\\bYoC|DsHtGyAyDsBsBHo@bA_AvAo@f@k@Ns@GoApEoIjAwA`A_@jDuBnCYvBoA|@y@n@yAl@{DZw@l@g@zAu@nFsEr@t@']], // SHG
+  ['قنا', 'Qena', ['yfr@qw}@BWTYxAy@f@g@t@yA@[AUs@u@K{@oDsKUaDF}Bh@{Cn@wAx@eA~AmAzAq@zA[rCUtB@hBZ~DdBl@d@jElFbC`CnAr@`AVdC?tCa@bBo@hAqAl@NhB?n@Nn@dAcC|Dg@h@w@d@gA\\_Hr@qFdA}AEy@e@w@y@cEsG{@s@sAc@uBUyC_B{@YcACi@D{@f@g@|@E|@HzALt@`ElMl@nDL`BQxBs@fBmG|HaAoAUi@UoCMYs@m@', 'edq@uw~@kAc@Qd@tAp@']], // KN
+  ['أسيوط', 'Asyut', ['c~t@}{z@Ru@MeCj@iCUuEjFBpAYp@[b@c@xAoDjAiEb@_CbAeBv@k@pA]n@_@`BmCpCyCdAm@nKuEFnAOr@g@j@mB|@m@p@IXF`@hA|@`@h@xAxDeNrG{A|Ao@dAaAvDs@`B_GfHm@`@aJxD}@Tu@D']], // AST
+  ['الأقصر', 'Luxor', ['cgq@sw~@Pe@jAb@Gr@']], // LX
+];
+
+/** Places the outlines put on the wrong side of a border: latitude, longitude, radius in km, and the right governorate. */
+const CORRECTIONS: [latitude: number, longitude: number, radiusKm: number, en: string][] = [
+  [30.062, 31.221, 1.2, 'Cairo'], // Zamalek
+  [30.87, 29.57, 18, 'Alexandria'], // Borg El Arab
+  [30.37, 30.53, 12, 'Monufia'], // Sadat City
+  [30.825, 30.815, 2.5, 'Gharbia'], // Kafr El Zayat
+  [25.29, 32.55, 15, 'Luxor'], // Esna
+  [25.62, 32.535, 8, 'Luxor'], // Armant
+  [25.72, 32.62, 12, 'Luxor'], // the west bank at Luxor
+  [30.163, 31.34, 2.5, 'Cairo'], // El Marg
+  [29.492, 34.888, 3, 'South Sinai'], // Taba
+];
+
+/** A position outside every outline but this close to one is still taken as in it: the coast is drawn roughly. */
+const COAST_KM = 10;
+
+function decodeOutline(text: string): [number, number][] {
+  const points: [number, number][] = [];
+  let index = 0;
+  let latitude = 0;
+  let longitude = 0;
+  const next = () => {
+    let shift = 0;
+    let result = 0;
+    let byte: number;
+
+    do {
+      byte = text.charCodeAt(index++) - 63;
+      result |= (byte & 0x1f) << shift;
+      shift += 5;
+    } while (byte >= 0x20);
+
+    return result & 1 ? ~(result >> 1) : result >> 1;
+  };
+
+  while (index < text.length) {
+    latitude += next();
+    longitude += next();
+    points.push([latitude / 1000, longitude / 1000]);
+  }
+
+  return points;
+}
+
+/** Whether a point is inside an outline, and how far it is from its edge in km. */
+function measureOutline(points: [number, number][], latitude: number, longitude: number): { inside: boolean; edgeKm: number } {
+  const eastKm = 111.32 * Math.cos((latitude * Math.PI) / 180);
+  let inside = false;
+  let edgeKm = Number.POSITIVE_INFINITY;
+  let [fromLatitude, fromLongitude] = points[points.length - 1]!;
+
+  for (const [toLatitude, toLongitude] of points) {
+    if (toLatitude > latitude !== fromLatitude > latitude && longitude < ((fromLongitude - toLongitude) * (latitude - toLatitude)) / (fromLatitude - toLatitude) + toLongitude) {
+      inside = !inside;
+    }
+
+    const x = (fromLongitude - longitude) * eastKm;
+    const y = (fromLatitude - latitude) * 110.57;
+    const dx = (toLongitude - fromLongitude) * eastKm;
+    const dy = (toLatitude - fromLatitude) * 110.57;
+    const along = Math.max(0, Math.min(1, -(x * dx + y * dy) / (dx * dx + dy * dy || 1)));
+
+    edgeKm = Math.min(edgeKm, Math.hypot(x + along * dx, y + along * dy));
+    [fromLatitude, fromLongitude] = [toLatitude, toLongitude];
+  }
+
+  return { inside, edgeKm };
+}
+
+/**
+ * The Egyptian governorate of a position, or `null` outside Egypt. `nearEgypt` says the nearest city is Egyptian,
+ * which lets a position on the sea front count without taking in the towns just across a border.
+ */
+export function governorateAt(latitude: number, longitude: number, nearEgypt: boolean): { name: string; nameAr: string } | null {
+  const corrected = CORRECTIONS.find(([lat, lon, radiusKm]) => distanceKm({ latitude, longitude }, { latitude: lat, longitude: lon }) <= radiusKm);
+
+  if (corrected) {
+    const row = GOVERNORATES.find(([, en]) => en === corrected[3])!;
+
+    return { name: row[1], nameAr: row[0] };
+  }
+
+  let closest: { name: string; nameAr: string; edgeKm: number } | null = null;
+
+  for (const [nameAr, name, outlines] of GOVERNORATES) {
+    let within = false;
+
+    for (const outline of outlines) {
+      const { inside, edgeKm } = measureOutline(decodeOutline(outline), latitude, longitude);
+
+      // An outline inside another one is a hole in it: Luxor lies in a hole of Qena.
+      within = within !== inside;
+
+      if (!closest || edgeKm < closest.edgeKm) {
+        closest = { name, nameAr, edgeKm };
+      }
+    }
+
+    if (within) {
+      return { name, nameAr };
+    }
+  }
+
+  return nearEgypt && closest && closest.edgeKm <= COAST_KM ? { name: closest.name, nameAr: closest.nameAr } : null;
+}
+
+/** In Egypt the place is named by its governorate; elsewhere by the nearest city, as `locationFromPosition` found it. */
+function withGovernorate(place: PrayerLocation, latitude: number, longitude: number): PrayerLocation {
+  const governorate = governorateAt(latitude, longitude, place.country === 'EG');
+
+  return governorate ? { ...place, ...governorate, country: 'EG' } : place;
 }
 
 function initialLocation(): PrayerLocation | null {
@@ -161,7 +309,9 @@ export function usePrayerTimes(adhanUrl: string | null): PrayerTimesState {
     try {
       const [found, cities] = await Promise.all([position(), loadCities()]);
 
-      applyLocation(locationFromPosition(cities, found.coords.latitude, found.coords.longitude));
+      const { latitude, longitude } = found.coords;
+
+      applyLocation(withGovernorate(locationFromPosition(cities, latitude, longitude), latitude, longitude));
 
       return 'found';
     } catch (error) {
@@ -171,8 +321,8 @@ export function usePrayerTimes(adhanUrl: string | null): PrayerTimesState {
     }
   }, [applyLocation]);
 
-  // A visitor who already allowed the site to know their position is followed without being asked again; nobody
-  // is ever asked on arrival. A city the visitor chose themselves is left alone.
+  // On arrival the browser asks the visitor once whether the site may know their position; where they allowed it,
+  // the place is then kept current without asking. A refusal, and a city the visitor chose themselves, are respected.
   useEffect(() => {
     if (refreshed.current || location?.source === 'chosen' || typeof navigator === 'undefined' || !navigator.permissions?.query) {
       return;
@@ -182,7 +332,7 @@ export function usePrayerTimes(adhanUrl: string | null): PrayerTimesState {
     navigator.permissions
       .query({ name: 'geolocation' })
       .then((status) => {
-        if (status.state === 'granted') {
+        if (status.state === 'granted' || (status.state === 'prompt' && location?.source !== 'device')) {
           void locate();
         }
       })

@@ -17,11 +17,12 @@ export const stationKeys = {
 
 const FIVE_MINUTES = 5 * 60_000;
 
-export function useStations(query: StationListQuery) {
+export function useStations(query: StationListQuery, enabled = true) {
   return useQuery({
     queryKey: stationKeys.list(query),
     queryFn: ({ signal }) => stationService.list(query, signal),
     placeholderData: keepPreviousData,
+    enabled,
   });
 }
 

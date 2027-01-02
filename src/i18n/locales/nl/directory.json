@@ -1,0 +1,207 @@
+{
+  "countries": {
+    "title": "Fadaa Iqraa in elk land",
+    "subtitle": "Elk land heeft zijn eigen pagina: de inhoud, geleerden, kanalen en vertegenwoordigers ervan.",
+    "searchLabel": "Een land zoeken",
+    "continentLabel": "Continent",
+    "allContinents": "Alle continenten",
+    "sortLabel": "Volgorde",
+    "sort": {
+      "Featured": "Uitgelicht eerst",
+      "Name": "Op naam",
+      "Content": "Meeste inhoud"
+    },
+    "withContentOnly": "Alleen landen met inhoud",
+    "featuredTitle": "Uitgelichte landen",
+    "allTitle": "Alle landen",
+    "count": "Landen: {{formatted}}",
+    "empty": "Geen land komt overeen",
+    "card": {
+      "content": "Items: {{formatted}}",
+      "channels": "Kanalen: {{formatted}}",
+      "people": "Geleerden: {{formatted}}",
+      "representatives": "Vertegenwoordigers: {{formatted}}"
+    },
+    "mine": {
+      "label": "Uw land",
+      "open": "De pagina ervan openen",
+      "forget": "Mijn keuze vergeten",
+      "choose": "Kies uw land",
+      "chooseHint": "Uw keuze brengt de inhoud van uw land dichterbij. Ze wordt op dit apparaat bewaard en, wanneer u bent aangemeld, in uw account.",
+      "suggest": "Bent u in dit land: {{country}}?",
+      "suggestHint": "Voorgesteld op basis van de taalinstellingen van uw browser. Er wordt niets verzonden en uw locatie wordt niet opgevraagd.",
+      "accept": "Ja, instellen als mijn land",
+      "decline": "Niet nu"
+    }
+  },
+  "country": {
+    "title": "Fadaa Iqraa {{country}}",
+    "description": "Inhoud, geleerden, kanalen en vertegenwoordigers van Fadaa Iqraa – {{country}}.",
+    "makeMine": "Instellen als mijn land",
+    "isMine": "Uw land",
+    "announcement": "Mededeling",
+    "about": "Over",
+    "languages": "Talen van de inhoud",
+    "stats": {
+      "content": "Gepubliceerde items",
+      "channels": "Kanalen",
+      "people": "Geleerden en presentatoren",
+      "representatives": "Vertegenwoordigers"
+    },
+    "statsTitle": "Het land in cijfers",
+    "sections": {
+      "representatives": "Vertegenwoordigers – {{country}}",
+      "channels": "Kanalen",
+      "live": "Live-uitzendingen",
+      "content": "Inhoud – {{country}}",
+      "series": "Series en documentaires",
+      "podcasts": "Podcasts",
+      "people": "Geleerden en presentatoren",
+      "academies": "Instellingen en academies"
+    },
+    "emptyTitle": "Er is nog niets gepubliceerd voor dit land: {{country}}",
+    "emptyBody": "Fadaa Iqraa zoekt vertegenwoordigers in elk land. U kunt hier de eerste zijn.",
+    "becomeRepresentative": "Vertegenwoordiger worden"
+  },
+  "people": {
+    "title": "Geleerden en presentatoren",
+    "subtitle": "Geleerden, recitatoren, docenten, presentatoren en gasten die op Fadaa Iqraa verschijnen.",
+    "searchLabel": "Zoeken op naam of specialisatie",
+    "kindLabel": "Soort",
+    "allKinds": "Iedereen",
+    "allCountries": "Alle landen",
+    "languageLabel": "Spreekt",
+    "allLanguages": "Elke taal",
+    "verifiedOnly": "Alleen geverifieerde profielen",
+    "sortLabel": "Volgorde",
+    "sort": {
+      "Featured": "Uitgelicht eerst",
+      "Name": "Op naam",
+      "Latest": "Nieuwste",
+      "Followers": "Meest gevolgd"
+    },
+    "empty": "Nog geen profielen",
+    "emptyHint": "Profielen verschijnen hier zodra de redactie ze toevoegt.",
+    "card": {
+      "content": "Items: {{formatted}}"
+    },
+    "verifiedHint": "Geverifieerd door het beheer van Fadaa Iqraa",
+    "about": "Biografie",
+    "noBio": "Er is nog geen biografie toegevoegd.",
+    "speaks": "Talen",
+    "channels": "Verschijnt in",
+    "work": "Lezingen en inhoud",
+    "series": "Series",
+    "podcasts": "Podcasts",
+    "stats": {
+      "content": "Items",
+      "series": "Series",
+      "podcasts": "Podcasts"
+    },
+    "statsTitle": "Het profiel in cijfers",
+    "followed": {
+      "title": "Geleerden die ik volg",
+      "subtitle": "De profielen die u volgt, de meest recente eerst.",
+      "empty": "U volgt nog niemand",
+      "emptyHint": "Open het overzicht en volg de geleerden van wie u het werk wilt bijhouden.",
+      "browse": "Het overzicht openen"
+    }
+  },
+  "representatives": {
+    "title": "Wereldwijde vertegenwoordigers van Fadaa Iqraa",
+    "subtitle": "De mensen die Fadaa Iqraa in hun land vertegenwoordigen en de boodschap ervan dichter bij hun gemeenschap brengen.",
+    "searchLabel": "Zoeken op naam, stad of functie",
+    "empty": "Nog geen vertegenwoordigers",
+    "emptyHint": "Vertegenwoordigers verschijnen hier zodra het beheer hen benoemt.",
+    "applyCta": "Aanmelden als vertegenwoordiger",
+    "applyTeaser": "Wilt u Fadaa Iqraa in uw land vertegenwoordigen?",
+    "profile": {
+      "about": "Over",
+      "expertise": "Expertisegebieden",
+      "responsibilities": "Verantwoordelijkheden",
+      "contact": "Contact",
+      "countries": "Landen",
+      "languages": "Talen",
+      "channels": "Kanalen",
+      "content": "Gepubliceerde inhoud",
+      "noBio": "Er is nog geen biografie toegevoegd."
+    },
+    "apply": {
+      "title": "Aanmelden om Fadaa Iqraa te vertegenwoordigen",
+      "subtitle": "Vertel ons over uzelf. Het beheer leest elke aanmelding en beantwoordt die.",
+      "privacy": "Wat u hier schrijft, wordt alleen door het beheer gelezen. Niets daarvan verschijnt op een openbare pagina.",
+      "email": "Contact-e-mailadres",
+      "languages": "Talen die u spreekt",
+      "background": "Professionele achtergrond",
+      "experience": "Relevante ervaring",
+      "motivation": "Waarom wilt u Fadaa Iqraa vertegenwoordigen?",
+      "contribution": "Wat wilt u bijdragen?",
+      "documents": "Link naar ondersteunende documenten",
+      "documentsHint": "Optioneel: een link naar een cv of een map met documenten.",
+      "send": "De aanmelding versturen",
+      "sent": "Uw aanmelding is verstuurd",
+      "withdraw": "De aanmelding intrekken",
+      "withdrawn": "Uw aanmelding is ingetrokken",
+      "withdrawConfirm": "Uw aanmelding intrekken? U kunt zich later opnieuw aanmelden.",
+      "statusTitle": "Uw aanmelding",
+      "submittedAt": "Verstuurd op {{date}}",
+      "status": {
+        "Pending": "Wacht op beoordeling",
+        "UnderReview": "In behandeling",
+        "Approved": "Goedgekeurd",
+        "Rejected": "Niet geaccepteerd",
+        "Suspended": "Opgeschort"
+      },
+      "statusBody": {
+        "Pending": "Het beheer heeft uw aanmelding ontvangen en zal die lezen.",
+        "UnderReview": "Het beheer beoordeelt uw aanmelding.",
+        "Approved": "U vertegenwoordigt Fadaa Iqraa. Open uw werkruimte om voor uw landen te schrijven.",
+        "Rejected": "Deze aanmelding is niet geaccepteerd. U kunt een nieuwe versturen.",
+        "Suspended": "Uw werk als vertegenwoordiger is opgeschort. Neem contact op met het beheer voor details."
+      },
+      "openWorkspace": "Mijn werkruimte openen"
+    },
+    "workspace": {
+      "title": "Werkruimte voor vertegenwoordigers",
+      "subtitle": "Schrijf voor de landen die u vertegenwoordigt. Het beheer beoordeelt wat u instuurt en publiceert het.",
+      "countries": "Uw landen",
+      "publicProfile": "Mijn openbare profiel",
+      "new": "Nieuw concept",
+      "edit": "Het concept bewerken",
+      "empty": "U hebt nog niets geschreven",
+      "emptyHint": "Begin met een concept. Het blijft van u totdat u het ter beoordeling instuurt.",
+      "status": {
+        "Draft": "Concept",
+        "InReview": "In beoordeling",
+        "Published": "Gepubliceerd",
+        "Archived": "Gearchiveerd",
+        "Approved": "Goedgekeurd"
+      },
+      "counts": {
+        "drafts": "Concepten",
+        "inReview": "In beoordeling",
+        "published": "Gepubliceerd"
+      },
+      "submit": "Ter beoordeling verzenden",
+      "withdraw": "Terugnemen uit beoordeling",
+      "view": "Op de site bekijken",
+      "statusChanged": "De status is bijgewerkt",
+      "deleteConfirm": "Het concept “{{name}}” verwijderen? Het kan niet worden teruggehaald.",
+      "suspended": "Uw werk als vertegenwoordiger is opgeschort, dus er kan nu niets worden gewijzigd.",
+      "notRepresentative": "Deze pagina is voor de vertegenwoordigers van Fadaa Iqraa.",
+      "lockedHint": "Een inzending die wordt beoordeeld, kan niet worden gewijzigd. Neem haar eerst terug.",
+      "listLabel": "Uw inzendingen",
+      "form": {
+        "kind": "Soort",
+        "channel": "Kanaal",
+        "channelHint": "Het kanaal waarop het item wordt gepubliceerd. Het beheer kan dit wijzigen.",
+        "thumbnail": "Link naar afbeelding",
+        "media": "Video- of audiolink",
+        "mediaHint": "Een link naar YouTube, Vimeo of een mediabestand.",
+        "minutes": "Lengte in minuten",
+        "notice": "Een concept blijft van u totdat u het ter beoordeling instuurt. Het beheer beslist wat wordt gepubliceerd."
+      },
+      "approvedHint": "Een beoordelaar heeft dit item goedgekeurd. Het wacht op publicatie."
+    }
+  }
+}

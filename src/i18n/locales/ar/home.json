@@ -63,6 +63,38 @@
     "next": "اللافتة التالية",
     "pause": "إيقاف التبديل التلقائي",
     "play": "تشغيل التبديل التلقائي",
-    "more": "اعرف المزيد"
+    "more": "اعرف المزيد",
+    "choose": "اختر لافتة"
+  },
+  "sections": {
+    "rank": "المرتبة {{formatted}}",
+    "more": "عرض أقسام أخرى"
+  },
+  "country": {
+    "title": "من {{country}}",
+    "open": "افتح صفحة البلد",
+    "empty": "لم يُنشر شيء من {{country}} بعد"
+  },
+  "recommended": {
+    "reasons": {
+      "followedPerson": "من عالِم تتابعه",
+      "followedChannel": "لأنك تتابع {{subject}}",
+      "followedChannelPlain": "من قناة تتابعها",
+      "series": "من سلسلة تتابعها",
+      "interest": "لأنك اخترت {{subject}}",
+      "interestPlain": "من موضوع اخترته",
+      "history": "لأنك تشاهد {{subject}}",
+      "historyPlain": "يشبه ما شاهدته",
+      "country": "من {{country}}",
+      "countryPlain": "من بلدك",
+      "popular": "رائج في فضاء إقرأ"
+    }
+  },
+  "season": {
+    "ramadan": {
+      "title": "رمضان مبارك",
+      "body": "برامج وسلاسل مختارة للشهر المبارك.",
+      "open": "صفحة رمضان"
+    }
   }
 }

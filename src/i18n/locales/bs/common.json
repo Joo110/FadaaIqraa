@@ -24,7 +24,8 @@
     "show": "Prikaži",
     "hide": "Sakrij",
     "open": "Otvori",
-    "backHome": "Nazad na početnu"
+    "backHome": "Nazad na početnu",
+    "removeNamed": "Ukloni {{name}}"
   },
   "state": {
     "loading": "Učitavanje…",
@@ -114,7 +115,24 @@
     "assistant_disabled": "Asistent trenutno nije dostupan.",
     "assistant_sign_in_required": "Prijavite se da koristite asistenta.",
     "assistant_daily_limit": "Dostigli ste današnji broj pitanja. Vratite se sutra.",
-    "knowledge_duplicate": "Izvor s potpuno istim tekstom već postoji."
+    "knowledge_duplicate": "Izvor s potpuno istim tekstom već postoji.",
+    "watch_later_limit_reached": "Vaša lista „Gledaj kasnije“ je puna. Prvo uklonite neke stavke.",
+    "too_many_rows": "Početna stranica već sadrži najveći mogući broj odjeljaka. Izbrišite jedan prije dodavanja drugog.",
+    "already_representative": "Ovaj račun već predstavlja Fadaa Iqraa.",
+    "application_open": "Već postoji prijava koja čeka odgovor.",
+    "not_representative": "Ovo je dostupno samo predstavnicima platforme Fadaa Iqraa.",
+    "representative_suspended": "Rad ovog predstavnika je obustavljen, pa se zasad ništa ne može mijenjati.",
+    "country_not_assigned": "Ova država nije među državama dodijeljenim predstavniku.",
+    "submission_locked": "Samo se nacrt može mijenjati. Prvo povucite prilog s pregleda.",
+    "submission_not_in_review": "Može se povući samo prilog koji čeka pregled.",
+    "country_in_use": "Država se ne može izbrisati jer je koriste sadržaji, kanali, profili ili predstavnici. Umjesto toga je sakrijte.",
+    "representative_role_missing": "Uloga predstavnika nedostaje na serveru. Obratite se tehničkom administratoru.",
+    "playlist_limit_reached": "Dostigli ste najveći broj lista. Prvo izbrišite jednu.",
+    "playlist_full": "Ova lista je puna. Prvo uklonite neke stavke.",
+    "playlist_name_taken": "Već imate listu s ovim nazivom.",
+    "broadcast_not_upcoming": "Podsjetnik se može postaviti samo za prijenos koji još nije počeo.",
+    "reminder_limit_reached": "Dostigli ste najveći broj podsjetnika.",
+    "approval_required": "Ovu stavku mora odobriti recenzent prije objavljivanja."
   },
   "validation": {
     "required": "Ovo polje je obavezno",
@@ -143,7 +161,10 @@
     "serverDuplicate": "Isti element se pojavljuje više puta.",
     "link": "Unesite putanju koja počinje sa / ili punu vezu koja počinje sa http ili https",
     "streamUrl": "Koristite HLS (.m3u8), YouTube ili Vimeo link, ili direktni link do medijske datoteke.",
-    "mediaRequired": "Prije objavljivanja dodajte snimak ili link do njega."
+    "mediaRequired": "Prije objavljivanja dodajte snimak ili link do njega.",
+    "countryCode": "Unesite dvoslovni kod države, na primjer EG",
+    "serverTaken": "Ova vrijednost se već koristi. Odaberite drugu.",
+    "serverFixed": "Ova vrijednost se ne može mijenjati nakon što je sačuvana."
   },
   "fields": {
     "name": "Naziv",
@@ -200,7 +221,11 @@
     "logo": "Logo",
     "coverImage": "Naslovna slika",
     "thumbnail": "Sličica",
-    "avatar": "Profilna slika"
+    "avatar": "Profilna slika",
+    "duration": "Trajanje",
+    "noCountry": "Bez države",
+    "city": "Grad",
+    "verified": "Verifikovano"
   },
   "enums": {
     "contentType": {
@@ -217,7 +242,8 @@
       "Draft": "Nacrt",
       "InReview": "Na pregledu",
       "Published": "Objavljeno",
-      "Archived": "Arhivirano"
+      "Archived": "Arhivirano",
+      "Approved": "Odobreno"
     },
     "rightsType": {
       "OriginalProduction": "Vlastita produkcija",
@@ -259,6 +285,22 @@
       "Draft": "Nacrt",
       "Published": "Objavljen",
       "Archived": "Arhiviran"
+    },
+    "personType": {
+      "Scholar": "Učenjak",
+      "Reciter": "Učač",
+      "Teacher": "Predavač",
+      "Presenter": "Voditelj",
+      "Guest": "Gost"
+    },
+    "continent": {
+      "Africa": "Afrika",
+      "Asia": "Azija",
+      "Europe": "Evropa",
+      "NorthAmerica": "Sjeverna Amerika",
+      "SouthAmerica": "Južna Amerika",
+      "Oceania": "Okeanija",
+      "Antarctica": "Antarktik"
     }
   },
   "pagination": {
@@ -318,7 +360,76 @@
     "questions": "Pitanja i odgovori",
     "emptyTitle": "Nema odgovarajućih rezultata",
     "emptyBody": "Pokušajte s drugim riječima ili kraćim izrazom.",
-    "startTitle": "Pretražite platformu"
+    "startTitle": "Pretražite platformu",
+    "suggestions": "Prijedlozi pretrage",
+    "recent": "Nedavne pretrage",
+    "trending": "Popularne pretrage",
+    "searchFor": "Pretražite „{{query}}“",
+    "clearRecent": "Obrišite nedavne pretrage",
+    "forget": "Uklonite „{{query}}“ iz nedavnih pretraga",
+    "kinds": {
+      "Content": "Stavka",
+      "Series": "Serije",
+      "Podcast": "Podcast",
+      "Station": "Kanal",
+      "Person": "Učenjak ili voditelj",
+      "Country": "Država",
+      "Course": "Kurs",
+      "Category": "Tema",
+      "Broadcast": "Prijenos uživo"
+    },
+    "broadcasts": "Prijenosi uživo",
+    "allBroadcasts": "Svi prijenosi",
+    "series": "Serije",
+    "categories": "Teme",
+    "more": "Prikaži više",
+    "corrected": "Prikazuju se rezultati za „{{query}}“.",
+    "searchInstead": "Umjesto toga pretražite „{{query}}“",
+    "filters": {
+      "scope": "Gdje pretraživati",
+      "type": "Vrsta stavke",
+      "allTypes": "Sve vrste",
+      "duration": "Trajanje",
+      "anyDuration": "Bilo koje trajanje",
+      "period": "Objavljeno",
+      "anyTime": "Bilo koje vrijeme",
+      "quality": "Kvalitet videa",
+      "anyQuality": "Bilo koji kvalitet",
+      "language": "Jezik",
+      "anyLanguage": "Bilo koji jezik",
+      "country": "Država",
+      "anyCountry": "Bilo koja zemlja",
+      "sort": "Redoslijed",
+      "clear": "Obrišite filtere",
+      "contentOnly": "Filteri se odnose na videozapise, audiozapise i članke; ostali rezultati su skriveni dok je filter uključen."
+    },
+    "scopes": {
+      "All": "Sve",
+      "Recorded": "Snimljeno",
+      "Live": "Uživo"
+    },
+    "durations": {
+      "Short": "Kraće od 5 minuta",
+      "Medium": "5 do 20 minuta",
+      "Long": "20 do 60 minuta",
+      "Feature": "Duže od jednog sata"
+    },
+    "periods": {
+      "1": "Posljednja 24 sata",
+      "7": "Ove sedmice",
+      "30": "Ovog mjeseca",
+      "365": "Ove godine"
+    },
+    "qualities": {
+      "Hd": "HD (720p) ili bolje",
+      "FullHd": "Full HD (1080p) ili bolje",
+      "UltraHd": "4K"
+    },
+    "sorts": {
+      "Relevance": "Najrelevantnije",
+      "Latest": "Najnovije",
+      "Popular": "Najgledanije"
+    }
   },
   "translations": {
     "title": "Prijevodi",
@@ -365,7 +476,8 @@
       "Content": "Videi i predavanja",
       "Podcast": "Podcasti",
       "Episode": "Epizode",
-      "Station": "Kanali"
+      "Station": "Kanali",
+      "Series": "Serije"
     },
     "followingTitle": "Pratite",
     "followingSubtitle": "Kanali koje pratite i njihov najnoviji sadržaj.",
@@ -375,7 +487,30 @@
     "followedChannels": "Kanali koje pratite",
     "latestFromFollowed": "Najnovije s ovih kanala",
     "feedEmpty": "Ovi kanali još ništa nisu objavili",
-    "followers": "Pratilaca: {{formatted}}"
+    "followers": "Pratilaca: {{formatted}}",
+    "watchLater": "Gledaj kasnije",
+    "removeFromLater": "Ukloni iz „Gledaj kasnije“",
+    "inWatchLater": "Sačuvano za kasnije",
+    "savedForLater": "Sačuvano u „Gledaj kasnije“",
+    "removedFromLater": "Uklonjeno iz „Gledaj kasnije“",
+    "watchLaterTitle": "Gledaj kasnije",
+    "watchLaterSubtitle": "Ono što ste sačuvali da pogledate kad budete imali vremena.",
+    "watchLaterEmpty": "Još ništa nije sačuvano za kasnije",
+    "watchLaterEmptyHint": "Dodirnite sat na bilo kojem videu ili predavanju da ga ovdje sačuvate.",
+    "watchedShare": "Pogledano: {{formatted}}%",
+    "historyTitle": "Historija gledanja",
+    "historySubtitle": "Šta ste gledali, najnovije prvo. Otvorite stavku da nastavite tamo gdje ste stali.",
+    "historyEmpty": "Još ništa nije gledano",
+    "historyEmptyHint": "Videozapisi koje započnete pojavljuju se ovdje, kako biste ih kasnije mogli nastaviti gledati.",
+    "historyRemove": "Ukloni",
+    "historyRemoved": "Uklonjeno iz vaše historije gledanja",
+    "historyClear": "Očisti historiju",
+    "historyClearBody": "Očistiti cijelu vašu historiju gledanja? Zaboravljaju se i mjesta na kojima ste stali.",
+    "historyCleared": "Vaša historija gledanja je očišćena",
+    "watchedFully": "Pogledano do kraja",
+    "watchedOn": "Gledano",
+    "followedPerson": "Sada pratite ovaj profil",
+    "unfollowedPerson": "Više ne pratite ovaj profil"
   },
   "prayer": {
     "title": "Namaska vremena",
@@ -444,7 +579,8 @@
       "sound": {
         "blocked": "Preglednik je blokirao zvuk. Pritisnite dugme još jednom.",
         "failed": "Zvuk nije bilo moguće pustiti na ovom uređaju."
-      }
+      },
+      "countryCities": "Gradovi u zemlji {{country}}"
     },
     "methods": {
       "MuslimWorldLeague": "Svjetska muslimanska liga",
@@ -516,5 +652,82 @@
     "deleteBody": "Ono što se izbriše ne može se vratiti.",
     "deleted": "Razgovor je izbrisan",
     "deletedAll": "Svi razgovori su izbrisani"
+  },
+  "announcement": {
+    "label": "Obavještenje",
+    "beta": "Beta",
+    "feedback": "Pošalji povratne informacije",
+    "dismiss": "Zatvori obavještenje",
+    "feedbackTitle": "Vaše povratne informacije",
+    "feedbackHint": "Recite nam šta vam se svidjelo, šta nije radilo i šta biste željeli vidjeti.",
+    "category": "Vrsta povratne informacije",
+    "categories": {
+      "Suggestion": "Prijedlog",
+      "Problem": "Problem",
+      "Content": "O sadržaju",
+      "Other": "Nešto drugo"
+    },
+    "message": "Vaša poruka",
+    "messageTooShort": "Napišite najmanje {{formatted}} znakova.",
+    "email": "E-mail adresa za odgovor (neobavezno)",
+    "emailHint": "Koristi se samo za odgovor na ovu poruku.",
+    "thanks": "Hvala. Vaše povratne informacije su primljene.",
+    "thanksHint": "Čitamo svaku poruku i koristimo je za poboljšanje platforme."
+  },
+  "countryNames": {
+    "PS": "Palestina"
+  },
+  "badges": {
+    "verified": "Verifikovano",
+    "verifiedChannel": "Verifikovan kanal",
+    "representative": "Zvanični predstavnik"
+  },
+  "playlists": {
+    "save": "Sačuvaj u listu",
+    "listLabel": "Moje liste",
+    "none": "Još nemate nijednu listu. Napravite prvu ispod.",
+    "newName": "Naziv nove liste",
+    "createAndAdd": "Napravi i dodaj",
+    "create": "Nova lista",
+    "created": "Lista je napravljena",
+    "renamed": "Lista je preimenovana",
+    "deleted": "Lista je izbrisana",
+    "added": "Dodano u „{{name}}“",
+    "removed": "Uklonjeno iz „{{name}}“",
+    "itemRemoved": "Uklonjeno iz liste",
+    "itemCount": "Stavke: {{formatted}}",
+    "manage": "Upravljajte mojim listama"
+  },
+  "notifications": {
+    "markAllRead": "Označi sve kao pročitano",
+    "allRead": "Sva obavještenja su označena kao pročitana",
+    "deleted": "Obavještenje je izbrisano",
+    "readDeleted": "Obavještenja koja ste pročitali su izbrisana",
+    "empty": "Još nema obavještenja",
+    "viewAll": "Pogledajte sva obavještenja",
+    "unread": "Nepročitano",
+    "remind": "Podsjeti me",
+    "reminderOn": "Podsjetnik je postavljen",
+    "removeReminder": "Ukloni podsjetnik",
+    "reminderSet": "Bit ćete obaviješteni kada prijenos počne",
+    "reminderRemoved": "Podsjetnik je uklonjen",
+    "kinds": {
+      "NewEpisode": "Nova epizoda",
+      "ChannelContent": "Novo na kanalu koji pratite",
+      "PersonContent": "Novo od učenjaka kojeg pratite",
+      "LiveScheduled": "Predstojeći prijenos uživo",
+      "LiveStarted": "Uživo sada",
+      "NewDocumentary": "Novi dokumentarni film",
+      "Announcement": "Obavještenje",
+      "ApplicationUpdate": "Prijava za predstavnika"
+    },
+    "application": {
+      "Pending": "Vaša prijava je zaprimljena",
+      "UnderReview": "Vaša prijava se pregleda",
+      "Approved": "Vaša prijava je odobrena",
+      "Rejected": "Vaša prijava nije prihvaćena",
+      "Suspended": "Vaša prijava je stavljena na čekanje",
+      "other": "Vaša prijava je ažurirana"
+    }
   }
 }

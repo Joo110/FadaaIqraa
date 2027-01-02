@@ -1,4 +1,4 @@
-import { BookOpenText, CircleHelp, Heart, LayoutDashboard, LogIn, LogOut, Rss, UserRound } from 'lucide-react';
+import { Bell, BookOpenText, CircleHelp, Clock, LayoutDashboard, LibraryBig, LogIn, LogOut, ShieldCheck, SlidersHorizontal, UserRound } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { useLocation, useNavigate } from 'react-router-dom';
 
@@ -9,6 +9,9 @@ import { DropdownMenu } from '@/shared/ui/DropdownMenu';
 import type { MenuItem } from '@/shared/ui/DropdownMenu';
 import { cn } from '@/shared/utils/cn';
 import { initialsOf } from '@/shared/utils/format';
+
+/** The name of the role the API gives an appointed representative. */
+const REPRESENTATIVE_ROLE = 'Representative';
 
 export interface UserMenuProps {
   tone?: 'dark' | 'light';
@@ -46,13 +49,21 @@ export function UserMenu({ tone = 'dark', showAdminLink = true }: UserMenuProps)
   const iconClass = 'size-5 text-primary';
   const initials = initialsOf(user.fullName) || <UserRound className="size-5" />;
 
+  // The lists of the library are one step away on its first page; the menu keeps the places a member goes most.
   const items: MenuItem[] = [
     { key: 'profile', label: t('account.profile'), to: '/account', icon: <UserRound aria-hidden="true" className={iconClass} /> },
+    { key: 'library', label: t('main.myLibrary'), to: '/account/library', icon: <LibraryBig aria-hidden="true" className={iconClass} /> },
+    { key: 'watchLater', label: t('account.watchLater'), to: '/account/watch-later', icon: <Clock aria-hidden="true" className={iconClass} /> },
+    { key: 'notifications', label: t('account.notifications'), to: '/account/notifications', icon: <Bell aria-hidden="true" className={iconClass} /> },
     { key: 'courses', label: t('account.myCourses'), to: '/account/courses', icon: <BookOpenText aria-hidden="true" className={iconClass} /> },
-    { key: 'favorites', label: t('account.favorites'), to: '/account/favorites', icon: <Heart aria-hidden="true" className={iconClass} /> },
-    { key: 'following', label: t('account.following'), to: '/account/following', icon: <Rss aria-hidden="true" className={iconClass} /> },
     { key: 'questions', label: t('account.myQuestions'), to: '/account/questions', icon: <CircleHelp aria-hidden="true" className={iconClass} /> },
+    { key: 'preferences', label: t('account.preferences'), to: '/account/preferences', icon: <SlidersHorizontal aria-hidden="true" className={iconClass} /> },
   ];
+
+  // The role, not the permission: a super administrator holds every permission without being a representative.
+  if (user.roles.includes(REPRESENTATIVE_ROLE)) {
+    items.push({ key: 'representative', label: t('account.representative'), to: '/account/representative', icon: <ShieldCheck aria-hidden="true" className={iconClass} /> });
+  }
 
   if (permissions.isStaff && showAdminLink) {
     items.push({ key: 'admin', label: t('account.admin'), to: '/admin', icon: <LayoutDashboard aria-hidden="true" className={iconClass} /> });

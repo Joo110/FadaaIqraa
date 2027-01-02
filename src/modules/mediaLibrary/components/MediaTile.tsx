@@ -55,6 +55,18 @@ export function MediaTile({ asset, onOpen, actionLabel, selected = false, sizes 
               </span>
             }
           />
+        ) : asset.posterUrl ? (
+          <SmartImage
+            src={asset.posterUrl}
+            sizes={sizes}
+            alt=""
+            className="aspect-[4/3] w-full bg-deep"
+            fallback={
+              <span className="flex size-full items-center justify-center text-gold">
+                <Video aria-hidden="true" className="size-10" />
+              </span>
+            }
+          />
         ) : (
           <span className="flex aspect-[4/3] w-full items-center justify-center bg-mist text-primary">
             {asset.type === 'Audio' ? <Music aria-hidden="true" className="size-10" /> : <Video aria-hidden="true" className="size-10" />}
@@ -77,6 +89,7 @@ export function MediaTile({ asset, onOpen, actionLabel, selected = false, sizes 
           </span>
           <span className="flex flex-wrap gap-1.5">
             <Badge tone="neutral">{asset.type === 'Image' ? t(`media.kinds.${asset.kind}`) : t(`media.types.${asset.type}`)}</Badge>
+            {asset.type === 'Video' ? <VideoStatusBadge asset={asset} /> : null}
             <Badge tone={asset.usageCount > 0 ? 'green' : 'amber'}>
               {asset.usageCount > 0 ? t('media.usedIn', { count: asset.usageCount, formatted: format.number(asset.usageCount) }) : t('media.unused')}
             </Badge>
@@ -85,6 +98,29 @@ export function MediaTile({ asset, onOpen, actionLabel, selected = false, sizes 
       </button>
     </li>
   );
+}
+
+/** Where a video stands: being converted (and how far), ready in its best size, failed, or stored as it is. */
+export function VideoStatusBadge({ asset }: { asset: Pick<MediaAsset, 'processingStatus' | 'processingProgress' | 'renditions'> }) {
+  const { t } = useTranslation('admin');
+  const format = useFormatters();
+  const best = asset.renditions[asset.renditions.length - 1];
+
+  switch (asset.processingStatus) {
+    case 'Processing':
+      return <Badge tone="amber">{t('media.video.statusProcessing', { percent: format.number(asset.processingProgress) })}</Badge>;
+    case 'Failed':
+      return <Badge tone="red">{t('media.video.statusFailed')}</Badge>;
+    case 'Ready':
+      return (
+        <Badge tone="green">
+          {t('media.video.statusReady')}
+          {best ? <bdi dir="ltr">{` ${best}p`}</bdi> : null}
+        </Badge>
+      );
+    default:
+      return <Badge tone="neutral">{t('media.video.statusOriginal')}</Badge>;
+  }
 }
 
 export function MediaTileList({ children, label }: { children: React.ReactNode; label: string }) {

@@ -5,20 +5,10 @@ import { useTranslation } from 'react-i18next';
 import { ErrorBoundary } from '@/shared/components/ErrorBoundary';
 import { cn } from '@/shared/utils/cn';
 
-import { useAssistant, useAssistantStatus } from './useAssistant';
+import { useAssistantStatus } from './useAssistantStatus';
 
-const AssistantWindow = lazy(() => import('./AssistantWindow').then((module) => ({ default: module.AssistantWindow })));
-
-/** Holds the conversation for as long as the visitor stays on the site, so closing the window does not lose it. */
-function AssistantSession({ open, onClose }: { open: boolean; onClose: () => void }) {
-  const assistant = useAssistant();
-
-  return open ? (
-    <Suspense fallback={null}>
-      <AssistantWindow assistant={assistant} onClose={onClose} />
-    </Suspense>
-  ) : null;
-}
+// The conversation and its window are fetched the first time the assistant is opened, in one piece.
+const AssistantSession = lazy(() => import('./AssistantSession').then((module) => ({ default: module.AssistantSession })));
 
 /**
  * The round button at the corner of every page that opens the assistant. It is there only while the platform has
@@ -49,7 +39,11 @@ export function AssistantWidget() {
 
   return (
     <ErrorBoundary fallback={null}>
-      {started ? <AssistantSession open={open} onClose={close} /> : null}
+      {started ? (
+        <Suspense fallback={null}>
+          <AssistantSession open={open} onClose={close} />
+        </Suspense>
+      ) : null}
       <button
         ref={button}
         type="button"
@@ -62,7 +56,7 @@ export function AssistantWidget() {
           setOpen((value) => !value);
         }}
         className={cn(
-          'fixed bottom-5 end-5 z-[80] inline-flex size-14 items-center justify-center rounded-full border-2 border-gold bg-primary text-gold shadow-raised transition-transform hover:scale-105',
+          'fixed bottom-5 end-5 z-[80] max-md:bottom-[calc(5rem+env(safe-area-inset-bottom))] inline-flex size-14 items-center justify-center rounded-full border-2 border-gold bg-primary text-gold shadow-raised transition-transform hover:scale-105',
           // On a phone the open window covers the screen and has a close button of its own.
           open && 'max-sm:hidden',
         )}

@@ -63,6 +63,38 @@
     "next": "Próximo banner",
     "pause": "Pausar a troca automática",
     "play": "Retomar a troca automática",
-    "more": "Saiba mais"
+    "more": "Saiba mais",
+    "choose": "Escolher um banner"
+  },
+  "sections": {
+    "rank": "Número {{formatted}}",
+    "more": "Mostrar mais seções"
+  },
+  "country": {
+    "title": "Origem: {{country}}",
+    "open": "Abrir a página do país",
+    "empty": "Nada foi publicado ainda para este país: {{country}}"
+  },
+  "recommended": {
+    "reasons": {
+      "followedPerson": "De um erudito que você segue",
+      "followedChannel": "Porque você segue {{subject}}",
+      "followedChannelPlain": "De um canal que você segue",
+      "series": "De uma série que você está assistindo",
+      "interest": "Porque você escolheu {{subject}}",
+      "interestPlain": "De um tema que você escolheu",
+      "history": "Porque você assiste a {{subject}}",
+      "historyPlain": "Parecido com o que você assistiu",
+      "country": "Origem: {{country}}",
+      "countryPlain": "Do seu país",
+      "popular": "Popular na Fadaa Iqraa"
+    }
+  },
+  "season": {
+    "ramadan": {
+      "title": "Ramadã Mubarak",
+      "body": "Programas e séries escolhidos para o mês abençoado.",
+      "open": "A página do Ramadã"
+    }
   }
 }

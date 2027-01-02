@@ -34,7 +34,8 @@
     "endedBody": "Hakuna rekodi yake inayopatikana.",
     "recordingTitle": "Rekodi ya tangazo",
     "openEpisode": "Fungua kipindi cha podikasti",
-    "noBroadcasts": "Kwa sasa hakuna matangazo yaliyopangwa"
+    "noBroadcasts": "Kwa sasa hakuna matangazo yaliyopangwa",
+    "backToLive": "Rudi kwenye matangazo ya moja kwa moja"
   },
   "events": {
     "title": "Matukio",
@@ -51,7 +52,49 @@
     "unavailableTitle": "Midia haipatikani",
     "unavailableBody": "Bado hakuna chanzo cha uchezaji kilichoongezwa kwa maudhui haya.",
     "errorBody": "Chanzo hiki hakikuweza kuchezwa kwenye kivinjari.",
-    "openSource": "Fungua chanzo"
+    "openSource": "Fungua chanzo",
+    "videoTitle": "Kichezaji cha video: {{title}}",
+    "loading": "Video inapakia…",
+    "replay": "Tazama tena",
+    "back": "Rudi nyuma sekunde {{seconds}}",
+    "forward": "Songa mbele sekunde {{seconds}}",
+    "volume": "Sauti",
+    "timeOf": "{{current}} kati ya {{total}}",
+    "captions": "Manukuu",
+    "captionsOff": "Imezimwa",
+    "settings": "Mipangilio",
+    "speedNormal": "Kawaida",
+    "quality": "Ubora",
+    "qualityAuto": "Kiotomatiki",
+    "qualityAutoNow": "Kiotomatiki ({{quality}})",
+    "audio": "Lugha ya sauti",
+    "autoplayNext": "Cheza kipindi kinachofuata chenyewe",
+    "pictureInPicture": "Picha ndani ya picha",
+    "theatre": "Mwonekano mpana",
+    "fullscreen": "Skrini nzima",
+    "exitFullscreen": "Ondoka kwenye skrini nzima",
+    "previousEpisode": "Kipindi kilichotangulia",
+    "nextEpisode": "Kipindi kinachofuata",
+    "resumed": "Imeendelea kutoka",
+    "startOver": "Anza mwanzo",
+    "upNext": "Kinachofuata",
+    "nextIn": "Kinaanza baada ya {{seconds}}",
+    "playNext": "Cheza sasa",
+    "stoppedTitle": "Video imesimama",
+    "stoppedBody": "Muunganisho umekatika au video haikuweza kuchezwa. Jaribu tena ili kuendelea kutoka iliposimama.",
+    "shortcuts": {
+      "title": "Njia za mkato za kibodi",
+      "playPause": "Cheza au sitisha",
+      "seek": "Rudi nyuma au songa mbele sekunde {{seconds}}",
+      "volume": "Ongeza au punguza sauti",
+      "mute": "Washa au zima sauti",
+      "fullscreen": "Skrini nzima",
+      "theatre": "Mwonekano mpana",
+      "captions": "Washa au zima manukuu",
+      "jump": "Ruka hadi sehemu ya kumi ya video",
+      "speed": "Polepole zaidi au haraka zaidi",
+      "episodes": "Kipindi kinachofuata au kilichotangulia"
+    }
   },
   "content": {
     "searchLabel": "Tafuta kwenye maudhui",
@@ -72,7 +115,16 @@
     "openFile": "Fungua faili",
     "fileUnavailable": "Bado hakuna faili iliyoongezwa kwa kipengee hiki.",
     "latestByType": "Maudhui mapya zaidi",
-    "featured": "Maudhui yaliyoangaziwa"
+    "featured": "Maudhui yaliyoangaziwa",
+    "activeFilters": "Vichujio vilivyowekwa na kiungo ulichofuata",
+    "onlyStation": "Chaneli: {{name}}",
+    "people": "Wanaoshiriki",
+    "submittedBy": "Imeandaliwa na",
+    "warning": "Tahadhari",
+    "sourcesTitle": "Chanzo na marejeo",
+    "references": "Marejeo",
+    "source": "Chanzo",
+    "surah": "Sura ya {{name}}"
   },
   "podcasts": {
     "title": "Podikasti",
@@ -177,5 +229,43 @@
       "replyMissing": "Maoni unayoyajibu hayapo tena."
     },
     "notStarted": "Maoni hufunguliwa matangazo yanapoanza."
+  },
+  "discover": {
+    "title": "Gundua",
+    "subtitle": "Katalogi nzima mahali pamoja: chagua aina, kategoria au lugha."
+  },
+  "series": {
+    "title": "Mifululizo na programu",
+    "subtitle": "Mifululizo, filamu za hali halisi na programu za kufuatilia kipindi baada ya kipindi.",
+    "searchLabel": "Tafuta mifululizo",
+    "kindLabel": "Aina",
+    "allKinds": "Aina zote",
+    "types": {
+      "Series": "Mifululizo",
+      "Documentary": "Mfululizo wa hali halisi",
+      "Program": "Programu"
+    },
+    "empty": "Bado hakuna mifululizo iliyochapishwa",
+    "emptyHint": "Mifululizo huonekana hapa mara inapochapishwa kutoka paneli ya udhibiti.",
+    "seasonsCount": "Misimu: {{formatted}}",
+    "episodesCount": "Vipindi: {{formatted}}",
+    "episodes": "Vipindi",
+    "season": "Msimu",
+    "seasonNumber": "Msimu wa {{number}}",
+    "seasonEpisodes": "Vipindi vya msimu wa {{number}}",
+    "episodeLabel": "Msimu wa {{season}}, kipindi cha {{episode}}",
+    "watchFirst": "Tazama kipindi cha kwanza",
+    "continueEpisode": "Endelea: msimu wa {{season}}, kipindi cha {{episode}}",
+    "nextEpisode": "Kinachofuata: msimu wa {{season}}, kipindi cha {{episode}}",
+    "previousEpisode": "Kipindi kilichotangulia",
+    "nextEpisodeShort": "Kipindi kinachofuata",
+    "nowPlaying": "Kinachezwa sasa",
+    "watched": "Kimetazamwa",
+    "noEpisodes": "Bado hakuna vipindi vilivyochapishwa katika msimu huu",
+    "noEpisodesHint": "Vipindi huonekana hapa kadiri vinavyochapishwa.",
+    "about": "Kuhusu mfululizo",
+    "similar": "Mifululizo inayofanana",
+    "trailer": "Kionjo",
+    "trailerOf": "Kionjo: {{title}}"
   }
 }

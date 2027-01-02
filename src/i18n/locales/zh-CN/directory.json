@@ -1,0 +1,207 @@
+{
+  "countries": {
+    "title": "Fadaa Iqraa 在每个国家",
+    "subtitle": "每个国家都有自己的页面：该国的内容、学者、频道和代表。",
+    "searchLabel": "搜索国家",
+    "continentLabel": "大洲",
+    "allContinents": "所有大洲",
+    "sortLabel": "排序",
+    "sort": {
+      "Featured": "精选优先",
+      "Name": "按名称",
+      "Content": "内容最多"
+    },
+    "withContentOnly": "仅显示有内容的国家",
+    "featuredTitle": "精选国家",
+    "allTitle": "所有国家",
+    "count": "国家：{{formatted}}",
+    "empty": "没有匹配的国家",
+    "card": {
+      "content": "条目：{{formatted}}",
+      "channels": "频道：{{formatted}}",
+      "people": "学者：{{formatted}}",
+      "representatives": "代表：{{formatted}}"
+    },
+    "mine": {
+      "label": "您的国家",
+      "open": "打开其页面",
+      "forget": "忘记我的选择",
+      "choose": "选择您的国家",
+      "chooseHint": "选择国家后，您能更方便地看到本国的内容。该选择保存在此设备上；登录后也会保存在您的账户中。",
+      "suggest": "您在{{country}}吗？",
+      "suggestHint": "根据您浏览器的语言设置给出的建议。不会发送任何信息，也不会请求您的位置。",
+      "accept": "是的，设为我的国家",
+      "decline": "暂不"
+    }
+  },
+  "country": {
+    "title": "Fadaa Iqraa {{country}}",
+    "description": "Fadaa Iqraa 在{{country}}的内容、学者、频道和代表。",
+    "makeMine": "设为我的国家",
+    "isMine": "您的国家",
+    "announcement": "公告",
+    "about": "简介",
+    "languages": "其内容的语言",
+    "stats": {
+      "content": "已发布内容",
+      "channels": "频道",
+      "people": "学者和主持人",
+      "representatives": "代表"
+    },
+    "statsTitle": "数字中的国家",
+    "sections": {
+      "representatives": "{{country}}的代表",
+      "channels": "频道",
+      "live": "直播",
+      "content": "来自{{country}}的内容",
+      "series": "系列和纪录片",
+      "podcasts": "播客",
+      "people": "学者和主持人",
+      "academies": "机构和学院"
+    },
+    "emptyTitle": "{{country}}尚未发布任何内容",
+    "emptyBody": "Fadaa Iqraa 正在每个国家寻找代表。您可以成为这里的第一位。",
+    "becomeRepresentative": "成为代表"
+  },
+  "people": {
+    "title": "学者和主持人",
+    "subtitle": "在 Fadaa Iqraa 出场的学者、诵读者、教师、主持人和嘉宾。",
+    "searchLabel": "按姓名或专长搜索",
+    "kindLabel": "类型",
+    "allKinds": "所有人",
+    "allCountries": "所有国家",
+    "languageLabel": "使用语言",
+    "allLanguages": "任何语言",
+    "verifiedOnly": "仅显示已认证主页",
+    "sortLabel": "排序",
+    "sort": {
+      "Featured": "精选优先",
+      "Name": "按名称",
+      "Latest": "最新",
+      "Followers": "关注最多"
+    },
+    "empty": "还没有个人主页",
+    "emptyHint": "编辑添加后，个人主页会显示在这里。",
+    "card": {
+      "content": "条目：{{formatted}}"
+    },
+    "verifiedHint": "已由 Fadaa Iqraa 管理方认证",
+    "about": "简历",
+    "noBio": "尚未添加简历。",
+    "speaks": "语言",
+    "channels": "出场内容",
+    "work": "讲座和内容",
+    "series": "系列",
+    "podcasts": "播客",
+    "stats": {
+      "content": "条目",
+      "series": "系列",
+      "podcasts": "播客"
+    },
+    "statsTitle": "数字中的主页",
+    "followed": {
+      "title": "我关注的学者",
+      "subtitle": "您关注的主页，最近的排在最前。",
+      "empty": "您还没有关注任何人",
+      "emptyHint": "打开名录，关注您想持续了解其工作的学者。",
+      "browse": "打开名录"
+    }
+  },
+  "representatives": {
+    "title": "Fadaa Iqraa 全球代表",
+    "subtitle": "他们在各自的国家代表 Fadaa Iqraa，并把它的信息带给当地社群。",
+    "searchLabel": "按姓名、城市或职务搜索",
+    "empty": "还没有代表",
+    "emptyHint": "管理方任命后，代表会显示在这里。",
+    "applyCta": "申请成为代表",
+    "applyTeaser": "您想在自己的国家代表 Fadaa Iqraa 吗？",
+    "profile": {
+      "about": "简介",
+      "expertise": "专业领域",
+      "responsibilities": "职责",
+      "contact": "联系方式",
+      "countries": "国家",
+      "languages": "语言",
+      "channels": "频道",
+      "content": "已发布的内容",
+      "noBio": "尚未添加简历。"
+    },
+    "apply": {
+      "title": "申请代表 Fadaa Iqraa",
+      "subtitle": "请介绍一下您自己。管理方会阅读并答复每一份申请。",
+      "privacy": "您在这里填写的内容只有管理方能看到，不会出现在任何公开页面上。",
+      "email": "联系邮箱",
+      "languages": "您使用的语言",
+      "background": "职业背景",
+      "experience": "相关经验",
+      "motivation": "您为什么想代表 Fadaa Iqraa？",
+      "contribution": "您打算作出哪些贡献？",
+      "documents": "证明材料链接",
+      "documentsHint": "可选：简历或文件夹的链接。",
+      "send": "提交申请",
+      "sent": "您的申请已提交",
+      "withdraw": "撤回申请",
+      "withdrawn": "您的申请已撤回",
+      "withdrawConfirm": "撤回您的申请？您以后可以再次申请。",
+      "statusTitle": "您的申请",
+      "submittedAt": "提交于 {{date}}",
+      "status": {
+        "Pending": "等待审核",
+        "UnderReview": "正在研究",
+        "Approved": "已批准",
+        "Rejected": "未通过",
+        "Suspended": "已暂停"
+      },
+      "statusBody": {
+        "Pending": "管理方已收到您的申请，并将阅读。",
+        "UnderReview": "管理方正在审核您的申请。",
+        "Approved": "您是 Fadaa Iqraa 的代表。打开工作区，为您负责的国家撰写内容。",
+        "Rejected": "此申请未通过。您可以重新提交一份。",
+        "Suspended": "您的代表工作已暂停。详情请联系管理方。"
+      },
+      "openWorkspace": "打开我的工作区"
+    },
+    "workspace": {
+      "title": "代表工作区",
+      "subtitle": "为您代表的国家撰写内容。管理方会审核您提交的内容并发布。",
+      "countries": "您负责的国家",
+      "publicProfile": "我的公开主页",
+      "new": "新建草稿",
+      "edit": "编辑草稿",
+      "empty": "您还没有写任何内容",
+      "emptyHint": "先从草稿开始。在您提交审核之前，它只属于您。",
+      "status": {
+        "Draft": "草稿",
+        "InReview": "审核中",
+        "Published": "已发布",
+        "Archived": "已归档",
+        "Approved": "已批准"
+      },
+      "counts": {
+        "drafts": "草稿",
+        "inReview": "审核中",
+        "published": "已发布"
+      },
+      "submit": "送审",
+      "withdraw": "从审核中撤回",
+      "view": "在网站上查看",
+      "statusChanged": "状态已更新",
+      "deleteConfirm": "要删除草稿“{{name}}”吗？删除后无法恢复。",
+      "suspended": "您的代表工作已暂停，目前无法更改任何内容。",
+      "notRepresentative": "此页面仅供 Fadaa Iqraa 的代表使用。",
+      "lockedHint": "审核中的投稿无法更改。请先撤回。",
+      "listLabel": "您的投稿",
+      "form": {
+        "kind": "类型",
+        "channel": "频道",
+        "channelHint": "条目发布所在的频道。管理方可以更改。",
+        "thumbnail": "图片链接",
+        "media": "视频或音频链接",
+        "mediaHint": "指向 YouTube、Vimeo 或媒体文件的链接。",
+        "minutes": "时长（分钟）",
+        "notice": "草稿在您提交审核之前只属于您。发布什么内容由管理方决定。"
+      },
+      "approvedHint": "审核人已批准此条目。它正在等待发布。"
+    }
+  }
+}

@@ -63,6 +63,38 @@
     "next": "次のバナー",
     "pause": "自動切り替えを一時停止",
     "play": "自動切り替えを再開",
-    "more": "詳しく見る"
+    "more": "詳しく見る",
+    "choose": "バナーを選択"
+  },
+  "sections": {
+    "rank": "{{formatted}} 番",
+    "more": "セクションをさらに表示"
+  },
+  "country": {
+    "title": "{{country}} から",
+    "open": "国のページを開く",
+    "empty": "{{country}} からはまだ何も公開されていません"
+  },
+  "recommended": {
+    "reasons": {
+      "followedPerson": "フォロー中の学者から",
+      "followedChannel": "{{subject}} をフォローしているため",
+      "followedChannelPlain": "フォロー中のチャンネルから",
+      "series": "視聴中のシリーズから",
+      "interest": "{{subject}} を選んだため",
+      "interestPlain": "選んだトピックから",
+      "history": "{{subject}} を視聴しているため",
+      "historyPlain": "視聴したものに似ています",
+      "country": "{{country}} から",
+      "countryPlain": "あなたの国から",
+      "popular": "Fadaa Iqraa で人気"
+    }
+  },
+  "season": {
+    "ramadan": {
+      "title": "ラマダーン・ムバーラク",
+      "body": "祝福された月のために選ばれた番組とシリーズ。",
+      "open": "ラマダーンのページ"
+    }
   }
 }

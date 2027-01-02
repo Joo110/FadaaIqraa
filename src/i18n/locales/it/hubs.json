@@ -1,0 +1,45 @@
+{
+  "quran": {
+    "title": "Il Sacro Corano",
+    "subtitle": "Recitazioni, tafsir e lezioni, per sura e per recitatore.",
+    "channel": "Il canale del Corano"
+  },
+  "knowledge": {
+    "title": "Sapere islamico",
+    "subtitle": "Conferenze, lezioni e programmi, per argomento e per studioso."
+  },
+  "hajj": {
+    "title": "Hajj e Umra",
+    "subtitle": "Guida, lezioni e approfondimenti per i pellegrini."
+  },
+  "family": {
+    "title": "Bambini e famiglia",
+    "subtitle": "Contenuti scelti dalla redazione per i bambini e tutta la famiglia."
+  },
+  "ramadan": {
+    "title": "Ramadan",
+    "subtitle": "Programmi e serie per il mese benedetto."
+  },
+  "surahs": {
+    "title": "Sfoglia per sura",
+    "hint": "Le sure che hanno recitazioni o lezioni sulla piattaforma.",
+    "search": "Trova una sura",
+    "count": "Elementi: {{formatted}}",
+    "none": "Nessuna sura corrisponde"
+  },
+  "surah": {
+    "title": "Sura {{name}}",
+    "subtitle": "Recitazioni, tafsir e lezioni su questa sura.",
+    "number": "Sura {{formatted}} di {{total}}",
+    "empty": "Non è ancora stato pubblicato nulla su questa sura",
+    "previous": "Precedente",
+    "next": "Successiva",
+    "all": "Tutte le sure"
+  },
+  "reciters": {
+    "title": "Recitatori"
+  },
+  "scholars": {
+    "title": "Studiosi"
+  }
+}

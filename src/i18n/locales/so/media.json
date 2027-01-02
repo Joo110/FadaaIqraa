@@ -34,7 +34,8 @@
     "endedBody": "Duubis laga hayo ma jirto.",
     "recordingTitle": "Duubista baahinta",
     "openEpisode": "Fur qaybta podkaastka",
-    "noBroadcasts": "Hadda ma jiraan baahinno la qorsheeyey"
+    "noBroadcasts": "Hadda ma jiraan baahinno la qorsheeyey",
+    "backToLive": "Ku noqo tooska"
   },
   "events": {
     "title": "Munaasabado",
@@ -51,7 +52,49 @@
     "unavailableTitle": "Maqal-muuqaalka lama heli karo",
     "unavailableBody": "Weli nuxurkan looguma darin il laga ciyaaro.",
     "errorBody": "Ishan laguma ciyaari karin biraawsarka.",
-    "openSource": "Fur isha"
+    "openSource": "Fur isha",
+    "videoTitle": "Daareha muuqaalka: {{title}}",
+    "loading": "Muuqaalka waa la soo rarayaa…",
+    "replay": "Mar kale daawo",
+    "back": "Dib u noqo {{seconds}} ilbiriqsi",
+    "forward": "Hore u soco {{seconds}} ilbiriqsi",
+    "volume": "Codka",
+    "timeOf": "{{current}} ka mid ah {{total}}",
+    "captions": "Qoraal-hoosaadyo",
+    "captionsOff": "Dansan",
+    "settings": "Dejinno",
+    "speedNormal": "Caadi",
+    "quality": "Tayada",
+    "qualityAuto": "Otomaatig",
+    "qualityAutoNow": "Toos ah ({{quality}})",
+    "audio": "Luqadda codka",
+    "autoplayNext": "Iskaa u daar qaybta xigta",
+    "pictureInPicture": "Sawir sawir dhexdiis",
+    "theatre": "Muuqaal ballaaran",
+    "fullscreen": "Shaashad buuxda",
+    "exitFullscreen": "Ka bax shaashadda buuxda",
+    "previousEpisode": "Qaybtii hore",
+    "nextEpisode": "Qaybta xigta",
+    "resumed": "Laga sii waday",
+    "startOver": "Ka bilow bilowga",
+    "upNext": "Kan xiga",
+    "nextIn": "Wuxuu bilaabmayaa {{seconds}} gudahood",
+    "playNext": "Hadda daar",
+    "stoppedTitle": "Muuqaalku wuu istaagay",
+    "stoppedBody": "Xiriirkii wuu go'ay ama muuqaalka lama daari karin. Isku day mar kale si aad uga sii waddo halkii uu ku istaagay.",
+    "shortcuts": {
+      "title": "Gaabyada kiiboodhka",
+      "playPause": "Daar ama hakii",
+      "seek": "Dib u noqo ama hore u soco {{seconds}} ilbiriqsi",
+      "volume": "Kor u qaad ama hoos u dhig codka",
+      "mute": "Codka shid ama dami",
+      "fullscreen": "Shaashad buuxda",
+      "theatre": "Muuqaal ballaaran",
+      "captions": "Qoraal-hoosaadyada shid ama dami",
+      "jump": "U bood toban-meelood meel muuqaalka",
+      "speed": "Ka gaabis badan ama ka dhakhso badan",
+      "episodes": "Qaybta xigta ama tii hore"
+    }
   },
   "content": {
     "searchLabel": "Ka raadi nuxurka",
@@ -72,7 +115,16 @@
     "openFile": "Fur faylka",
     "fileUnavailable": "Weli fayl looguma darin shaygan.",
     "latestByType": "Nuxurkii ugu dambeeyay",
-    "featured": "Nuxurka la xulay"
+    "featured": "Nuxurka la xulay",
+    "activeFilters": "Shaandhooyin uu dejiyey xiriiriyaha aad raacday",
+    "onlyStation": "Kanaal: {{name}}",
+    "people": "Ay ka muuqdaan",
+    "submittedBy": "Waxaa diyaariyey",
+    "warning": "Digniin",
+    "sourcesTitle": "Isha iyo tixraacyada",
+    "references": "Tixraacyo",
+    "source": "Isha",
+    "surah": "Suuradda {{name}}"
   },
   "podcasts": {
     "title": "Podkaast",
@@ -177,5 +229,43 @@
       "replyMissing": "Faalladii aad ka jawaabaysay ma jirto mar dambe."
     },
     "notStarted": "Faallooyinka waxaa la furaa marka baahintu bilaabato."
+  },
+  "discover": {
+    "title": "Sahami",
+    "subtitle": "Buugga oo dhan hal meel: dooro nooc, qayb ama luqad."
+  },
+  "series": {
+    "title": "Taxaneyaal iyo barnaamijyo",
+    "subtitle": "Taxaneyaal, dokumentariyaal iyo barnaamijyo la raaco qayb qayb.",
+    "searchLabel": "Ka raadi taxaneyaasha",
+    "kindLabel": "Nooc",
+    "allKinds": "Dhammaan noocyada",
+    "types": {
+      "Series": "Taxaneyaal",
+      "Documentary": "Taxane dokumentari ah",
+      "Program": "Barnaamij"
+    },
+    "empty": "Weli taxane lama daabicin",
+    "emptyHint": "Taxaneyaashu halkan ayay ka soo muuqdaan isla marka laga daabaco guddiga xakamaynta.",
+    "seasonsCount": "Xilliyo: {{formatted}}",
+    "episodesCount": "Qaybo: {{formatted}}",
+    "episodes": "Qaybaha",
+    "season": "Xilli",
+    "seasonNumber": "Xilliga {{number}}",
+    "seasonEpisodes": "Qaybaha xilliga {{number}}",
+    "episodeLabel": "Xilliga {{season}}, qaybta {{episode}}",
+    "watchFirst": "Daawo qaybta koowaad",
+    "continueEpisode": "Sii wad: xilliga {{season}}, qaybta {{episode}}",
+    "nextEpisode": "Kan xiga: xilliga {{season}}, qaybta {{episode}}",
+    "previousEpisode": "Qaybtii hore",
+    "nextEpisodeShort": "Qaybta xigta",
+    "nowPlaying": "Hadda waa la daarayaa",
+    "watched": "Waa la daawaday",
+    "noEpisodes": "Weli qaybo lagama daabicin xilligan",
+    "noEpisodesHint": "Qaybuhu halkan ayay ka soo muuqdaan marka la daabaco.",
+    "about": "Ku saabsan taxanaha",
+    "similar": "Taxaneyaal la mid ah",
+    "trailer": "Hordhac muuqaal ah",
+    "trailerOf": "Hordhac: {{title}}"
   }
 }

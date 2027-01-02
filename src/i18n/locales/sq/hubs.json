@@ -1,0 +1,45 @@
+{
+  "quran": {
+    "title": "Kurani Fisnik",
+    "subtitle": "Recitime, tefsir dhe mësime, sipas sures dhe sipas recituesit.",
+    "channel": "Kanali i Kuranit"
+  },
+  "knowledge": {
+    "title": "Dija islame",
+    "subtitle": "Ligjërata, mësime dhe programe, sipas temës dhe sipas dijetarit."
+  },
+  "hajj": {
+    "title": "Haxhi dhe Umreja",
+    "subtitle": "Udhëzime, mësime dhe pasqyrim për haxhilerët."
+  },
+  "family": {
+    "title": "Fëmijët dhe familja",
+    "subtitle": "Përmbajtje që redaksia e ka zgjedhur për fëmijët dhe gjithë familjen."
+  },
+  "ramadan": {
+    "title": "Ramazani",
+    "subtitle": "Programe dhe seriale për muajin e bekuar."
+  },
+  "surahs": {
+    "title": "Shfleto sipas sures",
+    "hint": "Suret që kanë recitime ose mësime në platformë.",
+    "search": "Gjej një sure",
+    "count": "Elemente: {{formatted}}",
+    "none": "Asnjë sure nuk përputhet"
+  },
+  "surah": {
+    "title": "Surja {{name}}",
+    "subtitle": "Recitime, tefsir dhe mësime rreth kësaj sureje.",
+    "number": "Surja {{formatted}} nga {{total}}",
+    "empty": "Ende nuk është publikuar asgjë rreth kësaj sureje",
+    "previous": "E mëparshmja",
+    "next": "Pasuesja",
+    "all": "Të gjitha suret"
+  },
+  "reciters": {
+    "title": "Recitues"
+  },
+  "scholars": {
+    "title": "Dijetarë"
+  }
+}

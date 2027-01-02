@@ -24,7 +24,8 @@
     "show": "Nuna",
     "hide": "Ɓoye",
     "open": "Buɗe",
-    "backHome": "Koma shafin farko"
+    "backHome": "Koma shafin farko",
+    "removeNamed": "Cire {{name}}"
   },
   "state": {
     "loading": "Ana lodawa…",
@@ -114,7 +115,24 @@
     "assistant_disabled": "Mataimaki ba ya samuwa a yanzu.",
     "assistant_sign_in_required": "Ku shiga domin amfani da mataimaki.",
     "assistant_daily_limit": "Kun kai adadin tambayoyin yau. Ku dawo gobe.",
-    "knowledge_duplicate": "Akwai tushe mai wannan rubutu daidai tuni."
+    "knowledge_duplicate": "Akwai tushe mai wannan rubutu daidai tuni.",
+    "watch_later_limit_reached": "Jerinku na “Kalla daga baya” ya cika. Ku fara cire wasu abubuwa.",
+    "too_many_rows": "Shafin farko ya riga ya ɗauki iyakar sassan da zai iya. Goge ɗaya kafin ƙara wani.",
+    "already_representative": "Wannan asusun yana wakiltar Fadaa Iqraa tuni.",
+    "application_open": "Akwai buƙatar da ke jiran amsa tuni.",
+    "not_representative": "Wannan na wakilan Fadaa Iqraa ne kawai.",
+    "representative_suspended": "An dakatar da aikin wannan wakilin, don haka ba abin da za a iya canzawa a yanzu.",
+    "country_not_assigned": "Wannan ƙasar ba ta cikin ƙasashen da aka ba wakilin.",
+    "submission_locked": "Daftari ne kawai ake iya canzawa. A fara karɓo abin da aka aika daga dubawa.",
+    "submission_not_in_review": "Abin da ke jiran dubawa ne kawai ake iya karɓowa.",
+    "country_in_use": "Ba za a iya goge ƙasar ba saboda abun ciki, tashoshi, bayanan mutane ko wakilai suna amfani da ita. A ɓoye ta maimakon haka.",
+    "representative_role_missing": "Muƙamin wakili ba ya kan sabar. Tuntuɓi mai kula da fasaha.",
+    "playlist_limit_reached": "Kun kai adadin jerin kunnawa mafi yawa. A fara goge ɗaya.",
+    "playlist_full": "Wannan jerin kunnawa ya cika. A fara cire wasu abubuwa.",
+    "playlist_name_taken": "Kuna da jerin kunnawa mai wannan sunan tuni.",
+    "broadcast_not_upcoming": "Ana iya saita tunatarwa ne kawai ga shirin kai tsaye da bai fara ba tukuna.",
+    "reminder_limit_reached": "Kun kai adadin tunatarwa mafi yawa.",
+    "approval_required": "Dole ne mai dubawa ya amince da wannan abun kafin a wallafa shi."
   },
   "validation": {
     "required": "Wannan filin wajibi ne",
@@ -143,7 +161,10 @@
     "serverDuplicate": "Abu ɗaya ya bayyana fiye da sau ɗaya.",
     "link": "Shigar da hanya mai farawa da / ko cikakken hanyar haɗi mai farawa da http ko https",
     "streamUrl": "Yi amfani da hanyar HLS (.m3u8), YouTube ko Vimeo, ko hanyar kai tsaye zuwa fayil ɗin midiya.",
-    "mediaRequired": "Ƙara naɗi, ko hanyarsa, kafin wallafawa."
+    "mediaRequired": "Ƙara naɗi, ko hanyarsa, kafin wallafawa.",
+    "countryCode": "Shigar da lambar ƙasa mai haruffa biyu, misali EG",
+    "serverTaken": "An riga an yi amfani da wannan ƙimar. Zaɓi wata.",
+    "serverFixed": "Ba za a iya canza wannan ƙimar ba bayan an adana ta."
   },
   "fields": {
     "name": "Suna",
@@ -200,7 +221,11 @@
     "logo": "Tambari",
     "coverImage": "Hoton bango",
     "thumbnail": "Ƙaramin hoto",
-    "avatar": "Hoton bayanin martaba"
+    "avatar": "Hoton bayanin martaba",
+    "duration": "Tsawon lokaci",
+    "noCountry": "Babu ƙasa",
+    "city": "Birni",
+    "verified": "An tabbatar"
   },
   "enums": {
     "contentType": {
@@ -217,7 +242,8 @@
       "Draft": "Daftari",
       "InReview": "Ana bita",
       "Published": "An wallafa",
-      "Archived": "An adana a taska"
+      "Archived": "An adana a taska",
+      "Approved": "An amince"
     },
     "rightsType": {
       "OriginalProduction": "Shiri na asali",
@@ -259,6 +285,22 @@
       "Draft": "Daftari",
       "Published": "An wallafa",
       "Archived": "An adana a taska"
+    },
+    "personType": {
+      "Scholar": "Malami",
+      "Reciter": "Makaranci",
+      "Teacher": "Mai koyarwa",
+      "Presenter": "Mai gabatarwa",
+      "Guest": "Baƙo"
+    },
+    "continent": {
+      "Africa": "Afirka",
+      "Asia": "Asiya",
+      "Europe": "Turai",
+      "NorthAmerica": "Amurka ta Arewa",
+      "SouthAmerica": "Amurka ta Kudu",
+      "Oceania": "Osheniya",
+      "Antarctica": "Antatika"
     }
   },
   "pagination": {
@@ -318,7 +360,76 @@
     "questions": "Tambayoyi da amsoshi",
     "emptyTitle": "Babu sakamakon da ya dace",
     "emptyBody": "Ku gwada wasu kalmomi ko gajeriyar jimla.",
-    "startTitle": "Bincika a dandalin"
+    "startTitle": "Bincika a dandalin",
+    "suggestions": "Shawarwarin bincike",
+    "recent": "Binciken baya-bayan nan",
+    "trending": "Binciken da ake yawan yi",
+    "searchFor": "Bincika “{{query}}”",
+    "clearRecent": "Share binciken baya-bayan nan",
+    "forget": "Cire “{{query}}” daga binciken baya-bayan nan",
+    "kinds": {
+      "Content": "Abu",
+      "Series": "Jerin shirye-shirye",
+      "Podcast": "Fodkas",
+      "Station": "Tasha",
+      "Person": "Malami ko mai gabatarwa",
+      "Country": "Ƙasa",
+      "Course": "Kwas",
+      "Category": "Maudu'i",
+      "Broadcast": "Watsa shiri kai tsaye"
+    },
+    "broadcasts": "Watsa shirye-shirye kai tsaye",
+    "allBroadcasts": "Dukkan shirye-shiryen kai tsaye",
+    "series": "Jerin shirye-shirye",
+    "categories": "Maudu'ai",
+    "more": "Nuna ƙari",
+    "corrected": "Ana nuna sakamakon “{{query}}”.",
+    "searchInstead": "Bincika “{{query}}” maimakon haka",
+    "filters": {
+      "scope": "Inda za a bincika",
+      "type": "Nau'in abu",
+      "allTypes": "Duk nau'o'i",
+      "duration": "Tsawon lokaci",
+      "anyDuration": "Kowane tsawon lokaci",
+      "period": "An wallafa",
+      "anyTime": "Kowane lokaci",
+      "quality": "Ingancin bidiyo",
+      "anyQuality": "Kowane inganci",
+      "language": "Harshe",
+      "anyLanguage": "Kowane harshe",
+      "country": "Ƙasa",
+      "anyCountry": "Kowace ƙasa",
+      "sort": "Tsari",
+      "clear": "Share matatun",
+      "contentOnly": "Matatun suna aiki a kan bidiyo, sauti da maƙaloli; ana ɓoye sauran sakamakon yayin da wata matata take aiki."
+    },
+    "scopes": {
+      "All": "Komai",
+      "Recorded": "Wanda aka naɗa",
+      "Live": "Kai tsaye"
+    },
+    "durations": {
+      "Short": "Ƙasa da minti 5",
+      "Medium": "Minti 5 zuwa 20",
+      "Long": "Minti 20 zuwa 60",
+      "Feature": "Fiye da awa ɗaya"
+    },
+    "periods": {
+      "1": "Awa 24 da suka wuce",
+      "7": "Wannan makon",
+      "30": "Wannan watan",
+      "365": "Wannan shekarar"
+    },
+    "qualities": {
+      "Hd": "HD (720p) ko mafi kyau",
+      "FullHd": "Full HD (1080p) ko mafi kyau",
+      "UltraHd": "4K"
+    },
+    "sorts": {
+      "Relevance": "Mafi dacewa",
+      "Latest": "Sababbi",
+      "Popular": "Mafi kallo"
+    }
   },
   "translations": {
     "title": "Fassarori",
@@ -365,7 +476,8 @@
       "Content": "Bidiyoyi da laccoci",
       "Podcast": "Fodkas",
       "Episode": "Kashi",
-      "Station": "Tashoshi"
+      "Station": "Tashoshi",
+      "Series": "Jerin shirye-shirye"
     },
     "followingTitle": "Kuna bi",
     "followingSubtitle": "Tashoshin da kuke bi da sababbin abubuwansu.",
@@ -375,7 +487,30 @@
     "followedChannels": "Tashoshin da kuke bi",
     "latestFromFollowed": "Sababbi daga waɗannan tashoshi",
     "feedEmpty": "Waɗannan tashoshi ba su wallafa kome ba tukuna",
-    "followers": "Mabiya: {{formatted}}"
+    "followers": "Mabiya: {{formatted}}",
+    "watchLater": "Kalla daga baya",
+    "removeFromLater": "Cire daga “Kalla daga baya”",
+    "inWatchLater": "An adana don daga baya",
+    "savedForLater": "An adana a “Kalla daga baya”",
+    "removedFromLater": "An cire daga “Kalla daga baya”",
+    "watchLaterTitle": "Kalla daga baya",
+    "watchLaterSubtitle": "Abin da kuka adana don ku kalla idan kun sami lokaci.",
+    "watchLaterEmpty": "Ba a adana komai don daga baya ba tukuna",
+    "watchLaterEmptyHint": "Taɓa alamar agogo a kan kowane bidiyo ko lacca domin a ajiye shi a nan.",
+    "watchedShare": "An kalla: {{formatted}}%",
+    "historyTitle": "Tarihin kallo",
+    "historySubtitle": "Abin da kuka kalla, na baya-bayan nan a farko. Buɗe wani abu don ci gaba daga inda kuka tsaya.",
+    "historyEmpty": "Ba a kalli komai ba tukuna",
+    "historyEmptyHint": "Bidiyon da kuka fara suna bayyana a nan, don ku ci gaba da kallonsu daga baya.",
+    "historyRemove": "Cire",
+    "historyRemoved": "An cire daga tarihin kallonku",
+    "historyClear": "Share tarihin",
+    "historyClearBody": "A share dukkan tarihin kallonku? Za a manta da wuraren da kuka tsaya ma.",
+    "historyCleared": "An share tarihin kallonku",
+    "watchedFully": "An kalla har ƙarshe a ranar",
+    "watchedOn": "An kalla a ranar",
+    "followedPerson": "Yanzu kuna bin wannan bayanin",
+    "unfollowedPerson": "Ba ku ƙara bin wannan bayanin ba"
   },
   "prayer": {
     "title": "Lokutan sallah",
@@ -444,7 +579,8 @@
       "sound": {
         "blocked": "Burauza ya toshe sautin. Ku sake danna maɓallin.",
         "failed": "Ba a iya kunna sautin a wannan na’ura ba."
-      }
+      },
+      "countryCities": "Biranen {{country}}"
     },
     "methods": {
       "MuslimWorldLeague": "Ƙungiyar Musulmi ta Duniya",
@@ -516,5 +652,82 @@
     "deleteBody": "Ba za a iya dawo da abin da aka goge ba.",
     "deleted": "An goge tattaunawar",
     "deletedAll": "An goge duk tattaunawar"
+  },
+  "announcement": {
+    "label": "Sanarwa",
+    "beta": "Beta",
+    "feedback": "Aika ra’ayi",
+    "dismiss": "Rufe sanarwar",
+    "feedbackTitle": "Ra’ayinku",
+    "feedbackHint": "Ku gaya mana abin da kuka so, abin da bai yi aiki ba, da abin da kuke son gani.",
+    "category": "Nau’in ra’ayi",
+    "categories": {
+      "Suggestion": "Shawara",
+      "Problem": "Matsala",
+      "Content": "Game da abun ciki",
+      "Other": "Wani abu daban"
+    },
+    "message": "Saƙonku",
+    "messageTooShort": "Rubuta aƙalla haruffa {{formatted}}.",
+    "email": "Adireshin imel don amsa (na zaɓi)",
+    "emailHint": "Ana amfani da shi ne kawai don amsa wannan saƙon.",
+    "thanks": "Mun gode. An karɓi ra’ayinku.",
+    "thanksHint": "Muna karanta kowane saƙo kuma muna amfani da shi wajen inganta dandalin."
+  },
+  "countryNames": {
+    "PS": "Falasɗinu"
+  },
+  "badges": {
+    "verified": "An tabbatar",
+    "verifiedChannel": "Tashar da aka tabbatar",
+    "representative": "Wakili na hukuma"
+  },
+  "playlists": {
+    "save": "Adana a jerin kunnawa",
+    "listLabel": "Jerin kunnawa nawa",
+    "none": "Ba ku da jerin kunnawa tukuna. Ƙirƙiri na farko a ƙasa.",
+    "newName": "Sunan sabon jerin kunnawa",
+    "createAndAdd": "Ƙirƙira kuma ƙara",
+    "create": "Sabon jerin kunnawa",
+    "created": "An ƙirƙiri jerin kunnawa",
+    "renamed": "An sake wa jerin kunnawa suna",
+    "deleted": "An goge jerin kunnawa",
+    "added": "An ƙara zuwa “{{name}}”",
+    "removed": "An cire daga “{{name}}”",
+    "itemRemoved": "An cire daga jerin kunnawa",
+    "itemCount": "Abubuwa: {{formatted}}",
+    "manage": "Sarrafa jerin kunnawa nawa"
+  },
+  "notifications": {
+    "markAllRead": "Yi wa duka alamar an karanta",
+    "allRead": "An yi wa dukkan sanarwa alamar an karanta",
+    "deleted": "An goge sanarwar",
+    "readDeleted": "An goge sanarwar da kuka karanta",
+    "empty": "Babu sanarwa tukuna",
+    "viewAll": "Duba dukkan sanarwa",
+    "unread": "Ba a karanta ba",
+    "remind": "Tunatar da ni",
+    "reminderOn": "An saita tunatarwa",
+    "removeReminder": "Cire tunatarwar",
+    "reminderSet": "Za a sanar da ku lokacin da shirin kai tsaye ya fara",
+    "reminderRemoved": "An cire tunatarwar",
+    "kinds": {
+      "NewEpisode": "Sabon kashi",
+      "ChannelContent": "Sabo a tashar da kuke bi",
+      "PersonContent": "Sabo daga malamin da kuke bi",
+      "LiveScheduled": "Shirin kai tsaye mai zuwa",
+      "LiveStarted": "Kai tsaye yanzu",
+      "NewDocumentary": "Sabon fim ɗin gaskiya",
+      "Announcement": "Sanarwa",
+      "ApplicationUpdate": "Buƙatar zama wakili"
+    },
+    "application": {
+      "Pending": "An karɓi buƙatarku",
+      "UnderReview": "Ana duba buƙatarku",
+      "Approved": "An amince da buƙatarku",
+      "Rejected": "Ba a karɓi buƙatarku ba",
+      "Suspended": "An dakatar da buƙatarku na ɗan lokaci",
+      "other": "An sabunta buƙatarku"
+    }
   }
 }

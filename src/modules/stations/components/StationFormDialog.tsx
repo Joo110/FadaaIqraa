@@ -4,6 +4,7 @@ import { Controller, useForm, useWatch } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 import { z } from 'zod';
 
+import { CountrySelect } from '@/modules/countries';
 import { ImageUploadField } from '@/modules/mediaLibrary';
 import { FormNotice, FormSection } from '@/shared/components/admin/FormSection';
 import { TranslationsField } from '@/shared/components/admin/TranslationsEditor';
@@ -63,6 +64,8 @@ export function StationFormDialog({ station, categories, suggestedNumber, onClos
         isVisible: z.boolean(),
         displayOrder: rules.nonNegativeInt(),
         parentStationId: rules.optionalId(),
+        countryCode: z.string(),
+        isVerified: z.boolean(),
         links: z.object(Object.fromEntries(SOCIAL_PLATFORMS.map((platform) => [platform, rules.optionalUrl()])) as Record<SocialPlatform, ReturnType<typeof rules.optionalUrl>>),
       }),
     [rules, messages, translationFields],
@@ -94,6 +97,8 @@ export function StationFormDialog({ station, categories, suggestedNumber, onClos
       isVisible: station?.isVisible ?? true,
       displayOrder: station?.displayOrder ?? suggestedNumber,
       parentStationId: station?.parentStationId ?? '',
+      countryCode: station?.countryCode ?? '',
+      isVerified: station?.isVerified ?? false,
       links: linkValues(station?.links),
     },
   });
@@ -134,6 +139,8 @@ export function StationFormDialog({ station, categories, suggestedNumber, onClos
           isVisible: values.isVisible,
           displayOrder: values.displayOrder,
           parentStationId: emptyToNull(values.parentStationId),
+          countryCode: emptyToNull(values.countryCode),
+          isVerified: values.isVerified,
           links: SOCIAL_PLATFORMS.filter((platform) => values.links[platform].trim() !== '').map((platform) => ({ platform, url: values.links[platform].trim() })),
         },
       },
@@ -199,6 +206,13 @@ export function StationFormDialog({ station, categories, suggestedNumber, onClos
               required
               error={errors.displayOrder?.message}
               {...register('displayOrder', { valueAsNumber: true })}
+            />
+            <CountrySelect
+              label={t('common:fields.country')}
+              emptyLabel={t('common:fields.noCountry')}
+              hint={t('stations.countryHint')}
+              error={errors.countryCode?.message}
+              {...register('countryCode')}
             />
           </FormSection>
 
@@ -271,6 +285,7 @@ export function StationFormDialog({ station, categories, suggestedNumber, onClos
               {...register('status')}
             />
             <CheckboxField label={t('common:fields.visible')} description={t('stations.visibleHint')} className="self-end" {...register('isVisible')} />
+            <CheckboxField label={t('common:badges.verifiedChannel')} description={t('stations.verifiedHint')} className="sm:col-span-2" {...register('isVerified')} />
             {liveWithoutStream ? <FormNotice className="sm:col-span-2">{t('stations.liveWithoutStream')}</FormNotice> : null}
             {hasSubchannels && !isVisible ? <FormNotice className="sm:col-span-2">{t('stations.hidesSubchannels')}</FormNotice> : null}
           </FormSection>

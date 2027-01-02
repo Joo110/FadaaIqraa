@@ -34,7 +34,8 @@
     "endedBody": "Tiada rakamannya tersedia.",
     "recordingTitle": "Rakaman siaran",
     "openEpisode": "Buka episod podcast",
-    "noBroadcasts": "Tiada siaran dijadualkan buat masa ini"
+    "noBroadcasts": "Tiada siaran dijadualkan buat masa ini",
+    "backToLive": "Kembali ke siaran langsung"
   },
   "events": {
     "title": "Acara",
@@ -51,7 +52,49 @@
     "unavailableTitle": "Media tidak tersedia",
     "unavailableBody": "Belum ada sumber main balik ditambah untuk kandungan ini.",
     "errorBody": "Sumber ini tidak dapat dimainkan dalam pelayar.",
-    "openSource": "Buka sumber"
+    "openSource": "Buka sumber",
+    "videoTitle": "Pemain video: {{title}}",
+    "loading": "Memuatkan video…",
+    "replay": "Tonton semula",
+    "back": "Undur {{seconds}} saat",
+    "forward": "Maju {{seconds}} saat",
+    "volume": "Kelantangan",
+    "timeOf": "{{current}} daripada {{total}}",
+    "captions": "Sari kata",
+    "captionsOff": "Mati",
+    "settings": "Tetapan",
+    "speedNormal": "Biasa",
+    "quality": "Kualiti",
+    "qualityAuto": "Automatik",
+    "qualityAutoNow": "Automatik ({{quality}})",
+    "audio": "Bahasa audio",
+    "autoplayNext": "Mainkan episod seterusnya secara automatik",
+    "pictureInPicture": "Gambar dalam gambar",
+    "theatre": "Paparan lebar",
+    "fullscreen": "Skrin penuh",
+    "exitFullscreen": "Keluar daripada skrin penuh",
+    "previousEpisode": "Episod sebelumnya",
+    "nextEpisode": "Episod seterusnya",
+    "resumed": "Disambung dari",
+    "startOver": "Mula dari awal",
+    "upNext": "Seterusnya",
+    "nextIn": "Bermula dalam {{seconds}}",
+    "playNext": "Mainkan sekarang",
+    "stoppedTitle": "Video terhenti",
+    "stoppedBody": "Sambungan terputus atau video tidak dapat dimainkan. Cuba lagi untuk menyambung dari tempat ia terhenti.",
+    "shortcuts": {
+      "title": "Pintasan papan kekunci",
+      "playPause": "Main atau jeda",
+      "seek": "Undur atau maju {{seconds}} saat",
+      "volume": "Lebih kuat atau lebih perlahan",
+      "mute": "Bunyi hidup atau mati",
+      "fullscreen": "Skrin penuh",
+      "theatre": "Paparan lebar",
+      "captions": "Sari kata hidup atau mati",
+      "jump": "Lompat ke satu persepuluh video",
+      "speed": "Lebih perlahan atau lebih laju",
+      "episodes": "Episod seterusnya atau sebelumnya"
+    }
   },
   "content": {
     "searchLabel": "Cari dalam kandungan",
@@ -72,7 +115,16 @@
     "openFile": "Buka fail",
     "fileUnavailable": "Belum ada fail ditambah untuk item ini.",
     "latestByType": "Kandungan terkini",
-    "featured": "Kandungan pilihan utama"
+    "featured": "Kandungan pilihan utama",
+    "activeFilters": "Penapis yang ditetapkan oleh pautan yang anda ikuti",
+    "onlyStation": "Saluran: {{name}}",
+    "people": "Menampilkan",
+    "submittedBy": "Disediakan oleh",
+    "warning": "Notis",
+    "sourcesTitle": "Sumber dan rujukan",
+    "references": "Rujukan",
+    "source": "Sumber",
+    "surah": "Surah {{name}}"
   },
   "podcasts": {
     "title": "Podcast",
@@ -177,5 +229,43 @@
       "replyMissing": "Komen yang anda balas sudah tiada."
     },
     "notStarted": "Komen dibuka apabila siaran bermula."
+  },
+  "discover": {
+    "title": "Terokai",
+    "subtitle": "Seluruh katalog di satu tempat: pilih jenis, kategori atau bahasa."
+  },
+  "series": {
+    "title": "Siri dan rancangan",
+    "subtitle": "Siri, dokumentari dan rancangan untuk diikuti episod demi episod.",
+    "searchLabel": "Cari siri",
+    "kindLabel": "Jenis",
+    "allKinds": "Semua jenis",
+    "types": {
+      "Series": "Siri",
+      "Documentary": "Siri dokumentari",
+      "Program": "Rancangan"
+    },
+    "empty": "Belum ada siri diterbitkan",
+    "emptyHint": "Siri muncul di sini sebaik sahaja diterbitkan dari panel kawalan.",
+    "seasonsCount": "Musim: {{formatted}}",
+    "episodesCount": "Episod: {{formatted}}",
+    "episodes": "Episod",
+    "season": "Musim",
+    "seasonNumber": "Musim {{number}}",
+    "seasonEpisodes": "Episod musim {{number}}",
+    "episodeLabel": "Musim {{season}}, episod {{episode}}",
+    "watchFirst": "Tonton episod pertama",
+    "continueEpisode": "Teruskan: musim {{season}}, episod {{episode}}",
+    "nextEpisode": "Seterusnya: musim {{season}}, episod {{episode}}",
+    "previousEpisode": "Episod sebelumnya",
+    "nextEpisodeShort": "Episod seterusnya",
+    "nowPlaying": "Sedang dimainkan",
+    "watched": "Telah ditonton",
+    "noEpisodes": "Belum ada episod diterbitkan dalam musim ini",
+    "noEpisodesHint": "Episod muncul di sini apabila diterbitkan.",
+    "about": "Tentang siri",
+    "similar": "Siri serupa",
+    "trailer": "Treler",
+    "trailerOf": "Treler: {{title}}"
   }
 }

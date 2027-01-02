@@ -1,0 +1,207 @@
+{
+  "countries": {
+    "title": "Fadaa Iqraa u svakoj državi",
+    "subtitle": "Svaka država ima svoju stranicu: svoj sadržaj, učenjake, kanale i predstavnike.",
+    "searchLabel": "Potraži državu",
+    "continentLabel": "Kontinent",
+    "allContinents": "Svi kontinenti",
+    "sortLabel": "Redoslijed",
+    "sort": {
+      "Featured": "Prvo istaknute",
+      "Name": "Po nazivu",
+      "Content": "Najviše sadržaja"
+    },
+    "withContentOnly": "Samo države sa sadržajem",
+    "featuredTitle": "Istaknute države",
+    "allTitle": "Sve države",
+    "count": "Države: {{formatted}}",
+    "empty": "Nijedna država ne odgovara",
+    "card": {
+      "content": "Stavke: {{formatted}}",
+      "channels": "Kanali: {{formatted}}",
+      "people": "Učenjaci: {{formatted}}",
+      "representatives": "Predstavnici: {{formatted}}"
+    },
+    "mine": {
+      "label": "Vaša država",
+      "open": "Otvori njenu stranicu",
+      "forget": "Zaboravi moj izbor",
+      "choose": "Odaberite svoju državu",
+      "chooseHint": "Vaš izbor vam približava sadržaj vaše države. Čuva se na ovom uređaju, a kada ste prijavljeni i na vašem računu.",
+      "suggest": "Jeste li u ovoj državi: {{country}}?",
+      "suggestHint": "Predloženo prema jezičkim postavkama vašeg preglednika. Ništa se ne šalje i vaša lokacija se ne traži.",
+      "accept": "Da, neka to bude moja država",
+      "decline": "Ne sada"
+    }
+  },
+  "country": {
+    "title": "Fadaa Iqraa {{country}}",
+    "description": "Sadržaj, učenjaci, kanali i predstavnici platforme Fadaa Iqraa – {{country}}.",
+    "makeMine": "Neka to bude moja država",
+    "isMine": "Vaša država",
+    "announcement": "Obavještenje",
+    "about": "O državi",
+    "languages": "Jezici njenog sadržaja",
+    "stats": {
+      "content": "Objavljene stavke",
+      "channels": "Kanali",
+      "people": "Učenjaci i voditelji",
+      "representatives": "Predstavnici"
+    },
+    "statsTitle": "Država u brojkama",
+    "sections": {
+      "representatives": "Predstavnici – {{country}}",
+      "channels": "Kanali",
+      "live": "Prijenosi uživo",
+      "content": "Sadržaj – {{country}}",
+      "series": "Serije i dokumentarci",
+      "podcasts": "Podcasti",
+      "people": "Učenjaci i voditelji",
+      "academies": "Ustanove i akademije"
+    },
+    "emptyTitle": "Za ovu državu još ništa nije objavljeno: {{country}}",
+    "emptyBody": "Fadaa Iqraa traži predstavnike u svakoj državi. Možete biti prvi ovdje.",
+    "becomeRepresentative": "Postanite predstavnik"
+  },
+  "people": {
+    "title": "Učenjaci i voditelji",
+    "subtitle": "Učenjaci, učači, predavači, voditelji i gosti koji se pojavljuju na platformi Fadaa Iqraa.",
+    "searchLabel": "Pretraga po imenu ili specijalnosti",
+    "kindLabel": "Vrsta",
+    "allKinds": "Svi",
+    "allCountries": "Sve države",
+    "languageLabel": "Govori",
+    "allLanguages": "Bilo koji jezik",
+    "verifiedOnly": "Samo verifikovani profili",
+    "sortLabel": "Redoslijed",
+    "sort": {
+      "Featured": "Prvo istaknute",
+      "Name": "Po nazivu",
+      "Latest": "Najnovije",
+      "Followers": "Najviše praćeni"
+    },
+    "empty": "Još nema profila",
+    "emptyHint": "Profili se ovdje pojavljuju kako ih urednici dodaju.",
+    "card": {
+      "content": "Stavke: {{formatted}}"
+    },
+    "verifiedHint": "Verifikovala uprava platforme Fadaa Iqraa",
+    "about": "Biografija",
+    "noBio": "Biografija još nije dodana.",
+    "speaks": "Jezici",
+    "channels": "Pojavljuje se u",
+    "work": "Predavanja i sadržaj",
+    "series": "Serije",
+    "podcasts": "Podcasti",
+    "stats": {
+      "content": "Stavke",
+      "series": "Serije",
+      "podcasts": "Podcasti"
+    },
+    "statsTitle": "Profil u brojkama",
+    "followed": {
+      "title": "Učenjaci koje pratim",
+      "subtitle": "Profili koje pratite, najnoviji prvo.",
+      "empty": "Još nikoga ne pratite",
+      "emptyHint": "Otvorite imenik i pratite učenjake čiji rad želite pratiti.",
+      "browse": "Otvori imenik"
+    }
+  },
+  "representatives": {
+    "title": "Globalni predstavnici platforme Fadaa Iqraa",
+    "subtitle": "Ljudi koji predstavljaju Fadaa Iqraa u svojim državama i približavaju njenu poruku svojim zajednicama.",
+    "searchLabel": "Pretraga po imenu, gradu ili ulozi",
+    "empty": "Još nema predstavnika",
+    "emptyHint": "Predstavnici se ovdje pojavljuju nakon što ih uprava imenuje.",
+    "applyCta": "Prijavite se da postanete predstavnik",
+    "applyTeaser": "Želite li predstavljati Fadaa Iqraa u svojoj državi?",
+    "profile": {
+      "about": "O državi",
+      "expertise": "Oblasti stručnosti",
+      "responsibilities": "Odgovornosti",
+      "contact": "Kontakt",
+      "countries": "Države",
+      "languages": "Jezici",
+      "channels": "Kanali",
+      "content": "Objavljeni sadržaj",
+      "noBio": "Biografija još nije dodana."
+    },
+    "apply": {
+      "title": "Prijava za predstavljanje platforme Fadaa Iqraa",
+      "subtitle": "Recite nam nešto o sebi. Uprava čita svaku prijavu i odgovara na nju.",
+      "privacy": "Ono što ovdje napišete čita samo uprava. Ništa od toga se ne pojavljuje na javnoj stranici.",
+      "email": "E-mail za kontakt",
+      "languages": "Jezici koje govorite",
+      "background": "Profesionalno iskustvo",
+      "experience": "Relevantno iskustvo",
+      "motivation": "Zašto želite predstavljati Fadaa Iqraa?",
+      "contribution": "Čime predlažete da doprinesete?",
+      "documents": "Link do pratećih dokumenata",
+      "documentsHint": "Neobavezno: link do biografije ili mape s dokumentima.",
+      "send": "Pošalji prijavu",
+      "sent": "Vaša prijava je poslana",
+      "withdraw": "Povuci prijavu",
+      "withdrawn": "Vaša prijava je povučena",
+      "withdrawConfirm": "Povući vašu prijavu? Možete se ponovo prijaviti kasnije.",
+      "statusTitle": "Vaša prijava",
+      "submittedAt": "Poslano {{date}}",
+      "status": {
+        "Pending": "Čeka na pregled",
+        "UnderReview": "U razmatranju",
+        "Approved": "Odobreno",
+        "Rejected": "Nije prihvaćeno",
+        "Suspended": "Obustavljeno"
+      },
+      "statusBody": {
+        "Pending": "Uprava je primila vašu prijavu i pročitat će je.",
+        "UnderReview": "Uprava pregleda vašu prijavu.",
+        "Approved": "Vi predstavljate Fadaa Iqraa. Otvorite svoj radni prostor da pišete za svoje države.",
+        "Rejected": "Ova prijava nije prihvaćena. Možete poslati novu.",
+        "Suspended": "Vaš rad kao predstavnika je obustavljen. Za detalje se obratite upravi."
+      },
+      "openWorkspace": "Otvori moj radni prostor"
+    },
+    "workspace": {
+      "title": "Radni prostor predstavnika",
+      "subtitle": "Pišite za države koje predstavljate. Uprava pregleda ono što pošaljete i objavljuje to.",
+      "countries": "Vaše države",
+      "publicProfile": "Moj javni profil",
+      "new": "Novi nacrt",
+      "edit": "Uredi nacrt",
+      "empty": "Još ništa niste napisali",
+      "emptyHint": "Počnite s nacrtom. Ostaje vaš dok ga ne pošaljete na pregled.",
+      "status": {
+        "Draft": "Nacrt",
+        "InReview": "Na pregledu",
+        "Published": "Objavljeno",
+        "Archived": "Arhivirano",
+        "Approved": "Odobreno"
+      },
+      "counts": {
+        "drafts": "Nacrti",
+        "inReview": "Na pregledu",
+        "published": "Objavljeno"
+      },
+      "submit": "Pošalji na pregled",
+      "withdraw": "Povuci s pregleda",
+      "view": "Pogledaj na stranici",
+      "statusChanged": "Status je ažuriran",
+      "deleteConfirm": "Izbrisati nacrt „{{name}}“? Ne može se vratiti.",
+      "suspended": "Vaš rad kao predstavnika je obustavljen, pa se zasad ništa ne može mijenjati.",
+      "notRepresentative": "Ova stranica je namijenjena predstavnicima platforme Fadaa Iqraa.",
+      "lockedHint": "Prilog na pregledu se ne može mijenjati. Prvo ga povucite.",
+      "listLabel": "Vaši prilozi",
+      "form": {
+        "kind": "Vrsta",
+        "channel": "Kanal",
+        "channelHint": "Kanal na kojem se stavka objavljuje. Uprava ga može promijeniti.",
+        "thumbnail": "Link slike",
+        "media": "Video ili audio link",
+        "mediaHint": "Link do YouTubea, Vimea ili medijske datoteke.",
+        "minutes": "Trajanje u minutama",
+        "notice": "Nacrt ostaje vaš dok ga ne pošaljete na pregled. Uprava odlučuje šta se objavljuje."
+      },
+      "approvedHint": "Recenzent je odobrio ovu stavku. Čeka na objavljivanje."
+    }
+  }
+}

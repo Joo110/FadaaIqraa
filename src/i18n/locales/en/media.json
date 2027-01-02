@@ -34,7 +34,8 @@
     "endedBody": "No recording of it is available.",
     "recordingTitle": "Recording of the broadcast",
     "openEpisode": "Open the podcast episode",
-    "noBroadcasts": "No broadcasts are scheduled right now"
+    "noBroadcasts": "No broadcasts are scheduled right now",
+    "backToLive": "Back to live"
   },
   "events": {
     "title": "Events",
@@ -51,7 +52,49 @@
     "unavailableTitle": "Media not available",
     "unavailableBody": "No playback source has been added for this content yet.",
     "errorBody": "This source could not be played in the browser.",
-    "openSource": "Open source"
+    "openSource": "Open source",
+    "videoTitle": "Video player: {{title}}",
+    "loading": "Loading the video…",
+    "replay": "Watch again",
+    "back": "Back {{seconds}} seconds",
+    "forward": "Forward {{seconds}} seconds",
+    "volume": "Volume",
+    "timeOf": "{{current}} of {{total}}",
+    "captions": "Subtitles",
+    "captionsOff": "Off",
+    "settings": "Settings",
+    "speedNormal": "Normal",
+    "quality": "Quality",
+    "qualityAuto": "Automatic",
+    "qualityAutoNow": "Automatic ({{quality}})",
+    "audio": "Audio language",
+    "autoplayNext": "Play the next episode by itself",
+    "pictureInPicture": "Picture in picture",
+    "theatre": "Wide view",
+    "fullscreen": "Full screen",
+    "exitFullscreen": "Leave full screen",
+    "previousEpisode": "Previous episode",
+    "nextEpisode": "Next episode",
+    "resumed": "Resumed from",
+    "startOver": "Start from the beginning",
+    "upNext": "Up next",
+    "nextIn": "Starts in {{seconds}}",
+    "playNext": "Play now",
+    "stoppedTitle": "The video stopped",
+    "stoppedBody": "The connection was lost or the video could not be played. Try again to go on from where it stopped.",
+    "shortcuts": {
+      "title": "Keyboard shortcuts",
+      "playPause": "Play or pause",
+      "seek": "Back or forward {{seconds}} seconds",
+      "volume": "Louder or quieter",
+      "mute": "Sound on or off",
+      "fullscreen": "Full screen",
+      "theatre": "Wide view",
+      "captions": "Subtitles on or off",
+      "jump": "Jump to a tenth of the video",
+      "speed": "Slower or faster",
+      "episodes": "Next or previous episode"
+    }
   },
   "content": {
     "searchLabel": "Search the content",
@@ -72,7 +115,16 @@
     "openFile": "Open file",
     "fileUnavailable": "No file has been added for this item yet.",
     "latestByType": "Latest content",
-    "featured": "Featured content"
+    "featured": "Featured content",
+    "activeFilters": "Filters set by the link you followed",
+    "onlyStation": "Channel: {{name}}",
+    "people": "Featuring",
+    "submittedBy": "Prepared by",
+    "warning": "Notice",
+    "sourcesTitle": "Source and references",
+    "references": "References",
+    "source": "Source",
+    "surah": "Surah {{name}}"
   },
   "podcasts": {
     "title": "Podcast",
@@ -177,5 +229,43 @@
       "replyMissing": "The comment you are replying to is no longer there."
     },
     "notStarted": "Comments open when the broadcast starts."
+  },
+  "discover": {
+    "title": "Discover",
+    "subtitle": "The whole catalogue in one place: choose a kind, a category or a language."
+  },
+  "series": {
+    "title": "Series and programmes",
+    "subtitle": "Series, documentaries and programmes to follow episode by episode.",
+    "searchLabel": "Search the series",
+    "kindLabel": "Kind",
+    "allKinds": "All kinds",
+    "types": {
+      "Series": "Series",
+      "Documentary": "Documentary series",
+      "Program": "Programme"
+    },
+    "empty": "No series are published yet",
+    "emptyHint": "Series appear here as soon as they are published from the dashboard.",
+    "seasonsCount": "Seasons: {{formatted}}",
+    "episodesCount": "Episodes: {{formatted}}",
+    "episodes": "Episodes",
+    "season": "Season",
+    "seasonNumber": "Season {{number}}",
+    "seasonEpisodes": "Episodes of season {{number}}",
+    "episodeLabel": "Season {{season}}, episode {{episode}}",
+    "watchFirst": "Watch the first episode",
+    "continueEpisode": "Continue: season {{season}}, episode {{episode}}",
+    "nextEpisode": "Next: season {{season}}, episode {{episode}}",
+    "previousEpisode": "Previous episode",
+    "nextEpisodeShort": "Next episode",
+    "nowPlaying": "Playing now",
+    "watched": "Watched",
+    "noEpisodes": "No episodes are published in this season yet",
+    "noEpisodesHint": "Episodes appear here as they are published.",
+    "about": "About the series",
+    "similar": "Similar series",
+    "trailer": "Trailer",
+    "trailerOf": "Trailer: {{title}}"
   }
 }

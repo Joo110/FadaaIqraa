@@ -63,6 +63,38 @@
     "next": "Volgende banner",
     "pause": "Automatisch wisselen pauzeren",
     "play": "Automatisch wisselen hervatten",
-    "more": "Meer informatie"
+    "more": "Meer informatie",
+    "choose": "Een banner kiezen"
+  },
+  "sections": {
+    "rank": "Nummer {{formatted}}",
+    "more": "Meer onderdelen tonen"
+  },
+  "country": {
+    "title": "Uit: {{country}}",
+    "open": "De pagina van het land openen",
+    "empty": "Er is nog niets gepubliceerd voor dit land: {{country}}"
+  },
+  "recommended": {
+    "reasons": {
+      "followedPerson": "Van een geleerde die u volgt",
+      "followedChannel": "Omdat u {{subject}} volgt",
+      "followedChannelPlain": "Van een kanaal dat u volgt",
+      "series": "Uit een serie die u bekijkt",
+      "interest": "Omdat u {{subject}} hebt gekozen",
+      "interestPlain": "Over een onderwerp dat u hebt gekozen",
+      "history": "Omdat u {{subject}} bekijkt",
+      "historyPlain": "Vergelijkbaar met wat u hebt bekeken",
+      "country": "Uit: {{country}}",
+      "countryPlain": "Uit uw land",
+      "popular": "Populair op Fadaa Iqraa"
+    }
+  },
+  "season": {
+    "ramadan": {
+      "title": "Ramadan Mubarak",
+      "body": "Programma's en series, gekozen voor de gezegende maand.",
+      "open": "De Ramadanpagina"
+    }
   }
 }

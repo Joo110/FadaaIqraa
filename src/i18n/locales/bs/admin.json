@@ -14,7 +14,8 @@
       "broadcast": "Kanali i sadržaj",
       "learning": "Učenje",
       "community": "Pitanja i odgovori",
-      "administration": "Administracija"
+      "administration": "Administracija",
+      "directory": "Zemlje i ljudi"
     },
     "collapseSidebar": "Skupi bočnu traku",
     "expandSidebar": "Proširi bočnu traku"
@@ -42,7 +43,16 @@
     "podcasts": "Podcasti",
     "podcastCategories": "Kategorije podcasta",
     "live": "Prijenosi uživo",
-    "assistant": "Asistent"
+    "assistant": "Asistent",
+    "announcement": "Traka obavještenja",
+    "feedback": "Povratne informacije posjetilaca",
+    "series": "Serije",
+    "countries": "Države",
+    "people": "Učenjaci i voditelji",
+    "representatives": "Predstavnici",
+    "editorial": "Urednički pregled",
+    "notifications": "Obavijesti",
+    "analytics": "Izvještaji"
   },
   "dashboard": {
     "subtitle": "Aktuelni pokazatelji iz baze podataka platforme.",
@@ -144,7 +154,9 @@
     "linksHint": "Neobavezne veze koje se prikazuju na stranici kanala.",
     "website": "Web-stranica",
     "hidesSubchannels": "Skrivanjem glavnog kanala od posjetilaca se skrivaju i njegovi potkanali i njihov sadržaj.",
-    "subchannels": "Potkanali"
+    "subchannels": "Potkanali",
+    "countryHint": "Kanal sa zemljom navodi se na stranici te zemlje.",
+    "verifiedHint": "Prikazuje oznaku verifikacije pored naziva kanala."
   },
   "categories": {
     "add": "Dodaj kategoriju",
@@ -201,7 +213,9 @@
       "media": "Mediji",
       "schedule": "Datumi",
       "rights": "Prava i prikaz",
-      "seo": "Pretraživači"
+      "seo": "Pretraživači",
+      "people": "Ljudi i zemlja",
+      "editorial": "Izvor i reference"
     },
     "actions": {
       "submit": "Pošalji na pregled",
@@ -211,8 +225,59 @@
       "archive": "Arhiviraj",
       "restore": "Vrati iz arhive",
       "feature": "Istakni",
-      "unfeature": "Ukloni isticanje"
-    }
+      "unfeature": "Ukloni isticanje",
+      "approve": "Odobri",
+      "requestChanges": "Zatraži izmjene"
+    },
+    "libraryVideo": "Video datoteka",
+    "libraryVideoHint": "Otpremite video s ovog uređaja ili odaberite jedan iz medijske biblioteke. Konvertuje se u nekoliko veličina kako bi se dobro reprodukovao na svakoj vezi.",
+    "libraryAudio": "Audio datoteka",
+    "libraryAudioHint": "Otpremite snimak s ovog uređaja ili odaberite jedan iz medijske biblioteke.",
+    "externalMedia": "Link do medija koji se čuva na drugom mjestu",
+    "externalMediaHint": "Samo kada iznad nije odabrana nijedna datoteka: YouTube ili Vimeo adresa, strim (.m3u8) ili direktan link do datoteke.",
+    "episodeOf": "Epizoda {{episode}} sezone {{season}} serije",
+    "videoProcessing": "Video se konvertuje: {{percent}}%",
+    "videoProcessingNotice": "Video ove stavke se još konvertuje. Može se objaviti čim se konverzija završi; ova stranica to sama prati.",
+    "videoFailedNotice": "Konverzija videa ove stavke nije uspjela, pa se ona ne može objaviti. Otvorite detalje datoteke ispod da vidite razlog i ponovo je konvertujete, ili odaberite drugu datoteku.",
+    "countryHint": "Zemlja o kojoj je riječ ili iz koje ovo dolazi. Stavka se navodi na stranici te zemlje.",
+    "submittedBy": "Poslao predstavnik {{name}}.",
+    "fromRepresentative": "Od predstavnika {{name}}",
+    "source": "Izvor",
+    "sourceRepresentatives": "Poslali predstavnici",
+    "sourceEditors": "Dodala redakcija",
+    "oneRepresentative": "Prikazuje se samo ono što je poslao jedan predstavnik.",
+    "showAll": "Prikaži sve",
+    "review": {
+      "approveTitle": "Odobrite ovu stavku",
+      "requestChangesTitle": "Vrati na izmjene",
+      "note": "Napomena",
+      "noteOptionalHint": "Neobavezno. Čuva se u historiji objavljivanja stavke.",
+      "noteRequiredHint": "Navedite šta treba promijeniti. Autor čita ovu napomenu u historiji objavljivanja.",
+      "approvalNeeded": "Recenzent mora odobriti ovu stavku prije nego što se može objaviti.",
+      "history": "Historija objavljivanja",
+      "steps": {
+        "Submitted": "Poslano na pregled",
+        "Approved": "Odobreno",
+        "ChangesRequested": "Zatražene izmjene",
+        "Published": "Objavljeno",
+        "Scheduled": "Zakazano za objavljivanje",
+        "Unpublished": "Povučeno iz objave",
+        "Archived": "Arhivirano",
+        "Restored": "Vraćeno iz arhive",
+        "Withdrawn": "Povučeno s pregleda"
+      }
+    },
+    "sourceName": "Izvor",
+    "sourceNameHint": "Kome se materijal pripisuje: producentu, izdavaču ili izvornom kanalu.",
+    "sourceUrl": "Link na izvor",
+    "contentWarning": "Napomena za gledaoce",
+    "contentWarningHint": "Prikazuje se iznad stavke, na primjer kada sadrži scene koje nisu primjerene djeci.",
+    "references": "Vjerske reference",
+    "referencesHint": "Ajeti, hadisi i knjige na kojima se stavka temelji, onako kako će ih posjetioci čitati. Napišite ih tačno onako kako stoje u svojim izvorima.",
+    "surah": "Sura",
+    "surahHint": "Za učenje Kur’ana, tefsir ili lekciju o jednoj suri. Stavka se tada navodi pod tom surom na stranici Kur’ana.",
+    "noSurah": "Bez sure",
+    "featuredOnly": "Samo istaknute"
   },
   "media": {
     "subtitle": "Slike otpremljene na platformu: otpremite, pretražite, zamijenite i obrišite one koje se ne koriste.",
@@ -258,7 +323,8 @@
       "HeroBanner": "Glavni baner",
       "Podcast": "Podcast",
       "PodcastEpisode": "Epizoda",
-      "LiveBroadcast": "Prijenos uživo"
+      "LiveBroadcast": "Prijenos uživo",
+      "Series": "Serije"
     },
     "copyUrl": "Kopiraj adresu",
     "copied": "Adresa je kopirana",
@@ -298,7 +364,17 @@
       "changeFile": "Promijeni datoteku",
       "removeFile": "Ukloni datoteku",
       "noFile": "Nijedna datoteka nije odabrana",
-      "externalFile": "Vanjska adresa"
+      "externalFile": "Vanjska adresa",
+      "missing": "Odabrana datoteka više nije u medijskoj biblioteci. Odaberite drugu.",
+      "uploading": "Otprema se: {{percent}}%",
+      "uploadHint": "Možete nastaviti popunjavati obrazac. Otpremanje se nastavlja i ako otvorite drugu stranicu kontrolne ploče.",
+      "emptyAudio": "Snimak još nije odabran. Otpremite ga s ovog uređaja ili ga ispustite ovdje.",
+      "emptyVideo": "Video još nije odabran. Otpremite ga s ovog uređaja ili ga ispustite ovdje.",
+      "emptyReadOnly": "Nijedna datoteka nije odabrana.",
+      "processing": "Video se konvertuje. Stavka se može sačuvati sada, a objaviti kada se konverzija završi.",
+      "failed": "Konverzija ovog videa nije uspjela:",
+      "uploadOther": "Otpremi drugu datoteku",
+      "details": "Detalji datoteke"
     },
     "crop": {
       "title": "Izreži sliku",
@@ -329,10 +405,75 @@
     "fileDetails": "Detalji datoteke",
     "duration": "Trajanje",
     "fileUploaded": "Datoteka je otpremljena",
-    "fileDeleteInUse": "Datoteka koja se koristi ne može se izbrisati. Najprije je uklonite iz epizoda koje je reproduciraju."
+    "fileDeleteInUse": "Datoteka koja se koristi ne može se izbrisati. Najprije je uklonite iz epizoda koje je reproduciraju.",
+    "uploads": {
+      "title": "Otpremanja",
+      "titleActive": "Otprema se: {{formatted}}",
+      "waiting": "Čeka na red",
+      "paused": "Pauzirano na {{percent}}%",
+      "finishing": "Datoteka se sastavlja…",
+      "done": "Otpremljeno",
+      "cancelled": "Otkazano",
+      "sent": "{{sent}} od {{total}}",
+      "speed": "{{speed}} u sekundi",
+      "remaining": "još oko {{time}}",
+      "resumed": "nastavljeno tamo gdje je stalo",
+      "pause": "Pauziraj otpremanje datoteke {{name}}",
+      "resume": "Nastavi otpremanje datoteke {{name}}",
+      "retry": "Pokušaj ponovo otpremiti {{name}}",
+      "cancel": "Otkaži otpremanje datoteke {{name}}",
+      "dismiss": "Ukloni {{name}} s liste",
+      "progressOf": "Napredak otpremanja datoteke {{name}}",
+      "expand": "Prikaži otpremanja",
+      "collapse": "Sakrij otpremanja",
+      "tooMany": "Previše nedovršenih otpremanja. Završite ili otkažite jedno od njih, pa pokušajte ponovo.",
+      "closed": "Ovo otpremanje je zatvoreno ili je isteklo. Pokrenite ga ponovo.",
+      "tooLarge": "Datoteka je veća nego što server prihvata."
+    },
+    "video": {
+      "converting": "Konverzija videa",
+      "convertingCount": "Videozapisi u konverziji: {{formatted}}. Ovdje se sami pojave kao spremni.",
+      "statusProcessing": "Konverzija {{percent}}%",
+      "statusFailed": "Konverzija nije uspjela",
+      "statusReady": "Spremno za reprodukciju",
+      "statusOriginal": "Izvorna datoteka",
+      "conversionHint": "nakon otpremanja video se konvertuje u veličine do {{height}}p",
+      "noConversionHint": "videozapisi se čuvaju onakvi kakvi su otpremljeni",
+      "requeued": "Video je stavljen u red za konverziju",
+      "convert": "Konvertuj za strimovanje",
+      "convertAgain": "Konvertuj ponovo",
+      "processing": "Konverzija: {{percent}}%",
+      "progressLabel": "Napredak konverzije",
+      "processingHint": "Video se konvertuje u nekoliko veličina. Možete napustiti ovu stranicu; postupak se nastavlja sam.",
+      "failed": "Konverzija nije uspjela:",
+      "ready": "Spremno za reprodukciju u ovim veličinama:",
+      "original": "Ovaj video se čuva onakav kakav je otpremljen i reprodukuje se u jednoj veličini. Konverzijom će se dobro reprodukovati i na sporim vezama.",
+      "originalNoConversion": "Ovaj video se čuva onakav kakav je otpremljen. Konverzija je na ovom serveru isključena.",
+      "poster": "Naslovna slika videa",
+      "posterHint": "Slika koja se prikazuje prije početka videa. Odaberite jedan od trenutaka uzetih iz videa.",
+      "posterChoose": "Koristi sliku {{number}} kao naslovnu",
+      "tracks": "Titlovi",
+      "noTracks": "Titlovi još nisu dodani.",
+      "trackKinds": {
+        "Subtitles": "Prijevod",
+        "Captions": "Titlovi za osobe oštećenog sluha"
+      },
+      "trackDefault": "Prikazuju se podrazumijevano",
+      "trackRemove": "Ukloni titlove: {{name}}",
+      "trackKind": "Vrsta",
+      "trackLabel": "Naziv u plejeru",
+      "trackLabelHint": "Ako ostane prazno, koristi se naziv jezika.",
+      "trackDefaultField": "Prikaži podrazumijevano",
+      "trackUpload": "Otpremi datoteku titlova",
+      "trackFormats": "WebVTT (.vtt) ili SubRip (.srt), do {{size}}.",
+      "trackUnreadable": "Datoteka nije čitljiva datoteka titlova.",
+      "trackExists": "Ovaj video već ima titlove ove vrste na ovom jeziku. Prvo ih uklonite.",
+      "trackLimit": "Ovaj video je dostigao najveći broj datoteka titlova.",
+      "trackTooLarge": "Datoteka titlova je veća od {{size}}."
+    }
   },
   "home": {
-    "subtitle": "Glavni baneri te redoslijed i raspored odjeljaka početne stranice.",
+    "subtitle": "Glavni baneri, redoslijed početne stranice i odjeljci koji je ispunjavaju.",
     "banners": {
       "title": "Glavni baneri",
       "hint": "Baneri se prikazuju na vrhu početne stranice redoslijedom prikazanim ovdje. Kada nijedan baner nije prikazan, prikazuje se zadano zaglavlje.",
@@ -346,7 +487,27 @@
       "watchUrl": "Veza dugmeta „Gledaj sada“",
       "moreUrl": "Veza dugmeta „Saznajte više“",
       "linkHint": "Putanja na ovoj stranici koja počinje sa /, ili puna veza koja počinje sa https. Ostavite prazno da sakrijete dugme.",
-      "links": "Kanal i dugmad"
+      "links": "Kanal i dugmad",
+      "layout": "Raspored",
+      "layouts": {
+        "Cinematic": "Filmski: slika ispunjava vrh stranice",
+        "Split": "Klasični: tekst pored uokvirene slike"
+      },
+      "mobileImage": "Slika za telefone",
+      "mobileImageHint": "Uspravna slika za uske ekrane. Bez nje se koristi glavna slika.",
+      "previewVideo": "Veza videa za pregled",
+      "previewVideoHint": "Kratak isječak bez zvuka. Učitava se samo na širokim ekranima, nakon što je baner neko vrijeme prikazan, i nikada pri otvaranju stranice.",
+      "featured": "Šta baner ističe",
+      "featuredHint": "Povežite objavljenu stavku ili prijenos uživo: njeni detalji te dugmad za omiljeno i „Gledaj kasnije“ pojavljuju se na baneru, a baner je skriven dok stavka nije javna.",
+      "featuredNothing": "Ništa: baner s vlastitim vezama",
+      "featuredContent": "Stavka sadržaja",
+      "featuredBroadcast": "Prijenos uživo",
+      "chosen": "Odabrana stavka",
+      "choose": "Odaberi",
+      "chooseItem": "Odaberi „{{title}}“",
+      "clearItem": "Ukloni odabranu stavku",
+      "broadcast": "Prijenos",
+      "itemRequired": "Odaberite stavku koju baner ističe."
     },
     "schedule": {
       "title": "Raspored",
@@ -369,8 +530,6 @@
     "enable": "Uključi",
     "disable": "Isključi",
     "sections": {
-      "title": "Odjeljci početne stranice",
-      "hint": "Poredajte odjeljke strelicama, isključite one koji se ne trebaju prikazivati ili im postavite raspored. Odjeljak koji nema šta prikazati ne prikazuje se posjetiocima.",
       "names": {
         "live": "Uživo sada",
         "stations": "Kanali",
@@ -381,35 +540,137 @@
       }
     },
     "rows": {
-      "title": "Redovi sadržaja",
-      "hint": "Dodatni redovi prikazani ispod izloga sadržaja, redoslijedom kako su ovdje poredani. Red koji nema šta prikazati ne prikazuje se posjetiocima, a isključivanje izloga sadržaja sakriva i ove redove.",
-      "add": "Dodaj red",
-      "edit": "Uredi red",
-      "empty": "Još nema redova",
-      "content": "Sadržaj reda",
-      "selection": "Kako se red popunjava",
+      "content": "Sadržaj odjeljka",
+      "selection": "Kako se odjeljak puni",
       "selections": {
         "Manual": "Ručno odabrano",
         "Latest": "Najnoviji sadržaj, automatski",
-        "Popular": "Najgledaniji sadržaj, automatski"
+        "Popular": "Najgledaniji sadržaj, automatski",
+        "Trending": "U trendu: najgledanije posljednjih dana",
+        "Featured": "Istaknuti sadržaj",
+        "LiveNow": "Prijenosi uživo koji su u toku",
+        "UpcomingLive": "Predstojeći prijenosi uživo",
+        "LiveReplays": "Reprize prijenosa uživo",
+        "Podcasts": "Podcasti",
+        "PodcastEpisodes": "Najnovije epizode podcasta",
+        "Favorites": "Lično: omiljeno člana",
+        "FollowedChannels": "Lično: novo s kanala koje član prati",
+        "WatchLater": "Lično: članova lista „Gledaj kasnije“",
+        "ContinueWatching": "Nastavi gledati (za svakog člana posebno)",
+        "Series": "Serije i emisije",
+        "Recommended": "Preporučeno za člana",
+        "FromCountry": "Iz zemlje posjetioca"
       },
       "contentType": "Vrsta sadržaja",
       "allTypes": "Sve vrste",
       "allStations": "Svi kanali",
       "itemCount": "Broj stavki",
-      "itemCountHint": "Od 1 do 50. Ručno odabran red prikazuje najviše ovoliko svojih stavki.",
-      "items": "Stavke reda",
+      "itemCountHint": "Od 1 do 50. Ručno odabran odjeljak prikazuje najviše ovoliko svojih stavki.",
+      "items": "Stavke odjeljka",
       "itemsHint": "Pretražite objavljeni sadržaj i dodajte ono što treba da se pojavi, a zatim poredajte strelicama.",
       "search": "Pretraži objavljeni sadržaj",
       "addShort": "Dodaj",
-      "addItem": "Dodaj „{{title}}“ u red",
+      "addItem": "Dodaj „{{title}}“ u odjeljak",
       "added": "Dodano",
-      "removeItem": "Ukloni „{{title}}“ iz reda",
+      "removeItem": "Ukloni „{{title}}“ iz odjeljka",
       "noItems": "Još nema odabranih stavki",
       "notPublished": "Nije objavljeno: posjetioci to ne vide",
       "shownCount": "Stavke koje se sada prikazuju: {{formatted}}",
-      "emptyNow": "Trenutno nema šta da se prikaže, pa posjetioci ne vide ovaj red.",
-      "activeHint": "Isključen red se ne prikazuje posjetiocima, bez obzira na raspored."
+      "emptyNow": "Trenutno nema šta da se prikaže, pa posjetioci ne vide ovaj odjeljak.",
+      "activeHint": "Isključen odjeljak se ne prikazuje posjetiocima, bez obzira na raspored.",
+      "style": "Stil kartica",
+      "styles": {
+        "Standard": "Standardne kartice",
+        "Cinematic": "Široke filmske slike",
+        "Poster": "Uspravni plakati",
+        "Featured": "Velike istaknute kartice",
+        "Ranked": "Numerisana lista"
+      },
+      "filters": "Suzi listu",
+      "allCategories": "Svaka kategorija",
+      "contentLanguage": "Jezik sadržaja",
+      "allLanguages": "Svaki jezik",
+      "age": "Uzrast publike",
+      "anyAge": "Svi",
+      "children": "Djeca svih uzrasta",
+      "rights": "Prava",
+      "anyRights": "Bilo koja",
+      "minDuration": "Najkraće trajanje, u minutama",
+      "maxDuration": "Najduže trajanje, u minutama",
+      "durationOrder": "Najduže trajanje ne smije biti kraće od najkraćeg.",
+      "periodDays": "Dani koji se računaju",
+      "periodHint": "Pregledi posljednjih dana određuju redoslijed. Od 1 do 90.",
+      "podcastCategory": "Kategorija podcasta i prijenosa",
+      "personalHint": "Ovaj odjeljak se puni iz lista svakog prijavljenog člana i ne prikazuje se posjetiocima.",
+      "sectionTitle": "Odjeljak"
+    },
+    "audience": {
+      "title": "Ko to vidi",
+      "languages": "Jezici interfejsa",
+      "languagesHint": "Ostavite sve neoznačeno da se prikazuje na svim jezicima."
+    },
+    "layout": {
+      "title": "Redoslijed početne stranice",
+      "hint": "Blokovi i odjeljci redoslijedom kojim ih posjetioci vide. Prevucite red ili koristite njegove strelice da ga pomjerite. Odjeljak koji nema šta prikazati sam se izostavlja sa stranice, kao i automatska lista koja ponavlja listu iznad sebe.",
+      "block": "Ugrađeni blok",
+      "drag": "Prevucite da pomjerite „{{name}}“",
+      "addSection": "Dodaj odjeljak",
+      "editSection": "Uredi odjeljak",
+      "addRecommended": "Dodaj preporučene odjeljke",
+      "recommendedHint": "Dodaje odjeljke koje većina posjetilaca očekuje (istaknuto, u trendu, nedavno dodano, uživo, podcasti i lični odjeljci) iznad svega ostalog. Odjeljci koji već postoje se preskaču.",
+      "recommendedAdded": "Dodano odjeljaka: {{formatted}}",
+      "recommendedNone": "Svi preporučeni odjeljci su već na stranici",
+      "settings": "Postavke stranice",
+      "maxSections": "Najveći broj prikazanih odjeljaka",
+      "maxSectionsHint": "Od 1 do 40. Odjeljci nakon ovog broja se izostavljaju; ugrađeni blokovi i lični odjeljci se ne računaju.",
+      "autoFeatured": "Popuni vrh stranice istaknutim sadržajem dok se ne prikazuje nijedan baner",
+      "autoFeaturedHint": "Istaknute stavke koje imaju sliku prikazuju se kao filmski baneri. Isključite da zadržite zadani izgled.",
+      "empty": "Još nema odjeljaka"
+    },
+    "templates": {
+      "title": "Odaberite odjeljak",
+      "hint": "Šablon dolazi sa svojim pravilom, stilom kartica i naslovom na svim jezicima. Sve se može naknadno promijeniti.",
+      "custom": "Počni od praznog odjeljka",
+      "add": "Dodaj",
+      "added": "Na stranici",
+      "recommended": "Preporučeno",
+      "needs": {
+        "category": "Odaberite kategoriju",
+        "station": "Odaberite kanal",
+        "language": "Odaberite jezik",
+        "items": "Stavke birate nakon što ga dodate."
+      },
+      "groups": {
+        "discovery": "Otkrivanje",
+        "library": "Po vrsti sadržaja",
+        "documentary": "Dokumentarni filmovi",
+        "audience": "Publike",
+        "seasonal": "Sezone i posebne prilike",
+        "live": "Uživo",
+        "personal": "Lično",
+        "custom": "Iz vaših vlastitih podataka"
+      }
+    },
+    "pages": {
+      "label": "Stranica",
+      "names": {
+        "home": "Početna stranica",
+        "quran": "Kur’an",
+        "knowledge": "Islamsko znanje",
+        "hajj": "Hadž i umra",
+        "family": "Djeca i porodica",
+        "ramadan": "Ramazan"
+      }
+    },
+    "hub": {
+      "title": "Sekcije stranice",
+      "hint": "Tematska stranica se sastoji od sekcija, kao i početna stranica. Pojavljuje se u meniju čim jedna od njenih sekcija dobije sadržaj.",
+      "ramadanHint": "Stranica Ramazan i njene sekcije prikazuju se samo dok je ramazanska sezona uključena u postavkama. Tokom sezone njene sekcije su i na vrhu početne stranice.",
+      "quranHint": "Stranica Kur’ana navodi i sure kojima su označene objavljene stavke te učače iz imenika.",
+      "open": "Otvorite stranicu",
+      "empty": "Ova stranica još nema sekcija",
+      "emptyHint": "Dodajte sekciju da bi se stranica pojavila na sajtu.",
+      "seasonSettings": "Postavke sezone"
     }
   },
   "academies": {
@@ -419,7 +680,8 @@
     "courseCount": "Broj kurseva",
     "openCourses": "Kursevi akademije",
     "presentation": "Prikaz",
-    "visibleHint": "Skrivena akademija se ne prikazuje na javnoj web-stranici."
+    "visibleHint": "Skrivena akademija se ne prikazuje na javnoj web-stranici.",
+    "countryHint": "Akademija sa zemljom navodi se na stranici te zemlje."
   },
   "courses": {
     "subtitle": "Upravljajte kursevima, njihovim modulima i lekcijama te njihovim objavljivanjem.",
@@ -545,7 +807,9 @@
       "ContentManager": "Menadžer sadržaja",
       "AcademyManager": "Menadžer akademije",
       "Specialist": "Stručnjak",
-      "Member": "Član"
+      "Member": "Član",
+      "Representative": "Predstavnik",
+      "Reviewer": "Recenzent"
     },
     "groups": {
       "Dashboard": "Informativna ploča",
@@ -563,7 +827,12 @@
       "Media": "Medijska biblioteka",
       "Podcasts": "Podcasti",
       "Live": "Prijenosi uživo",
-      "Assistant": "Asistent"
+      "Assistant": "Asistent",
+      "Feedback": "Povratne informacije",
+      "Countries": "Države",
+      "People": "Učenjaci i voditelji",
+      "Representatives": "Predstavnici",
+      "Notifications": "Obavijesti"
     },
     "permissionNames": {
       "dashboard_view": "Pregled pokazatelja informativne ploče",
@@ -602,7 +871,19 @@
       "live_broadcast": "Izlazak u eter i završavanje prijenosa iz studija",
       "live_moderate": "Moderiranje komentara uživo: brisanje, prikvačivanje, ograničavanje osoba te uključivanje ili isključivanje komentara",
       "assistant_view": "Pregled postavki, izvora i korištenja asistenta",
-      "assistant_manage": "Upravljanje asistentom: postavke, odobreni izvori i indeksiranje"
+      "assistant_manage": "Upravljanje asistentom: postavke, odobreni izvori i indeksiranje",
+      "feedback_view": "Čitanje povratnih informacija koje šalju posjetioci",
+      "feedback_manage": "Označavanje povratnih informacija kao pregledanih, arhiviranje i brisanje",
+      "countries_view": "Pregled svih zemalja, uključujući skrivene",
+      "countries_manage": "Uređivanje stranica zemalja: nazivi, naslovna slika, uvod, obavijest i vidljivost",
+      "people_view": "Pregled učenjaka i voditelja u svakom statusu",
+      "people_manage": "Dodavanje, uređivanje, objavljivanje i brisanje profila učenjaka i voditelja",
+      "people_verify": "Označavanje učenjaka ili voditelja kao verifikovanog",
+      "representatives_view": "Čitanje prijava i profila predstavnika",
+      "representatives_manage": "Odlučivanje o prijavama, uređivanje profila predstavnika, dodjela zemalja i suspenzija",
+      "representatives_submit": "Slanje sadržaja na pregled, unutar dodijeljenih zemalja",
+      "content_review": "Odobravanje sadržaja prije objavljivanja ili vraćanje na izmjene",
+      "notifications_send": "Slanje objave svim članovima"
     }
   },
   "settings": {
@@ -618,7 +899,10 @@
       "homepage": "Početna stranica",
       "live": "Komentari uživo",
       "prayer": "Namaska vremena",
-      "assistant": "Asistent"
+      "assistant": "Asistent",
+      "player": "Video plejer",
+      "editorial": "Urednički tok rada",
+      "season": "Sezone"
     },
     "labels": {
       "platform_website": "Adresa javne web-stranice",
@@ -654,7 +938,14 @@
       "assistant_enabled": "Asistent odgovara posjetiocima",
       "assistant_instructions": "Dodatne smjernice kojih se asistent pridržava",
       "assistant_dailyLimitMember": "Broj pitanja koja član može postaviti dnevno",
-      "assistant_dailyLimitGuest": "Broj pitanja koja posjetilac može postaviti dnevno (0 zatvara asistenta za posjetioce)"
+      "assistant_dailyLimitGuest": "Broj pitanja koja posjetilac može postaviti dnevno (0 zatvara asistenta za posjetioce)",
+      "homepage_maxSections": "Najveći broj odjeljaka prikazanih na početnoj stranici",
+      "homepage_autoFeaturedHero": "Popuni vrh stranice istaknutim sadržajem dok se ne prikazuje nijedan baner",
+      "player_autoplayNext": "Sam pokreni sljedeću epizodu kada se epizoda završi",
+      "editorial_requireApproval": "Zahtijevaj odobrenje recenzenta prije objavljivanja",
+      "season_ramadan_enabled": "Ramazanska sezona je uključena",
+      "season_ramadan_startsAt": "Ramazanska sezona počinje",
+      "season_ramadan_endsAt": "Ramazanska sezona završava"
     },
     "localized": {
       "title": "Tekstovi na drugim jezicima",
@@ -662,6 +953,13 @@
       "text": "Tekst",
       "add": "Dodaj",
       "allAdded": "Ovaj tekst već postoji na svakom omogućenom jeziku."
+    },
+    "dateError": "Unesite datum.",
+    "maintenance": {
+      "title": "Održavanje",
+      "searchHint": "Indeks pretrage prati svaku izmjenu napravljenu na kontrolnoj ploči. Ponovo ga izgradite samo nakon što su podaci izmijenjeni direktno u bazi podataka.",
+      "rebuild": "Ponovo izgradi indeks pretrage",
+      "rebuilt": "Indeks pretrage je ponovo izgrađen. Unosa: {{formatted}}"
     }
   },
   "languages": {
@@ -714,7 +1012,8 @@
       "publishAt": "Vrijeme objave",
       "scheduleHint": "Epizoda se u to vrijeme sama pojavljuje na stranici.",
       "scheduleFuture": "Odaberite vrijeme u budućnosti"
-    }
+    },
+    "peopleHint": "Voditelji koji imaju profil. Prvi se prikazuje prvi."
   },
   "live": {
     "subtitle": "Prijenosi uživo sa studijske kamere ili iz vanjskog toka: zakazivanje, prikaz na stranici, snimanje i pretvaranje snimaka u epizode.",
@@ -910,5 +1209,447 @@
     "outputTokens": "Primljeni tokeni",
     "noUsage": "Nema pitanja u ovom periodu",
     "usageHint": "Ovdje se čuvaju samo brojevi. Ono što ljudi pitaju vidljivo je samo njima."
+  },
+  "announcement": {
+    "subtitle": "Red koji se prikazuje iznad glavnog menija stranice, na svim jezicima.",
+    "text": "Tekst obavještenja",
+    "textTitle": "Tekst",
+    "appearance": "Šta traka prikazuje",
+    "showBadge": "Prikaži oznaku „Beta“",
+    "showFeedback": "Prikaži dugme za povratne informacije",
+    "dismissible": "Posjetioci mogu zatvoriti obavještenje",
+    "dismissibleHint": "Posjetilac koji ga je zatvorio neće ga ponovo vidjeti dok to ne zatražite ispod.",
+    "active": "Prikaži obavještenje",
+    "activeHint": "Isključeno obavještenje se ne prikazuje, bez obzira na raspored.",
+    "showAgain": "Ponovo prikaži posjetiocima koji su ga zatvorili",
+    "showAgainHint": "Označite ovo kada se tekst promijenio i svi ga trebaju pročitati.",
+    "preview": "Kako izgleda",
+    "state": "Stanje",
+    "textHint": "Jedna kratka rečenica se najbolje čita. Tekst duži od dva reda se skraćuje i prikazuje u cijelosti kada se pritisne."
+  },
+  "feedback": {
+    "subtitle": "Ono što su posjetioci i članovi napisali putem dugmeta za povratne informacije.",
+    "message": "Poruka",
+    "from": "Od",
+    "visitor": "Posjetilac",
+    "page": "Stranica",
+    "received": "Primljeno",
+    "statuses": {
+      "New": "Nova",
+      "Reviewed": "Pregledano",
+      "Archived": "Arhivirano"
+    },
+    "markReviewed": "Označi kao pregledano",
+    "markNew": "Označi kao novo",
+    "archive": "Arhiviraj",
+    "search": "Pretražite poruke i adrese",
+    "empty": "Još nema povratnih informacija",
+    "counts": "Novo: {{new}} · Pregledano: {{reviewed}} · Arhivirano: {{archived}}"
+  },
+  "series": {
+    "subtitle": "Serije, dokumentarci u dijelovima i emisije: njihove sezone i epizode svake od njih.",
+    "add": "Dodaj seriju",
+    "addSubtitle": "Prvo opišite seriju. Nakon spremanja dodajete njene sezone i epizode.",
+    "edit": "Uredi seriju",
+    "backToList": "Nazad na serije",
+    "backToSeries": "Nazad na serije",
+    "empty": "Još nema serija",
+    "emptyHint": "Dodajte prvu seriju, pa njene epizode rasporedite u sezone.",
+    "deleteBody": "Izbrisati seriju „{{name}}“? Njene epizode ostaju u biblioteci sadržaja, bez serije.",
+    "draftNotice": "Nova serija se sprema kao nacrt. Posjetioci je vide nakon objave.",
+    "kind": "Vrsta",
+    "types": {
+      "Series": "Serije",
+      "Documentary": "Dokumentarna serija",
+      "Program": "Emisija"
+    },
+    "releaseYear": "Godina izlaska",
+    "yearRange": "Unesite godinu između {{from}} i {{to}}.",
+    "sections": {
+      "basics": "Serija",
+      "pictures": "Slike i najava",
+      "presentation": "Predstavljanje"
+    },
+    "poster": "Uspravni poster",
+    "posterHint": "Prikazuje se na karticama i pored naslova. Najbolje odgovara omjer dva dijela širine prema tri dijela visine.",
+    "backdrop": "Široka pozadinska slika",
+    "backdropHint": "Ispunjava vrh stranice serije. Najbolje odgovara široka slika bez teksta.",
+    "trailer": "Najava",
+    "trailerHint": "Link do kratkog videa koji predstavlja seriju: YouTube, Vimeo, strim ili datoteka.",
+    "featuredHint": "Istaknute serije dolaze prve u odjeljcima početne stranice koji prikazuju serije.",
+    "seasons": {
+      "heading": "Sezone",
+      "hint": "Epizode su stavke biblioteke sadržaja. Ovdje dobijaju svoju sezonu i redoslijed; epizoda se objavljuje na vlastitoj stranici.",
+      "none": "Ova serija još nema sezonu. Dodajte jednu da joj date epizode.",
+      "add": "Dodaj sezonu",
+      "edit": "Uredi sezonu",
+      "editNamed": "Uredi sezonu {{number}}",
+      "removeNamed": "Izbriši sezonu {{number}}",
+      "removeBody": "Izbrisati sezonu {{number}}? Može se izbrisati samo sezona bez epizoda.",
+      "name": "Sezona {{number}}",
+      "number": "Broj sezone",
+      "numberInvalid": "Unesite cijeli broj između 1 i {{max}}.",
+      "numberTaken": "Serija već ima sezonu s ovim brojem.",
+      "title": "Naziv sezone",
+      "titleHint": "Neobavezno, na primjer „Mekanski period“."
+    },
+    "episodes": {
+      "heading": "Epizode",
+      "count": "Epizode: {{formatted}}",
+      "publishedOf": "Objavljeno {{published}} od {{total}}",
+      "empty": "Ova sezona još nema epizoda.",
+      "addExisting": "Dodaj iz biblioteke sadržaja",
+      "addNew": "Kreiraj novu epizodu",
+      "pickTitle": "Dodaj epizodu iz biblioteke sadržaja",
+      "addThis": "Dodaj kao epizodu",
+      "alreadyHere": "Već je epizoda ove serije",
+      "inOther": "Epizoda druge serije:",
+      "moveUp": "Pomjeri „{{name}}“ jedno mjesto naprijed",
+      "moveDown": "Pomjeri „{{name}}“ jedno mjesto nazad",
+      "moveTo": "Sezona za „{{name}}“",
+      "remove": "Izvadi „{{name}}“ iz serije",
+      "videoProcessing": "Video se konvertuje",
+      "newNotice": "Nakon spremanja ova stavka postaje posljednja epizoda sezone {{number}} serije",
+      "pickDone": "Operacija je uspješno izvršena"
+    }
+  },
+  "countries": {
+    "subtitle": "Svaka država ima stranicu na sajtu. Odaberite koje se prikazuju i ističu, te napišite šta stoji na njihovim stranicama.",
+    "add": "Dodaj teritoriju",
+    "edit": "Uredi državu",
+    "searchLabel": "Pretraga po nazivu ili kodu",
+    "continent": "Kontinent",
+    "usage": "Koristi je",
+    "unused": "Još ništa",
+    "counts": {
+      "content": "Stavke: {{formatted}}",
+      "channels": "Kanali: {{formatted}}",
+      "people": "Profili: {{formatted}}",
+      "representatives": "Predstavnici: {{formatted}}"
+    },
+    "featuredOnly": "Samo istaknute",
+    "feature": "Istakni",
+    "unfeature": "Prestani isticati",
+    "openPage": "Otvori stranicu države",
+    "code": "Kod države",
+    "codeHint": "Dva latinična slova, kao u ISO 3166-1. Kasnije se ne može mijenjati.",
+    "codeFixed": "Kod se ne može mijenjati: sadržaji i profili se pozivaju na njega.",
+    "slugHint": "Kraj adrese stranice. Ako ostane prazno, pravi se od engleskog naziva.",
+    "intro": "Uvod",
+    "announcement": "Obavještenje",
+    "introAr": "Uvod na arapskom",
+    "announcementAr": "Obavijest na arapskom",
+    "announcementHint": "Kratka obavijest koja se prikazuje na vrhu stranice države. Ostavite prazno kada nema šta da se najavi.",
+    "translationsHint": "Naziv, uvod i obavijest na drugim jezicima. Engleski naziv je obavezan. Jezik bez vlastitog naziva prikazuje naziv koji preglednik posjetioca zna za tu državu.",
+    "englishNameRequired": "Unesite engleski naziv države na kartici za engleski.",
+    "visibleHint": "Skrivena država nema stranicu i ne nudi se ni u jednoj listi.",
+    "featuredHint": "Istaknute države dolaze prve i prikazuju se sa svojom naslovnom slikom.",
+    "orderHint": "Među istaknutim državama manji brojevi dolaze prvi.",
+    "inUseNotice": "Sadržaji, kanali, profili ili predstavnici se pozivaju na ovu državu, pa se ona može sakriti, ali ne i izbrisati.",
+    "sections": {
+      "identity": "Identitet",
+      "page": "Stranica",
+      "publishing": "Prikaz"
+    }
+  },
+  "people": {
+    "subtitle": "Učenjaci, učači, predavači, voditelji i gosti navedeni uz sadržaje. Samo uprava odlučuje ko nosi oznaku verifikacije.",
+    "add": "Dodaj profil",
+    "edit": "Uredi profil",
+    "searchLabel": "Pretraga po imenu ili specijalnosti",
+    "kind": "Vrsta",
+    "published": "Objavljeno",
+    "unpublished": "Nije objavljeno",
+    "publishedHint": "Profil koji nije objavljen čuva se na kontrolnoj ploči i ne prikazuje se na sajtu.",
+    "featuredHint": "Istaknuti profili dolaze prvi u imeniku.",
+    "verification": "Verifikacija",
+    "notVerified": "Nije verifikovano",
+    "verify": "Verifikuj",
+    "unverify": "Ukloni verifikaciju",
+    "verifyConfirm": "Označiti „{{name}}“ kao verifikovan profil? Oznaka posjetiocima govori da je uprava potvrdila o kome se radi.",
+    "unverifyConfirm": "Ukloniti oznaku verifikacije s profila „{{name}}“?",
+    "verifyHint": "Verifikacija je zasebna odluka: spremanje profila ga nikada ne verifikuje. Koristite radnju oznake u redu.",
+    "verifyRestricted": "Samo administratori koji imaju dozvolu za verifikaciju mogu dodijeliti ili ukloniti oznaku verifikacije.",
+    "verificationNotice": "Oznaka verifikacije se ne postavlja ovdje. Ovlašteni administrator je dodjeljuje iz liste.",
+    "openProfile": "Otvori javni profil",
+    "contentCount": "Stavke",
+    "followerCount": "Pratioci",
+    "bioAr": "Biografija na arapskom",
+    "languages": "Jezici koje govori",
+    "photo": "Fotografija",
+    "slugHint": "Kraj adrese profila. Ako ostane prazno, pravi se od imena.",
+    "sections": {
+      "identity": "Profil",
+      "publishing": "Prikaz"
+    },
+    "picker": {
+      "search": "Upišite ime da dodate profil",
+      "full": "Ne može se navesti više od {{max}} profila",
+      "failed": "Pretraga nije uspjela. Pokušajte ponovo.",
+      "none": "Nijedan profil ne odgovara. Prvo ga dodajte u „Učenjaci i voditelji“.",
+      "results": "Odgovarajući profili",
+      "legend": "Učenjaci i voditelji",
+      "hint": "Osobe koje se pojavljuju u ovoj stavci. Prva se prikazuje prva."
+    }
+  },
+  "representatives": {
+    "subtitle": "Prijave za predstavljanje platforme Fadaa Iqraa i sami predstavnici. Predstavnik piše samo za svoje države; objavljivanje ostaje na upravi.",
+    "tabs": {
+      "applications": "Prijave",
+      "representatives": "Predstavnici"
+    },
+    "reviewQueue": "Prilozi koji čekaju pregled",
+    "appoint": "Imenuj predstavnika",
+    "edit": "Uredi predstavnika",
+    "applicant": "Podnosilac prijave",
+    "representative": "Predstavnik",
+    "submittedOn": "Datum slanja",
+    "searchApplications": "Pretraga po imenu, e-mailu ili gradu",
+    "searchRepresentatives": "Pretraga po imenu, e-mailu ili ulozi",
+    "noApplications": "Još nema prijava",
+    "noRepresentatives": "Još nema predstavnika",
+    "reviewApplication": "Pregledajte prijavu",
+    "applicationStatus": {
+      "Pending": "Čeka",
+      "UnderReview": "U razmatranju",
+      "Approved": "Odobreno",
+      "Rejected": "Odbijeno",
+      "Suspended": "Obustavljeno"
+    },
+    "status": {
+      "Active": "Aktivno",
+      "Suspended": "Obustavljeno"
+    },
+    "submissions": "Prilozi",
+    "pendingCount": "Na pregledu: {{formatted}}",
+    "publishedCount": "Objavljeno: {{formatted}}",
+    "alsoCovers": "Pokriva i",
+    "countryCount": "Države: {{formatted}}",
+    "openProfile": "Otvori javni profil",
+    "openSubmissions": "Otvorite ono što je ovaj predstavnik poslao",
+    "suspend": "Suspenduj",
+    "reinstate": "Vrati na dužnost",
+    "remove": "Ukloni predstavnika",
+    "suspendConfirm": "Suspendovati „{{name}}“? Javni profil se sakriva i račun više ne može slati sadržaj dok se ne vrati na dužnost.",
+    "reinstateConfirm": "Vratiti „{{name}}“ na dužnost? Javni profil se ponovo prikazuje i račun može slati sadržaj.",
+    "removeConfirm": "Ukloniti „{{name}}“ iz predstavnika? Račun zadržava članstvo, a ono što je već objavljeno ostaje objavljeno.",
+    "application": {
+      "title": "Prijava: {{name}}",
+      "submittedAt": "Poslano {{date}}",
+      "privacy": "Ovi podaci su privatni. Ništa od njih se ne prikazuje na javnoj stranici; javni profil se piše zasebno nakon odobrenja.",
+      "account": "Račun",
+      "accountEmail": "E-pošta računa",
+      "contactEmail": "E-mail za kontakt",
+      "motivation": "Zašto želi predstavljati Fadaa Iqraa",
+      "background": "Profesionalno iskustvo",
+      "experience": "Relevantno iskustvo",
+      "contribution": "Predloženi doprinos",
+      "documents": "Prateći dokumenti",
+      "reviewNote": "Napomena recenzenta",
+      "reviewedAt": "Odlučeno dana",
+      "startReview": "Započni pregled",
+      "approve": "Odobri…",
+      "reject": "Odbij…",
+      "approveTitle": "Odobrite prijavu",
+      "approveHint": "Odobrenjem se kreira profil predstavnika i račun dobija ograničenu ulogu predstavnika: može slati sadržaj za zemlje navedene ispod i ništa drugo na kontrolnoj ploči.",
+      "rejectTitle": "Odbijte prijavu",
+      "note": "Interna napomena",
+      "noteHint": "Čuva se uz prijavu za upravu. Podnosilac prijave je ne vidi.",
+      "confirmApprove": "Odobri i imenuj",
+      "confirmReject": "Odbijte prijavu"
+    },
+    "sections": {
+      "account": "Račun",
+      "profile": "Javni profil",
+      "publishing": "Kontakt i prikaz"
+    },
+    "form": {
+      "userEmail": "E-pošta računa člana",
+      "userEmailHint": "Član već mora imati račun na platformi.",
+      "roleNotice": "Račun dobija ograničenu ulogu predstavnika. Ne dobija administratorske dozvole.",
+      "displayName": "Javno ime",
+      "roleTitle": "Uloga ili titula",
+      "roleTitleHint": "Na primjer: Predstavnik Fadaa Iqraa u Indoneziji.",
+      "homeCountry": "Matična zemlja",
+      "countries": "Pokrivene zemlje",
+      "countriesHint": "Predstavnik može slati sadržaj samo za ove zemlje. Matična zemlja je uvijek uključena.",
+      "addCountry": "Dodajte zemlju…",
+      "slugHint": "Kraj adrese profila. Ako ostane prazno, pravi se od javnog imena.",
+      "bio": "Biografija",
+      "expertise": "Oblasti stručnosti",
+      "responsibilities": "Odgovornosti",
+      "languages": "Jezici koje govori",
+      "photo": "Fotografija",
+      "publicContact": "Javni kontakt",
+      "publicContactHint": "Adresa e-pošte ili link namijenjen javnosti. Nikada privatni podaci iz prijave.",
+      "showContact": "Prikaži kontakt na javnom profilu",
+      "showContactHint": "Samo uz saglasnost predstavnika.",
+      "contactHidden": "Kontakt se čuva za upravu i ne prikazuje se na javnom profilu.",
+      "verifiedHint": "Prikazuje oznaku verifikacije pored imena predstavnika."
+    }
+  },
+  "notifications": {
+    "title": "Obavijesti",
+    "subtitle": "Pošaljite objavu svim članovima i provjerite da li se obavještenja isporučuju.",
+    "delivery": "Isporuka",
+    "workerOffWarning": "Pozadinska obrada je isključena u ovoj instalaciji, pa se obavještenja stavljaju u red, ali se ne isporučuju. Uključite serversku postavku Jobs:Enabled.",
+    "worker": "Pozadinska obrada",
+    "workerOn": "Radi",
+    "workerOff": "Isključeno",
+    "email": "E-pošta",
+    "emailOn": "Podešen",
+    "emailOff": "Nije podešeno: obavještenja ostaju unutar stranice",
+    "sentLastDay": "Obavještenja u posljednja 24 sata",
+    "waiting": "Isporuke na čekanju",
+    "failed": "Neuspjele isporuke",
+    "announce": "Pošaljite objavu",
+    "announceHint": "Objava stiže u centar za obavještenja svakog aktivnog člana koji nije isključio objave. Nakon slanja ne može se povući.",
+    "announcementTitle": "Naslov",
+    "announcementBody": "Tekst",
+    "announcementLink": "Link",
+    "announcementLinkHint": "Neobavezno. Stranica ovog sajta koja počinje kosom crtom, na primjer /live.",
+    "linkInvalid": "Unesite stranicu ovog sajta koja počinje kosom crtom.",
+    "send": "Pošalji svim članovima",
+    "queued": "Objava je na putu. Članovi koji će je primiti: {{formatted}}",
+    "history": "Posljednje objave",
+    "historyEmpty": "Još nije poslana nijedna objava",
+    "sentAt": "Poslano",
+    "recipients": "Primaoci",
+    "jobStatus": {
+      "Queued": "Čeka",
+      "Running": "Isporučuje se",
+      "Succeeded": "Isporučeno",
+      "Failed": "Neuspjelo"
+    }
+  },
+  "editorial": {
+    "subtitle": "Šta čeka na pregled, šta je odobreno i tek treba objaviti, i šta je istaknuto.",
+    "summary": "Urednički pregled stanja",
+    "counts": {
+      "inReview": "Čeka na pregled",
+      "approved": "Odobreno, još nije objavljeno",
+      "scheduled": "Zakazano",
+      "drafts": "Nacrti",
+      "featured": "Istaknuto"
+    },
+    "approvalOn": "Prije objavljivanja stavke potrebno je odobrenje recenzenta.",
+    "approvalOff": "Prije objavljivanja stavke nije potrebno odobrenje recenzenta.",
+    "changeSetting": "Promijenite ovu postavku",
+    "queue": "Čeka na pregled",
+    "queueEmpty": "Ništa ne čeka na pregled",
+    "approvedQueue": "Odobreno i čeka objavljivanje",
+    "approvedEmpty": "Ništa odobreno ne čeka objavljivanje"
+  },
+  "analytics": {
+    "subtitle": "Brojke izračunate iz onoga što je pohranjeno na platformi, za period koji odaberete.",
+    "period": {
+      "label": "Period",
+      "week": "Posljednjih 7 dana",
+      "month": "Posljednjih 30 dana",
+      "quarter": "Posljednjih 90 dana",
+      "year": "Posljednjih 365 dana",
+      "custom": "Odaberite dane",
+      "from": "Od",
+      "to": "Do",
+      "apply": "Prikaži",
+      "reversed": "Period završava prije nego što počinje.",
+      "tooLong": "Period obuhvata najviše 366 dana.",
+      "shown": "Od {{from}} do {{to}}"
+    },
+    "members": {
+      "title": "Članovi",
+      "active": "Aktivni u periodu",
+      "new": "Pridružili se u periodu"
+    },
+    "views": {
+      "title": "Pregledi u periodu",
+      "allTime": "Svi ikada izbrojani pregledi"
+    },
+    "watch": {
+      "title": "Vrijeme gledanja u periodu",
+      "hint": "Broji vlastiti videoplejer platforme. Audio, videozapisi ugrađeni s drugih sajtova, podcasti i prijenosi uživo nisu uključeni."
+    },
+    "library": {
+      "title": "Objavljeni videozapisi",
+      "documentaries": "Dokumentarni filmovi",
+      "series": "Serije",
+      "channels": "Kanali",
+      "podcasts": "Podcasti"
+    },
+    "live": {
+      "title": "Trenutno gledaju uživo",
+      "onAir": "Prijenosi u eteru"
+    },
+    "charts": {
+      "views": "Pregledi po danu",
+      "registrations": "Novi članovi po danu",
+      "summary": "Ukupno {{total}}. Najviši dan: {{peak}}, {{day}}.",
+      "none": "U ovom periodu ništa nije izbrojano.",
+      "table": "Prikaži brojke kao tabelu",
+      "day": "Dan",
+      "count": "Broj"
+    },
+    "top": {
+      "content": "Najgledanije u periodu",
+      "contentEmpty": "U ovom periodu ništa nije gledano.",
+      "channels": "Najpraćeniji kanali",
+      "channelsEmpty": "Nijedan kanal još nema pratilaca ni pregleda."
+    },
+    "columns": {
+      "views": "Pregledi",
+      "watchTime": "Vrijeme gledanja",
+      "followers": "Pratioci",
+      "items": "Objavljene stavke",
+      "members": "Članovi",
+      "country": "Država",
+      "language": "Jezik"
+    },
+    "countries": {
+      "title": "Najaktivnije zemlje",
+      "hint": "Prema zemlji o kojoj stavka govori i zemlji koju su članovi odabrali u svom profilu.",
+      "empty": "Nijedna stavka ni član još nisu vezani za neku zemlju."
+    },
+    "languages": {
+      "title": "Jezici",
+      "hint": "Prema jeziku stavki i jeziku koji su članovi odabrali.",
+      "empty": "Još ništa nije objavljeno."
+    },
+    "media": {
+      "title": "Otpremanja i obrada",
+      "ready": "Spremni videozapisi",
+      "processing": "U obradi",
+      "failed": "Obrada nije uspjela",
+      "openUploads": "Otpremanja u toku",
+      "waitingJobs": "Zadaci na čekanju",
+      "failedJobs": "Neuspjeli zadaci",
+      "empty": "Još nije otpremljen nijedan videozapis."
+    },
+    "applications": {
+      "title": "Prijave za predstavnike",
+      "new": "Zaprimljeno u periodu",
+      "empty": "Još nije zaprimljena nijedna prijava."
+    }
+  },
+  "errorCodes": {
+    "episode_in_other_series": "Ova stavka već pripada drugoj seriji. Prvo je uklonite odande.",
+    "first_part_required": "Prvi dio datoteke mora stići prije ostalih. Pokrenite otpremanje ponovo.",
+    "live_camera_status": "Prijenos kamerom pokreće se i zaustavlja iz studija.",
+    "live_external_source": "Prijenos prikazuje vanjski strim. Prvo prebacite njegov izvor na kameru.",
+    "live_no_recording": "Prijenos nema završen snimak.",
+    "live_not_on_air": "Prijenos nije u eteru.",
+    "live_restart_required": "Server više ne čuva ovu sesiju. Pokrenite strim ponovo.",
+    "live_session_replaced": "Prijenos se nastavlja iz drugog prozora ili s drugog uređaja.",
+    "live_source_on_air": "Prijenos je u eteru. Koristite prekidač izvora da promijenite njegov izvor.",
+    "media_not_replaceable": "Audio i video datoteke ne mogu se zamijeniti. Otpremite novu datoteku i odaberite nju.",
+    "media_not_video": "Samo se videozapis može pripremiti za strimovanje.",
+    "processing_disabled": "Konverzija videa je isključena na ovom serveru.",
+    "processing_running": "Videozapis se već priprema.",
+    "season_not_empty": "Sezona još ima epizoda. Prvo ih premjestite ili uklonite.",
+    "too_many_tracks": "Videozapis je dostigao broj datoteka titlova koje može imati.",
+    "too_many_uploads": "Otvoreno je previše otpremanja. Prvo završite ili otkažite jedno od njih.",
+    "track_exists": "Videozapis već ima ovu vrstu teksta na ovom jeziku. Prvo ga uklonite.",
+    "upload_busy": "Datoteka se sastavlja. Pokušajte ponovo za trenutak.",
+    "upload_closed": "Otpremanje više nije otvoreno. Pokrenite ga ponovo.",
+    "upload_not_assembled": "Datoteka se nije mogla sastaviti. Pokušajte ponovo završiti otpremanje."
   }
 }

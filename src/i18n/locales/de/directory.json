@@ -1,0 +1,207 @@
+{
+  "countries": {
+    "title": "Fadaa Iqraa in jedem Land",
+    "subtitle": "Jedes Land hat seine eigene Seite: seine Inhalte, Gelehrten, Sender und Vertreter.",
+    "searchLabel": "Nach einem Land suchen",
+    "continentLabel": "Kontinent",
+    "allContinents": "Alle Kontinente",
+    "sortLabel": "Reihenfolge",
+    "sort": {
+      "Featured": "Hervorgehobene zuerst",
+      "Name": "Nach Name",
+      "Content": "Die meisten Inhalte"
+    },
+    "withContentOnly": "Nur Länder mit Inhalten",
+    "featuredTitle": "Hervorgehobene Länder",
+    "allTitle": "Alle Länder",
+    "count": "Länder: {{formatted}}",
+    "empty": "Kein Land passt",
+    "card": {
+      "content": "Beiträge: {{formatted}}",
+      "channels": "Sender: {{formatted}}",
+      "people": "Gelehrte: {{formatted}}",
+      "representatives": "Vertreter: {{formatted}}"
+    },
+    "mine": {
+      "label": "Ihr Land",
+      "open": "Seine Seite öffnen",
+      "forget": "Meine Auswahl vergessen",
+      "choose": "Wählen Sie Ihr Land",
+      "chooseHint": "Ihre Auswahl bringt Ihnen die Inhalte Ihres Landes näher. Sie wird auf diesem Gerät gespeichert und, wenn Sie angemeldet sind, in Ihrem Konto.",
+      "suggest": "Sind Sie in diesem Land: {{country}}?",
+      "suggestHint": "Vorgeschlagen anhand der Spracheinstellungen Ihres Browsers. Es wird nichts gesendet, und Ihr Standort wird nicht abgefragt.",
+      "accept": "Ja, als mein Land festlegen",
+      "decline": "Nicht jetzt"
+    }
+  },
+  "country": {
+    "title": "Fadaa Iqraa {{country}}",
+    "description": "Inhalte, Gelehrte, Sender und Vertreter von Fadaa Iqraa – {{country}}.",
+    "makeMine": "Als mein Land festlegen",
+    "isMine": "Ihr Land",
+    "announcement": "Ankündigung",
+    "about": "Über das Land",
+    "languages": "Sprachen seiner Inhalte",
+    "stats": {
+      "content": "Veröffentlichte Beiträge",
+      "channels": "Kanäle",
+      "people": "Gelehrte und Moderatoren",
+      "representatives": "Vertreter"
+    },
+    "statsTitle": "Das Land in Zahlen",
+    "sections": {
+      "representatives": "Vertreter – {{country}}",
+      "channels": "Kanäle",
+      "live": "Liveübertragungen",
+      "content": "Inhalte – {{country}}",
+      "series": "Serien und Dokumentationen",
+      "podcasts": "Podcasts",
+      "people": "Gelehrte und Moderatoren",
+      "academies": "Einrichtungen und Akademien"
+    },
+    "emptyTitle": "Für dieses Land wurde noch nichts veröffentlicht: {{country}}",
+    "emptyBody": "Fadaa Iqraa sucht Vertreter in jedem Land. Sie können hier der erste sein.",
+    "becomeRepresentative": "Vertreter werden"
+  },
+  "people": {
+    "title": "Gelehrte und Moderatoren",
+    "subtitle": "Gelehrte, Rezitatoren, Lehrer, Moderatoren und Gäste, die bei Fadaa Iqraa auftreten.",
+    "searchLabel": "Nach Name oder Fachgebiet suchen",
+    "kindLabel": "Art",
+    "allKinds": "Alle",
+    "allCountries": "Alle Länder",
+    "languageLabel": "Spricht",
+    "allLanguages": "Beliebige Sprache",
+    "verifiedOnly": "Nur verifizierte Profile",
+    "sortLabel": "Reihenfolge",
+    "sort": {
+      "Featured": "Hervorgehobene zuerst",
+      "Name": "Nach Name",
+      "Latest": "Neueste",
+      "Followers": "Meiste Follower"
+    },
+    "empty": "Noch keine Profile",
+    "emptyHint": "Profile erscheinen hier, sobald die Redaktion sie hinzufügt.",
+    "card": {
+      "content": "Beiträge: {{formatted}}"
+    },
+    "verifiedHint": "Von der Verwaltung von Fadaa Iqraa verifiziert",
+    "about": "Biografie",
+    "noBio": "Es wurde noch keine Biografie hinzugefügt.",
+    "speaks": "Sprachen",
+    "channels": "Tritt auf in",
+    "work": "Vorträge und Inhalte",
+    "series": "Serien",
+    "podcasts": "Podcasts",
+    "stats": {
+      "content": "Beiträge",
+      "series": "Serien",
+      "podcasts": "Podcasts"
+    },
+    "statsTitle": "Das Profil in Zahlen",
+    "followed": {
+      "title": "Gelehrte, denen ich folge",
+      "subtitle": "Die Profile, denen Sie folgen, die neuesten zuerst.",
+      "empty": "Sie folgen noch niemandem",
+      "emptyHint": "Öffnen Sie das Verzeichnis und folgen Sie den Gelehrten, deren Arbeit Sie verfolgen möchten.",
+      "browse": "Verzeichnis öffnen"
+    }
+  },
+  "representatives": {
+    "title": "Weltweite Vertreter von Fadaa Iqraa",
+    "subtitle": "Die Menschen, die Fadaa Iqraa in ihren Ländern vertreten und seine Botschaft ihren Gemeinschaften näherbringen.",
+    "searchLabel": "Nach Name, Stadt oder Funktion suchen",
+    "empty": "Noch keine Vertreter",
+    "emptyHint": "Vertreter erscheinen hier, sobald die Verwaltung sie ernennt.",
+    "applyCta": "Als Vertreter bewerben",
+    "applyTeaser": "Möchten Sie Fadaa Iqraa in Ihrem Land vertreten?",
+    "profile": {
+      "about": "Über das Land",
+      "expertise": "Fachgebiete",
+      "responsibilities": "Aufgaben",
+      "contact": "Kontakt",
+      "countries": "Länder",
+      "languages": "Sprachen",
+      "channels": "Kanäle",
+      "content": "Veröffentlichte Inhalte",
+      "noBio": "Es wurde noch keine Biografie hinzugefügt."
+    },
+    "apply": {
+      "title": "Bewerbung als Vertreter von Fadaa Iqraa",
+      "subtitle": "Erzählen Sie uns von sich. Die Verwaltung liest jede Bewerbung und beantwortet sie.",
+      "privacy": "Was Sie hier schreiben, liest nur die Verwaltung. Nichts davon erscheint auf einer öffentlichen Seite.",
+      "email": "Kontakt-E-Mail",
+      "languages": "Sprachen, die Sie sprechen",
+      "background": "Beruflicher Hintergrund",
+      "experience": "Einschlägige Erfahrung",
+      "motivation": "Warum möchten Sie Fadaa Iqraa vertreten?",
+      "contribution": "Was möchten Sie beitragen?",
+      "documents": "Link zu Nachweisen",
+      "documentsHint": "Optional: ein Link zu einem Lebenslauf oder einem Ordner mit Unterlagen.",
+      "send": "Bewerbung absenden",
+      "sent": "Ihre Bewerbung wurde gesendet",
+      "withdraw": "Bewerbung zurückziehen",
+      "withdrawn": "Ihre Bewerbung wurde zurückgezogen",
+      "withdrawConfirm": "Ihre Bewerbung zurückziehen? Sie können sich später erneut bewerben.",
+      "statusTitle": "Ihre Bewerbung",
+      "submittedAt": "Gesendet am {{date}}",
+      "status": {
+        "Pending": "Wartet auf Prüfung",
+        "UnderReview": "Wird geprüft",
+        "Approved": "Angenommen",
+        "Rejected": "Nicht angenommen",
+        "Suspended": "Ausgesetzt"
+      },
+      "statusBody": {
+        "Pending": "Die Verwaltung hat Ihre Bewerbung erhalten und wird sie lesen.",
+        "UnderReview": "Die Verwaltung prüft Ihre Bewerbung.",
+        "Approved": "Sie vertreten Fadaa Iqraa. Öffnen Sie Ihren Arbeitsbereich, um für Ihre Länder zu schreiben.",
+        "Rejected": "Diese Bewerbung wurde nicht angenommen. Sie können eine neue senden.",
+        "Suspended": "Ihre Tätigkeit als Vertreter ist ausgesetzt. Wenden Sie sich für Einzelheiten an die Verwaltung."
+      },
+      "openWorkspace": "Meinen Arbeitsbereich öffnen"
+    },
+    "workspace": {
+      "title": "Arbeitsbereich für Vertreter",
+      "subtitle": "Schreiben Sie für die Länder, die Sie vertreten. Die Verwaltung prüft, was Sie senden, und veröffentlicht es.",
+      "countries": "Ihre Länder",
+      "publicProfile": "Mein öffentliches Profil",
+      "new": "Neuer Entwurf",
+      "edit": "Entwurf bearbeiten",
+      "empty": "Sie haben noch nichts geschrieben",
+      "emptyHint": "Beginnen Sie mit einem Entwurf. Er bleibt Ihrer, bis Sie ihn zur Prüfung senden.",
+      "status": {
+        "Draft": "Entwurf",
+        "InReview": "In Prüfung",
+        "Published": "Veröffentlicht",
+        "Archived": "Archiviert",
+        "Approved": "Angenommen"
+      },
+      "counts": {
+        "drafts": "Entwürfe",
+        "inReview": "In Prüfung",
+        "published": "Veröffentlicht"
+      },
+      "submit": "Zur Prüfung senden",
+      "withdraw": "Aus der Prüfung zurücknehmen",
+      "view": "Auf der Website ansehen",
+      "statusChanged": "Der Status wurde aktualisiert",
+      "deleteConfirm": "Den Entwurf „{{name}}“ löschen? Er kann nicht wiederhergestellt werden.",
+      "suspended": "Ihre Tätigkeit als Vertreter ist ausgesetzt, daher kann derzeit nichts geändert werden.",
+      "notRepresentative": "Diese Seite ist für die Vertreter von Fadaa Iqraa bestimmt.",
+      "lockedHint": "Eine Einreichung in Prüfung kann nicht geändert werden. Nehmen Sie sie zuerst zurück.",
+      "listLabel": "Ihre Einreichungen",
+      "form": {
+        "kind": "Art",
+        "channel": "Kanal",
+        "channelHint": "Der Sender, auf dem der Beitrag veröffentlicht wird. Die Verwaltung kann ihn ändern.",
+        "thumbnail": "Bildlink",
+        "media": "Video- oder Audiolink",
+        "mediaHint": "Ein Link zu YouTube, Vimeo oder einer Mediendatei.",
+        "minutes": "Länge in Minuten",
+        "notice": "Ein Entwurf bleibt Ihrer, bis Sie ihn zur Prüfung senden. Die Verwaltung entscheidet, was veröffentlicht wird."
+      },
+      "approvedHint": "Ein Prüfer hat diesen Beitrag genehmigt. Er wartet auf die Veröffentlichung."
+    }
+  }
+}

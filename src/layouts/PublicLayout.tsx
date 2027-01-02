@@ -2,6 +2,7 @@ import { lazy, Suspense } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Outlet, ScrollRestoration } from 'react-router-dom';
 
+import { AnnouncementBar } from '@/modules/announcement/components/AnnouncementBar';
 import { AssistantWidget } from '@/modules/assistant/AssistantWidget';
 import { usePublicSettings } from '@/modules/platform/hooks/usePlatform';
 import { ErrorBoundary } from '@/shared/components/ErrorBoundary';
@@ -19,13 +20,17 @@ export function PublicLayout() {
   const tickerOff = settings.data?.values['prayer.tickerEnabled'] === 'false';
 
   return (
-    <div className="flex min-h-dvh flex-col bg-canvas">
+    // On a phone the bar at the bottom lies over the page, so the page ends that much earlier.
+    <div className="flex min-h-dvh flex-col bg-canvas max-md:pb-[calc(4rem+env(safe-area-inset-bottom))]">
       <a
         href="#main-content"
         className="fixed start-4 top-4 z-[110] -translate-y-24 rounded-full bg-gold px-5 py-2 font-bold text-deep transition-transform focus:translate-y-0"
       >
         {t('a11y.skipToContent')}
       </a>
+      <ErrorBoundary fallback={null}>
+        <AnnouncementBar />
+      </ErrorBoundary>
       <PublicHeader />
       {/* The prayer times bar, right under the menu. Its height is kept free from the first paint, so the page does not jump when it arrives. */}
       {tickerOff ? null : (

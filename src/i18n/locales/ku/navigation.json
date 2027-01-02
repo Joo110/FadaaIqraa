@@ -14,7 +14,21 @@
     "children": "Zarok",
     "events": "Bûyer",
     "search": "Lêgerîn",
-    "podcasts": "Podkast"
+    "podcasts": "Podkast",
+    "discover": "Keşf bike",
+    "documentaries": "Belgefîlm",
+    "knowledge": "Zanistên Îslamî",
+    "channels": "Kanal",
+    "myLibrary": "Pirtûkxaneya min",
+    "more": "Zêdetir",
+    "series": "Rêzefîlm",
+    "countries": "Welat",
+    "scholars": "Alim û pêşkêşvan",
+    "representatives": "Nûner",
+    "world": "Li seranserê cîhanê",
+    "hajj": "Hec û Umre",
+    "family": "Zarok û malbat",
+    "ramadan": "Remezan"
   },
   "account": {
     "login": "Têkeve",
@@ -25,7 +39,15 @@
     "logout": "Derkeve",
     "viewSite": "Malperê bibîne",
     "favorites": "Bijarteyên min",
-    "following": "Tê şopandin"
+    "following": "Tê şopandin",
+    "watchLater": "Paşê temaşe bike",
+    "history": "Dîroka temaşekirinê",
+    "representative": "Qada xebatê ya nûner",
+    "people": "Alimên ku ez dişopînim",
+    "library": "Nêrîna giştî ya pirtûkxaneyê",
+    "playlists": "Lîsteyên min ên lêdanê",
+    "notifications": "Agahdarî",
+    "preferences": "Vebijêrk"
   },
   "footer": {
     "about": "Platformek ku weşana zindî, temaşekirina li gor daxwazê, kanalên dengî, akademî û pirtûkxaneyên dîjîtal tîne cem hev.",
@@ -34,5 +56,93 @@
     "contact": "Bi me re têkilî dayne",
     "follow": "Me bişopîne",
     "rights": "Hemû maf parastî ne"
+  },
+  "menu": {
+    "discover": {
+      "title": "Hemû naverok",
+      "hint": "Li her tiştî li gorî cure, kategorî û ziman bigere"
+    },
+    "watch": {
+      "hint": "Vîdyo û bernameyên dîtbarî"
+    },
+    "listen": {
+      "hint": "Dersên dengî û tilawet"
+    },
+    "events": {
+      "hint": "Konferans, qurs û minasebet"
+    },
+    "children": {
+      "hint": "Naveroka ewle ji bo temaşevanên biçûk"
+    },
+    "sunnah": {
+      "hint": "Kanala Sunneta Pêxember"
+    },
+    "academies": {
+      "hint": "Akademiyên pispor û bernameyên wan"
+    },
+    "learn": {
+      "hint": "Qursên bi dersên ku gav bi gav tên şopandin"
+    },
+    "library": {
+      "hint": "Gotar û pirtûk ji bo xwendinê"
+    },
+    "questions": {
+      "hint": "Bipirse, û pirsên ku bersiv dane wan bixwîne"
+    },
+    "favorites": {
+      "hint": "Her tiştê ku we tomar kiriye"
+    },
+    "watchLater": {
+      "hint": "Tiştên ku we ji bo paşê dane aliyekî"
+    },
+    "following": {
+      "hint": "Kanalên ku hûn dişopînin û tiştên nû yên wan"
+    },
+    "myCourses": {
+      "hint": "Qursên ku hûn tê de hatine tomarkirin"
+    },
+    "myQuestions": {
+      "hint": "Pirsên ku we kirine"
+    },
+    "series": {
+      "hint": "Rêzefîlm û bername, beş bi beş"
+    },
+    "history": {
+      "hint": "Tiştên ku we temaşe kirine û cihê ku hûn lê sekinîne"
+    },
+    "countries": {
+      "hint": "Ji bo her welatî rûpelek: naverok, alim û kanalên wî"
+    },
+    "scholars": {
+      "hint": "Alim, qarî, mamoste û pêşkêşvan"
+    },
+    "representatives": {
+      "hint": "Kesên ku li welatên xwe nûnertiya Fadaa Iqraa dikin"
+    },
+    "people": {
+      "hint": "Alim û pêşkêşvanên ku hûn dişopînin"
+    },
+    "libraryHome": {
+      "hint": "Her tiştê ku hûn diparêzin, bi nêrînekê"
+    },
+    "playlists": {
+      "hint": "Lîsteyên taybet ên ku hûn bi xwe rêz dikin"
+    },
+    "hajj": {
+      "hint": "Rêberî û nûçe ji bo heciyan"
+    },
+    "family": {
+      "hint": "Ji bo zarokan û malbatê hatiye hilbijartin"
+    },
+    "ramadan": {
+      "hint": "Bernameyên meha pîroz"
+    },
+    "knowledgeHub": {
+      "title": "Gotar û ders",
+      "hint": "Zanistên îslamî li gorî mijar û alim"
+    }
+  },
+  "bottomBar": {
+    "label": "Gerîna bilez"
   }
 }

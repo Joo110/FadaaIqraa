@@ -1,0 +1,45 @@
+{
+  "quran": {
+    "title": "Le Saint Coran",
+    "subtitle": "Récitations, tafsir et leçons, par sourate et par récitateur.",
+    "channel": "La chaîne du Coran"
+  },
+  "knowledge": {
+    "title": "Savoir islamique",
+    "subtitle": "Conférences, leçons et émissions, par thème et par savant."
+  },
+  "hajj": {
+    "title": "Hajj et Omra",
+    "subtitle": "Conseils, leçons et reportages pour les pèlerins."
+  },
+  "family": {
+    "title": "Enfants et famille",
+    "subtitle": "Des contenus choisis par la rédaction pour les enfants et toute la famille."
+  },
+  "ramadan": {
+    "title": "Ramadan",
+    "subtitle": "Émissions et séries pour le mois béni."
+  },
+  "surahs": {
+    "title": "Parcourir par sourate",
+    "hint": "Les sourates qui ont des récitations ou des leçons sur la plateforme.",
+    "search": "Trouver une sourate",
+    "count": "Éléments : {{formatted}}",
+    "none": "Aucune sourate ne correspond"
+  },
+  "surah": {
+    "title": "Sourate {{name}}",
+    "subtitle": "Récitations, tafsir et leçons sur cette sourate.",
+    "number": "Sourate {{formatted}} sur {{total}}",
+    "empty": "Rien n'est encore publié sur cette sourate",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "all": "Toutes les sourates"
+  },
+  "reciters": {
+    "title": "Récitateurs"
+  },
+  "scholars": {
+    "title": "Savants"
+  }
+}

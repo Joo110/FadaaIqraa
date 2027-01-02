@@ -21,6 +21,14 @@ describe('first check of an audio or video file', () => {
     expect(checkMediaFile(file('clip.mov', 'application/octet-stream'), 'Video', limits)).toBeNull();
   });
 
+  it('takes a Matroska file only where videos are converted, since few browsers play the file itself', () => {
+    expect(checkMediaFile(file('film.mkv', 'video/x-matroska'), 'Video', { ...limits, videoProcessing: true })).toBeNull();
+    expect(checkMediaFile(file('FILM.MKV', ''), 'Video', { ...limits, videoProcessing: true })).toBeNull();
+    expect(checkMediaFile(file('film.mkv', 'video/x-matroska'), 'Video', { ...limits, videoProcessing: false })).toBe('type');
+    expect(checkMediaFile(file('film.mkv', ''), 'Video', { ...limits, videoProcessing: false })).toBe('type');
+    expect(MEDIA_FILE_ACCEPT.Video).toContain('.mkv');
+  });
+
   it('goes by the type when the name has no known extension', () => {
     expect(checkMediaFile(file('recording', 'audio/x-wav'), 'Audio', limits)).toBeNull();
   });

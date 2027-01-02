@@ -63,6 +63,38 @@
     "next": "Növbəti banner",
     "pause": "Avtomatik dəyişməni dayandır",
     "play": "Avtomatik dəyişməni davam etdir",
-    "more": "Ətraflı"
+    "more": "Ətraflı",
+    "choose": "Banner seçin"
+  },
+  "sections": {
+    "rank": "Nömrə {{formatted}}",
+    "more": "Daha çox bölmə göstər"
+  },
+  "country": {
+    "title": "Ölkə: {{country}}",
+    "open": "Ölkənin səhifəsini aç",
+    "empty": "Bu ölkə üçün hələ heç nə dərc edilməyib: {{country}}"
+  },
+  "recommended": {
+    "reasons": {
+      "followedPerson": "İzlədiyiniz alimdən",
+      "followedChannel": "{{subject}} izlədiyiniz üçün",
+      "followedChannelPlain": "İzlədiyiniz kanaldan",
+      "series": "Baxdığınız serialdan",
+      "interest": "{{subject}} seçdiyiniz üçün",
+      "interestPlain": "Seçdiyiniz mövzudan",
+      "history": "{{subject}} baxdığınız üçün",
+      "historyPlain": "Baxdıqlarınıza bənzər",
+      "country": "Ölkə: {{country}}",
+      "countryPlain": "Ölkənizdən",
+      "popular": "Fadaa Iqraa-da populyar"
+    }
+  },
+  "season": {
+    "ramadan": {
+      "title": "Ramazan mübarək",
+      "body": "Mübarək ay üçün seçilmiş proqramlar və seriallar.",
+      "open": "Ramazan səhifəsi"
+    }
   }
 }

@@ -1,0 +1,121 @@
+{
+  "library": {
+    "title": "Pustaka saya",
+    "subtitle": "Semua yang anda simpan, ikuti dan sedang tonton, di satu tempat.",
+    "shelvesLabel": "Kandungan pustaka saya",
+    "shelves": {
+      "inProgress": "Sedang berjalan",
+      "watchLater": "Tonton kemudian",
+      "favorites": "Kegemaran",
+      "playlists": "Senarai main",
+      "history": "Telah ditonton",
+      "following": "Saluran yang diikuti",
+      "people": "Ulama yang diikuti"
+    },
+    "empty": "Pustaka anda kosong",
+    "emptyHint": "Simpan item, ikuti saluran atau mula menonton, dan ia akan muncul di sini.",
+    "continueWatching": "Teruskan menonton",
+    "recommended": "Disyorkan untuk anda",
+    "recommendedHint": "Dipilih daripada apa yang anda ikuti, tonton dan pilih sebagai topik."
+  },
+  "playlists": {
+    "title": "Senarai main saya",
+    "subtitle": "Senarai peribadi yang anda susun sendiri. Hanya anda boleh melihatnya.",
+    "empty": "Belum ada senarai main",
+    "emptyHint": "Cipta senarai main, kemudian tambahkan video dan ceramah daripada halaman masing-masing.",
+    "name": "Nama senarai main",
+    "nameHint": "Nama yang belum anda gunakan untuk senarai main lain.",
+    "rename": "Namakan semula",
+    "delete": "Padam senarai main",
+    "deleteBody": "Padam senarai main “{{name}}”? Item itu sendiri tidak dipadam.",
+    "noItems": "Senarai main ini kosong",
+    "noItemsHint": "Buka video atau ceramah dan tekan “Simpan ke senarai main”.",
+    "position": "No. {{formatted}}",
+    "moveUp": "Alih ke atas",
+    "moveDown": "Alih ke bawah",
+    "removeItem": "Buang daripada senarai main"
+  },
+  "recommendations": {
+    "title": "Disyorkan untuk anda",
+    "subtitle": "Setiap item menyatakan sebab ia dicadangkan. Peraturannya mudah dan anda yang mengawalnya.",
+    "manage": "Keutamaan syor",
+    "empty": "Belum ada apa-apa untuk disyorkan",
+    "emptyHint": "Ikuti saluran atau ulama, atau pilih topik dalam keutamaan anda."
+  },
+  "preferences": {
+    "title": "Keutamaan",
+    "subtitle": "Pilih apa yang disyorkan kepada anda dan pemberitahuan yang anda terima.",
+    "recommendations": "Syor",
+    "recommendationsHint": "Syor mengikut peraturan tetap: apa yang anda ikuti, topik yang anda pilih, bahasa anda, negara anda dan, jika anda benarkan, apa yang anda tonton.",
+    "languages": "Bahasa kandungan",
+    "languagesHint": "Syorkan kandungan dalam bahasa-bahasa ini. Jangan pilih satu pun untuk semua bahasa. Sehingga {{formatted}}.",
+    "topics": "Topik",
+    "topicsHint": "Topik yang anda mahu lihat lebih banyak. Sehingga {{formatted}}.",
+    "country": "Negara",
+    "countryHint": "Kandungan dari negara anda dicadangkan kepada anda. Pilihan ini disimpan serta-merta.",
+    "noCountry": "Tiada negara",
+    "useHistory": "Gunakan apa yang saya tonton",
+    "useHistoryHint": "Cadangkan item seperti yang anda tonton. Matikan untuk mengecualikan sejarah tontonan anda daripada syor.",
+    "saveRecommendations": "Simpan keutamaan syor",
+    "seeRecommendations": "Lihat syor saya",
+    "notifications": "Pemberitahuan",
+    "notificationsHint": "Anda hanya dimaklumkan tentang apa yang anda hidupkan di sini.",
+    "kinds": "Maklumkan saya tentang",
+    "notify": {
+      "series": {
+        "label": "Episod baharu",
+        "hint": "Daripada siri yang anda simpan."
+      },
+      "channels": {
+        "label": "Kandungan baharu daripada saluran",
+        "hint": "Daripada saluran yang anda ikuti."
+      },
+      "people": {
+        "label": "Kandungan baharu daripada ulama",
+        "hint": "Daripada ulama dan pengacara yang anda ikuti."
+      },
+      "reminders": {
+        "label": "Peringatan siaran",
+        "hint": "Apabila siaran yang anda minta diingatkan bermula."
+      },
+      "allLive": {
+        "label": "Setiap siaran langsung",
+        "hint": "Apabila mana-mana siaran dijadualkan atau bermula."
+      },
+      "documentaries": {
+        "label": "Dokumentari baharu",
+        "hint": "Setiap kali sebuah dokumentari diterbitkan."
+      },
+      "announcements": {
+        "label": "Pengumuman platform",
+        "hint": "Berita penting daripada Fadaa Iqraa."
+      },
+      "applications": {
+        "label": "Permohonan wakil",
+        "hint": "Apabila permohonan anda untuk mewakili Fadaa Iqraa dijawab."
+      }
+    },
+    "delivery": "Cara ia sampai kepada saya",
+    "email": {
+      "label": "Juga melalui e-mel",
+      "hint": "E-mel ringkas bagi setiap pemberitahuan, ke alamat akaun anda.",
+      "unavailable": "Pemberitahuan e-mel belum tersedia di platform ini."
+    },
+    "inAppNote": "Pemberitahuan sentiasa muncul di bawah loceng di bahagian atas laman.",
+    "saveNotifications": "Simpan keutamaan pemberitahuan"
+  },
+  "notifications": {
+    "title": "Pemberitahuan",
+    "subtitle": "Berita tentang apa yang anda ikuti, simpan dan minta diingatkan.",
+    "tabs": {
+      "all": "Semua",
+      "unread": "Belum dibaca"
+    },
+    "markRead": "Tandakan sebagai dibaca",
+    "deleteRead": "Padam pemberitahuan yang dibaca",
+    "deleteReadBody": "Padam semua pemberitahuan yang telah anda baca? Yang belum dibaca dikekalkan.",
+    "settings": "Keutamaan pemberitahuan",
+    "noUnread": "Anda telah membaca semuanya",
+    "emptyHint": "Ikuti saluran atau ulama, simpan siri atau tetapkan peringatan siaran untuk dimaklumkan di sini."
+  }
+}

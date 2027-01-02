@@ -34,7 +34,8 @@
     "endedBody": "Uning yozuvi mavjud emas.",
     "recordingTitle": "Efir yozuvi",
     "openEpisode": "Podkast epizodini ochish",
-    "noBroadcasts": "Hozircha rejalashtirilgan efirlar yoʻq"
+    "noBroadcasts": "Hozircha rejalashtirilgan efirlar yoʻq",
+    "backToLive": "Jonli efirga qaytish"
   },
   "events": {
     "title": "Tadbirlar",
@@ -51,7 +52,49 @@
     "unavailableTitle": "Media mavjud emas",
     "unavailableBody": "Bu kontent uchun hali ijro manbai qoʻshilmagan.",
     "errorBody": "Bu manbani brauzerda ijro etib boʻlmadi.",
-    "openSource": "Manbani ochish"
+    "openSource": "Manbani ochish",
+    "videoTitle": "Video pleyer: {{title}}",
+    "loading": "Video yuklanmoqda…",
+    "replay": "Qayta koʻrish",
+    "back": "{{seconds}} soniya orqaga",
+    "forward": "{{seconds}} soniya oldinga",
+    "volume": "Ovoz balandligi",
+    "timeOf": "{{current}} / {{total}}",
+    "captions": "Subtitrlar",
+    "captionsOff": "Oʻchirilgan",
+    "settings": "Sozlamalar",
+    "speedNormal": "Oddiy",
+    "quality": "Sifat",
+    "qualityAuto": "Avtomatik",
+    "qualityAutoNow": "Avtomatik ({{quality}})",
+    "audio": "Audio tili",
+    "autoplayNext": "Keyingi epizodni oʻzi ijro etish",
+    "pictureInPicture": "Rasm ichida rasm",
+    "theatre": "Keng koʻrinish",
+    "fullscreen": "Toʻliq ekran",
+    "exitFullscreen": "Toʻliq ekrandan chiqish",
+    "previousEpisode": "Oldingi epizod",
+    "nextEpisode": "Keyingi epizod",
+    "resumed": "Davom ettirilgan joy:",
+    "startOver": "Boshidan boshlash",
+    "upNext": "Navbatdagisi",
+    "nextIn": "{{seconds}} dan soʻng boshlanadi",
+    "playNext": "Hozir ijro etish",
+    "stoppedTitle": "Video toʻxtadi",
+    "stoppedBody": "Aloqa uzildi yoki videoni ijro etib boʻlmadi. Toʻxtagan joyidan davom etish uchun qayta urinib koʻring.",
+    "shortcuts": {
+      "title": "Klaviatura yorliqlari",
+      "playPause": "Ijro yoki pauza",
+      "seek": "{{seconds}} soniya orqaga yoki oldinga",
+      "volume": "Balandroq yoki pastroq",
+      "mute": "Ovozni yoqish yoki oʻchirish",
+      "fullscreen": "Toʻliq ekran",
+      "theatre": "Keng koʻrinish",
+      "captions": "Subtitrlarni yoqish yoki oʻchirish",
+      "jump": "Videoning oʻndan bir qismiga oʻtish",
+      "speed": "Sekinroq yoki tezroq",
+      "episodes": "Keyingi yoki oldingi epizod"
+    }
   },
   "content": {
     "searchLabel": "Kontentdan qidirish",
@@ -72,7 +115,16 @@
     "openFile": "Faylni ochish",
     "fileUnavailable": "Bu element uchun hali fayl qoʻshilmagan.",
     "latestByType": "Eng soʻnggi kontent",
-    "featured": "Tanlangan kontent"
+    "featured": "Tanlangan kontent",
+    "activeFilters": "Siz oʻtgan havola belgilagan filtrlar",
+    "onlyStation": "Kanal: {{name}}",
+    "people": "Ishtirokchilar",
+    "submittedBy": "Tayyorlagan",
+    "warning": "Ogohlantirish",
+    "sourcesTitle": "Manba va havolalar",
+    "references": "Manbalar",
+    "source": "Manba",
+    "surah": "{{name}} surasi"
   },
   "podcasts": {
     "title": "Podkast",
@@ -177,5 +229,43 @@
       "replyMissing": "Siz javob berayotgan izoh endi mavjud emas."
     },
     "notStarted": "Izohlar efir boshlanganda ochiladi."
+  },
+  "discover": {
+    "title": "Kashf etish",
+    "subtitle": "Butun katalog bir joyda: tur, toifa yoki tilni tanlang."
+  },
+  "series": {
+    "title": "Seriallar va koʻrsatuvlar",
+    "subtitle": "Epizodma-epizod kuzatiladigan seriallar, hujjatli filmlar va koʻrsatuvlar.",
+    "searchLabel": "Seriallardan qidirish",
+    "kindLabel": "Turi",
+    "allKinds": "Barcha turlar",
+    "types": {
+      "Series": "Seriallar",
+      "Documentary": "Hujjatli serial",
+      "Program": "Koʻrsatuv"
+    },
+    "empty": "Hali nashr qilingan seriallar yoʻq",
+    "emptyHint": "Seriallar boshqaruv panelidan nashr qilinishi bilan shu yerda paydo boʻladi.",
+    "seasonsCount": "Mavsumlar: {{formatted}}",
+    "episodesCount": "Epizodlar: {{formatted}}",
+    "episodes": "Epizodlar",
+    "season": "Mavsum",
+    "seasonNumber": "{{number}}-mavsum",
+    "seasonEpisodes": "{{number}}-mavsum epizodlari",
+    "episodeLabel": "{{season}}-mavsum, {{episode}}-epizod",
+    "watchFirst": "Birinchi epizodni koʻrish",
+    "continueEpisode": "Davom etish: {{season}}-mavsum, {{episode}}-epizod",
+    "nextEpisode": "Keyingisi: {{season}}-mavsum, {{episode}}-epizod",
+    "previousEpisode": "Oldingi epizod",
+    "nextEpisodeShort": "Keyingi epizod",
+    "nowPlaying": "Hozir ijro etilmoqda",
+    "watched": "Koʻrilgan",
+    "noEpisodes": "Bu mavsumda hali nashr qilingan epizodlar yoʻq",
+    "noEpisodesHint": "Epizodlar nashr qilingani sari shu yerda paydo boʻladi.",
+    "about": "Serial haqida",
+    "similar": "Oʻxshash seriallar",
+    "trailer": "Treyler",
+    "trailerOf": "Treyler: {{title}}"
   }
 }

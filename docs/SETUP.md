@@ -12,6 +12,7 @@ Commands are written for a POSIX shell. In PowerShell, set a variable for one co
 | SQL Server | 2019 or later, Azure SQL, LocalDB, or the Docker image | the database |
 | Node.js and npm | 22.12 or later, npm 10 or later | the frontend, and the backend's two check scripts (they start on Node 18, but `api-check.mjs` checks the WebSocket of the live comments only on Node 22 or later, which has a WebSocket client built in) |
 | Docker | any current version | only if you want SQL Server in a container |
+| ffmpeg and ffprobe | a build with libx264 and AAC (the checks here ran with 6.1) | converting uploaded videos into streams of several sizes (2.7). Without them a video can still be uploaded and is then served as the file it is |
 | A current Chrome or Edge, or Safari | Chrome/Edge 126 or later | only for the person who broadcasts from the studio page; visitors can use any current browser |
 
 ## 2. Backend
@@ -34,7 +35,7 @@ dotnet build -c Release
 dotnet test
 ```
 
-Expected: the restore reads from nuget.org only; the build reports `0 Warning(s)` and `0 Error(s)`; the tests report 309 passed in `FadaaIqraa.UnitTests` and 158 passed in `FadaaIqraa.IntegrationTests`. Run like this, the tests use SQLite in memory and need no database server; section 3 runs them on SQL Server.
+Expected: the restore reads from nuget.org only; the build reports `0 Warning(s)` and `0 Error(s)`; the tests report 545 passed in `FadaaIqraa.UnitTests` and 196 passed in `FadaaIqraa.IntegrationTests` (the tests that convert a video need `ffmpeg` and `ffprobe`; where they are not installed those tests are reported as skipped). Run like this, the tests use SQLite in memory and need no database server; section 3 runs them on SQL Server.
 
 ### 2.3 Secrets
 
@@ -59,21 +60,23 @@ The administrator password needs 8 to 128 characters with an upper-case letter, 
 dotnet ef database update --project FadaaIqraa.Infrastructure --startup-project FadaaIqraa.API
 ```
 
-It creates the database and applies nine migrations: `InitialCreate`, `AddMultilingualContent`, `AddMediaLibrary`, `AddStationHierarchy`, `AddHomeLayout`, `AddPersonalImagesAndCategoryImages`, `AddHomeRows`, `AddPodcastsAndLive`, `AddPhaseTwo`. The last one is new in this delivery. On SQL Server 2022 the result is 65 tables, 704 columns, 83 foreign keys and 147 indexes besides the primary keys.
+It creates the database and applies fourteen migrations: `InitialCreate`, `AddMultilingualContent`, `AddMediaLibrary`, `AddStationHierarchy`, `AddHomeLayout`, `AddPersonalImagesAndCategoryImages`, `AddHomeRows`, `AddPodcastsAndLive`, `AddPhaseTwo`, `AddExpansionPhaseB`, `AddExpansionPhaseC`, `AddExpansionPhaseD`, `AddExpansionPhaseE`, `AddExpansionPhaseF`. The last four are new in this delivery. On SQL Server 2022 the result is 99 tables, 1,069 columns, 134 foreign keys and 233 indexes besides the primary keys.
 
 The database must run at compatibility level 130 or higher (the default of a database created on SQL Server 2016 or later): lists of ids are passed to queries with `OPENJSON`. A database restored from a much older server can be raised with `ALTER DATABASE FadaaIqraa SET COMPATIBILITY_LEVEL = 150`.
 
-**An existing database:** take a backup, then run the same command. Only the migrations your database does not have yet are applied, and every one of them only adds tables and columns; no existing table, column or row is dropped or rewritten. A database that received the previous delivery gets one migration: fourteen new tables and three new columns (`Users.HasPassword`, `Users.EmailVerifiedAt`, `LiveBroadcasts.ChatEnabled`); every existing account is marked as having a password and every existing broadcast as open to comments. If your history table holds an `InitialCreate` under another id (a database created from the MVP), read "Existing databases" in the backend README first; that path was carried out on SQL Server for this delivery.
+**An existing database:** take a backup, then run the same command. Only the migrations your database does not have yet are applied, and every one of them only adds tables and columns; no existing table, column or row is dropped or rewritten. A database that received the previous delivery (expansion Phase B) gets four migrations: 29 new tables and 27 new columns (on media files, content items, channels, podcasts, broadcasts, academies, the rows of the home page and the daily view counts). They drop nothing. One statement fills a new column, `ContentItems.AnnouncedAt`, for the items that are already published, so that nobody is notified about content that was there before. At its next start the API then adds rows of its own: the 249 countries, new permissions and two roles, new settings, the search index of what you have, and four sections of the home page (2.6). An upgrade of a Phase B database with data was run three ways for this delivery; the report is in `docs/FINAL_IMPLEMENTATION_REPORT.md`, section 5.
 
 **With SQL scripts instead of the tool** (for a DBA who wants to review what runs):
 
 | Script | Use |
 | --- | --- |
-| `database/migrations-idempotent.sql` | all nine migrations; on an empty database, or on any earlier state whose history table uses the shipped ids |
+| `database/migrations-idempotent.sql` | all fourteen migrations; on an empty database, or on any earlier state whose history table uses the shipped ids |
 | `database/upgrade-to-multilingual.sql` | the second migration, for a database at the MVP schema |
 | `database/upgrade-to-phase-1.sql` | the five migrations of Phase 1 |
 | `database/upgrade-to-podcasts-and-live.sql` | the eighth migration, for a database that already has Phase 1 |
-| `database/upgrade-to-phase-2.sql` | the ninth migration, for a database that already has podcasts and live broadcasts (the previous delivery). It also runs as one batch with its two `GO` lines removed, for the query window of a web control panel |
+| `database/upgrade-to-phase-2.sql` | the ninth migration, for a database that already has podcasts and live broadcasts. It also runs as one batch with its two `GO` lines removed, for the query window of a web control panel |
+| `database/upgrade-to-expansion-phase-b.sql` | the tenth migration, for a database of the Phase 2 delivery. It also runs as one batch with its `GO` lines removed |
+| `database/upgrade-to-expansion-final.sql` | the last four migrations, for a database of expansion Phase B (the previous delivery). It also runs as one batch with its `GO` lines removed, and a second run changes nothing. |
 
 Each script skips a step whose migration is already recorded, so running one twice changes nothing.
 
@@ -91,19 +94,96 @@ dotnet dev-certs https --trust
 dotnet run --project FadaaIqraa.API --launch-profile https
 ```
 
-The API seeds the reference data and the administrator on its first start and listens on `https://localhost:7080` and `http://localhost:5080`. Swagger is at `https://localhost:7080/swagger`. Uploaded images, audio and video files and the recordings of live broadcasts go to `FadaaIqraa.API/media-storage`.
+The API seeds the reference data and the administrator on its first start and listens on `https://localhost:7080` and `http://localhost:5080`. Swagger is at `https://localhost:7080/swagger`. Uploaded images, audio and video files, the streams made from uploaded videos and the recordings of live broadcasts go to `FadaaIqraa.API/media-storage`.
+
+Two addresses outside `/api` tell a load balancer or a monitor how the process is: `GET /health/live` answers `Healthy` as long as the process answers at all, and `GET /health/ready` answers `Healthy` when the database can be reached and `Unhealthy` with status 503 when it cannot. They need no sign-in and say nothing else.
+
+### 2.6 The home page at the first start of this version
+
+The API arranges the home page by itself only once, and only in two cases:
+
+- **A database that has not seen the expansion at all** (new, or upgraded from Phase 2 or earlier) gets the recommended page: nineteen sections (featured, trending, recently added, most watched, series and programmes, documentaries, lessons, broadcasts, podcasts, children, the personal ones and others). Your built-in blocks keep the order and state you gave them, your own rows stay as they are, and the content showcase block moves to the end, switched off, because the new sections show the same lists.
+- **A database of expansion Phase B** already has that page. It gets four more sections, each once and at its place in the recommended order: "Continue Watching" (تابع المشاهدة), "Series and Programs" (السلاسل والبرامج), "Recommended for You" (مقترحات لك) and "From Your Country" (من بلدك). The first, the third and the fourth show only to the member or visitor they have something for; the second is left out while there is no published series. Nothing you arranged is removed or switched off; the sections after the new ones move down by one place.
+
+To keep the home page exactly as it is, start the API that first time with:
+
+```bash
+Seed__Home__ApplyRecommendedLayout=false
+```
+
+The page then keeps its blocks and rows in their order, and the button **"Add the recommended sections" (إضافة الأقسام المقترحة)** in the dashboard adds the missing ones whenever you want them. Afterwards the setting has no effect. Everything the first start did can be undone in **Dashboard → "Home page" (الصفحة الرئيسية)**: delete sections, switch the showcase on, drag it to its place.
+
+### 2.7 Video upload and conversion
+
+An administrator uploads a video from the dashboard; no address of another service is needed. What happens, and what it needs:
+
+1. **The browser sends the file in parts** to `/api/v1/admin/uploads`, 8 MiB each unless configured otherwise, and the API writes each part to the storage as it arrives (the local folder, or the bucket as a multipart upload). Nothing is kept in memory or in the database. An upload that was interrupted continues with the parts that are missing; after the page was closed, choose the same file again within 48 hours and only those parts are sent.
+2. **A job converts the file** with `ffmpeg`: a stream (HLS) in every size among 240p, 360p, 480p, 720p, 1080p, 1440p and 2160p that is not larger than the original nor than `Media__Processing__MaxHeight` (1080 unless changed), a poster and eight stills to choose a poster from. The player picks the size that fits the connection and lets the viewer choose one. The upload answers at once; the conversion runs in the background.
+3. **The video is "Ready" when its stream has been read back from the storage**, not before. An item that uses it cannot be published earlier, and a failed conversion says why and can be started again.
+
+`ffmpeg` and `ffprobe` must be installed where the API runs (`apt install ffmpeg`, or the build of your choice with libx264 and AAC). They are found on the `PATH`; `Media__Processing__FfmpegPath` and `Media__Processing__FfprobePath` name them when they are somewhere else. When the API cannot start them, a video that was uploaded is marked as failed with that reason; install the tools and press **"Convert again" (إعادة التحويل)**. With `Media__Processing__Enabled=false` nothing is converted and a video is served as the file that was uploaded.
+
+| Setting | Default | Meaning |
+| --- | --- | --- |
+| `Media__Upload__ChunkBytes` | 8388608 | Size of a part. 64 KiB to 64 MiB with the local folder, 5 MiB to 64 MiB with S3 (S3 accepts no smaller part). A very large file gets larger parts by itself so that their number stays within the limit |
+| `Media__Upload__MaxBytes` | 10737418240 | Largest file, 10 GiB; at most 50 GiB |
+| `Media__Upload__SessionHours` | 48 | How long an unfinished upload can be continued (1 to 336). Afterwards its parts are removed |
+| `Media__Upload__MaxOpenSessionsPerUser` | 10 | Unfinished uploads one person may have at a time |
+| `Media__Processing__Enabled` | true | false: store videos as they are |
+| `Media__Processing__MaxHeight` | 1080 | Largest size that is produced (240 to 2160). **Set 2160 to get 1440p and 4K renditions of a 4K original**; they take several times the processor time and the storage of 1080p |
+| `Media__Processing__SegmentSeconds` | 6 | Length of a piece of the stream (2 to 10) |
+| `Media__Processing__Preset` | veryfast | The x264 preset: slower presets give smaller files for more processor time |
+| `Media__Processing__Threads` | 0 | Threads `ffmpeg` may use; 0 lets it decide |
+| `Media__Processing__StillCount` | 8 | Stills offered as a poster (1 to 20) |
+| `Media__Processing__MaxHours` | 12 | A conversion that runs longer is stopped and marked as failed |
+| `Media__Processing__WorkPath` | empty | Folder for the files of a running conversion; empty means the system's temporary folder. It needs room for the original and its renditions together |
+| `Jobs__Enabled` | true | Whether this instance of the API does background work (conversions, notifications). See below |
+| `Jobs__PollSeconds` | 5 | How often it looks for work (1 to 300) |
+| `Jobs__LeaseMinutes` | 15 | After this time without a sign of life a job is taken over by a running worker (2 to 240) |
+
+**Where the work runs.** The worker is part of the API process. On one server nothing has to be set. With several instances, conversions compete with visitors for the processor: keep `Jobs__Enabled=true` on one instance (it can be one that receives no visitors) and set `false` on the others. Two workers at once do not take the same job, but this was not tried with two processes here.
+
+**Formats.** MP4, MOV, WebM and MKV are accepted; what a file is, is decided by its first bytes and not by its name. Subtitles are WebVTT or SubRip files, one per language, and are stored as WebVTT. The conversion writes one audio track.
+
+### 2.8 Notifications and e-mail
+
+Members are told on the site about new content of what they follow, about a broadcast that starts, about a reminder they asked for, about a decision on their application and about announcements an administrator sends. The events are collected by the same background worker once a minute, so `Jobs__Enabled=true` must hold on one instance (2.7); a notification appears within about a minute of its cause.
+
+E-mail is an additional way, off until it is configured, and sent only to members who chose it under **"Preferences" (التفضيلات)**:
+
+```bash
+Email__Host=<smtp host>
+Email__Port=587
+Email__UserName=<user>
+Email__Password=<password>
+Email__UseSsl=true
+Email__FromAddress=<no-reply@your-domain>
+Email__FromName=Fadaa Iqraa
+```
+
+`Email__UseSsl=true` means STARTTLS on the port you give (587 for most services). Implicit TLS on port 465 is not supported by the mail client of .NET. The messages are plain text in the language of the member. **Dashboard → "Notifications" (الإشعارات)** shows whether the worker and the e-mail sender are configured and how many deliveries failed. Web push was not built.
+
+### 2.9 The request log
+
+A request that ends with a server error is always written to the log with its method, path (without the query), status, duration, the member's id and the client address. To get a line for every request, an access log, set:
+
+```bash
+RequestLog__Enabled=true
+```
+
+Expect one line per request, in the console and in `logs/`. The traffic of a live stream and the two health addresses are left out. The development settings have it switched on.
 
 ## 3. The checks on SQL Server
 
 These were run for this delivery on SQL Server 2022 (the container of 2.1); the results are in the verification report, section 3. They are worth repeating on your own server, because that is the one the platform will live on. Together they take about ten minutes.
 
-1. **The integration tests on SQL Server.** Each test class creates its own database with a random name, applies the nine migrations, runs, and drops the database. The login must be allowed to create databases.
+1. **The integration tests on SQL Server.** Each test class creates its own database with a random name, applies the fourteen migrations, runs, and drops the database. The login must be allowed to create databases.
 
    ```bash
    FADAA_TEST_SQLSERVER="Server=localhost,1433;User Id=sa;Password=<the password>;Encrypt=True;TrustServerCertificate=True" dotnet test tests/FadaaIqraa.IntegrationTests
    ```
 
-   Expected: 158 passed, in a minute or two.
+   Expected: 196 passed, in two or three minutes.
 
 2. **The migrations on an empty database.** Section 2.4, then:
 
@@ -112,7 +192,7 @@ These were run for this delivery on SQL Server 2022 (the container of 2.1); the 
    dotnet ef migrations has-pending-model-changes --project FadaaIqraa.Infrastructure --startup-project FadaaIqraa.API
    ```
 
-   Expected: the nine migrations, none marked `(Pending)`, and `No changes have been made to the model since the last migration.`
+   Expected: the fourteen migrations, none marked `(Pending)`, and `No changes have been made to the model since the last migration.`
 
 3. **The API on SQL Server, endpoint by endpoint.** The script signs in as several users, more often than the API's default limit of 10 sign-ins per minute allows, so start the API for this run with a higher limit:
 
@@ -126,7 +206,7 @@ These were run for this delivery on SQL Server 2022 (the container of 2.1); the 
    node verification/api-check.mjs --base=https://localhost:7080 --email=<administrator email> --password=<administrator password>
    ```
 
-   Expected: `Checks: 961 passed, 0 failed` (960 or 962 in some runs: while the script waits for a reference to be indexed it asks every half second, and every answer counts as a check) and `Endpoints: 254 of 254 in the OpenAPI document were called` (on Node 22 or later; an older Node skips the WebSocket of the live comments and reports a few checks fewer). With an AI provider configured, add `--assistant-chat=true` to let the script ask the assistant one question as well; that sends one request to your provider. The script creates and removes records and lists what it had to leave behind; use a database you can discard. It sends a small stream of its own, built from MP4 boxes, so no camera is needed. Near its end it waits about half a minute: it checks that a spent refresh token is refused once the renewal window has passed. If you changed `Auth:RefreshTokenReuseGraceSeconds`, tell the script with `--grace-seconds=<the value>`. If Node refuses the development certificate, run the API with `--launch-profile http` and use `--base=http://localhost:5080`.
+   Expected: `Checks: 1,919 passed, 0 failed` (a few more or fewer in some runs: while the script waits for a reference to be indexed, for a video to be converted or for a notification to be delivered it asks again, and every answer counts as a check) and `Endpoints: 390 of 390 in the OpenAPI document were called`. The script uploads a small video and waits for its conversion, so `ffmpeg` must be installed (2.7) and the worker must be on (on Node 22 or later; an older Node skips the WebSocket of the live comments and reports a few checks fewer). With an AI provider configured, add `--assistant-chat=true` to let the script ask the assistant one question as well; that sends one request to your provider. The script creates and removes records and lists what it had to leave behind; use a database you can discard. On a new database it sets the recommended sections of the home page aside while it runs and puts the page back as it found it; on a home page that an administrator has arranged it stops before it changes anything. It sends a small stream of its own, built from MP4 boxes, so no camera is needed. Near its end it waits about half a minute: it checks that a spent refresh token is refused once the renewal window has passed. If you changed `Auth:RefreshTokenReuseGraceSeconds`, tell the script with `--grace-seconds=<the value>`. If Node refuses the development certificate, run the API with `--launch-profile http` and use `--base=http://localhost:5080`.
 
 4. **The upgrade of your own data.** Restore a copy of your current database under another name, point the connection string at the copy, note the row counts, and update:
 
@@ -154,7 +234,7 @@ npm run build
 npm test
 ```
 
-Expected: the translation check ends with `Translation files are consistent.`; the build ends without errors; the tests report 592 passed in 51 files.
+Expected: the translation check ends with `Translation files are consistent.`; the build ends without errors; the tests report 906 passed in 85 files.
 
 ```bash
 npm run dev
@@ -229,6 +309,47 @@ The stream address is then `http://localhost:8090/index.m3u8`. This server was c
 6. In the dashboard, **Settings → "Prayer times" (مواقيت الصلاة)**: "Address of the Adhan recording played at prayer time", and the switch that removes the bar for everyone.
 7. **The assistant** shows nothing until an AI provider is configured (section 10). Then: dashboard, **"Assistant" (المساعد)**: "Test the provider" (اختبار المزوّد); "Add a reference" (إضافة مرجع) with a title and a pasted text or a document, and wait until its status is "Indexed" (مفهرس); switch on "The assistant answers visitors" (المساعد يجيب الزوار) and save. On the site a round button "Ask the assistant" (اسأل المساعد) appears in the lower corner. Ask something your reference answers: the answer is written piece by piece, is labelled "From the approved sources" (من المصادر المعتمدة) and lists the reference. Ask something it does not answer: "No approved source was found" (لم يُعثر على مصدر معتمد). As a member, open "Conversations" (المحادثات): rename and delete.
 8. **Google and Apple** show nothing until their client ids are configured (section 9). Then the login and registration pages show "Continue with Google" and "Continue with Apple", and the account page has a section **"Sign-in methods" (وسائل الدخول)** to link and unlink them and, for an account created that way, to set a password.
+
+### 5.5 The new home page, the announcement and the menu (expansion, Phase B)
+
+1. **The announcement.** Open the site: a slim line above the menu says that the platform is in Beta. Press **"Send feedback" (أرسل ملاحظتك)**, choose a kind, write a few words and send. Close the line with the cross: it stays away on the next pages and after a reload.
+2. In the dashboard, **"Visitor feedback" (ملاحظات الزوار)** lists what you sent, with the page it was written on; mark it as reviewed. **"Announcement bar" (شريط الإعلان)**: change the text, tick **"Show it again to visitors who closed it" (إظهاره مجدداً لمن أغلقه من الزوار)** and save; the line is back on the site with the new text. Switch it off and it is gone for everyone.
+3. **The menu.** Move the pointer over **"Discover" (اكتشف)**, **"Islamic Knowledge" (العلوم الإسلامية)** or **"My Library" (مكتبتي)**: a panel opens with five places and a line about each. Escape closes it. Narrow the window to the width of a phone: a bar at the bottom holds four places, and **"More" (المزيد)** opens the whole menu.
+4. **The home page.** Scroll: sections arrive as you go, each a line that moves sideways, with arrows on a wide screen. "View all" opens **Discover** narrowed the same way; its filters stay in the address.
+5. **Watch later.** Sign in as a member and press the clock on a card. Open **"My Library" → "Watch later" (المشاهدة لاحقاً)**: the item is there, and the home page has a section with it.
+6. **The builder.** Dashboard → "Home page": under **"Order of the home page" (ترتيب الصفحة الرئيسية)** drag a line by its handle, or focus the handle and press the arrow keys, or use the two arrow buttons; reload the site and the order followed. **"Add section" (إضافة قسم)** opens the gallery of templates; add one, or **"Start from an empty section" (ابدأ من قسم فارغ)** and choose a rule, a card style and filters. Switch a line off and on; set a schedule. **"Page settings" (إعدادات الصفحة)** holds the largest number of sections the page shows.
+7. **A cinematic banner.** Add a banner, leave the layout "Cinematic", upload a wide picture and, if you have one, an upright picture for phones; under "What the banner features" choose a published item. The site opens with the picture across the top, the details of the item and the buttons to watch it, to keep it as a favourite and to watch it later.
+
+### 5.6 Uploading a video, a series and the player (expansion, Phase C)
+
+`ffmpeg` must be installed (2.7).
+
+1. Dashboard → **"Media library" (مكتبة الوسائط)**: choose the video tab and drop a video file on the page. A row shows the share that was sent, the speed and the time left; pause it and continue it. When the last part is there the file is listed as being converted, and a little later as ready, without a reload.
+2. Open the file: play the stream, choose one of the stills as its poster, and add a subtitle file (`.vtt` or `.srt`) with its language.
+3. Dashboard → **"Content" (المحتوى)** → new item of the kind video: under the media choose **the file from the library** instead of an address, and publish. While a video is still being converted, publishing waits for it.
+4. Dashboard → **"Series" (السلاسل والبرامج)**: create a series with a poster and a wide picture, add a second season, and give it episodes: existing videos, or new ones created from the series. Change their order; publish the series.
+5. On the site, open **"Series" (السلاسل والبرامج)** and the series: the first episode starts from the button; the player has the sizes of the stream, the speed, the subtitles, a wide view, full screen and keyboard keys (space, the arrows, M, F, T). At the end the next episode is announced with a countdown that can be cancelled.
+6. Sign in as a member, watch half of an episode and leave. The home page now has **"Continue Watching" (تابع المشاهدة)**; the episode opens where you left it, and **"My Library" → "Viewing history" (سجل المشاهدة)** lists it.
+
+### 5.7 Countries, scholars and representatives (expansion, Phase D)
+
+1. On the site, the menu entry **"Around the world" (حول العالم)** leads to **"Countries" (البلدان)**, **"Scholars and presenters" (العلماء والمقدمون)** and **"Representatives" (ممثلو فضاء إقرأ)**. The countries page lists every country with its flag; search, or narrow by continent. Choose a country as yours on its page: nothing asks for your location.
+2. Dashboard → **"Countries" (البلدان)**: open a country, write its introduction and an announcement, upload a cover, mark it as featured. Content, channels, series, podcasts, broadcasts and academies have a country field in their forms; what carries a country appears on its page.
+3. Dashboard → **"Scholars and presenters" (العلماء والمقدمون)**: add a profile. It is not verified until someone with the permission `people.verify` says so. Name the people of an item or a series in its form; their profile lists the work, and a member can follow them.
+4. Sign in as a member and open **"Representatives" → "Apply to become a representative" (تقدّم لتكون ممثلاً)**. Fill in the form. In the dashboard, **"Representatives" (الممثلون)** lists the application: read it, approve it and assign countries. The member now has **"Representative workspace" (مساحة الممثل)** in the account menu and nothing of the dashboard; what they send for their countries waits under **"Content"** with the filter for submitted items until an administrator publishes it. The public profile shows none of the private fields of the application.
+
+### 5.8 Search, the personal library, notifications and review (expansion, Phase E)
+
+1. Type in the search field of the header: suggestions appear while you type. The results page has filters (kind, section, country, language, person, channel, length, date, live or recorded, quality), marks the words that were found, and says so when it corrected a misspelled word.
+2. As a member: save a video to a new playlist from its page; open **"My Library" (مكتبتي)** for everything you saved, follow and started. **"Preferences" (التفضيلات)** holds the languages and sections recommendations should prefer and which notifications you want. **"Recommended for you"** says for each item why it is there.
+3. The bell in the header counts what is new. Follow a channel, publish an item of that channel in the dashboard, and wait a minute: the bell shows it. Dashboard → **"Notifications" (الإشعارات)** sends an announcement to every member.
+4. Dashboard → **"Settings" (الإعدادات)** → "Editorial workflow" (سير العمل التحريري): switch on **"Require a reviewer's approval before publishing" (اشتراط اعتماد المراجع قبل النشر)**. An item is then published only after someone with the permission `content.review` approved it; **"Editorial review" (المراجعة التحريرية)** lists what waits, and the history of an item says who did what. The content form has fields for the source, a warning, references and the surah.
+5. Give an item a surah: **"Quran" (القرآن)** now opens the Quran page with the surahs. Dashboard → **"Home page"** has a tab for each themed page (Quran, knowledge, Hajj and Umrah, family, Ramadan): a page appears in the menu once it has a section with items. The Ramadan season is a switch and two dates under "Seasons" (المواسم) in the settings; while it is on, the sections of the Ramadan page lead the home page.
+
+### 5.9 Reports and search engines (expansion, Phase F)
+
+1. Dashboard → **"Reports" (التقارير)**: members, views, watch time, the most viewed items, the most followed channels, countries, languages, the state of uploads and conversions and the applications of representatives, for a period you choose. The figures come from the database; watch time is counted from this version on, by the platform's own player.
+2. View the source of a public page in the browser's inspector: the head carries the canonical address, one alternate link per language (`?lang=`), Open Graph and Twitter tags and structured data. `https://<site>/robots.txt` names the sitemap, which the API writes at `/api/v1/seo/sitemap.xml`. Set the public address of the site in **Settings → "Public website address" (عنوان الموقع العام)**, and `VITE_SITE_URL` when building the frontend.
 
 ## 6. Trying the live studio with a real camera
 
@@ -384,6 +505,7 @@ dotnet ef migrations script --project FadaaIqraa.Infrastructure --startup-projec
 FADAA_SQLSERVER_QUERY_LOG=/tmp/queries.jsonl dotnet test tests/FadaaIqraa.IntegrationTests
 dotnet run --project verification/sqlserver-offline -c Release -- /tmp/chain.sql \
   --scripts database/migrations-idempotent.sql database/upgrade-to-multilingual.sql database/upgrade-to-phase-1.sql database/upgrade-to-podcasts-and-live.sql \
+    database/upgrade-to-phase-2.sql database/upgrade-to-expansion-phase-b.sql \
   --queries /tmp/queries.jsonl
 ```
 
@@ -392,6 +514,18 @@ Expected last line: `No findings.`
 ## 8. Going to production
 
 The two READMEs cover deployment in full. The points that matter most:
+
+**New with the final delivery (expansion, Phases C to F)**
+
+- **`ffmpeg` and `ffprobe` on the server that runs the worker** (2.7), and room in the work folder for the largest original with its renditions.
+- **One instance does the background work.** With several instances set `Jobs__Enabled=false` on all but one (2.7). Notifications depend on it as well (2.8).
+- **The proxy must let the parts of an upload through**: a request body of the part size plus 1 MiB on `/api/v1/admin/uploads/` (9 MiB with the default, 65 MiB at most), without buffering to disk if possible. nginx: `client_max_body_size 70m;` for that location. IIS: `maxAllowedContentLength` at least as large.
+- **Serve the streams from the storage, not through the API.** With `Media__Provider=S3` and `Media__PublicBaseUrl` set to the bucket or the CDN in front of it, the player fetches playlists and pieces from there. The bucket then needs a CORS rule that allows `GET` and `HEAD` from the origin of the site (the player reads the stream and the subtitles with scripts), besides the read access described below. With the local folder the API serves the files under `/media` itself; put a caching proxy or a CDN in front of `/media` for an audience of any size, the files never change under the same address.
+- **Storage grows with videos**: the original is kept next to its renditions. The five renditions of a 1080p original are written at 0.4, 0.8, 1.4, 2.8 and 5 Mbit/s of video plus sound, 11 Mbit/s together: at most about 82 MB per minute of video, less for a quiet picture. A 4K original with `MaxHeight` 2160 adds 9 and 16 Mbit/s, about 190 MB per minute more.
+- **Search engines and link previews.** Build the frontend with `VITE_SITE_URL` (the public address of the site) so that `robots.txt` names the sitemap; set **Settings → "Public website address" (عنوان الموقع العام)** so that the sitemap and the previews use that address. Programs that draw a preview of a link (WhatsApp, Telegram, Facebook, X, LinkedIn, Slack, Discord) do not run scripts; one optional rule at the web server hands them the small page the API writes for the same address (8.3).
+- **Health probes**: `/health/live` and `/health/ready` (2.5).
+- **Permissions.** `SuperAdmin` and `Admin` receive the new permissions at the first start of this version (countries, people, representatives, `content.review`, `notifications.send`); `ContentManager` receives `countries.view`, `people.view` and `people.manage`. Two roles are added: `Representative` (may submit content for assigned countries, nothing of the dashboard) and `Reviewer` (may read content and approve it). Roles you created yourself receive nothing.
+- **The 28 interface translations other than Arabic and English** of the new texts are machine drafts, like the earlier ones.
 
 **New with Phase 2**
 
@@ -531,6 +665,42 @@ Add to the server block of 8.1, before `location /api/`:
 - The API marks the assistant's stream with `X-Accel-Buffering: no`, which nginx obeys even without the second block; the block makes the timeout explicit. A CDN in front of the site must be told the same: no buffering, no compression and no caching for that address.
 - **The visitor's address.** With the headers above, the proxy tells the API who is asking; the API believes them only when started with `ASPNETCORE_FORWARDEDHEADERS_ENABLED=true`. Without that setting every visitor counts as the proxy, and the assistant's daily limit for visitors is shared by all of them. With it, the API trusts the header from whoever connects, so the API's port must not be reachable from outside.
 - This configuration was **not run here**: there is no proxy in the verification environment. What was verified without one is in the Phase 2 report, section 6.
+
+### 8.3 Link previews
+
+WhatsApp, Telegram, Facebook, X, LinkedIn, Slack and Discord draw the preview of a link from the tags of the page, and they do not run scripts: from the site alone they would see the same empty page for every address. The API writes a small page with the tags of any public address, `GET /api/v1/seo/preview?path=<path>&lang=<code>`: title, description, picture, canonical address, one alternate link per language, structured data; 404 for an address that does not exist and `noindex` for a private one. One rule at the web server hands that page to those programs. Search engines are not in the list: they render the site itself.
+
+For nginx, in the `http` block:
+
+```nginx
+map $http_user_agent $link_preview {
+  default 0;
+  "~*(facebookexternalhit|Facebot|Twitterbot|WhatsApp|TelegramBot|LinkedInBot|Slackbot|Discordbot|SkypeUriPreview|Pinterest|vkShare|redditbot|Embedly|Viber)" 1;
+}
+
+# The path as it was sent, still percent-encoded and without the query.
+map $request_uri $preview_path {
+  default /;
+  "~^(?<encoded>[^?]+)" $encoded;
+}
+```
+
+and in the `server` block of the site, where `/api/` is already passed on to the API:
+
+```nginx
+location / {
+  try_files $uri @page;
+}
+
+location @page {
+  if ($link_preview) {
+    rewrite ^ /api/v1/seo/preview?path=$preview_path last;
+  }
+  rewrite ^ /index.html last;
+}
+```
+
+The path must be handed over encoded, as above: most addresses of the site are Arabic, and a decoded Arabic path inside a query is not a valid request. A `?lang=` of the link is kept by the rewrite. The rule is optional; without it links still open, and only their previews show the general title of the site. This configuration was tried here with nginx 1.25 in front of the built site and the API (report, section 7); other web servers need the same two conditions written in their own way.
 
 ## 9. Sign-in with Google and Apple
 

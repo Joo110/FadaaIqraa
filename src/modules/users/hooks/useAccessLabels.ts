@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 
 import type { Permission } from '../types/user.types';
 
-const SYSTEM_ROLES = ['SuperAdmin', 'Admin', 'ContentManager', 'AcademyManager', 'Specialist', 'Member'] as const;
+const SYSTEM_ROLES = ['SuperAdmin', 'Admin', 'ContentManager', 'AcademyManager', 'Specialist', 'Member', 'Representative', 'Reviewer'] as const;
 
 type SystemRole = (typeof SYSTEM_ROLES)[number];
 
@@ -34,6 +34,29 @@ const PERMISSION_KEYS = [
   'languages_manage',
   'settings_view',
   'settings_manage',
+  'media_view',
+  'media_manage',
+  'podcasts_view',
+  'podcasts_manage',
+  'podcasts_publish',
+  'live_view',
+  'live_manage',
+  'live_broadcast',
+  'live_moderate',
+  'assistant_view',
+  'assistant_manage',
+  'feedback_view',
+  'feedback_manage',
+  'countries_view',
+  'countries_manage',
+  'people_view',
+  'people_manage',
+  'people_verify',
+  'representatives_view',
+  'representatives_manage',
+  'representatives_submit',
+  'content_review',
+  'notifications_send',
 ] as const;
 
 type PermissionKey = (typeof PERMISSION_KEYS)[number];
@@ -51,6 +74,15 @@ const PERMISSION_GROUPS = [
   'Questions',
   'Languages',
   'Settings',
+  'Media',
+  'Podcasts',
+  'Live',
+  'Assistant',
+  'Feedback',
+  'Countries',
+  'People',
+  'Representatives',
+  'Notifications',
 ] as const;
 
 type PermissionGroup = (typeof PERMISSION_GROUPS)[number];

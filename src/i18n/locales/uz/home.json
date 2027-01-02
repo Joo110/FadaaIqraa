@@ -63,6 +63,38 @@
     "next": "Keyingi banner",
     "pause": "Avtomatik almashishni toʻxtatish",
     "play": "Avtomatik almashishni davom ettirish",
-    "more": "Batafsil"
+    "more": "Batafsil",
+    "choose": "Banner tanlang"
+  },
+  "sections": {
+    "rank": "Raqam {{formatted}}",
+    "more": "Yana boʻlimlarni koʻrsatish"
+  },
+  "country": {
+    "title": "Mamlakat: {{country}}",
+    "open": "Mamlakat sahifasini ochish",
+    "empty": "Bu mamlakat uchun hali hech narsa nashr qilinmagan: {{country}}"
+  },
+  "recommended": {
+    "reasons": {
+      "followedPerson": "Siz kuzatayotgan olimdan",
+      "followedChannel": "{{subject}} ni kuzatayotganingiz uchun",
+      "followedChannelPlain": "Siz kuzatayotgan kanaldan",
+      "series": "Siz koʻrayotgan serialdan",
+      "interest": "{{subject}} ni tanlaganingiz uchun",
+      "interestPlain": "Siz tanlagan mavzudan",
+      "history": "{{subject}} ni koʻrayotganingiz uchun",
+      "historyPlain": "Koʻrganlaringizga oʻxshash",
+      "country": "Mamlakat: {{country}}",
+      "countryPlain": "Mamlakatingizdan",
+      "popular": "Fadaa Iqraa da ommabop"
+    }
+  },
+  "season": {
+    "ramadan": {
+      "title": "Ramazon muborak",
+      "body": "Muborak oy uchun tanlangan koʻrsatuvlar va seriallar.",
+      "open": "Ramazon sahifasi"
+    }
   }
 }

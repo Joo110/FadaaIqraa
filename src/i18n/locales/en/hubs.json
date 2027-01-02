@@ -1,0 +1,45 @@
+{
+  "quran": {
+    "title": "The Holy Quran",
+    "subtitle": "Recitations, tafsir and lessons, by surah and by reciter.",
+    "channel": "The Quran channel"
+  },
+  "knowledge": {
+    "title": "Islamic knowledge",
+    "subtitle": "Lectures, lessons and programmes, by topic and by scholar."
+  },
+  "hajj": {
+    "title": "Hajj and Umrah",
+    "subtitle": "Guidance, lessons and coverage for pilgrims."
+  },
+  "family": {
+    "title": "Children and family",
+    "subtitle": "Content the editors chose for children and the whole family."
+  },
+  "ramadan": {
+    "title": "Ramadan",
+    "subtitle": "Programmes and series for the blessed month."
+  },
+  "surahs": {
+    "title": "Browse by surah",
+    "hint": "The surahs that have recitations or lessons on the platform.",
+    "search": "Find a surah",
+    "count": "Items: {{formatted}}",
+    "none": "No surah matches"
+  },
+  "surah": {
+    "title": "Surah {{name}}",
+    "subtitle": "Recitations, tafsir and lessons about this surah.",
+    "number": "Surah {{formatted}} of {{total}}",
+    "empty": "Nothing is published about this surah yet",
+    "previous": "Previous",
+    "next": "Next",
+    "all": "All surahs"
+  },
+  "reciters": {
+    "title": "Reciters"
+  },
+  "scholars": {
+    "title": "Scholars"
+  }
+}

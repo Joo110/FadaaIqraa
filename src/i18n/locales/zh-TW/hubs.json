@@ -1,0 +1,45 @@
+{
+  "quran": {
+    "title": "尊貴的古蘭經",
+    "subtitle": "依章和誦讀者瀏覽誦讀、經注和講課。",
+    "channel": "古蘭經頻道"
+  },
+  "knowledge": {
+    "title": "伊斯蘭知識",
+    "subtitle": "依主題和學者瀏覽講座、講課和節目。"
+  },
+  "hajj": {
+    "title": "朝覲與副朝",
+    "subtitle": "為朝覲者提供的指引、講課和報導。"
+  },
+  "family": {
+    "title": "兒童與家庭",
+    "subtitle": "編輯為兒童和全家人挑選的內容。"
+  },
+  "ramadan": {
+    "title": "齋月",
+    "subtitle": "為吉慶之月準備的節目和系列。"
+  },
+  "surahs": {
+    "title": "依章瀏覽",
+    "hint": "平台上有誦讀或講課的各章。",
+    "search": "尋找章",
+    "count": "項目：{{formatted}}",
+    "none": "沒有相符的章"
+  },
+  "surah": {
+    "title": "《{{name}}》章",
+    "subtitle": "關於這一章的誦讀、經注和講課。",
+    "number": "共 {{total}} 章，第 {{formatted}} 章",
+    "empty": "關於這一章還沒有發布任何內容",
+    "previous": "上一頁",
+    "next": "下一頁",
+    "all": "所有章"
+  },
+  "reciters": {
+    "title": "誦讀者"
+  },
+  "scholars": {
+    "title": "學者"
+  }
+}

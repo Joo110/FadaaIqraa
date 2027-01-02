@@ -1,0 +1,45 @@
+{
+  "quran": {
+    "title": "O Alcorão Sagrado",
+    "subtitle": "Recitações, tafsir e lições, por surata e por recitador.",
+    "channel": "O canal do Alcorão"
+  },
+  "knowledge": {
+    "title": "Conhecimento islâmico",
+    "subtitle": "Palestras, lições e programas, por tema e por erudito."
+  },
+  "hajj": {
+    "title": "Hajj e Umrah",
+    "subtitle": "Orientações, lições e cobertura para os peregrinos."
+  },
+  "family": {
+    "title": "Crianças e família",
+    "subtitle": "Conteúdo que os editores escolheram para as crianças e toda a família."
+  },
+  "ramadan": {
+    "title": "Ramadã",
+    "subtitle": "Programas e séries para o mês abençoado."
+  },
+  "surahs": {
+    "title": "Navegar por surata",
+    "hint": "As suratas que têm recitações ou lições na plataforma.",
+    "search": "Encontrar uma surata",
+    "count": "Itens: {{formatted}}",
+    "none": "Nenhuma surata corresponde"
+  },
+  "surah": {
+    "title": "Surata {{name}}",
+    "subtitle": "Recitações, tafsir e lições sobre esta surata.",
+    "number": "Surata {{formatted}} de {{total}}",
+    "empty": "Nada foi publicado sobre esta surata ainda",
+    "previous": "Anterior",
+    "next": "Próxima",
+    "all": "Todas as suratas"
+  },
+  "reciters": {
+    "title": "Recitadores"
+  },
+  "scholars": {
+    "title": "Eruditos"
+  }
+}

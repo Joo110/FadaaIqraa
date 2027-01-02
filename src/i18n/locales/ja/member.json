@@ -1,0 +1,121 @@
+{
+  "library": {
+    "title": "マイライブラリ",
+    "subtitle": "保存したもの、フォロー中のもの、視聴途中のものが1か所にまとまっています。",
+    "shelvesLabel": "マイライブラリの内容",
+    "shelves": {
+      "inProgress": "視聴中",
+      "watchLater": "あとで見る",
+      "favorites": "お気に入り",
+      "playlists": "再生リスト",
+      "history": "視聴済み",
+      "following": "フォロー中のチャンネル",
+      "people": "フォロー中の学者"
+    },
+    "empty": "ライブラリは空です",
+    "emptyHint": "項目を保存する、チャンネルをフォローする、または視聴を始めると、ここに表示されます。",
+    "continueWatching": "続きを見る",
+    "recommended": "あなたへのおすすめ",
+    "recommendedHint": "フォロー、視聴、選んだトピックをもとに選ばれています。"
+  },
+  "playlists": {
+    "title": "マイ再生リスト",
+    "subtitle": "自分で並べ替える非公開リストです。あなただけが見られます。",
+    "empty": "再生リストはまだありません",
+    "emptyHint": "再生リストを作成し、動画や講義のページから追加してください。",
+    "name": "再生リストの名前",
+    "nameHint": "ほかの再生リストでまだ使っていない名前。",
+    "rename": "名前を変更",
+    "delete": "再生リストを削除",
+    "deleteBody": "再生リスト「{{name}}」を削除しますか？項目そのものは削除されません。",
+    "noItems": "この再生リストは空です",
+    "noItemsHint": "動画または講義を開き、「再生リストに保存」を押してください。",
+    "position": "No. {{formatted}}",
+    "moveUp": "上へ移動",
+    "moveDown": "下へ移動",
+    "removeItem": "再生リストから削除"
+  },
+  "recommendations": {
+    "title": "あなたへのおすすめ",
+    "subtitle": "それぞれの項目に、おすすめの理由が表示されます。ルールはシンプルで、あなたが管理できます。",
+    "manage": "おすすめの設定",
+    "empty": "おすすめできるものはまだありません",
+    "emptyHint": "チャンネルや学者をフォローするか、設定でトピックを選んでください。"
+  },
+  "preferences": {
+    "title": "設定",
+    "subtitle": "おすすめの内容と、受け取る通知を選びます。",
+    "recommendations": "おすすめ",
+    "recommendationsHint": "おすすめは決まったルールに従います。フォローしているもの、選んだトピック、使用言語、国、そして許可した場合は視聴したものです。",
+    "languages": "コンテンツの言語",
+    "languagesHint": "これらの言語のコンテンツをおすすめします。すべての言語を対象にする場合は何も選ばないでください。最大 {{formatted}}。",
+    "topics": "トピック",
+    "topicsHint": "もっと見たいトピック。最大 {{formatted}}。",
+    "country": "国",
+    "countryHint": "あなたの国のコンテンツがおすすめされます。この選択はすぐに保存されます。",
+    "noCountry": "国なし",
+    "useHistory": "視聴したものを利用する",
+    "useHistoryHint": "視聴したものに似た項目をおすすめします。視聴履歴をおすすめに使わない場合はオフにしてください。",
+    "saveRecommendations": "おすすめの設定を保存",
+    "seeRecommendations": "おすすめを見る",
+    "notifications": "通知",
+    "notificationsHint": "ここでオンにしたものについてのみ通知されます。",
+    "kinds": "通知する内容",
+    "notify": {
+      "series": {
+        "label": "新しいエピソード",
+        "hint": "保存したシリーズのもの。"
+      },
+      "channels": {
+        "label": "チャンネルの新着コンテンツ",
+        "hint": "フォロー中のチャンネルから。"
+      },
+      "people": {
+        "label": "学者の新着コンテンツ",
+        "hint": "フォロー中の学者と司会者から。"
+      },
+      "reminders": {
+        "label": "配信のリマインダー",
+        "hint": "リマインダーを設定した配信が始まったとき。"
+      },
+      "allLive": {
+        "label": "すべてのライブ配信",
+        "hint": "配信が予定されたとき、または始まったとき。"
+      },
+      "documentaries": {
+        "label": "新しいドキュメンタリー",
+        "hint": "ドキュメンタリーが公開されるたび。"
+      },
+      "announcements": {
+        "label": "プラットフォームからのお知らせ",
+        "hint": "Fadaa Iqraa からの重要なニュース。"
+      },
+      "applications": {
+        "label": "代表者への応募",
+        "hint": "Fadaa Iqraa の代表者への応募に回答があったとき。"
+      }
+    },
+    "delivery": "通知の受け取り方",
+    "email": {
+      "label": "メールでも受け取る",
+      "hint": "通知ごとに、アカウントのアドレスへ短いメールを送ります。",
+      "unavailable": "このプラットフォームでは、メール通知はまだ利用できません。"
+    },
+    "inAppNote": "通知は、サイト上部のベルの下に必ず表示されます。",
+    "saveNotifications": "通知設定を保存"
+  },
+  "notifications": {
+    "title": "通知",
+    "subtitle": "フォロー中のもの、保存したもの、リマインダーを設定したものに関する新着情報。",
+    "tabs": {
+      "all": "すべて",
+      "unread": "未読"
+    },
+    "markRead": "既読にする",
+    "deleteRead": "既読の通知を削除",
+    "deleteReadBody": "既読の通知をすべて削除しますか？未読の通知は残ります。",
+    "settings": "通知設定",
+    "noUnread": "すべて読みました",
+    "emptyHint": "チャンネルや学者をフォローする、シリーズを保存する、配信のリマインダーを設定すると、ここに通知が届きます。"
+  }
+}

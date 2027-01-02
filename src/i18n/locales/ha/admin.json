@@ -14,7 +14,8 @@
       "broadcast": "Tashoshi da abun ciki",
       "learning": "Koyo",
       "community": "Tambayoyi da amsoshi",
-      "administration": "Gudanarwa"
+      "administration": "Gudanarwa",
+      "directory": "Ƙasashe da mutane"
     },
     "collapseSidebar": "Naɗe menu na gefe",
     "expandSidebar": "Buɗe menu na gefe"
@@ -42,7 +43,16 @@
     "podcasts": "Fodkas",
     "podcastCategories": "Rukunan fodkas",
     "live": "Watsa shirye-shirye kai tsaye",
-    "assistant": "Mataimaki"
+    "assistant": "Mataimaki",
+    "announcement": "Sandar sanarwa",
+    "feedback": "Ra’ayoyin baƙi",
+    "series": "Jerin shirye-shirye",
+    "countries": "Ƙasashe",
+    "people": "Malamai da masu gabatarwa",
+    "representatives": "Wakilai",
+    "editorial": "Duban edita",
+    "notifications": "Sanarwowi",
+    "analytics": "Rahotanni"
   },
   "dashboard": {
     "subtitle": "Alƙaluma na ainihin lokaci daga rumbun bayanan dandalin.",
@@ -144,7 +154,9 @@
     "linksHint": "Hanyoyin haɗi na zaɓi da ake nunawa a shafin tasha.",
     "website": "Shafin yanar gizo",
     "hidesSubchannels": "Ɓoye babbar tasha yana ɓoye ƙananan tashoshin ta da abun cikin su daga baƙi.",
-    "subchannels": "Ƙananan tashoshi"
+    "subchannels": "Ƙananan tashoshi",
+    "countryHint": "Tashar da ke da ƙasa ana jera ta a shafin wannan ƙasar.",
+    "verifiedHint": "Yana nuna alamar tabbatarwa kusa da sunan tashar."
   },
   "categories": {
     "add": "Ƙara rukuni",
@@ -201,7 +213,9 @@
       "media": "Midiya",
       "schedule": "Kwanan wata",
       "rights": "Haƙƙoƙi da nunawa",
-      "seo": "Injinan bincike"
+      "seo": "Injinan bincike",
+      "people": "Mutane da ƙasa",
+      "editorial": "Tushe da madogara"
     },
     "actions": {
       "submit": "Aika don bita",
@@ -211,8 +225,59 @@
       "archive": "Adana a taska",
       "restore": "Dawo da shi daga taska",
       "feature": "Sanya a fitattu",
-      "unfeature": "Cire daga fitattu"
-    }
+      "unfeature": "Cire daga fitattu",
+      "approve": "Amince",
+      "requestChanges": "Nemi gyare-gyare"
+    },
+    "libraryVideo": "Fayil na bidiyo",
+    "libraryVideoHint": "Ɗora bidiyon daga wannan na'urar ko zaɓi ɗaya daga ɗakin hotuna. Ana sauya shi zuwa girma daban-daban don ya kunnu da kyau a kowane haɗin intanet.",
+    "libraryAudio": "Fayil na sauti",
+    "libraryAudioHint": "Ɗora rikodin daga wannan na'urar ko zaɓi ɗaya daga ɗakin hotuna.",
+    "externalMedia": "Hanyar haɗi zuwa abin da aka ajiye a wani wuri",
+    "externalMediaHint": "Sai idan ba a zaɓi fayil a sama ba: adireshin YouTube ko Vimeo, yaɗawa (.m3u8) ko hanyar haɗi kai tsaye zuwa fayil.",
+    "episodeOf": "Kashi na {{episode}} na zango na {{season}} na",
+    "videoProcessing": "Ana sauya bidiyo: {{percent}}%",
+    "videoProcessingNotice": "Har yanzu ana sauya bidiyon wannan abun. Ana iya wallafa shi da zarar sauyawar ta ƙare; wannan shafin yana bin sa da kansa.",
+    "videoFailedNotice": "Sauya bidiyon wannan abun ya gaza, don haka ba za a iya wallafa shi ba. Buɗe bayanan fayil ɗin a ƙasa don ganin dalilin da kuma sake sauya shi, ko zaɓi wani fayil.",
+    "countryHint": "Ƙasar da wannan ya shafa ko inda ya fito. Ana jera abun a shafin wannan ƙasar.",
+    "submittedBy": "Wakili {{name}} ne ya aika.",
+    "fromRepresentative": "Daga wakili {{name}}",
+    "source": "Tushe",
+    "sourceRepresentatives": "Waɗanda wakilai suka aika",
+    "sourceEditors": "Waɗanda editoci suka ƙara",
+    "oneRepresentative": "Abin da wakili ɗaya ya aika ne kawai ake nunawa.",
+    "showAll": "Nuna duka",
+    "review": {
+      "approveTitle": "Amince da wannan abun",
+      "requestChangesTitle": "Mayar don gyara",
+      "note": "Bayani",
+      "noteOptionalHint": "Na zaɓi ne. Ana ajiye shi a tarihin wallafa na abun.",
+      "noteRequiredHint": "Faɗi abin da ya kamata a canza. Marubuci yana karanta wannan bayanin a tarihin wallafa.",
+      "approvalNeeded": "Dole ne mai dubawa ya amince da wannan abun kafin a iya wallafa shi.",
+      "history": "Tarihin wallafa",
+      "steps": {
+        "Submitted": "An aika don dubawa",
+        "Approved": "An amince",
+        "ChangesRequested": "An nemi gyare-gyare",
+        "Published": "An wallafa",
+        "Scheduled": "An tsara don wallafawa",
+        "Unpublished": "An cire daga wallafa",
+        "Archived": "An adana a taska",
+        "Restored": "An dawo da shi daga taskar",
+        "Withdrawn": "An karɓo daga dubawa"
+      }
+    },
+    "sourceName": "Tushe",
+    "sourceNameHint": "Wanda aka danganta abun da shi: mai shiryawa, mai wallafawa ko tashar asali.",
+    "sourceUrl": "Hanyar haɗin tushe",
+    "contentWarning": "Gargaɗi ga masu kallo",
+    "contentWarningHint": "Ana nuna shi a saman abun, misali idan yana da yanayin da bai dace da yara ba.",
+    "references": "Madogaran addini",
+    "referencesHint": "Ayoyi, hadisai da littattafan da abun ya dogara da su, kamar yadda baƙi za su karanta su. A rubuta su daidai yadda suke a tushensu.",
+    "surah": "Sura",
+    "surahHint": "Ga karatun Alƙur’ani, tafsiri ko darasi game da sura ɗaya. Sai a jera abun a ƙarƙashin wannan surar a shafin Alƙur’ani.",
+    "noSurah": "Babu sura",
+    "featuredOnly": "Waɗanda aka fifita kawai"
   },
   "media": {
     "subtitle": "Hotunan da aka ɗora a dandalin: ɗora, bincika, sauya, kuma share waɗanda ba a amfani da su.",
@@ -258,7 +323,8 @@
       "HeroBanner": "Babbar tuta",
       "Podcast": "Fodkas",
       "PodcastEpisode": "Kashi",
-      "LiveBroadcast": "Watsa shiri kai tsaye"
+      "LiveBroadcast": "Watsa shiri kai tsaye",
+      "Series": "Jerin shirye-shirye"
     },
     "copyUrl": "Kwafi adireshi",
     "copied": "An kwafi adireshin",
@@ -298,7 +364,17 @@
       "changeFile": "Sauya fayil",
       "removeFile": "Cire fayil",
       "noFile": "Ba a zaɓi fayil ba",
-      "externalFile": "Adireshin waje"
+      "externalFile": "Adireshin waje",
+      "missing": "Fayil ɗin da aka zaɓa ba ya cikin ɗakin hotuna yanzu. Zaɓi wani.",
+      "uploading": "Ana ɗorawa: {{percent}}%",
+      "uploadHint": "Kuna iya ci gaba da cike fom ɗin. Ɗorawar na ci gaba ko da kun buɗe wani shafi na allon sarrafawa.",
+      "emptyAudio": "Ba a zaɓi wani rikodi ba tukuna. Ɗora ɗaya daga wannan na'urar ko a saka shi a nan.",
+      "emptyVideo": "Ba a zaɓi wani bidiyo ba tukuna. Ɗora ɗaya daga wannan na'urar ko a saka shi a nan.",
+      "emptyReadOnly": "Ba a zaɓi fayil ba.",
+      "processing": "Ana sauya bidiyon. Ana iya adana abun yanzu, a wallafa shi da zarar sauyawar ta ƙare.",
+      "failed": "Sauya wannan bidiyon ya gaza:",
+      "uploadOther": "Ɗora wani fayil",
+      "details": "Bayanan fayil"
     },
     "crop": {
       "title": "Yanke hoto",
@@ -329,10 +405,75 @@
     "fileDetails": "Bayanan fayil",
     "duration": "Tsawon lokaci",
     "fileUploaded": "An ɗora fayil",
-    "fileDeleteInUse": "Ba za a iya goge fayil da ake amfani da shi ba. Da farko ka cire shi daga kashin da ke kunna shi."
+    "fileDeleteInUse": "Ba za a iya goge fayil da ake amfani da shi ba. Da farko ka cire shi daga kashin da ke kunna shi.",
+    "uploads": {
+      "title": "Abubuwan da ake ɗorawa",
+      "titleActive": "Ana ɗorawa: {{formatted}}",
+      "waiting": "Yana jiran lokacinsa",
+      "paused": "An dakatar a {{percent}}%",
+      "finishing": "Ana haɗa fayil ɗin…",
+      "done": "An ɗora",
+      "cancelled": "An soke",
+      "sent": "{{sent}} cikin {{total}}",
+      "speed": "{{speed}} a kowace daƙiƙa",
+      "remaining": "saura kimanin {{time}}",
+      "resumed": "an ci gaba daga inda ya tsaya",
+      "pause": "Dakatar da ɗora {{name}}",
+      "resume": "Ci gaba da ɗora {{name}}",
+      "retry": "Sake gwada ɗora {{name}}",
+      "cancel": "Soke ɗora {{name}}",
+      "dismiss": "Cire {{name}} daga jerin",
+      "progressOf": "Ci gaban ɗora {{name}}",
+      "expand": "Nuna abubuwan da ake ɗorawa",
+      "collapse": "Ɓoye abubuwan da ake ɗorawa",
+      "tooMany": "Abubuwan da ba a gama ɗorawa ba sun yi yawa. Kammala ko soke ɗaya daga cikinsu, sannan a sake gwadawa.",
+      "closed": "An rufe wannan ɗorawar ko kuma lokacinta ya ƙare. A sake farawa.",
+      "tooLarge": "Fayil ɗin ya fi girman da sabar ke karɓa."
+    },
+    "video": {
+      "converting": "Ana sauya bidiyo",
+      "convertingCount": "Bidiyon da ake sauyawa: {{formatted}}. Za su bayyana a nan a shirye da kansu.",
+      "statusProcessing": "Ana sauyawa {{percent}}%",
+      "statusFailed": "Sauyawar ta gaza",
+      "statusReady": "A shirye don kunnawa",
+      "statusOriginal": "Fayil na asali",
+      "conversionHint": "bayan ɗorawa, ana sauya bidiyo zuwa girma har zuwa {{height}}p",
+      "noConversionHint": "ana adana bidiyo kamar yadda aka ɗora su",
+      "requeued": "An saka bidiyon a layin sauyawa",
+      "convert": "Sauya don yaɗawa kai tsaye",
+      "convertAgain": "Sake sauyawa",
+      "processing": "Ana sauyawa: {{percent}}%",
+      "progressLabel": "Ci gaban sauyawa",
+      "processingHint": "Ana sauya bidiyon zuwa girma daban-daban. Kuna iya barin wannan shafin; aikin zai ci gaba da kansa.",
+      "failed": "Sauyawar ta gaza:",
+      "ready": "A shirye don kunnawa a waɗannan girma:",
+      "original": "An adana wannan bidiyon kamar yadda aka ɗora shi, kuma yana kunnuwa a girma ɗaya. Sauya shi zai sa ya kunnu da kyau ko a haɗin intanet mai rauni.",
+      "originalNoConversion": "An adana wannan bidiyon kamar yadda aka ɗora shi. An kashe sauyawa a wannan sabar.",
+      "poster": "Hoton fosta",
+      "posterHint": "Hoton da ake nunawa kafin bidiyon ya fara. Zaɓi ɗaya daga cikin lokutan da aka ɗauka daga bidiyon.",
+      "posterChoose": "Yi amfani da hoto na {{number}} a matsayin fosta",
+      "tracks": "Rubutun ƙasa",
+      "noTracks": "Ba a ƙara rubutun ƙasa ba tukuna.",
+      "trackKinds": {
+        "Subtitles": "Fassara",
+        "Captions": "Rubutun ƙasa ga masu matsalar ji"
+      },
+      "trackDefault": "Ana nuna su a matsayin tsoho",
+      "trackRemove": "Cire rubutun ƙasa: {{name}}",
+      "trackKind": "Nau'i",
+      "trackLabel": "Suna a cikin mai kunnawa",
+      "trackLabelHint": "Idan aka bar shi fanko, za a yi amfani da sunan harshen.",
+      "trackDefaultField": "Nuna a matsayin tsoho",
+      "trackUpload": "Ɗora fayil na rubutun ƙasa",
+      "trackFormats": "WebVTT (.vtt) ko SubRip (.srt), har zuwa {{size}}.",
+      "trackUnreadable": "Fayil ɗin ba fayil na rubutun ƙasa ne da ake iya karantawa ba.",
+      "trackExists": "Wannan bidiyon yana da rubutun ƙasa na wannan nau'in a wannan harshen tuni. A fara cire su.",
+      "trackLimit": "Wannan bidiyon ya kai adadin fayilolin rubutun ƙasa mafi yawa.",
+      "trackTooLarge": "Fayil na rubutun ƙasa ya fi {{size}} girma."
+    }
   },
   "home": {
-    "subtitle": "Manyan tutoci, da tsari da jadawalin sassan shafin farko.",
+    "subtitle": "Manyan tutoci, tsarin shafin farko, da sassan da ke cika shi.",
     "banners": {
       "title": "Manyan tutoci",
       "hint": "Tutoci suna bayyana a saman shafin farko bisa tsarin da aka nuna a nan. Idan babu tutar da ake nunawa, ana nuna kan shafi na asali.",
@@ -346,7 +487,27 @@
       "watchUrl": "Hanyar maɓallin “Kalla yanzu”",
       "moreUrl": "Hanyar maɓallin “Ƙara koyo”",
       "linkHint": "Hanya a wannan shafin mai farawa da /, ko cikakken hanyar haɗi mai farawa da https. Bar shi fanko don ɓoye maɓallin.",
-      "links": "Tasha da maɓallai"
+      "links": "Tasha da maɓallai",
+      "layout": "Tsari",
+      "layouts": {
+        "Cinematic": "Na sinima: hoton yana cika saman shafin",
+        "Split": "Na gargajiya: rubutu kusa da hoto mai firam"
+      },
+      "mobileImage": "Hoto don wayoyi",
+      "mobileImageHint": "Hoto a tsaye don ƙananan allo. Idan babu shi, ana amfani da babban hoton.",
+      "previewVideo": "Hanyar bidiyon samfoti",
+      "previewVideoHint": "Gajeren bidiyo marar sauti. Ana ɗauko shi ne kawai a manyan allo, bayan an nuna tutar na ɗan lokaci, kuma ba a taɓa ɗauko shi lokacin buɗe shafin ba.",
+      "featured": "Abin da tutar ke haskakawa",
+      "featuredHint": "Haɗa abin da aka wallafa ko watsa shiri kai tsaye: bayanansa da maɓallan waɗanda aka fi so da “Kalla daga baya” suna bayyana a kan tutar, kuma ana ɓoye tutar muddin abin bai zama na jama’a ba.",
+      "featuredNothing": "Babu komai: tuta mai nata hanyoyin",
+      "featuredContent": "Wani abun ciki",
+      "featuredBroadcast": "Watsa shiri kai tsaye",
+      "chosen": "Abin da aka zaɓa",
+      "choose": "Zaɓi",
+      "chooseItem": "Zaɓi “{{title}}”",
+      "clearItem": "Cire abin da aka zaɓa",
+      "broadcast": "Watsa shiri",
+      "itemRequired": "Zaɓi abin da tutar ke haskakawa."
     },
     "schedule": {
       "title": "Jadawali",
@@ -369,8 +530,6 @@
     "enable": "Kunna",
     "disable": "Kashe",
     "sections": {
-      "title": "Sassan shafin farko",
-      "hint": "Jera sassan da kibiyoyi, kashe waɗanda bai kamata su bayyana ba, ko saita musu jadawali. Sashen da ba shi da abin nunawa ba a nuna shi ga baƙi.",
       "names": {
         "live": "Kai tsaye yanzu",
         "stations": "Tashoshi",
@@ -381,35 +540,137 @@
       }
     },
     "rows": {
-      "title": "Jerin abun ciki",
-      "hint": "Ƙarin jeri da ake nunawa a ƙarƙashin baje kolin abun ciki, bisa tsarin da aka nuna a nan. Jerin da ba shi da abin nunawa ba a nuna wa baƙi, kuma kashe baje kolin abun ciki yana ɓoye waɗannan jerin ma.",
-      "add": "Ƙara jeri",
-      "edit": "Gyara jeri",
-      "empty": "Babu jeri tukuna",
-      "content": "Abun cikin jerin",
-      "selection": "Yadda ake cika jerin",
+      "content": "Abun cikin sashen",
+      "selection": "Yadda ake cika sashen",
       "selections": {
         "Manual": "An zaɓa da hannu",
         "Latest": "Sabon abun ciki, kai tsaye",
-        "Popular": "Abun cikin da aka fi kallo, kai tsaye"
+        "Popular": "Abun cikin da aka fi kallo, kai tsaye",
+        "Trending": "Masu tashe: waɗanda aka fi kallo a kwanakin baya-bayan nan",
+        "Featured": "Fitaccen abun ciki",
+        "LiveNow": "Shirye-shiryen kai tsaye da ake watsawa yanzu",
+        "UpcomingLive": "Shirye-shiryen kai tsaye masu zuwa",
+        "LiveReplays": "Maimaita shirye-shiryen kai tsaye",
+        "Podcasts": "Fodkas",
+        "PodcastEpisodes": "Sababbin kashi na fodkas",
+        "Favorites": "Na kai: waɗanda memba ya fi so",
+        "FollowedChannels": "Na kai: sababbin abubuwa daga tashoshin da memba ke bi",
+        "WatchLater": "Na kai: jerin “Kalla daga baya” na memba",
+        "ContinueWatching": "Ci gaba da kallo (na mamba da kansa)",
+        "Series": "Jerin shirye-shirye da shirye-shirye",
+        "Recommended": "Waɗanda aka ba memba shawara",
+        "FromCountry": "Daga ƙasar baƙo"
       },
       "contentType": "Nau'in abun ciki",
       "allTypes": "Duk nau'o'i",
       "allStations": "Duk tashoshi",
       "itemCount": "Adadin abubuwa",
-      "itemCountHint": "Daga 1 zuwa 50. Jerin da aka zaɓa da hannu yana nuna abubuwansa da ba su wuce wannan adadi ba.",
-      "items": "Abubuwan jerin",
+      "itemCountHint": "Daga 1 zuwa 50. Sashen da aka zaɓa da hannu yana nuna abubuwansa da ba su wuce wannan adadi ba.",
+      "items": "Abubuwan sashen",
       "itemsHint": "Bincika cikin abun cikin da aka wallafa ka ƙara abin da ya kamata ya bayyana, sannan ka jera shi da kibiyoyi.",
       "search": "Bincika cikin abun cikin da aka wallafa",
       "addShort": "Ƙara",
-      "addItem": "Ƙara “{{title}}” a jerin",
+      "addItem": "Ƙara “{{title}}” a sashen",
       "added": "An ƙara",
-      "removeItem": "Cire “{{title}}” daga jerin",
+      "removeItem": "Cire “{{title}}” daga sashen",
       "noItems": "Ba a zaɓi abubuwa ba tukuna",
       "notPublished": "Ba a wallafa ba: baƙi ba sa gani",
       "shownCount": "Abubuwan da ake nunawa yanzu: {{formatted}}",
-      "emptyNow": "Babu abin nunawa a yanzu, don haka baƙi ba sa ganin wannan jerin.",
-      "activeHint": "Jerin da aka kashe ba a nuna wa baƙi, ko mene ne jadawalinsa."
+      "emptyNow": "Babu abin nunawa a yanzu, don haka baƙi ba sa ganin wannan sashen.",
+      "activeHint": "Sashen da aka kashe ba a nuna shi ga baƙi, ko mene ne jadawalinsa.",
+      "style": "Salon katuna",
+      "styles": {
+        "Standard": "Katuna na yau da kullum",
+        "Cinematic": "Faffaɗan hotuna irin na sinima",
+        "Poster": "Fastoci a tsaye",
+        "Featured": "Manyan katunan fitattu",
+        "Ranked": "Jeri mai lambobi"
+      },
+      "filters": "Taƙaita jerin",
+      "allCategories": "Kowane rukuni",
+      "contentLanguage": "Harshen abun ciki",
+      "allLanguages": "Kowane harshe",
+      "age": "Shekarun masu kallo",
+      "anyAge": "Kowa",
+      "children": "Yara na kowane shekaru",
+      "rights": "Haƙƙoƙi",
+      "anyRights": "Kowanne",
+      "minDuration": "Mafi gajeren tsawon lokaci, a mintuna",
+      "maxDuration": "Mafi dogon tsawon lokaci, a mintuna",
+      "durationOrder": "Mafi dogon tsawon lokaci kada ya gaza mafi gajere.",
+      "periodDays": "Kwanakin da ake ƙirgawa",
+      "periodHint": "Kallon kwanakin baya-bayan nan ne ke yanke tsarin. Daga 1 zuwa 90.",
+      "podcastCategory": "Rukunin fodkas da watsa shirye-shirye",
+      "personalHint": "Ana cika wannan sashe ne daga jerin kowane memba da ya shiga, kuma ba a nuna shi ga baƙi.",
+      "sectionTitle": "Sashe"
+    },
+    "audience": {
+      "title": "Wanda ke gani",
+      "languages": "Harsunan shafin",
+      "languagesHint": "Bar komai ba tare da alama ba don a nuna shi a kowane harshe."
+    },
+    "layout": {
+      "title": "Tsarin shafin farko",
+      "hint": "Tubala da sassa bisa tsarin da baƙi ke ganin su. Ja layi, ko yi amfani da kibiyoyinsa, don matsar da shi. Sashen da ba shi da abin nunawa ana barin sa da kansa daga shafin, haka ma jerin atomatik da ke maimaita jerin da ke samansa.",
+      "block": "Tubalin da aka gina a ciki",
+      "drag": "Ja don matsar da “{{name}}”",
+      "addSection": "Ƙara sashe",
+      "editSection": "Gyara sashe",
+      "addRecommended": "Ƙara sassan da aka ba da shawara",
+      "recommendedHint": "Yana ƙara sassan da yawancin baƙi ke tsammani (fitattu, masu tashe, waɗanda aka ƙara kwanan nan, kai tsaye, fodkas da na kai) a saman komai. Ana tsallake sassan da suka riga suka kasance.",
+      "recommendedAdded": "Sassan da aka ƙara: {{formatted}}",
+      "recommendedNone": "Dukkan sassan da aka ba da shawara sun riga sun kasance a shafin",
+      "settings": "Saitunan shafi",
+      "maxSections": "Mafi yawan sassan da ake nunawa",
+      "maxSectionsHint": "Daga 1 zuwa 40. Ana barin sassan da ke bayan wannan adadi; ba a ƙirga tubalan da aka gina a ciki da sassan na kai.",
+      "autoFeatured": "Cika saman shafin da fitaccen abun ciki muddin ba a nuna wata tuta ba",
+      "autoFeaturedHint": "Fitattun abubuwa masu hoto ana nuna su a matsayin tutoci irin na sinima. Kashe shi don a riƙe kamannin da aka saba.",
+      "empty": "Babu sassa tukuna"
+    },
+    "templates": {
+      "title": "Zaɓi sashe",
+      "hint": "Samfuri yana zuwa da ƙa’idarsa, salon katunansa da takensa a kowane harshe. Ana iya canza komai daga baya.",
+      "custom": "Fara da sashe marar komai",
+      "add": "Ƙara",
+      "added": "Yana kan shafin",
+      "recommended": "An ba da shawara",
+      "needs": {
+        "category": "Zaɓi rukunin",
+        "station": "Zaɓi tashar",
+        "language": "Zaɓi harshen",
+        "items": "Kuna zaɓar abubuwansa bayan kun ƙara shi."
+      },
+      "groups": {
+        "discovery": "Ganowa",
+        "library": "Bisa nau’in abun ciki",
+        "documentary": "Fina-finan gaskiya",
+        "audience": "Masu kallo",
+        "seasonal": "Lokuta da bukukuwa",
+        "live": "Kai tsaye",
+        "personal": "Na kai",
+        "custom": "Daga bayananku"
+      }
+    },
+    "pages": {
+      "label": "Shafi",
+      "names": {
+        "home": "Shafin farko",
+        "quran": "Alƙur’ani",
+        "knowledge": "Ilimin Musulunci",
+        "hajj": "Hajji da Umara",
+        "family": "Yara da iyali",
+        "ramadan": "Ramadan"
+      }
+    },
+    "hub": {
+      "title": "Sassan shafin",
+      "hint": "Shafin jigo ana gina shi daga sassa, kamar shafin farko. Yana bayyana a menu da zarar ɗaya daga cikin sassansa ya sami abun ciki.",
+      "ramadanHint": "Shafin Ramadan da sassansa ana nuna su ne kawai yayin da aka kunna lokacin Ramadan a saituna. A lokacin, sassansa suna kuma zuwa a farkon shafin farko.",
+      "quranHint": "Shafin Alƙur’ani yana kuma jera surorin da aka yi wa abubuwan da aka wallafa alama da su da makarantan da ke cikin kundin sunaye.",
+      "open": "Buɗe shafin",
+      "empty": "Wannan shafin ba shi da sassa tukuna",
+      "emptyHint": "Ƙara sashe domin shafin ya bayyana a rukunin yanar gizo.",
+      "seasonSettings": "Saitunan lokacin"
     }
   },
   "academies": {
@@ -419,7 +680,8 @@
     "courseCount": "Adadin kwasa-kwasai",
     "openCourses": "Kwasa-kwasan akademiyyar",
     "presentation": "Nunawa",
-    "visibleHint": "Akademiyyar da aka ɓoye ba ta bayyana a gidan yanar gizo na jama’a."
+    "visibleHint": "Akademiyyar da aka ɓoye ba ta bayyana a gidan yanar gizo na jama’a.",
+    "countryHint": "Makarantar da ke da ƙasa ana jera ta a shafin wannan ƙasar."
   },
   "courses": {
     "subtitle": "Sarrafa kwasa-kwasai, babukansu da darussansu, da wallafa su.",
@@ -545,7 +807,9 @@
       "ContentManager": "Manajan abun ciki",
       "AcademyManager": "Manajan akademiyya",
       "Specialist": "Ƙwararre",
-      "Member": "Memba"
+      "Member": "Memba",
+      "Representative": "Wakili",
+      "Reviewer": "Mai dubawa"
     },
     "groups": {
       "Dashboard": "Allon bayanai",
@@ -563,7 +827,12 @@
       "Media": "Ɗakin hotuna",
       "Podcasts": "Fodkas",
       "Live": "Watsa shirye-shirye kai tsaye",
-      "Assistant": "Mataimaki"
+      "Assistant": "Mataimaki",
+      "Feedback": "Ra’ayoyi",
+      "Countries": "Ƙasashe",
+      "People": "Malamai da masu gabatarwa",
+      "Representatives": "Wakilai",
+      "Notifications": "Sanarwowi"
     },
     "permissionNames": {
       "dashboard_view": "Duba alƙaluman allon bayanai",
@@ -602,7 +871,19 @@
       "live_broadcast": "Fara watsawa da ƙare watsa shiri daga situdiyo",
       "live_moderate": "Sa ido kan sharhin kai tsaye: gogewa, liƙawa, taƙaita mutane, da kunna ko kashe sharhi",
       "assistant_view": "Duba saitunan mataimaki, tushensa da yadda ake amfani da shi",
-      "assistant_manage": "Sarrafa mataimaki: saituna, tushen da aka amince da su da tsara fihirisa"
+      "assistant_manage": "Sarrafa mataimaki: saituna, tushen da aka amince da su da tsara fihirisa",
+      "feedback_view": "Karanta ra’ayoyin da baƙi ke aikawa",
+      "feedback_manage": "Yi wa ra’ayi alamar an duba, adana shi a taska da goge shi",
+      "countries_view": "Ganin kowace ƙasa, har da waɗanda aka ɓoye",
+      "countries_manage": "Gyara shafukan ƙasashe: sunaye, bango, gabatarwa, sanarwa da bayyanuwa",
+      "people_view": "Ganin malamai da masu gabatarwa a kowane yanayi",
+      "people_manage": "Ƙara, gyara, wallafa da goge bayanan malamai da masu gabatarwa",
+      "people_verify": "Yi wa malami ko mai gabatarwa alamar an tabbatar",
+      "representatives_view": "Karanta buƙatun wakilci da bayanan wakilai",
+      "representatives_manage": "Yanke hukunci kan buƙatu, gyara bayanan wakilai, ba da ƙasashe da dakatarwa",
+      "representatives_submit": "Aika abun ciki don dubawa, a cikin ƙasashen da aka ba su",
+      "content_review": "Amincewa da abun ciki kafin wallafawa ko mayar da shi don gyara",
+      "notifications_send": "Aika shela ga kowane memba"
     }
   },
   "settings": {
@@ -618,7 +899,10 @@
       "homepage": "Shafin farko",
       "live": "Sharhin kai tsaye",
       "prayer": "Lokutan sallah",
-      "assistant": "Mataimaki"
+      "assistant": "Mataimaki",
+      "player": "Mai kunna bidiyo",
+      "editorial": "Tsarin aikin edita",
+      "season": "Zanguna"
     },
     "labels": {
       "platform_website": "Adireshin gidan yanar gizo na jama’a",
@@ -654,7 +938,14 @@
       "assistant_enabled": "Mataimaki yana amsa wa baƙi",
       "assistant_instructions": "Ƙarin jagororin da mataimaki ke bi",
       "assistant_dailyLimitMember": "Tambayoyin da memba zai iya yi a rana",
-      "assistant_dailyLimitGuest": "Tambayoyin da baƙo zai iya yi a rana (0 yana rufe mataimaki ga baƙi)"
+      "assistant_dailyLimitGuest": "Tambayoyin da baƙo zai iya yi a rana (0 yana rufe mataimaki ga baƙi)",
+      "homepage_maxSections": "Mafi yawan sassan da ake nunawa a shafin farko",
+      "homepage_autoFeaturedHero": "Cika saman shafin da fitaccen abun ciki muddin ba a nuna wata tuta ba",
+      "player_autoplayNext": "Fara kashi na gaba da kansa idan kashi ya ƙare",
+      "editorial_requireApproval": "A buƙaci amincewar mai dubawa kafin wallafawa",
+      "season_ramadan_enabled": "Lokacin Ramadan yana kunne",
+      "season_ramadan_startsAt": "Lokacin Ramadan zai fara a ranar",
+      "season_ramadan_endsAt": "Lokacin Ramadan zai ƙare a ranar"
     },
     "localized": {
       "title": "Rubutu da wasu harsuna",
@@ -662,6 +953,13 @@
       "text": "Rubutu",
       "add": "Ƙara",
       "allAdded": "Wannan rubutun yana nan tuni da kowane harshen da aka kunna."
+    },
+    "dateError": "Shigar da kwanan wata.",
+    "maintenance": {
+      "title": "Kulawa",
+      "searchHint": "Fihirisar bincike tana bin kowane canji da aka yi a allon sarrafawa. A sake gina ta ne kawai bayan an canza bayanai kai tsaye a cikin rumbun bayanai.",
+      "rebuild": "Sake gina fihirisar bincike",
+      "rebuilt": "An sake gina fihirisar bincike. Shigarwa: {{formatted}}"
     }
   },
   "languages": {
@@ -714,7 +1012,8 @@
       "publishAt": "Lokacin wallafawa",
       "scheduleHint": "Kashin zai bayyana a shafin yanar gizo da kansa a wannan lokacin.",
       "scheduleFuture": "Zaɓi lokaci a nan gaba"
-    }
+    },
+    "peopleHint": "Masu gabatarwa da ke da bayani. Na farko ana nuna shi a farko."
   },
   "live": {
     "subtitle": "Watsa shirye-shirye kai tsaye daga kyamarar situdiyo ko wani rafi na waje: tsara su, nuna su a shafin yanar gizo, naɗa su da mayar da naɗi zuwa kashi.",
@@ -910,5 +1209,447 @@
     "outputTokens": "Tokens da aka karɓa",
     "noUsage": "Babu tambayoyi a wannan lokaci",
     "usageHint": "Lambobi kawai ake ajiyewa a nan. Abin da mutane suke tambaya su kaɗai ke gani."
+  },
+  "announcement": {
+    "subtitle": "Layin da ake nunawa a saman babban menu na shafin, a kowane harshe.",
+    "text": "Rubutun sanarwar",
+    "textTitle": "Rubutu",
+    "appearance": "Abin da sandar ke nunawa",
+    "showBadge": "Nuna alamar “Beta”",
+    "showFeedback": "Nuna maɓallin ra’ayi",
+    "dismissible": "Baƙi na iya rufe sanarwar",
+    "dismissibleHint": "Baƙon da ya rufe ta ba zai sake ganin ta ba sai kun nema a ƙasa.",
+    "active": "Nuna sanarwar",
+    "activeHint": "Sanarwar da aka kashe ba a nuna ta, ko mene ne jadawalinta.",
+    "showAgain": "Sake nuna ta ga baƙin da suka rufe ta",
+    "showAgainHint": "Sa alama a nan idan rubutun ya canza kuma ya kamata kowa ya karanta shi.",
+    "preview": "Yadda take",
+    "state": "Yanayi",
+    "textHint": "Gajeriyar jimla ɗaya ta fi sauƙin karantawa. Rubutun da ya wuce layi biyu ana yanke shi, kuma ana nuna shi duka idan aka danna shi."
+  },
+  "feedback": {
+    "subtitle": "Abin da baƙi da membobi suka rubuta ta maɓallin ra’ayi.",
+    "message": "Saƙo",
+    "from": "Daga",
+    "visitor": "Baƙo",
+    "page": "Shafi",
+    "received": "An karɓa",
+    "statuses": {
+      "New": "Sabo",
+      "Reviewed": "An duba",
+      "Archived": "An adana a taska"
+    },
+    "markReviewed": "Yi alamar an duba",
+    "markNew": "Yi alamar sabo",
+    "archive": "Adana a taska",
+    "search": "Bincika a cikin saƙonni da adireshi",
+    "empty": "Babu ra’ayi tukuna",
+    "counts": "Sabo: {{new}} · An duba: {{reviewed}} · A taska: {{archived}}"
+  },
+  "series": {
+    "subtitle": "Jerin shirye-shirye, fina-finan gaskiya masu kashi-kashi da shirye-shirye: zangunansu da kashin kowane zango.",
+    "add": "Ƙara jerin shiri",
+    "addSubtitle": "Da farko a bayyana jerin shirin. Bayan adanawa za ku ƙara zangunansa da kashinsa.",
+    "edit": "Gyara jerin shirin",
+    "backToList": "Koma zuwa jerin shirye-shirye",
+    "backToSeries": "Koma zuwa jerin shirye-shirye",
+    "empty": "Babu jerin shirye-shirye tukuna",
+    "emptyHint": "Ƙara jerin shiri na farko, sannan a saka kashinsa cikin zanguna.",
+    "deleteBody": "A goge jerin shirin “{{name}}”? Kashinsa za su kasance a ɗakin abun ciki, ba tare da jerin shiri ba.",
+    "draftNotice": "Ana adana sabon jerin shiri a matsayin daftari. Baƙi za su gan shi bayan an wallafa shi.",
+    "kind": "Nau'i",
+    "types": {
+      "Series": "Jerin shirye-shirye",
+      "Documentary": "Jerin shirin gaskiya",
+      "Program": "Shiri"
+    },
+    "releaseYear": "Shekarar fitowa",
+    "yearRange": "Shigar da shekara tsakanin {{from}} da {{to}}.",
+    "sections": {
+      "basics": "Jerin shirin",
+      "pictures": "Hotuna da tallan shiri",
+      "presentation": "Gabatarwa"
+    },
+    "poster": "Fosta ta tsaye",
+    "posterHint": "Ana nuna ta a kan katuna da kuma kusa da taken. Ma'aunin faɗi biyu zuwa tsawo uku ya fi dacewa.",
+    "backdrop": "Faffadan hoton bango",
+    "backdropHint": "Yana cike saman shafin jerin shirin. Faffadan hoto marar rubutu ya fi dacewa.",
+    "trailer": "Tallan shiri",
+    "trailerHint": "Hanyar haɗi zuwa gajeren bidiyo da ke gabatar da jerin shirin: YouTube, Vimeo, yaɗawa ko fayil.",
+    "featuredHint": "Jerin shirye-shiryen da aka fifita suna zuwa na farko a sassan shafin farko da ke jera su.",
+    "seasons": {
+      "heading": "Zanguna",
+      "hint": "Kashi abubuwa ne na ɗakin abun ciki. A nan ake ba su zango da tsari; ana wallafa kashi a shafinsa.",
+      "none": "Wannan jerin shirin ba shi da zango tukuna. Ƙara ɗaya don a ba shi kashi.",
+      "add": "Ƙara zango",
+      "edit": "Gyara zangon",
+      "editNamed": "Gyara zango na {{number}}",
+      "removeNamed": "Goge zango na {{number}}",
+      "removeBody": "A goge zango na {{number}}? Zangon da ba shi da kashi ne kawai ake iya gogewa.",
+      "name": "Zango na {{number}}",
+      "number": "Lambar zango",
+      "numberInvalid": "Shigar da cikakkiyar lamba tsakanin 1 da {{max}}.",
+      "numberTaken": "Jerin shirin yana da zango mai wannan lambar tuni.",
+      "title": "Sunan zangon",
+      "titleHint": "Ba dole ba ne, misali “Zamanin Makka”."
+    },
+    "episodes": {
+      "heading": "Kashi",
+      "count": "Kashi: {{formatted}}",
+      "publishedOf": "An wallafa {{published}} cikin {{total}}",
+      "empty": "Wannan zangon ba shi da kashi tukuna.",
+      "addExisting": "Ƙara daga ɗakin abun ciki",
+      "addNew": "Ƙirƙiri sabon kashi",
+      "pickTitle": "Ƙara kashi daga ɗakin abun ciki",
+      "addThis": "Ƙara a matsayin kashi",
+      "alreadyHere": "Tuni kashi ne na wannan jerin shirin",
+      "inOther": "Kashi na wani jerin shiri:",
+      "moveUp": "Matsar da “{{name}}” wuri ɗaya zuwa gaba",
+      "moveDown": "Matsar da “{{name}}” wuri ɗaya zuwa baya",
+      "moveTo": "Zangon “{{name}}”",
+      "remove": "Cire “{{name}}” daga jerin shirin",
+      "videoProcessing": "Ana sauya bidiyo",
+      "newNotice": "Bayan adanawa, wannan abun zai zama kashi na ƙarshe na zango na {{number}} na",
+      "pickDone": "An kammala aikin cikin nasara"
+    }
+  },
+  "countries": {
+    "subtitle": "Kowace ƙasa tana da shafi a wannan shafin yanar gizo. Zaɓi waɗanda za a nuna da waɗanda za a fifita, kuma ku rubuta abin da shafukansu ke faɗi.",
+    "add": "Ƙara yanki",
+    "edit": "Gyara ƙasar",
+    "searchLabel": "Bincika bisa suna ko lamba",
+    "continent": "Nahiya",
+    "usage": "Masu amfani da ita",
+    "unused": "Babu komai tukuna",
+    "counts": {
+      "content": "Abubuwa: {{formatted}}",
+      "channels": "Tashoshi: {{formatted}}",
+      "people": "Bayanan mutane: {{formatted}}",
+      "representatives": "Wakilai: {{formatted}}"
+    },
+    "featuredOnly": "Waɗanda aka fifita kawai",
+    "feature": "Sanya a fitattu",
+    "unfeature": "Daina fifitawa",
+    "openPage": "Buɗe shafin ƙasar",
+    "code": "Lambar ƙasa",
+    "codeHint": "Haruffan Latin biyu, kamar a ISO 3166-1. Ba za a iya canza ta daga baya ba.",
+    "codeFixed": "Ba za a iya canza lambar ba: abun ciki da bayanan mutane suna nuni zuwa gare ta.",
+    "slugHint": "Ƙarshen adireshin shafin. Idan aka bar shi fanko, ana yin sa daga sunan Turanci.",
+    "intro": "Gabatarwa",
+    "announcement": "Sanarwa",
+    "introAr": "Gabatarwa da Larabci",
+    "announcementAr": "Sanarwa da Larabci",
+    "announcementHint": "Gajeriyar sanarwa da ake nunawa a saman shafin ƙasar. A bar ta fanko idan babu abin sanarwa.",
+    "translationsHint": "Suna, gabatarwa da sanarwa a wasu harsuna. Sunan Turanci dole ne. Harshen da ba shi da nasa sunan yana nuna sunan da burauzar baƙo ta sani ga ƙasar.",
+    "englishNameRequired": "Shigar da sunan ƙasar na Turanci a shafin Turanci.",
+    "visibleHint": "Ƙasar da aka ɓoye ba ta da shafi kuma ba a ba da ita a kowane jeri.",
+    "featuredHint": "Ƙasashen da aka fifita suna zuwa na farko kuma ana nuna su da hoton bangonsu.",
+    "orderHint": "Ƙananan lambobi suna zuwa na farko a cikin ƙasashen da aka fifita.",
+    "inUseNotice": "Abun ciki, tashoshi, bayanan mutane ko wakilai suna nuni zuwa wannan ƙasar, don haka ana iya ɓoye ta amma ba a goge ta ba.",
+    "sections": {
+      "identity": "Shaida",
+      "page": "Shafi",
+      "publishing": "Nunawa"
+    }
+  },
+  "people": {
+    "subtitle": "Malamai, makaranta, masu koyarwa, masu gabatarwa da baƙi da aka ambata a abun ciki. Hukumar gudanarwa ce kaɗai ke yanke wanda zai ɗauki alamar tabbatarwa.",
+    "add": "Ƙara bayanin mutum",
+    "edit": "Gyara bayanin",
+    "searchLabel": "Bincika bisa suna ko ƙwarewa",
+    "kind": "Nau'i",
+    "published": "An wallafa",
+    "unpublished": "Ba a wallafa ba",
+    "publishedHint": "Bayanin da ba a wallafa ba ana ajiye shi a allon sarrafawa kuma ba a nuna shi a shafin.",
+    "featuredHint": "Bayanan da aka fifita suna zuwa na farko a kundin sunaye.",
+    "verification": "Tabbatarwa",
+    "notVerified": "Ba a tabbatar ba",
+    "verify": "Tabbatar",
+    "unverify": "Cire tabbatarwa",
+    "verifyConfirm": "A yi wa “{{name}}” alamar an tabbatar? Alamar tana gaya wa baƙi cewa hukumar gudanarwa ta tabbatar da ko wane ne wannan.",
+    "unverifyConfirm": "A cire alamar tabbatarwa daga “{{name}}”?",
+    "verifyHint": "Tabbatarwa hukunci ne na daban: adana bayani ba ya tabbatar da shi ko kaɗan. Yi amfani da aikin alamar a kan layi.",
+    "verifyRestricted": "Masu gudanarwa masu izinin tabbatarwa ne kawai ke iya bayarwa ko cire alamar tabbatarwa.",
+    "verificationNotice": "Ba a saita alamar tabbatarwa a nan. Mai gudanarwa mai izini ne ke bayar da ita daga jerin.",
+    "openProfile": "Buɗe bayanin jama'a",
+    "contentCount": "Abubuwa",
+    "followerCount": "Mabiya",
+    "bioAr": "Tarihin rayuwa da Larabci",
+    "languages": "Harsunan da yake magana da su",
+    "photo": "Hoto",
+    "slugHint": "Ƙarshen adireshin bayanin. Idan aka bar shi fanko, ana yin sa daga sunan.",
+    "sections": {
+      "identity": "Bayani",
+      "publishing": "Nunawa"
+    },
+    "picker": {
+      "search": "Rubuta suna don ƙara bayanin mutum",
+      "full": "Ba za a iya ambaton fiye da bayanai {{max}} ba",
+      "failed": "Binciken bai yi aiki ba. Sake gwadawa.",
+      "none": "Babu bayanin da ya dace. A fara ƙara shi a ƙarƙashin “Malamai da masu gabatarwa”.",
+      "results": "Bayanan da suka dace",
+      "legend": "Malamai da masu gabatarwa",
+      "hint": "Mutanen da suka bayyana a wannan abun. Na farko ana nuna shi a farko."
+    }
+  },
+  "representatives": {
+    "subtitle": "Buƙatun wakiltar Fadaa Iqraa, da wakilan kansu. Wakili yana rubutu ga ƙasashensa kawai; wallafawa ta rage ga hukumar gudanarwa.",
+    "tabs": {
+      "applications": "Buƙatu",
+      "representatives": "Wakilai"
+    },
+    "reviewQueue": "Abubuwan da ke jiran dubawa",
+    "appoint": "Naɗa wakili",
+    "edit": "Gyara wakilin",
+    "applicant": "Mai nema",
+    "representative": "Wakili",
+    "submittedOn": "Ranar aikawa",
+    "searchApplications": "Bincika bisa suna, imel ko birni",
+    "searchRepresentatives": "Bincika bisa suna, imel ko matsayi",
+    "noApplications": "Babu buƙatu tukuna",
+    "noRepresentatives": "Babu wakilai tukuna",
+    "reviewApplication": "Duba buƙatar",
+    "applicationStatus": {
+      "Pending": "Tana jira",
+      "UnderReview": "Ana dubawa",
+      "Approved": "An amince",
+      "Rejected": "An ƙi",
+      "Suspended": "An dakatar"
+    },
+    "status": {
+      "Active": "Yana aiki",
+      "Suspended": "An dakatar"
+    },
+    "submissions": "Abubuwan da aka aika",
+    "pendingCount": "Ana dubawa: {{formatted}}",
+    "publishedCount": "An wallafa: {{formatted}}",
+    "alsoCovers": "Yana kuma kula da",
+    "countryCount": "Ƙasashe: {{formatted}}",
+    "openProfile": "Buɗe bayanin jama'a",
+    "openSubmissions": "Buɗe abin da wannan wakilin ya aika",
+    "suspend": "Dakatar",
+    "reinstate": "Mayar da shi aiki",
+    "remove": "Cire wakilin",
+    "suspendConfirm": "A dakatar da “{{name}}”? Za a ɓoye bayanin jama'a kuma asusun ba zai iya aika abun ciki ba har sai an mayar da shi aiki.",
+    "reinstateConfirm": "A mayar da “{{name}}” aiki? Za a sake nuna bayanin jama'a kuma asusun zai iya aika abun ciki.",
+    "removeConfirm": "A cire “{{name}}” daga wakilai? Asusun zai ci gaba da zama memba, kuma abin da aka riga aka wallafa zai ci gaba da kasancewa a wallafe.",
+    "application": {
+      "title": "Buƙatar {{name}}",
+      "submittedAt": "An aika a ranar {{date}}",
+      "privacy": "Wannan bayanin sirri ne. Ba a nuna komai daga cikinsa a shafin jama'a; ana rubuta bayanin jama'a daban bayan amincewa.",
+      "account": "Asusu",
+      "accountEmail": "Imel na asusun",
+      "contactEmail": "Imel na tuntuɓa",
+      "motivation": "Dalilin da yake son wakiltar Fadaa Iqraa",
+      "background": "Tarihin aiki",
+      "experience": "Ƙwarewar da ta dace",
+      "contribution": "Gudummawar da aka ba da shawara",
+      "documents": "Takardun tallafi",
+      "reviewNote": "Bayanin mai dubawa",
+      "reviewedAt": "An yanke hukunci a ranar",
+      "startReview": "Fara dubawa",
+      "approve": "Amince…",
+      "reject": "Ƙi…",
+      "approveTitle": "Amince da buƙatar",
+      "approveHint": "Amincewa tana ƙirƙirar bayanin wakili kuma tana ba asusun iyakantaccen muƙamin wakili: zai iya aika abun ciki ga ƙasashen da ke ƙasa, ba wani abu dabam a allon sarrafawa ba.",
+      "rejectTitle": "Ƙi buƙatar",
+      "note": "Bayanin cikin gida",
+      "noteHint": "Ana ajiye shi tare da buƙatar domin hukumar gudanarwa. Mai nema ba ya ganin sa.",
+      "confirmApprove": "Amince kuma naɗa",
+      "confirmReject": "Ƙi buƙatar"
+    },
+    "sections": {
+      "account": "Asusu",
+      "profile": "Bayanin jama'a",
+      "publishing": "Tuntuɓa da nunawa"
+    },
+    "form": {
+      "userEmail": "Imel na asusun memba",
+      "userEmailHint": "Dole ne memban ya riga ya sami asusu a dandalin.",
+      "roleNotice": "Asusun yana karɓar iyakantaccen muƙamin wakili. Ba ya karɓar izinin mai gudanarwa.",
+      "displayName": "Sunan jama'a",
+      "roleTitle": "Matsayi ko laƙabi",
+      "roleTitleHint": "Misali: Wakilin Fadaa Iqraa a Indonesiya.",
+      "homeCountry": "Ƙasar gida",
+      "countries": "Ƙasashen da ake kula da su",
+      "countriesHint": "Wakili zai iya aika abun ciki ga waɗannan ƙasashen kawai. Ƙasar gida tana ciki koyaushe.",
+      "addCountry": "Ƙara ƙasa…",
+      "slugHint": "Ƙarshen adireshin bayanin. Idan aka bar shi fanko, ana yin sa daga sunan jama'a.",
+      "bio": "Tarihin rayuwa",
+      "expertise": "Fannonin ƙwarewa",
+      "responsibilities": "Nauyin aiki",
+      "languages": "Harsunan da yake magana da su",
+      "photo": "Hoto",
+      "publicContact": "Hanyar tuntuɓa ta jama'a",
+      "publicContactHint": "Adireshin imel ko hanyar haɗi da aka tanada don jama'a. Ba bayanan sirri na buƙatar ba ko kaɗan.",
+      "showContact": "Nuna hanyar tuntuɓa a bayanin jama'a",
+      "showContactHint": "Sai da yardar wakilin kawai.",
+      "contactHidden": "Ana ajiye hanyar tuntuɓa domin hukumar gudanarwa kuma ba a nuna ta a bayanin jama'a.",
+      "verifiedHint": "Yana nuna alamar tabbatarwa kusa da sunan wakilin."
+    }
+  },
+  "notifications": {
+    "title": "Sanarwowi",
+    "subtitle": "Aika shela ga kowane memba kuma ku ga ko ana isar da sanarwa.",
+    "delivery": "Isarwa",
+    "workerOffWarning": "An kashe aikin bayan fage a wannan shigarwar, don haka ana saka sanarwa a layi amma ba a isar da ita. Kunna saitin Jobs:Enabled na sabar.",
+    "worker": "Aikin bayan fage",
+    "workerOn": "Yana aiki",
+    "workerOff": "An kashe",
+    "email": "Imel",
+    "emailOn": "An saita",
+    "emailOff": "Ba a saita ba: sanarwa tana tsayawa a cikin shafin",
+    "sentLastDay": "Sanarwa a cikin awa 24 da suka wuce",
+    "waiting": "Isarwar da ke jira",
+    "failed": "Isarwar da ta gaza",
+    "announce": "Aika shela",
+    "announceHint": "Shelar tana isa cibiyar sanarwa ta kowane memba mai aiki wanda bai kashe shela ba. Ba za a iya janye ta ba bayan an aika.",
+    "announcementTitle": "Take",
+    "announcementBody": "Rubutu",
+    "announcementLink": "Hanyar haɗi",
+    "announcementLinkHint": "Na zaɓi ne. Shafin wannan rukunin yanar gizo, wanda ya fara da karan-tsaye, kamar /live.",
+    "linkInvalid": "Shigar da shafin wannan rukunin yanar gizo, wanda ya fara da karan-tsaye.",
+    "send": "Aika ga dukkan membobi",
+    "queued": "Shelar tana kan hanya. Membobin da za su karɓe ta: {{formatted}}",
+    "history": "Shelolin baya-bayan nan",
+    "historyEmpty": "Ba a aika wata shela ba tukuna",
+    "sentAt": "An aika",
+    "recipients": "Masu karɓa",
+    "jobStatus": {
+      "Queued": "Tana jira",
+      "Running": "Ana isarwa",
+      "Succeeded": "An isar",
+      "Failed": "Sun gaza"
+    }
+  },
+  "editorial": {
+    "subtitle": "Abin da ke jiran dubawa, abin da aka amince da shi kuma ba a wallafa ba tukuna, da abin da aka fifita.",
+    "summary": "Taƙaitaccen bayanin edita",
+    "counts": {
+      "inReview": "Ana jiran dubawa",
+      "approved": "An amince, ba a wallafa ba tukuna",
+      "scheduled": "An tsara lokaci",
+      "drafts": "Daftarori",
+      "featured": "Fitacce"
+    },
+    "approvalOn": "Ana buƙatar amincewar mai dubawa kafin a wallafa abu.",
+    "approvalOff": "Ba a buƙatar amincewar mai dubawa kafin a wallafa abu.",
+    "changeSetting": "Canza wannan saitin",
+    "queue": "Ana jiran dubawa",
+    "queueEmpty": "Babu abin da ke jiran dubawa",
+    "approvedQueue": "An amince kuma yana jiran wallafawa",
+    "approvedEmpty": "Babu abin da aka amince da shi da ke jiran wallafawa"
+  },
+  "analytics": {
+    "subtitle": "Alƙaluma da aka ƙidaya daga abin da aka adana a dandalin, na lokacin da kuka zaɓa.",
+    "period": {
+      "label": "Lokaci",
+      "week": "Kwanaki 7 da suka wuce",
+      "month": "Kwanaki 30 da suka wuce",
+      "quarter": "Kwanaki 90 da suka wuce",
+      "year": "Kwanaki 365 da suka wuce",
+      "custom": "Zaɓi kwanakin",
+      "from": "Daga",
+      "to": "Zuwa",
+      "apply": "Nuna",
+      "reversed": "Lokacin yana ƙarewa kafin ya fara.",
+      "tooLong": "Lokaci ɗaya ba ya wuce kwanaki 366.",
+      "shown": "Daga {{from}} zuwa {{to}}"
+    },
+    "members": {
+      "title": "Membobi",
+      "active": "Masu aiki a cikin lokacin",
+      "new": "Waɗanda suka shiga a cikin lokacin"
+    },
+    "views": {
+      "title": "Kallo a cikin lokacin",
+      "allTime": "Dukkan kallon da aka taɓa ƙidaya"
+    },
+    "watch": {
+      "title": "Lokacin kallo a cikin lokacin",
+      "hint": "Na'urar kunna bidiyo ta dandalin kanta ce ke ƙidaya shi. Sauti, bidiyon da aka saka daga wasu shafuka, fodkas da shirye-shiryen kai tsaye ba sa ciki."
+    },
+    "library": {
+      "title": "Bidiyon da aka wallafa",
+      "documentaries": "Fina-finan gaskiya",
+      "series": "Jerin shirye-shirye",
+      "channels": "Tashoshi",
+      "podcasts": "Fodkas"
+    },
+    "live": {
+      "title": "Masu kallo kai tsaye yanzu",
+      "onAir": "Shirye-shiryen da ke kan iska"
+    },
+    "charts": {
+      "views": "Kallo a kowace rana",
+      "registrations": "Sababbin membobi a kowace rana",
+      "summary": "Jimilla {{total}}. Ranar da ta fi yawa: {{peak}} a {{day}}.",
+      "none": "Ba a ƙidaya komai a wannan lokacin ba.",
+      "table": "Nuna alƙaluman a matsayin tebur",
+      "day": "Rana",
+      "count": "Adadi"
+    },
+    "top": {
+      "content": "Waɗanda aka fi kallo a cikin lokacin",
+      "contentEmpty": "Ba a kalli komai a wannan lokacin ba.",
+      "channels": "Tashoshin da aka fi bi",
+      "channelsEmpty": "Babu tashar da ke da mabiya ko kallo tukuna."
+    },
+    "columns": {
+      "views": "Adadin kallo",
+      "watchTime": "Lokacin kallo",
+      "followers": "Mabiya",
+      "items": "Abubuwan da aka wallafa",
+      "members": "Membobi",
+      "country": "Ƙasa",
+      "language": "Harshe"
+    },
+    "countries": {
+      "title": "Ƙasashen da suka fi aiki",
+      "hint": "Bisa ƙasar da abu ya shafa da ƙasar da membobi suka zaɓa a bayanansu.",
+      "empty": "Babu wani abu ko memba da aka danganta da wata ƙasa tukuna."
+    },
+    "languages": {
+      "title": "Harsuna",
+      "hint": "Bisa harshen abubuwan da harshen da membobi suka zaɓa.",
+      "empty": "Ba a wallafa komai ba tukuna."
+    },
+    "media": {
+      "title": "Ɗorawa da sarrafawa",
+      "ready": "Bidiyon da suka shirya",
+      "processing": "Ana sarrafawa",
+      "failed": "Sarrafawa ta gaza",
+      "openUploads": "Ɗorawar da ke gudana",
+      "waitingJobs": "Ayyukan da ke jira",
+      "failedJobs": "Ayyukan da suka gaza",
+      "empty": "Ba a ɗora wani bidiyo ba tukuna."
+    },
+    "applications": {
+      "title": "Buƙatun wakilci",
+      "new": "Waɗanda aka karɓa a cikin lokacin",
+      "empty": "Ba a karɓi wata buƙata ba tukuna."
+    }
+  },
+  "errorCodes": {
+    "episode_in_other_series": "Wannan abun yana cikin wani jerin shiri tuni. A fara cire shi daga can.",
+    "first_part_required": "Dole ne sashen farko na fayil ɗin ya iso kafin sauran. A sake fara ɗorawar.",
+    "live_camera_status": "Ana fara shirin kai tsaye na kyamara kuma ana tsayar da shi daga situdiyo.",
+    "live_external_source": "Shirin kai tsaye yana nuna wani rafi na waje. A fara sauya tushensa zuwa kyamara.",
+    "live_no_recording": "Shirin kai tsaye ba shi da rikodin da aka kammala.",
+    "live_not_on_air": "Shirin kai tsaye ba ya kan iska.",
+    "live_restart_required": "Sabar ba ta riƙe da wannan zaman kuma. A sake fara rafin.",
+    "live_session_replaced": "Watsa shirin na ci gaba daga wata taga ko na'ura.",
+    "live_source_on_air": "Shirin kai tsaye yana kan iska. Yi amfani da makunnin tushe don canza tushensa.",
+    "media_not_replaceable": "Ba za a iya maye gurbin fayilolin sauti da bidiyo ba. Ɗora sabon fayil ɗin kuma zaɓe shi maimakon haka.",
+    "media_not_video": "Bidiyo ne kawai ake iya shiryawa don yaɗawa kai tsaye.",
+    "processing_disabled": "An kashe sauya bidiyo a wannan sabar.",
+    "processing_running": "Ana riga ana shirya bidiyon.",
+    "season_not_empty": "Zangon yana da kashi har yanzu. A fara matsar da su ko cire su.",
+    "too_many_tracks": "Bidiyon ya kai adadin fayilolin rubutun ƙasa da zai iya ɗauka.",
+    "too_many_uploads": "Ɗorawa sun yi yawa a buɗe. A fara kammala ko soke ɗaya daga cikinsu.",
+    "track_exists": "Bidiyon yana da irin wannan rubutun a wannan harshen tuni. A fara cire shi.",
+    "upload_busy": "Ana haɗa fayil ɗin. Sake gwadawa jim kaɗan.",
+    "upload_closed": "Ɗorawar ba ta buɗe ba kuma. A sake fara ta.",
+    "upload_not_assembled": "Ba a iya haɗa fayil ɗin ba. Gwada sake kammala ɗorawar."
   }
 }

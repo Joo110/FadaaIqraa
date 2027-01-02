@@ -63,6 +63,38 @@
     "next": "Sonraki afiş",
     "pause": "Otomatik geçişi duraklat",
     "play": "Otomatik geçişi sürdür",
-    "more": "Daha fazla bilgi"
+    "more": "Daha fazla bilgi",
+    "choose": "Bir afiş seçin"
+  },
+  "sections": {
+    "rank": "Numara {{formatted}}",
+    "more": "Daha fazla bölüm göster"
+  },
+  "country": {
+    "title": "Ülke: {{country}}",
+    "open": "Ülkenin sayfasını aç",
+    "empty": "Bu ülke için henüz bir şey yayımlanmadı: {{country}}"
+  },
+  "recommended": {
+    "reasons": {
+      "followedPerson": "Takip ettiğiniz bir âlimden",
+      "followedChannel": "{{subject}} takip ettiğiniz için",
+      "followedChannelPlain": "Takip ettiğiniz bir kanaldan",
+      "series": "İzlediğiniz bir diziden",
+      "interest": "{{subject}} seçtiğiniz için",
+      "interestPlain": "Seçtiğiniz bir konudan",
+      "history": "{{subject}} izlediğiniz için",
+      "historyPlain": "İzlediklerinize benzer",
+      "country": "Ülke: {{country}}",
+      "countryPlain": "Ülkenizden",
+      "popular": "Fadaa Iqraa'da popüler"
+    }
+  },
+  "season": {
+    "ramadan": {
+      "title": "Ramazan Mübarek",
+      "body": "Mübarek ay için seçilmiş programlar ve diziler.",
+      "open": "Ramazan sayfası"
+    }
   }
 }

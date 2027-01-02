@@ -1,0 +1,121 @@
+{
+  "library": {
+    "title": "Pirtûkxaneya min",
+    "subtitle": "Her tiştê ku we tomar kiriye, dişopînin û dest bi temaşekirinê kiriye, li yek cihî.",
+    "shelvesLabel": "Di pirtûkxaneya min de çi heye",
+    "shelves": {
+      "inProgress": "Didome",
+      "watchLater": "Paşê temaşe bike",
+      "favorites": "Bijarte",
+      "playlists": "Lîsteyên lêdanê",
+      "history": "Hat temaşekirin",
+      "following": "Kanalên tên şopandin",
+      "people": "Alimên tên şopandin"
+    },
+    "empty": "Pirtûkxaneya we vala ye",
+    "emptyHint": "Hêmanekê tomar bikin, kanalekê bişopînin an dest bi temaşekirinê bikin, û ew ê li vir xuya bibe.",
+    "continueWatching": "Temaşekirinê bidomîne",
+    "recommended": "Ji bo we tê pêşniyarkirin",
+    "recommendedHint": "Li gorî tiştên ku hûn dişopînin, temaşe dikin û wekî mijar hilbijartine hatiye hilbijartin."
+  },
+  "playlists": {
+    "title": "Lîsteyên min ên lêdanê",
+    "subtitle": "Lîsteyên taybet ên ku hûn bi xwe rêz dikin. Tenê hûn dikarin wan bibînin.",
+    "empty": "Hîn lîsteyên lêdanê tune ne",
+    "emptyHint": "Lîsteyeke lêdanê çêbikin, paşê vîdyo û dersan ji rûpelên wan lê zêde bikin.",
+    "name": "Navê lîsteya lêdanê",
+    "nameHint": "Navek ku hûn jixwe ji bo lîsteyeke din a lêdanê bi kar naynin.",
+    "rename": "Nav biguherîne",
+    "delete": "Lîsteya lêdanê jê bibe",
+    "deleteBody": "Lîsteya lêdanê “{{name}}” were jêbirin? Hêman bi xwe nayên jêbirin.",
+    "noItems": "Ev lîsteya lêdanê vala ye",
+    "noItemsHint": "Vîdyoyekê an dersekê vekin û “Di lîsteyeke lêdanê de tomar bike” bitikînin.",
+    "position": "Hj. {{formatted}}",
+    "moveUp": "Bibe jor",
+    "moveDown": "Bibe jêr",
+    "removeItem": "Ji lîsteya lêdanê rake"
+  },
+  "recommendations": {
+    "title": "Ji bo we tê pêşniyarkirin",
+    "subtitle": "Her hêman dibêje çima tê pêşniyarkirin. Rêgez hêsan in û hûn wan kontrol dikin.",
+    "manage": "Vebijêrkên pêşniyaran",
+    "empty": "Hîn tiştek ji bo pêşniyarkirinê tune",
+    "emptyHint": "Kanalan an aliman bişopînin, an di vebijêrkên xwe de mijaran hilbijêrin."
+  },
+  "preferences": {
+    "title": "Vebijêrk",
+    "subtitle": "Hilbijêrin ka çi ji we re tê pêşniyarkirin û hûn kîjan agahdariyan distînin.",
+    "recommendations": "Pêşniyar",
+    "recommendationsHint": "Pêşniyar li gorî rêgezên sabît in: tiştên ku hûn dişopînin, mijarên ku hûn hildibijêrin, zimanên we, welatê we û, heke hûn destûrê bidin, tiştên ku we temaşe kirine.",
+    "languages": "Zimanên naverokê",
+    "languagesHint": "Naveroka bi van zimanan pêşniyar bike. Ji bo hemû zimanan tu yekî hilnebijêrin. Heta {{formatted}}.",
+    "topics": "Mijar",
+    "topicsHint": "Mijarên ku hûn dixwazin zêdetir bibînin. Heta {{formatted}}.",
+    "country": "Welat",
+    "countryHint": "Naveroka ji welatê we ji we re tê pêşniyarkirin. Ev hilbijartin tavilê tê tomarkirin.",
+    "noCountry": "Welat tune",
+    "useHistory": "Tiştên ku min temaşe kirine bi kar bîne",
+    "useHistoryHint": "Hêmanên mîna yên ku we temaşe kirine pêşniyar bike. Ji bo ku dîroka temaşekirina we li derveyî pêşniyaran bimîne, vemirînin.",
+    "saveRecommendations": "Vebijêrkên pêşniyaran tomar bike",
+    "seeRecommendations": "Pêşniyarên min bibîne",
+    "notifications": "Agahdarî",
+    "notificationsHint": "Hûn tenê li ser tiştên ku hûn li vir vedikin tên agahdarkirin.",
+    "kinds": "Min li ser van agahdar bike",
+    "notify": {
+      "series": {
+        "label": "Beşên nû",
+        "hint": "Yên rêzefîlmên ku we tomar kirine."
+      },
+      "channels": {
+        "label": "Naveroka nû ji kanalan",
+        "hint": "Ji kanalên ku hûn dişopînin."
+      },
+      "people": {
+        "label": "Naveroka nû ji aliman",
+        "hint": "Ji alim û pêşkêşvanên ku hûn dişopînin."
+      },
+      "reminders": {
+        "label": "Bîranînên weşanan",
+        "hint": "Dema weşaneke ku we xwestiye werin bîranîn dest pê dike."
+      },
+      "allLive": {
+        "label": "Her weşana zindî",
+        "hint": "Dema weşanek tê plankirin an dest pê dike."
+      },
+      "documentaries": {
+        "label": "Belgefîlmên nû",
+        "hint": "Her cara ku belgefîlmek tê weşandin."
+      },
+      "announcements": {
+        "label": "Daxuyaniyên platformê",
+        "hint": "Nûçeyên girîng ji Fadaa Iqraa."
+      },
+      "applications": {
+        "label": "Serlêdana nûnertiyê",
+        "hint": "Dema bersiva serlêdana we ya nûnertiya Fadaa Iqraa tê dayîn."
+      }
+    },
+    "delivery": "Ew çawa digihîjin min",
+    "email": {
+      "label": "Bi e-nameyê jî",
+      "hint": "Ji bo her agahdariyekê e-nameyeke kurt, ji navnîşana hesabê we re.",
+      "unavailable": "Agahdariyên e-nameyê hîn li ser vê platformê ne berdest in."
+    },
+    "inAppNote": "Agahdarî her tim di bin zengilê de li serê malperê xuya dibin.",
+    "saveNotifications": "Vebijêrkên agahdariyan tomar bike"
+  },
+  "notifications": {
+    "title": "Agahdarî",
+    "subtitle": "Nûçe li ser tiştên ku hûn dişopînin, we tomar kirine û we xwestiye werin bîranîn.",
+    "tabs": {
+      "all": "Hemû",
+      "unread": "Nexwendî"
+    },
+    "markRead": "Wekî xwendî nîşan bike",
+    "deleteRead": "Agahdariyên xwendî jê bibe",
+    "deleteReadBody": "Hemû agahdariyên ku we xwendine werin jêbirin? Yên nexwendî tên parastin.",
+    "settings": "Vebijêrkên agahdariyan",
+    "noUnread": "We her tişt xwendiye",
+    "emptyHint": "Kanalekê an alimekî bişopînin, rêzefîlmekê tomar bikin an ji bo weşanekê bîranînekê deynin da ku li vir werin agahdarkirin."
+  }
+}

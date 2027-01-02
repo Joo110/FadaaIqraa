@@ -147,3 +147,67 @@
     animation: none !important;
   }
 }
+
+/*
+ * The sliders of the video player: the position in the video and the volume.
+ *
+ * The browser's own track is made invisible and the player draws its own behind the slider (what was played, what
+ * is loaded), so the two look the same in every browser; the handle stays the browser's, which keeps the slider
+ * usable from the keyboard and by touch. The volume slider has no drawing behind it and fills its own track.
+ */
+.player-range {
+  appearance: none;
+  height: 1.25rem;
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.player-range:disabled {
+  cursor: default;
+}
+
+.player-range::-webkit-slider-runnable-track {
+  height: 0.25rem;
+  border-radius: 999px;
+  background: transparent;
+}
+
+.player-range::-moz-range-track {
+  height: 0.25rem;
+  border-radius: 999px;
+  background: transparent;
+}
+
+.player-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 0.875rem;
+  height: 0.875rem;
+  margin-top: -0.3125rem;
+  border-radius: 999px;
+  background: var(--color-gold);
+  box-shadow: 0 0 0 2px rgb(0 0 0 / 0.35);
+}
+
+.player-range::-moz-range-thumb {
+  width: 0.875rem;
+  height: 0.875rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--color-gold);
+  box-shadow: 0 0 0 2px rgb(0 0 0 / 0.35);
+}
+
+.player-range:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+  border-radius: 999px;
+}
+
+.player-range-filled::-webkit-slider-runnable-track {
+  background: linear-gradient(to right, var(--color-gold) var(--range-fill, 0%), rgb(255 255 255 / 0.3) var(--range-fill, 0%));
+}
+
+.player-range-filled::-moz-range-track {
+  background: linear-gradient(to right, var(--color-gold) var(--range-fill, 0%), rgb(255 255 255 / 0.3) var(--range-fill, 0%));
+}

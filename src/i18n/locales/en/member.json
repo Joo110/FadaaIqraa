@@ -1,0 +1,121 @@
+{
+  "library": {
+    "title": "My library",
+    "subtitle": "Everything you saved, follow and are in the middle of, in one place.",
+    "shelvesLabel": "What my library holds",
+    "shelves": {
+      "inProgress": "In progress",
+      "watchLater": "Watch later",
+      "favorites": "Favorites",
+      "playlists": "Playlists",
+      "history": "Watched",
+      "following": "Followed channels",
+      "people": "Followed scholars"
+    },
+    "empty": "Your library is empty",
+    "emptyHint": "Save an item, follow a channel or start watching, and it will appear here.",
+    "continueWatching": "Continue watching",
+    "recommended": "Recommended for you",
+    "recommendedHint": "Chosen from what you follow, watch and picked as topics."
+  },
+  "playlists": {
+    "title": "My playlists",
+    "subtitle": "Private lists you arrange yourself. Only you can see them.",
+    "empty": "No playlists yet",
+    "emptyHint": "Create a playlist, then add videos and lectures to it from their pages.",
+    "name": "Playlist name",
+    "nameHint": "A name you do not already use for another playlist.",
+    "rename": "Rename",
+    "delete": "Delete the playlist",
+    "deleteBody": "Delete the playlist “{{name}}”? The items themselves are not deleted.",
+    "noItems": "This playlist is empty",
+    "noItemsHint": "Open a video or a lecture and press “Save to a playlist”.",
+    "position": "No. {{formatted}}",
+    "moveUp": "Move up",
+    "moveDown": "Move down",
+    "removeItem": "Remove from the playlist"
+  },
+  "recommendations": {
+    "title": "Recommended for you",
+    "subtitle": "Each item says why it is suggested. The rules are simple and you control them.",
+    "manage": "Recommendation preferences",
+    "empty": "Nothing to recommend yet",
+    "emptyHint": "Follow channels or scholars, or choose topics in your preferences."
+  },
+  "preferences": {
+    "title": "Preferences",
+    "subtitle": "Choose what is recommended to you and which notifications you receive.",
+    "recommendations": "Recommendations",
+    "recommendationsHint": "Recommendations follow fixed rules: what you follow, the topics you choose, your languages, your country and, if you allow it, what you watched.",
+    "languages": "Content languages",
+    "languagesHint": "Recommend content in these languages. Choose none for every language. Up to {{formatted}}.",
+    "topics": "Topics",
+    "topicsHint": "Topics you want to see more of. Up to {{formatted}}.",
+    "country": "Country",
+    "countryHint": "Content from your country is suggested to you. This choice is saved at once.",
+    "noCountry": "No country",
+    "useHistory": "Use what I watched",
+    "useHistoryHint": "Suggest items like the ones you watched. Turn it off to keep your viewing history out of recommendations.",
+    "saveRecommendations": "Save recommendation preferences",
+    "seeRecommendations": "See my recommendations",
+    "notifications": "Notifications",
+    "notificationsHint": "You are only notified about what you switch on here.",
+    "kinds": "Notify me about",
+    "notify": {
+      "series": {
+        "label": "New episodes",
+        "hint": "Of series you saved."
+      },
+      "channels": {
+        "label": "New content from channels",
+        "hint": "From channels you follow."
+      },
+      "people": {
+        "label": "New content from scholars",
+        "hint": "From scholars and presenters you follow."
+      },
+      "reminders": {
+        "label": "Broadcast reminders",
+        "hint": "When a broadcast you asked to be reminded of starts."
+      },
+      "allLive": {
+        "label": "Every live broadcast",
+        "hint": "When any broadcast is scheduled or starts."
+      },
+      "documentaries": {
+        "label": "New documentaries",
+        "hint": "Whenever a documentary is published."
+      },
+      "announcements": {
+        "label": "Platform announcements",
+        "hint": "Important news from Fadaa Iqraa."
+      },
+      "applications": {
+        "label": "Representative application",
+        "hint": "When your application to represent Fadaa Iqraa is answered."
+      }
+    },
+    "delivery": "How they reach me",
+    "email": {
+      "label": "Also by e-mail",
+      "hint": "A short e-mail for each notification, to the address of your account.",
+      "unavailable": "E-mail notifications are not available on this platform yet."
+    },
+    "inAppNote": "Notifications always appear under the bell at the top of the site.",
+    "saveNotifications": "Save notification preferences"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "subtitle": "News about what you follow, saved and asked to be reminded of.",
+    "tabs": {
+      "all": "All",
+      "unread": "Unread"
+    },
+    "markRead": "Mark as read",
+    "deleteRead": "Delete read notifications",
+    "deleteReadBody": "Delete every notification you have read? Unread ones are kept.",
+    "settings": "Notification preferences",
+    "noUnread": "You have read everything",
+    "emptyHint": "Follow a channel or a scholar, save a series or set a reminder for a broadcast to be notified here."
+  }
+}

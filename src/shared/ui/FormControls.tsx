@@ -208,6 +208,40 @@ export function CheckboxField({ label, description, className, id, ref, ...rest 
   );
 }
 
+export interface FilterToggleProps {
+  label: string;
+  checked: boolean;
+  onCheckedChange: (checked: boolean) => void;
+  tone?: 'light' | 'dark';
+  className?: string;
+}
+
+/** A yes-or-no filter of a list, shaped like the selects it stands beside. */
+export function FilterToggle({ label, checked, onCheckedChange, tone = 'light', className }: FilterToggleProps) {
+  const id = useId();
+  const dark = tone === 'dark';
+
+  return (
+    <label
+      htmlFor={id}
+      className={cn(
+        'inline-flex h-11 cursor-pointer items-center gap-2.5 rounded-full border px-4 text-base font-semibold transition-colors',
+        dark
+          ? checked
+            ? 'border-gold bg-gold/10 text-gold'
+            : 'border-white/20 bg-deep-raised text-white hover:border-gold'
+          : checked
+            ? 'border-primary bg-mist text-primary'
+            : 'border-line bg-surface text-ink hover:border-primary/40',
+        className,
+      )}
+    >
+      <input id={id} type="checkbox" className={cn('size-4 shrink-0', dark ? 'accent-gold' : 'accent-primary')} checked={checked} onChange={(event) => onCheckedChange(event.target.checked)} />
+      {label}
+    </label>
+  );
+}
+
 export interface FilterSelectProps extends Omit<SelectHTMLAttributes<HTMLSelectElement>, 'onChange' | 'value'> {
   label: string;
   value: string;

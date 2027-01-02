@@ -1,11 +1,14 @@
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, BadgeCheck } from 'lucide-react';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, Navigate, useParams } from 'react-router-dom';
 
 import { getLanguages } from '@/i18n/languages';
 import { ContentBrowser, CONTENT_TYPES } from '@/modules/content';
+import { CountryLabel } from '@/modules/countries';
 import { FavoriteButton, FollowButton } from '@/modules/favorites/components/LibraryButtons';
+import { SeriesGrid } from '@/modules/series/components/SeriesCard';
+import { useSeriesList } from '@/modules/series/hooks/useSeries';
 import { MediaUnavailable, VideoPlayer } from '@/shared/components/media/VideoPlayer';
 import { PageHero } from '@/shared/components/PageHero';
 import { PatternArt } from '@/shared/components/PatternArt';
@@ -14,6 +17,8 @@ import { Seo } from '@/shared/components/Seo';
 import { SmartImage } from '@/shared/components/SmartImage';
 import { NotFoundScreen } from '@/shared/components/StatusScreen';
 import { useFormatters } from '@/shared/hooks/useFormatters';
+import { collectionData } from '@/shared/seo/structuredData';
+import { usePageIdentity } from '@/shared/seo/usePageIdentity';
 import { Badge, ErrorState, PageLoader, SectionHeading } from '@/shared/ui';
 import { isHttpUrl } from '@/shared/utils/url';
 
@@ -22,8 +27,12 @@ import { PLATFORM_NAMES } from '../constants/platforms';
 import { useAllStations, useStation } from '../hooks/useStations';
 import type { StationDetails } from '../types/station.types';
 
+/** How many series of the channel its page shows. */
+const SERIES_SHOWN = 12;
+
 function StationView({ station }: { station: StationDetails }) {
   const { t } = useTranslation(['stations', 'media', 'navigation', 'common']);
+  const identity = usePageIdentity();
   const format = useFormatters();
   const allStations = useAllStations();
   const Icon = stationIcon(station.number);
@@ -38,6 +47,8 @@ function StationView({ station }: { station: StationDetails }) {
     [allStations.data, station.categoryId, station.id],
   );
 
+  // The series and documentaries the channel publishes; a channel without any shows no such section.
+  const series = useSeriesList({ stationId: station.id, pageSize: SERIES_SHOWN });
   const links = station.links.filter((link) => isHttpUrl(link.url));
   const languageNames = station.languages.map((code) => getLanguages().find((language) => language.backendCode === code.toLowerCase())?.nativeName ?? code);
   const stats = [
@@ -54,7 +65,12 @@ function StationView({ station }: { station: StationDetails }) {
 
   return (
     <>
-      <Seo title={name} description={description || specialization} image={station.coverImageUrl ?? station.logoUrl} />
+      <Seo
+        title={name}
+        description={description || specialization}
+        image={station.coverImageUrl ?? station.logoUrl}
+        structuredData={collectionData(identity.site, { name, description: description || specialization, url: identity.url })}
+      />
       <PageHero
         title={name}
         subtitle={specialization}
@@ -82,6 +98,16 @@ function StationView({ station }: { station: StationDetails }) {
               <Badge tone="onDeep">{(station.categoryName ?? '')}</Badge>
             </Link>
             <StationStatusBadge status={station.status} hasLiveStream={hasStream} onDeep />
+            {station.isVerified ? (
+              <Badge tone="onDeep" icon={<BadgeCheck aria-hidden="true" className="size-4 text-gold" />}>
+                {t('common:badges.verifiedChannel')}
+              </Badge>
+            ) : null}
+            {station.countryCode ? (
+              <Badge tone="onDeep">
+                <CountryLabel code={station.countryCode} linked flagClassName="w-5" />
+              </Badge>
+            ) : null}
             {station.parent ? (
               <Link to={`/stations/${station.parent.slug}`} className="rounded-full">
                 <Badge tone="onDeep">{t('details.partOf', { name: station.parent.name })}</Badge>
@@ -163,6 +189,13 @@ function StationView({ station }: { station: StationDetails }) {
           <section className="flex flex-col gap-6">
             <SectionHeading title={t('details.subchannelsTitle')} />
             <StationGrid stations={station.subchannels} tone="light" />
+          </section>
+        ) : null}
+
+        {(series.data?.items.length ?? 0) > 0 ? (
+          <section className="flex flex-col gap-6">
+            <SectionHeading title={t('details.seriesTitle')} />
+            <SeriesGrid items={series.data?.items ?? []} />
           </section>
         ) : null}
 

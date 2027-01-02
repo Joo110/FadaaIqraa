@@ -1,0 +1,45 @@
+{
+  "quran": {
+    "title": "Qurani-Kərim",
+    "subtitle": "Surəyə və qariyə görə tilavətlər, təfsir və dərslər.",
+    "channel": "Quran kanalı"
+  },
+  "knowledge": {
+    "title": "İslam elmləri",
+    "subtitle": "Mövzuya və alimə görə mühazirələr, dərslər və proqramlar."
+  },
+  "hajj": {
+    "title": "Həcc və Ümrə",
+    "subtitle": "Zəvvarlar üçün yol göstərmə, dərslər və reportajlar."
+  },
+  "family": {
+    "title": "Uşaqlar və ailə",
+    "subtitle": "Redaktorların uşaqlar və bütün ailə üçün seçdiyi məzmun."
+  },
+  "ramadan": {
+    "title": "Ramazan",
+    "subtitle": "Mübarək ay üçün proqramlar və seriallar."
+  },
+  "surahs": {
+    "title": "Surəyə görə bax",
+    "hint": "Platformada tilavəti və ya dərsi olan surələr.",
+    "search": "Surə tap",
+    "count": "Elementlər: {{formatted}}",
+    "none": "Uyğun surə yoxdur"
+  },
+  "surah": {
+    "title": "{{name}} surəsi",
+    "subtitle": "Bu surə haqqında tilavətlər, təfsir və dərslər.",
+    "number": "{{total}} surədən {{formatted}}-ci surə",
+    "empty": "Bu surə haqqında hələ heç nə dərc edilməyib",
+    "previous": "Əvvəlki",
+    "next": "Növbəti",
+    "all": "Bütün surələr"
+  },
+  "reciters": {
+    "title": "Qarilər"
+  },
+  "scholars": {
+    "title": "Alimlər"
+  }
+}

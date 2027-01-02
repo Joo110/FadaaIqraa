@@ -14,7 +14,8 @@
       "broadcast": "Kanal û naverok",
       "learning": "Fêrbûn",
       "community": "Pirs û bersiv",
-      "administration": "Rêveberî"
+      "administration": "Rêveberî",
+      "directory": "Welat û kes"
     },
     "collapseSidebar": "Menûya kêlekê teng bike",
     "expandSidebar": "Menûya kêlekê fireh bike"
@@ -42,7 +43,16 @@
     "podcasts": "Podkast",
     "podcastCategories": "Kategoriyên podkastan",
     "live": "Weşanên zindî",
-    "assistant": "Alîkar"
+    "assistant": "Alîkar",
+    "announcement": "Şerîta daxuyaniyê",
+    "feedback": "Nêrînên mêvanan",
+    "series": "Rêzefîlm",
+    "countries": "Welat",
+    "people": "Alim û pêşkêşvan",
+    "representatives": "Nûner",
+    "editorial": "Nirxandina edîtoriyê",
+    "notifications": "Agahdarî",
+    "analytics": "Rapor"
   },
   "dashboard": {
     "subtitle": "Hejmarên zindî ji danegeha platformê.",
@@ -144,7 +154,9 @@
     "linksHint": "Girêdanên bijarte yên ku li ser rûpela kanalê tên nîşandan.",
     "website": "Malper",
     "hidesSubchannels": "Veşartina kanaleke sereke binkanalên wê û naveroka wan jî ji mêvanan vedişêre.",
-    "subchannels": "Binkanal"
+    "subchannels": "Binkanal",
+    "countryHint": "Kanalek bi welat li ser rûpela wî welatî tê rêzkirin.",
+    "verifiedHint": "Nîşana piştrastkirinê li kêleka navê kanalê nîşan dide."
   },
   "categories": {
     "add": "Kategorî zêde bike",
@@ -201,7 +213,9 @@
       "media": "Medya",
       "schedule": "Dîrok",
       "rights": "Maf û nîşandan",
-      "seo": "Motorên lêgerînê"
+      "seo": "Motorên lêgerînê",
+      "people": "Kes û welat",
+      "editorial": "Çavkanî û referans"
     },
     "actions": {
       "submit": "Ji bo nirxandinê bişîne",
@@ -211,8 +225,59 @@
       "archive": "Arşîv bike",
       "restore": "Ji arşîvê vegerîne",
       "feature": "Bike bijarte",
-      "unfeature": "Ji bijarteyan rake"
-    }
+      "unfeature": "Ji bijarteyan rake",
+      "approve": "Bipejirîne",
+      "requestChanges": "Guhertinan bixwaze"
+    },
+    "libraryVideo": "Pelê vîdyoyê",
+    "libraryVideoHint": "Vîdyoyê ji vê amûrê bar bike an yekê ji pirtûkxaneya medyayê hilbijêre. Ew ji bo çend mezinahiyan tê veguherandin da ku li ser her girêdanê baş were lêdan.",
+    "libraryAudio": "Pelê deng",
+    "libraryAudioHint": "Tomarê ji vê amûrê bar bike an yekê ji pirtûkxaneya medyayê hilbijêre.",
+    "externalMedia": "Girêdan bo medyaya ku li cihekî din tê hilanîn",
+    "externalMediaHint": "Tenê dema ku li jor pel nehatibe hilbijartin: navnîşaneke YouTube an Vimeo, weşaneke herikbar (.m3u8) an girêdaneke rasterast a pelekî.",
+    "episodeOf": "Beşa {{episode}} ya demsala {{season}} ya",
+    "videoProcessing": "Vîdyo tê veguherandin: {{percent}}%",
+    "videoProcessingNotice": "Vîdyoya vê hêmanê hîn tê veguherandin. Gava veguherandin biqede dikare were weşandin; ev rûpel bi xwe dişopîne.",
+    "videoFailedNotice": "Veguherandina vîdyoya vê hêmanê bi ser neket, lewma nikare were weşandin. Hûrguliyên pelê li jêr vekin da ku sedemê bibînin û dîsa veguherînin, an pelekî din hilbijêrin.",
+    "countryHint": "Welatê ku ev li ser e an jê tê. Hêman li ser rûpela wî welatî tê rêzkirin.",
+    "submittedBy": "Ji aliyê nûner {{name}} ve hatiye şandin.",
+    "fromRepresentative": "Ji nûner {{name}}",
+    "source": "Çavkanî",
+    "sourceRepresentatives": "Yên ku nûneran şandine",
+    "sourceEditors": "Yên ku edîtoran zêde kirine",
+    "oneRepresentative": "Tenê tiştên ku nûnerekî şandine tên nîşandan.",
+    "showAll": "Hemûyan nîşan bide",
+    "review": {
+      "approveTitle": "Vê hêmanê bipejirîne",
+      "requestChangesTitle": "Ji bo guhertinan vegerîne",
+      "note": "Têbînî",
+      "noteOptionalHint": "Vebijêrkî. Di dîroka weşandinê ya hêmanê de tê parastin.",
+      "noteRequiredHint": "Bibêjin ka çi divê were guhertin. Nivîskar vê têbîniyê di dîroka weşandinê de dixwîne.",
+      "approvalNeeded": "Divê nirxînerek vê hêmanê bipejirîne berî ku were weşandin.",
+      "history": "Dîroka weşandinê",
+      "steps": {
+        "Submitted": "Ji bo nirxandinê hat şandin",
+        "Approved": "Hat pejirandin",
+        "ChangesRequested": "Guhertin hatin xwestin",
+        "Published": "Weşandî",
+        "Scheduled": "Ji bo weşandinê hat plankirin",
+        "Unpublished": "Ji weşanê hat rakirin",
+        "Archived": "Arşîvkirî",
+        "Restored": "Ji arşîvê hat vegerandin",
+        "Withdrawn": "Ji nirxandinê hat paşvekişandin"
+      }
+    },
+    "sourceName": "Çavkanî",
+    "sourceNameHint": "Materyal ji kê re tê veqetandin: hilberîner, weşanger an kanala resen.",
+    "sourceUrl": "Girêdana çavkaniyê",
+    "contentWarning": "Hişyarî ji bo temaşevanan",
+    "contentWarningHint": "Li jor hêmanê tê nîşandan, mînak dema dîmenên ku ji zarokan re ne guncaw in tê de hebin.",
+    "references": "Referansên olî",
+    "referencesHint": "Ayet, hedîs û pirtûkên ku hêman xwe dispêre wan, bi awayê ku mêvan wan ê bixwînin. Wan tam wekî di çavkaniyên wan de ne binivîsin.",
+    "surah": "Sûre",
+    "surahHint": "Ji bo tilawetek, tefsîrek an dersek li ser sûreyekê. Paşê hêman li ser rûpela Quranê di bin wê sûreyê de tê rêzkirin.",
+    "noSurah": "Sûre tune",
+    "featuredOnly": "Tenê yên berbiçav"
   },
   "media": {
     "subtitle": "Wêneyên ku li platformê hatine barkirin: bar bike, bigere, biguherîne û yên nayên bikaranîn jê bibe.",
@@ -258,7 +323,8 @@
       "HeroBanner": "Bannera sereke",
       "Podcast": "Podkast",
       "PodcastEpisode": "Beş",
-      "LiveBroadcast": "Weşana zindî"
+      "LiveBroadcast": "Weşana zindî",
+      "Series": "Rêzefîlm"
     },
     "copyUrl": "Navnîşanê kopî bike",
     "copied": "Navnîşan hat kopîkirin",
@@ -298,7 +364,17 @@
       "changeFile": "Pelê biguherîne",
       "removeFile": "Pelê rake",
       "noFile": "Tu pel nehatiye hilbijartin",
-      "externalFile": "Navnîşana derveyî"
+      "externalFile": "Navnîşana derveyî",
+      "missing": "Pelê hilbijartî êdî ne di pirtûkxaneya medyayê de ye. Yekî din hilbijêre.",
+      "uploading": "Tê barkirin: {{percent}}%",
+      "uploadHint": "Hûn dikarin dagirtina formê bidomînin. Heke hûn rûpeleke din a panela kontrolê vekin jî barkirin didome.",
+      "emptyAudio": "Hîn tomarek nehatiye hilbijartin. Ji vê amûrê yekê bar bike an li vir berde.",
+      "emptyVideo": "Hîn vîdyoyek nehatiye hilbijartin. Ji vê amûrê yekê bar bike an li vir berde.",
+      "emptyReadOnly": "Tu pel nehatiye hilbijartin.",
+      "processing": "Vîdyo tê veguherandin. Hêman dikare niha were tomarkirin û piştî qedandina veguherandinê were weşandin.",
+      "failed": "Veguherandina vê vîdyoyê bi ser neket:",
+      "uploadOther": "Pelekî din bar bike",
+      "details": "Hûrgiliyên pelê"
     },
     "crop": {
       "title": "Wêneyê bibire",
@@ -329,10 +405,75 @@
     "fileDetails": "Hûrgiliyên pelê",
     "duration": "Dem",
     "fileUploaded": "Pel hat barkirin",
-    "fileDeleteInUse": "Pela ku tê bikaranîn nayê jêbirin. Pêşî wê ji beşên ku wê lê didin derxe."
+    "fileDeleteInUse": "Pela ku tê bikaranîn nayê jêbirin. Pêşî wê ji beşên ku wê lê didin derxe.",
+    "uploads": {
+      "title": "Barkirin",
+      "titleActive": "Tê barkirin: {{formatted}}",
+      "waiting": "Li benda dora xwe ye",
+      "paused": "Li {{percent}}% hat rawestandin",
+      "finishing": "Pel tê lihevanîn…",
+      "done": "Hat barkirin",
+      "cancelled": "Betalkirî",
+      "sent": "{{sent}} ji {{total}}",
+      "speed": "{{speed}} di çirkeyekê de",
+      "remaining": "nêzîkî {{time}} maye",
+      "resumed": "ji cihê ku lê sekinîbû dom kir",
+      "pause": "Barkirina {{name}} rawestîne",
+      "resume": "Barkirina {{name}} bidomîne",
+      "retry": "Barkirina {{name}} dîsa biceribîne",
+      "cancel": "Barkirina {{name}} betal bike",
+      "dismiss": "{{name}} ji lîsteyê derxe",
+      "progressOf": "Pêşketina barkirina {{name}}",
+      "expand": "Barkirinan nîşan bide",
+      "collapse": "Barkirinan veşêre",
+      "tooMany": "Gelek barkirinên neqediyayî hene. Yekê biqedîne an betal bike, paşê dîsa biceribîne.",
+      "closed": "Ev barkirin hat girtin an dema wê derbas bû. Ji nû ve dest pê bike.",
+      "tooLarge": "Pel ji ya ku pêşkêşkar qebûl dike mezintir e."
+    },
+    "video": {
+      "converting": "Vîdyo tên veguherandin",
+      "convertingCount": "Vîdyoyên ku tên veguherandin: {{formatted}}. Ew ê li vir bi xwe wekî amade xuya bibin.",
+      "statusProcessing": "Tê veguherandin {{percent}}%",
+      "statusFailed": "Veguherandin bi ser neket",
+      "statusReady": "Ji bo lêdanê amade ye",
+      "statusOriginal": "Pelê resen",
+      "conversionHint": "piştî barkirinê vîdyo ji bo mezinahiyên heta {{height}}p tê veguherandin",
+      "noConversionHint": "vîdyo wekî ku hatine barkirin tên hilanîn",
+      "requeued": "Vîdyo ket rêza veguherandinê",
+      "convert": "Ji bo weşana herikbar veguherîne",
+      "convertAgain": "Dîsa veguherîne",
+      "processing": "Tê veguherandin: {{percent}}%",
+      "progressLabel": "Pêşketina veguherandinê",
+      "processingHint": "Vîdyo ji bo çend mezinahiyan tê veguherandin. Hûn dikarin ji vê rûpelê derkevin; kar bi xwe didome.",
+      "failed": "Veguherandin bi ser neket:",
+      "ready": "Di van mezinahiyan de ji bo lêdanê amade ye:",
+      "original": "Ev vîdyo wekî ku hatiye barkirin tê hilanîn û bi yek mezinahiyê tê lêdan. Veguherandina wê dike ku li ser girêdanên hêdî jî baş were lêdan.",
+      "originalNoConversion": "Ev vîdyo wekî ku hatiye barkirin tê hilanîn. Li ser vê pêşkêşkarê veguherandin girtî ye.",
+      "poster": "Wêneyê posterê",
+      "posterHint": "Wêneyê ku berî destpêkirina vîdyoyê tê nîşandan. Yek ji kêliyên ku ji vîdyoyê hatine girtin hilbijêre.",
+      "posterChoose": "Wêneyê {{number}} wekî poster bi kar bîne",
+      "tracks": "Jêrnivîs",
+      "noTracks": "Hîn jêrnivîs nehatine zêdekirin.",
+      "trackKinds": {
+        "Subtitles": "Werger",
+        "Captions": "Jêrnivîs ji bo kesên ku kêm dibihîzin"
+      },
+      "trackDefault": "Bi xweber tên nîşandan",
+      "trackRemove": "Jêrnivîsan rake: {{name}}",
+      "trackKind": "Cure",
+      "trackLabel": "Nav di lêderê de",
+      "trackLabelHint": "Heke vala bimîne, navê zimên tê bikaranîn.",
+      "trackDefaultField": "Bi xweber nîşan bide",
+      "trackUpload": "Pelekî jêrnivîsan bar bike",
+      "trackFormats": "WebVTT (.vtt) an SubRip (.srt), heta {{size}}.",
+      "trackUnreadable": "Ev pel ne pelekî jêrnivîsan ê xwendinbar e.",
+      "trackExists": "Ji vê vîdyoyê re jixwe jêrnivîsên vî cureyî bi vî zimanî hene. Pêşî wan rake.",
+      "trackLimit": "Ev vîdyo gihîşt hejmara herî zêde ya pelên jêrnivîsan.",
+      "trackTooLarge": "Pelê jêrnivîsan ji {{size}} mezintir e."
+    }
   },
   "home": {
-    "subtitle": "Bannerên sereke û rêz û demjimêra beşên rûpela sereke.",
+    "subtitle": "Bannerên sereke, rêza rûpela sereke û beşên ku wê tije dikin.",
     "banners": {
       "title": "Bannerên sereke",
       "hint": "Banner li jorê rûpela sereke bi rêza ku li vir tê dîtin xuya dibin. Dema ku tu banner neyê nîşandan, sernavê standard tê nîşandan.",
@@ -346,7 +487,27 @@
       "watchUrl": "Girêdana bişkoka “Niha temaşe bike”",
       "moreUrl": "Girêdana bişkoka “Zêdetir bizane”",
       "linkHint": "Rêyeke vê malperê ya ku bi / dest pê dike, an girêdaneke tam a ku bi https dest pê dike. Ji bo veşartina bişkokê vala bihêle.",
-      "links": "Kanal û bişkok"
+      "links": "Kanal û bişkok",
+      "layout": "Pergal",
+      "layouts": {
+        "Cinematic": "Sînemayî: wêne beşa jorîn a rûpelê tije dike",
+        "Split": "Klasîk: nivîs li kêleka wêneyekî bi çarçove"
+      },
+      "mobileImage": "Wêne ji bo telefonan",
+      "mobileImageHint": "Wêneyekî tîk ji bo ekranên teng. Bêyî wî, wêneyê sereke tê bikaranîn.",
+      "previewVideo": "Girêdana vîdyoya pêşdîtinê",
+      "previewVideoHint": "Klîbeke kurt û bêdeng. Tenê li ekranên fireh tê barkirin, piştî ku banner demekê hat nîşandan, û qet dema vebûna rûpelê nayê barkirin.",
+      "featured": "Banner çi derdixe pêş",
+      "featuredHint": "Hêmaneke weşandî an weşaneke zindî girê bide: hûrgiliyên wê û bişkokên bijarteyan û “Paşê temaşe bike” li ser bannerê xuya dibin, û heta ku hêman ne giştî be banner tê veşartin.",
+      "featuredNothing": "Tiştek: bannerek bi girêdanên xwe",
+      "featuredContent": "Hêmaneke naverokê",
+      "featuredBroadcast": "Weşaneke zindî",
+      "chosen": "Hêmana hilbijartî",
+      "choose": "Hilbijêre",
+      "chooseItem": "“{{title}}” hilbijêre",
+      "clearItem": "Hêmana hilbijartî rake",
+      "broadcast": "Weşan",
+      "itemRequired": "Hêmana ku banner derdixe pêş hilbijêre."
     },
     "schedule": {
       "title": "Demjimêr",
@@ -369,8 +530,6 @@
     "enable": "Veke",
     "disable": "Bigire",
     "sections": {
-      "title": "Beşên rûpela sereke",
-      "hint": "Beşan bi tîran rêz bike, yên ku divê xuya nebin bigire an demjimêrekê bide wan. Beşa ku tiştekî wê yê nîşandanê tune ye ji mêvanan re nayê nîşandan.",
       "names": {
         "live": "Niha zindî",
         "stations": "Kanal",
@@ -381,35 +540,137 @@
       }
     },
     "rows": {
-      "title": "Rêzên naverokê",
-      "hint": "Rêzên zêde yên ku li binê pêşangeha naverokê, bi rêza ku li vir tê nîşandan, xuya dibin. Rêzeke ku tiştek ji bo nîşandanê tune be ji mêvanan re nayê nîşandan, û girtina pêşangeha naverokê van rêzan jî vedişêre.",
-      "add": "Rêzekê zêde bike",
-      "edit": "Rêzê biguherîne",
-      "empty": "Hîn rêz tune ne",
-      "content": "Naveroka rêzê",
-      "selection": "Rêz çawa tê dagirtin",
+      "content": "Naveroka beşê",
+      "selection": "Beş çawa tê dagirtin",
       "selections": {
         "Manual": "Bi destan hatiye hilbijartin",
         "Latest": "Naveroka herî nû, bixweber",
-        "Popular": "Naveroka herî zêde hatiye temaşekirin, bixweber"
+        "Popular": "Naveroka herî zêde hatiye temaşekirin, bixweber",
+        "Trending": "Di rojevê de: yên herî zêde di rojên dawî de hatine temaşekirin",
+        "Featured": "Naveroka bijarte",
+        "LiveNow": "Weşanên zindî yên ku niha tên weşandin",
+        "UpcomingLive": "Weşanên zindî yên pêş",
+        "LiveReplays": "Dubareyên weşanên zindî",
+        "Podcasts": "Podkast",
+        "PodcastEpisodes": "Beşên herî nû yên podkastan",
+        "Favorites": "Kesane: bijarteyên endam",
+        "FollowedChannels": "Kesane: tiştên nû ji kanalên ku endam dişopîne",
+        "WatchLater": "Kesane: lîsteya “Paşê temaşe bike” ya endam",
+        "ContinueWatching": "Temaşekirinê bidomîne (ya endam bi xwe)",
+        "Series": "Rêzefîlm û bername",
+        "Recommended": "Ji bo endam tê pêşniyarkirin",
+        "FromCountry": "Ji welatê mêvan"
       },
       "contentType": "Cureya naverokê",
       "allTypes": "Hemû cure",
       "allStations": "Hemû kanal",
       "itemCount": "Hejmara hêmanan",
-      "itemCountHint": "Ji 1 heta 50. Rêzeke bi destan hatiye hilbijartin herî zêde ewqas ji hêmanên xwe nîşan dide.",
-      "items": "Hêmanên rêzê",
+      "itemCountHint": "Ji 1 heta 50. Beşa ku bi destan hatiye hilbijartin herî zêde ewqas ji hêmanên xwe nîşan dide.",
+      "items": "Hêmanên beşê",
       "itemsHint": "Di naveroka weşandî de bigere û ya ku divê xuya bibe zêde bike, paşê bi tîran rêz bike.",
       "search": "Di naveroka weşandî de bigere",
       "addShort": "Zêde bike",
-      "addItem": "«{{title}}» li rêzê zêde bike",
+      "addItem": "“{{title}}” li beşê zêde bike",
       "added": "Hat zêdekirin",
-      "removeItem": "«{{title}}» ji rêzê rake",
+      "removeItem": "“{{title}}” ji beşê rake",
       "noItems": "Hîn hêman nehatine hilbijartin",
       "notPublished": "Nehatiye weşandin: mêvan nabînin",
       "shownCount": "Hêmanên ku niha tên nîşandan: {{formatted}}",
-      "emptyNow": "Niha tiştek ji bo nîşandanê tune ye, loma mêvan vê rêzê nabînin.",
-      "activeHint": "Rêzeke girtî, bernameya wê çi be jî, ji mêvanan re nayê nîşandan."
+      "emptyNow": "Niha tiştek tune ku bê nîşandan, ji ber vê yekê mêvan vê beşê nabînin.",
+      "activeHint": "Beşa girtî ji mêvanan re nayê nîşandan, bernameya wê çi dibe bila bibe.",
+      "style": "Şêwaza kartan",
+      "styles": {
+        "Standard": "Kartên standard",
+        "Cinematic": "Dîmenên fireh ên sînemayî",
+        "Poster": "Posterên tîk",
+        "Featured": "Kartên mezin ên bijarte",
+        "Ranked": "Lîsteya bi hejmar"
+      },
+      "filters": "Lîsteyê teng bike",
+      "allCategories": "Her kategorî",
+      "contentLanguage": "Zimanê naverokê",
+      "allLanguages": "Her ziman",
+      "age": "Temenê temaşevanan",
+      "anyAge": "Her kes",
+      "children": "Zarokên ji her temenî",
+      "rights": "Maf",
+      "anyRights": "Her yek",
+      "minDuration": "Dema herî kurt, bi deqeyan",
+      "maxDuration": "Dema herî dirêj, bi deqeyan",
+      "durationOrder": "Dema herî dirêj divê ji ya herî kurt kurttir nebe.",
+      "periodDays": "Rojên ku tên hesibandin",
+      "periodHint": "Dîtinên rojên dawî rêzê diyar dikin. Ji 1 heta 90.",
+      "podcastCategory": "Kategoriya podkast û weşanan",
+      "personalHint": "Ev beş ji lîsteyên her endamê ku têketiye tê dagirtin û ji mêvanan re nayê nîşandan.",
+      "sectionTitle": "Beş"
+    },
+    "audience": {
+      "title": "Kî dibîne",
+      "languages": "Zimanên navrûyê",
+      "languagesHint": "Ji bo nîşandana bi her zimanî, hemûyan bênîşan bihêle."
+    },
+    "layout": {
+      "title": "Rêza rûpela sereke",
+      "hint": "Blok û beş bi rêza ku mêvan wan dibînin. Ji bo guhastinê rêzekê bikişîne, an tîrên wê bi kar bîne. Beşa ku tiştek tune nîşan bide bi xwe ji rûpelê tê derxistin, her wiha lîsteya bixweber a ku lîsteya li ser xwe dubare dike.",
+      "block": "Bloka çêkirî",
+      "drag": "Ji bo guhastina “{{name}}” bikişîne",
+      "addSection": "Beş zêde bike",
+      "editSection": "Beşê sererast bike",
+      "addRecommended": "Beşên pêşniyarkirî zêde bike",
+      "recommendedHint": "Beşên ku piraniya mêvanan li bendê ne (bijarte, di rojevê de, yên nû hatine zêdekirin, zindî, podkast û yên kesane) li ser her tiştê din zêde dike. Beşên ku jixwe hene tên derbaskirin.",
+      "recommendedAdded": "Beşên hatine zêdekirin: {{formatted}}",
+      "recommendedNone": "Hemû beşên pêşniyarkirî jixwe li ser rûpelê ne",
+      "settings": "Mîhengên rûpelê",
+      "maxSections": "Hejmara herî zêde ya beşên tên nîşandan",
+      "maxSectionsHint": "Ji 1 heta 40. Beşên piştî vê hejmarê nayên nîşandan; blokên çêkirî û beşên kesane nayên hejmartin.",
+      "autoFeatured": "Dema ku tu banner nayê nîşandan, beşa jorîn a rûpelê bi naveroka bijarte tije bike",
+      "autoFeaturedHint": "Hêmanên bijarte yên ku wêneyê wan heye wekî bannerên sînemayî tên nîşandan. Ji bo parastina dîmena standard vê bigire.",
+      "empty": "Hêj beş tune ne"
+    },
+    "templates": {
+      "title": "Beşekê hilbijêre",
+      "hint": "Şablon bi qaîdeya xwe, şêwaza kartan û sernavê xwe yê bi her zimanî tê. Her tişt piştre dikare bê guhertin.",
+      "custom": "Ji beşeke vala dest pê bike",
+      "add": "Zêde bike",
+      "added": "Li ser rûpelê ye",
+      "recommended": "Pêşniyarkirî",
+      "needs": {
+        "category": "Kategoriyê hilbijêre",
+        "station": "Kanalê hilbijêre",
+        "language": "Zimên hilbijêre",
+        "items": "Hûn hêmanên wê piştî zêdekirinê hildibijêrin."
+      },
+      "groups": {
+        "discovery": "Keşf",
+        "library": "Li gorî cureyê naverokê",
+        "documentary": "Belgefîlm",
+        "audience": "Temaşevan",
+        "seasonal": "Demsal û minasebet",
+        "live": "Weşana zindî",
+        "personal": "Kesane",
+        "custom": "Ji daneyên we bi xwe"
+      }
+    },
+    "pages": {
+      "label": "Rûpel",
+      "names": {
+        "home": "Rûpela sereke",
+        "quran": "Quran",
+        "knowledge": "Zanistên îslamî",
+        "hajj": "Hec û Umre",
+        "family": "Zarok û malbat",
+        "ramadan": "Remezan"
+      }
+    },
+    "hub": {
+      "title": "Beşên rûpelê",
+      "hint": "Rûpeleke mijarî ji beşan tê avakirin, mîna serûpelê. Gava yek ji beşên wê naverok hebe di menûyê de xuya dibe.",
+      "ramadanHint": "Rûpela Remezanê û beşên wê tenê dema demsala Remezanê di mîhengan de vekirî be tên nîşandan. Di demsalê de beşên wê li serê serûpelê jî cih digirin.",
+      "quranHint": "Rûpela Quranê sûreyên ku hêmanên weşandî pê hatine nîşankirin û qariyên rêberê jî rêz dike.",
+      "open": "Rûpelê veke",
+      "empty": "Hîn beşên vê rûpelê tune ne",
+      "emptyHint": "Beşekê zêde bikin da ku rûpel li malperê xuya bibe.",
+      "seasonSettings": "Mîhengên demsalê"
     }
   },
   "academies": {
@@ -419,7 +680,8 @@
     "courseCount": "Hejmara qursan",
     "openCourses": "Qursên akademiyê",
     "presentation": "Nîşandan",
-    "visibleHint": "Akademiya veşartî li malpera giştî xuya nabe."
+    "visibleHint": "Akademiya veşartî li malpera giştî xuya nabe.",
+    "countryHint": "Akademiyek bi welat li ser rûpela wî welatî tê rêzkirin."
   },
   "courses": {
     "subtitle": "Qursan, modul û dersên wan, û weşandina wan bi rê ve bibe.",
@@ -545,7 +807,9 @@
       "ContentManager": "Rêveberê naverokê",
       "AcademyManager": "Rêveberê akademiyê",
       "Specialist": "Pispor",
-      "Member": "Endam"
+      "Member": "Endam",
+      "Representative": "Nûner",
+      "Reviewer": "Nirxîner"
     },
     "groups": {
       "Dashboard": "Panela agahiyan",
@@ -563,7 +827,12 @@
       "Media": "Pirtûkxaneya medyayê",
       "Podcasts": "Podkast",
       "Live": "Weşanên zindî",
-      "Assistant": "Alîkar"
+      "Assistant": "Alîkar",
+      "Feedback": "Nêrîn",
+      "Countries": "Welat",
+      "People": "Alim û pêşkêşvan",
+      "Representatives": "Nûner",
+      "Notifications": "Agahdarî"
     },
     "permissionNames": {
       "dashboard_view": "Dîtina hejmarên panela agahiyan",
@@ -602,7 +871,19 @@
       "live_broadcast": "Destpêkirin û qedandina weşanê ji studyoyê",
       "live_moderate": "Moderasyona şîroveyên zindî: jêbirin, çespandin, sînordarkirina kesan û vekirin an vemirandina şîroveyan",
       "assistant_view": "Dîtina mîheng, çavkanî û bikaranîna alîkar",
-      "assistant_manage": "Birêvebirina alîkar: mîheng, çavkaniyên pejirandî û endekskirin"
+      "assistant_manage": "Birêvebirina alîkar: mîheng, çavkaniyên pejirandî û endekskirin",
+      "feedback_view": "Xwendina nêrînên ku mêvan dişînin",
+      "feedback_manage": "Nîşankirina nêrînê wekî hatiye nirxandin, arşîvkirin û jêbirina wê",
+      "countries_view": "Dîtina hemû welatan, yên veşartî jî tê de",
+      "countries_manage": "Guhertina rûpelên welatan: nav, berg, destpêk, daxuyanî û xuyabûn",
+      "people_view": "Dîtina alim û pêşkêşvanan di her rewşê de",
+      "people_manage": "Zêdekirin, guhertin, weşandin û jêbirina profîlên alim û pêşkêşvanan",
+      "people_verify": "Nîşankirina alimekî an pêşkêşvanekî wekî piştrastkirî",
+      "representatives_view": "Xwendina serlêdan û profîlên nûneran",
+      "representatives_manage": "Biryardana li ser serlêdanan, guhertina profîlên nûneran, destnîşankirina welatan û rawestandin",
+      "representatives_submit": "Şandina naverokê ji bo nirxandinê, di nav welatên destnîşankirî de",
+      "content_review": "Pejirandina naverokê berî weşandinê an vegerandina wê ji bo guhertinan",
+      "notifications_send": "Şandina daxuyaniyekê ji her endamî re"
     }
   },
   "settings": {
@@ -618,7 +899,10 @@
       "homepage": "Serûpel",
       "live": "Şîroveyên zindî",
       "prayer": "Demên nimêjê",
-      "assistant": "Alîkar"
+      "assistant": "Alîkar",
+      "player": "Lêdera vîdyoyê",
+      "editorial": "Herikîna karê edîtoriyê",
+      "season": "Demsal"
     },
     "labels": {
       "platform_website": "Navnîşana malpera giştî",
@@ -654,7 +938,14 @@
       "assistant_enabled": "Alîkar bersiva mêvanan dide",
       "assistant_instructions": "Rêbernameyên zêde yên ku alîkar dişopîne",
       "assistant_dailyLimitMember": "Pirsên ku endamek dikare rojê bipirse",
-      "assistant_dailyLimitGuest": "Pirsên ku mêvanek dikare rojê bipirse (0 alîkar ji mêvanan re digire)"
+      "assistant_dailyLimitGuest": "Pirsên ku mêvanek dikare rojê bipirse (0 alîkar ji mêvanan re digire)",
+      "homepage_maxSections": "Hejmara herî zêde ya beşên li ser rûpela sereke tên nîşandan",
+      "homepage_autoFeaturedHero": "Dema ku tu banner nayê nîşandan, beşa jorîn a rûpelê bi naveroka bijarte tije bike",
+      "player_autoplayNext": "Dema beşek diqede, beşa din bi xwe dest pê bike",
+      "editorial_requireApproval": "Berî weşandinê pejirandina nirxînerekî bixwaze",
+      "season_ramadan_enabled": "Demsala Remezanê vekirî ye",
+      "season_ramadan_startsAt": "Demsala Remezanê dest pê dike di",
+      "season_ramadan_endsAt": "Demsala Remezanê diqede di"
     },
     "localized": {
       "title": "Nivîsên bi zimanên din",
@@ -662,6 +953,13 @@
       "text": "Nivîs",
       "add": "Zêde bike",
       "allAdded": "Ev nivîs jixwe bi her zimanekî çalakkirî heye."
+    },
+    "dateError": "Dîrokekê binivîsin.",
+    "maintenance": {
+      "title": "Lênêrîn",
+      "searchHint": "Pêrista lêgerînê her guhertina ku di panela kontrolê de tê kirin dişopîne. Tenê piştî ku dane rasterast di danegehê de hatin guhertin wê ji nû ve ava bikin.",
+      "rebuild": "Pêrista lêgerînê ji nû ve ava bike",
+      "rebuilt": "Pêrista lêgerînê ji nû ve hat avakirin. Têketin: {{formatted}}"
     }
   },
   "languages": {
@@ -714,7 +1012,8 @@
       "publishAt": "Dema weşandinê",
       "scheduleHint": "Beş dê di vê demê de bi xwe li ser malperê xuya bibe.",
       "scheduleFuture": "Demeke di pêşerojê de hilbijêre"
-    }
+    },
+    "peopleHint": "Pêşkêşkarên ku profîla wan heye. Yê yekem pêşî tê nîşandan."
   },
   "live": {
     "subtitle": "Weşanên zindî ji kameraya studyoyê an ji herikeke derveyî: plankirin, nîşandana li ser malperê, tomarkirin û veguherandina tomaran bo beşan.",
@@ -910,5 +1209,447 @@
     "outputTokens": "Tokenên wergirtî",
     "noUsage": "Di vê dewrê de pirs tune ne",
     "usageHint": "Li vir tenê hejmar tên parastin. Tiştê ku mirov dipirsin tenê ji wan re xuya dike."
+  },
+  "announcement": {
+    "subtitle": "Rêza ku li ser menûya sereke ya malperê tê nîşandan, bi her zimanî.",
+    "text": "Nivîsa daxuyaniyê",
+    "textTitle": "Nivîs",
+    "appearance": "Şerît çi nîşan dide",
+    "showBadge": "Nîşana “Beta” nîşan bide",
+    "showFeedback": "Bişkoka nêrînan nîşan bide",
+    "dismissible": "Mêvan dikarin daxuyaniyê bigirin",
+    "dismissibleHint": "Mêvanê ku ew girtiye dîsa wê nabîne heta ku hûn li jêr nexwazin.",
+    "active": "Daxuyaniyê nîşan bide",
+    "activeHint": "Daxuyaniya girtî nayê nîşandan, bernameya wê çi dibe bila bibe.",
+    "showAgain": "Dîsa nîşanî mêvanên ku ew girtine bide",
+    "showAgainHint": "Dema ku nivîs hatiye guhertin û divê her kes wê bixwîne vê nîşan bike.",
+    "preview": "Çawa xuya dike",
+    "state": "Rewş",
+    "textHint": "Hevokeke kurt herî baş tê xwendin. Nivîsa ji du rêzan dirêjtir tê birîn û dema li ser tê tikandin bi tevahî tê nîşandan."
+  },
+  "feedback": {
+    "subtitle": "Tiştên ku mêvan û endaman bi bişkoka nêrînan nivîsandine.",
+    "message": "Peyam",
+    "from": "Ji",
+    "visitor": "Mêvan",
+    "page": "Rûpel",
+    "received": "Hat wergirtin",
+    "statuses": {
+      "New": "Nû",
+      "Reviewed": "Hat nirxandin",
+      "Archived": "Arşîvkirî"
+    },
+    "markReviewed": "Wekî nirxandî nîşan bike",
+    "markNew": "Wekî nû nîşan bike",
+    "archive": "Arşîv bike",
+    "search": "Di peyam û navnîşanan de bigere",
+    "empty": "Hêj nêrîn tune ne",
+    "counts": "Nû: {{new}} · Nirxandî: {{reviewed}} · Arşîvkirî: {{archived}}"
+  },
+  "series": {
+    "subtitle": "Rêzefîlm, belgefîlmên bi beşan û bername: demsalên wan û beşên her yekê.",
+    "add": "Rêzefîlmekê zêde bike",
+    "addSubtitle": "Pêşî rêzefîlmê bide nasîn. Piştî tomarkirinê hûn ê demsal û beşên wê zêde bikin.",
+    "edit": "Rêzefîlmê sererast bike",
+    "backToList": "Vegere rêzefîlman",
+    "backToSeries": "Vegere rêzefîlman",
+    "empty": "Hîn rêzefîlm tune ne",
+    "emptyHint": "Rêzefîlma yekem zêde bike, paşê beşên wê bixe nav demsalan.",
+    "deleteBody": "Rêzefîlma “{{name}}” were jêbirin? Beşên wê bêyî rêzefîlm di pirtûkxaneya naverokê de dimînin.",
+    "draftNotice": "Rêzefîlmeke nû wekî pêşnûme tê tomarkirin. Mêvan piştî weşandinê wê dibînin.",
+    "kind": "Cure",
+    "types": {
+      "Series": "Rêzefîlm",
+      "Documentary": "Rêzebelgefîlm",
+      "Program": "Bername"
+    },
+    "releaseYear": "Sala derketinê",
+    "yearRange": "Saleke di navbera {{from}} û {{to}} de binivîse.",
+    "sections": {
+      "basics": "Rêzefîlm",
+      "pictures": "Wêne û danasîn",
+      "presentation": "Pêşkêşkirin"
+    },
+    "poster": "Postera tîk",
+    "posterHint": "Li ser kartan û li kêleka sernavê tê nîşandan. Rêjeya du par fireh û sê par bilind herî guncaw e.",
+    "backdrop": "Wêneyê paşxanê yê fireh",
+    "backdropHint": "Jora rûpela rêzefîlmê tije dike. Wêneyekî fireh ê bê nivîs herî guncaw e.",
+    "trailer": "Danasîn",
+    "trailerHint": "Girêdanek bo vîdyoyeke kurt ku rêzefîlmê dide nasîn: YouTube, Vimeo, weşaneke herikbar an pelek.",
+    "featuredHint": "Rêzefîlmên berbiçav di beşên rûpela sereke yên ku rêzefîlman rêz dikin de pêşî tên.",
+    "seasons": {
+      "heading": "Demsal",
+      "hint": "Beş hêmanên pirtûkxaneya naverokê ne. Li vir demsal û rêza xwe distînin; weşandina beşekê li ser rûpela wê bi xwe tê kirin.",
+      "none": "Hîn demsala vê rêzefîlmê tune ye. Yekê zêde bike da ku beşan bidî wê.",
+      "add": "Demsalekê zêde bike",
+      "edit": "Demsalê sererast bike",
+      "editNamed": "Demsala {{number}} sererast bike",
+      "removeNamed": "Demsala {{number}} jê bibe",
+      "removeBody": "Demsala {{number}} were jêbirin? Tenê demsaleke bê beş dikare were jêbirin.",
+      "name": "Demsala {{number}}",
+      "number": "Hejmara demsalê",
+      "numberInvalid": "Hejmareke tam di navbera 1 û {{max}} de binivîse.",
+      "numberTaken": "Ji vê rêzefîlmê re jixwe demsalek bi vê hejmarê heye.",
+      "title": "Navê demsalê",
+      "titleHint": "Vebijarkî ye, mînak “Serdema Mekkeyê”."
+    },
+    "episodes": {
+      "heading": "Beş",
+      "count": "Beş: {{formatted}}",
+      "publishedOf": "{{published}} ji {{total}} hatine weşandin",
+      "empty": "Hîn beşên vê demsalê tune ne.",
+      "addExisting": "Ji pirtûkxaneya naverokê zêde bike",
+      "addNew": "Beşeke nû çêbike",
+      "pickTitle": "Beşekê ji pirtûkxaneya naverokê zêde bike",
+      "addThis": "Wekî beş zêde bike",
+      "alreadyHere": "Jixwe beşeke vê rêzefîlmê ye",
+      "inOther": "Beşeke rêzefîlmeke din:",
+      "moveUp": "“{{name}}” cihekî bibe pêş",
+      "moveDown": "“{{name}}” cihekî bibe paş",
+      "moveTo": "Demsala “{{name}}”",
+      "remove": "“{{name}}” ji rêzefîlmê derxe",
+      "videoProcessing": "Vîdyo tê veguherandin",
+      "newNotice": "Piştî tomarkirinê ev hêman dibe beşa dawî ya demsala {{number}} ya",
+      "pickDone": "Kar bi serkeftî pêk hat"
+    }
+  },
+  "countries": {
+    "subtitle": "Her welat li malperê rûpelek heye. Hilbijêrin ka kîjan tên nîşandan û berbiçavkirin, û binivîsin ka rûpelên wan çi dibêjin.",
+    "add": "Herêmekê zêde bike",
+    "edit": "Welêt biguherîne",
+    "searchLabel": "Li gorî nav an kodê bigere",
+    "continent": "Parzemîn",
+    "usage": "Tê bikaranîn ji aliyê",
+    "unused": "Hîn tiştek tune",
+    "counts": {
+      "content": "Hêman: {{formatted}}",
+      "channels": "Kanal: {{formatted}}",
+      "people": "Profîl: {{formatted}}",
+      "representatives": "Nûner: {{formatted}}"
+    },
+    "featuredOnly": "Tenê yên berbiçav",
+    "feature": "Bike bijarte",
+    "unfeature": "Berbiçavkirinê rawestîne",
+    "openPage": "Rûpela welêt veke",
+    "code": "Koda welêt",
+    "codeHint": "Du tîpên latînî, wekî di ISO 3166-1 de. Paşê nikare were guhertin.",
+    "codeFixed": "Kod nikare were guhertin: naverok û profîl wê nîşan didin.",
+    "slugHint": "Dawiya navnîşana rûpelê. Heke vala bimîne, ji navê îngilîzî tê çêkirin.",
+    "intro": "Destpêk",
+    "announcement": "Daxuyanî",
+    "introAr": "Destpêk bi erebî",
+    "announcementAr": "Daxuyanî bi erebî",
+    "announcementHint": "Agahiyeke kurt ku li serê rûpela welêt tê nîşandan. Heke tiştek ji bo ragihandinê tune be vala bihêlin.",
+    "translationsHint": "Nav, destpêk û daxuyanî bi zimanên din. Navê îngilîzî pêwîst e. Zimanekî bê navê xwe wî navî nîşan dide ku geroka mêvan ji bo welêt dizane.",
+    "englishNameRequired": "Navê îngilîzî yê welêt di tabloya îngilîzî de binivîsin.",
+    "visibleHint": "Welatekî veşartî rûpela wî tune ye û di tu lîsteyê de nayê pêşkêşkirin.",
+    "featuredHint": "Welatên berbiçav pêşî tên û bi wêneyê bergê xwe tên nîşandan.",
+    "orderHint": "Di nav welatên berbiçav de hejmarên biçûktir pêşî tên.",
+    "inUseNotice": "Naverok, kanal, profîl an nûner vî welatî nîşan didin, loma dikare were veşartin lê nikare were jêbirin.",
+    "sections": {
+      "identity": "Nasname",
+      "page": "Rûpel",
+      "publishing": "Nîşandan"
+    }
+  },
+  "people": {
+    "subtitle": "Alim, qarî, mamoste, pêşkêşvan û mêvanên ku li ser naverokê hatine binavkirin. Tenê rêveberî biryar dide ka kî nîşana piştrastkirinê hildigire.",
+    "add": "Profîlekê zêde bike",
+    "edit": "Profîlê biguherîne",
+    "searchLabel": "Li gorî nav an pisporiyê bigere",
+    "kind": "Cure",
+    "published": "Weşandî",
+    "unpublished": "Nehatiye weşandin",
+    "publishedHint": "Profîleke ku nehatiye weşandin di panela kontrolê de tê parastin û li malperê nayê nîşandan.",
+    "featuredHint": "Profîlên berbiçav di rêberê de pêşî tên.",
+    "verification": "Piştrastkirin",
+    "notVerified": "Nehatiye piştrastkirin",
+    "verify": "Piştrast bike",
+    "unverify": "Piştrastkirinê rake",
+    "verifyConfirm": "“{{name}}” wekî piştrastkirî were nîşankirin? Nîşan ji mêvanan re dibêje ku rêveberiyê piştrast kiriye ka ev kî ye.",
+    "unverifyConfirm": "Nîşana piştrastkirinê ji “{{name}}” were rakirin?",
+    "verifyHint": "Piştrastkirin biryareke cuda ye: tomarkirina profîlekê tu carî wê piştrast nake. Çalakiya nîşanê ya li ser rêzekê bi kar bînin.",
+    "verifyRestricted": "Tenê rêveberên ku destûra piştrastkirinê hene dikarin nîşana piştrastkirinê bidin an rakin.",
+    "verificationNotice": "Nîşana piştrastkirinê li vir nayê danîn. Rêveberekî destûrdar wê ji lîsteyê dide.",
+    "openProfile": "Profîla giştî veke",
+    "contentCount": "Hêman",
+    "followerCount": "Şopîner",
+    "bioAr": "Jînenîgarî bi erebî",
+    "languages": "Zimanên ku diaxive",
+    "photo": "Wêne",
+    "slugHint": "Dawiya navnîşana profîlê. Heke vala bimîne, ji nav tê çêkirin.",
+    "sections": {
+      "identity": "Profîl",
+      "publishing": "Nîşandan"
+    },
+    "picker": {
+      "search": "Ji bo zêdekirina profîlekê navekî binivîsin",
+      "full": "Ji {{max}} profîlan zêdetir nikarin werin binavkirin",
+      "failed": "Lêgerîn bi ser neket. Dîsa biceribînin.",
+      "none": "Tu profîl li hev nayê. Pêşî wê di bin “Alim û pêşkêşvan” de zêde bikin.",
+      "results": "Profîlên lihevhatî",
+      "legend": "Alim û pêşkêşvan",
+      "hint": "Kesên ku di vê hêmanê de xuya dibin. Yê yekem pêşî tê nîşandan."
+    }
+  },
+  "representatives": {
+    "subtitle": "Serlêdanên ji bo nûnertiya Fadaa Iqraa, û nûner bi xwe. Nûner tenê ji bo welatên xwe dinivîse; weşandin li cem rêveberiyê dimîne.",
+    "tabs": {
+      "applications": "Serlêdan",
+      "representatives": "Nûner"
+    },
+    "reviewQueue": "Şandiyên li benda nirxandinê",
+    "appoint": "Nûnerekî destnîşan bike",
+    "edit": "Nûner biguherîne",
+    "applicant": "Serlêder",
+    "representative": "Nûner",
+    "submittedOn": "Dîroka şandinê",
+    "searchApplications": "Li gorî nav, e-name an bajêr bigere",
+    "searchRepresentatives": "Li gorî nav, e-name an rolê bigere",
+    "noApplications": "Hîn serlêdan tune ne",
+    "noRepresentatives": "Hîn nûner tune ne",
+    "reviewApplication": "Serlêdanê binirxîne",
+    "applicationStatus": {
+      "Pending": "Li bendê ye",
+      "UnderReview": "Di vekolînê de",
+      "Approved": "Hat pejirandin",
+      "Rejected": "Redkirî",
+      "Suspended": "Hat rawestandin"
+    },
+    "status": {
+      "Active": "Çalak",
+      "Suspended": "Hat rawestandin"
+    },
+    "submissions": "Şandî",
+    "pendingCount": "Di nirxandinê de: {{formatted}}",
+    "publishedCount": "Hatine weşandin: {{formatted}}",
+    "alsoCovers": "Her wiha digire nav xwe",
+    "countryCount": "Welat: {{formatted}}",
+    "openProfile": "Profîla giştî veke",
+    "openSubmissions": "Tiştên ku vî nûnerî şandine veke",
+    "suspend": "Rawestîne",
+    "reinstate": "Vegerîne ser kar",
+    "remove": "Nûner rake",
+    "suspendConfirm": "“{{name}}” were rawestandin? Profîla giştî tê veşartin û hesab heta ku venegere ser kar nikare naverokê bişîne.",
+    "reinstateConfirm": "“{{name}}” vegere ser kar? Profîla giştî dîsa tê nîşandan û hesab dikare naverokê bişîne.",
+    "removeConfirm": "“{{name}}” ji nav nûneran were rakirin? Hesab endametiya xwe diparêze, û tiştên ku berê hatine weşandin weşandî dimînin.",
+    "application": {
+      "title": "Serlêdana {{name}}",
+      "submittedAt": "Di {{date}} de hat şandin",
+      "privacy": "Ev agahî taybet in. Tiştek ji wan li ser rûpeleke giştî nayê nîşandan; profîla giştî piştî pejirandinê cuda tê nivîsandin.",
+      "account": "Hesab",
+      "accountEmail": "E-nameya hesabê",
+      "contactEmail": "E-nameya têkiliyê",
+      "motivation": "Çima dixwaze nûnertiya Fadaa Iqraa bike",
+      "background": "Paşxaneya pîşeyî",
+      "experience": "Ezmûna têkildar",
+      "contribution": "Beşdariya pêşniyarkirî",
+      "documents": "Belgeyên piştgir",
+      "reviewNote": "Têbîniya nirxîner",
+      "reviewedAt": "Dîroka biryarê",
+      "startReview": "Nirxandinê dest pê bike",
+      "approve": "Bipejirîne…",
+      "reject": "Red bike…",
+      "approveTitle": "Serlêdanê bipejirîne",
+      "approveHint": "Pejirandin profîla nûner çêdike û rola sînordar a nûner dide hesabê: ew dikare ji bo welatên jêrîn naverokê bişîne, û di panela kontrolê de tiştekî din nikare bike.",
+      "rejectTitle": "Serlêdanê red bike",
+      "note": "Têbîniya navxweyî",
+      "noteHint": "Ji bo rêveberiyê bi serlêdanê re tê parastin. Serlêder wê nabîne.",
+      "confirmApprove": "Bipejirîne û destnîşan bike",
+      "confirmReject": "Serlêdanê red bike"
+    },
+    "sections": {
+      "account": "Hesab",
+      "profile": "Profîla giştî",
+      "publishing": "Têkilî û xuyang"
+    },
+    "form": {
+      "userEmail": "E-nameya hesabê endam",
+      "userEmailHint": "Divê endam jixwe li ser platformê hesabek hebe.",
+      "roleNotice": "Hesab rola sînordar a nûner distîne. Destûrên rêveber nastîne.",
+      "displayName": "Navê giştî",
+      "roleTitle": "Rol an sernav",
+      "roleTitleHint": "Mînak: Nûnerê Fadaa Iqraa li Endonezyayê.",
+      "homeCountry": "Welatê xwe",
+      "countries": "Welatên di bin berpirsiyariyê de",
+      "countriesHint": "Nûner tenê ji bo van welatan dikare naverokê bişîne. Welatê xwe her tim tê de ye.",
+      "addCountry": "Welatekî zêde bike…",
+      "slugHint": "Dawiya navnîşana profîlê. Heke vala bimîne, ji navê giştî tê çêkirin.",
+      "bio": "Jînenîgarî",
+      "expertise": "Qadên pisporiyê",
+      "responsibilities": "Berpirsiyarî",
+      "languages": "Zimanên ku diaxive",
+      "photo": "Wêne",
+      "publicContact": "Têkiliya giştî",
+      "publicContactHint": "Navnîşaneke e-nameyê an girêdanek ji bo raya giştî. Tu carî hûragahiyên taybet ên serlêdanê na.",
+      "showContact": "Têkiliyê li ser profîla giştî nîşan bide",
+      "showContactHint": "Tenê bi razîbûna nûner.",
+      "contactHidden": "Têkilî ji bo rêveberiyê tê parastin û li ser profîla giştî nayê nîşandan.",
+      "verifiedHint": "Nîşana piştrastkirinê li kêleka navê nûner nîşan dide."
+    }
+  },
+  "notifications": {
+    "title": "Agahdarî",
+    "subtitle": "Ji her endamî re daxuyaniyekê bişînin û bibînin ka agahdarî tên gihandin.",
+    "delivery": "Gihandin",
+    "workerOffWarning": "Karkera paşxaneyê di vê sazkirinê de girtî ye, loma agahdarî dikevin rêzê lê nayên gihandin. Mîhenga Jobs:Enabled a serverê vekin.",
+    "worker": "Karkera paşxaneyê",
+    "workerOn": "Dixebite",
+    "workerOff": "Hatiye girtin",
+    "email": "E-name",
+    "emailOn": "Sazkirî",
+    "emailOff": "Nehatiye mîhengkirin: agahdarî di hundirê malperê de dimînin",
+    "sentLastDay": "Agahdariyên 24 saetên dawî",
+    "waiting": "Gihandinên li bendê",
+    "failed": "Gihandinên têkçûyî",
+    "announce": "Daxuyaniyekê bişîne",
+    "announceHint": "Daxuyanî digihîje navenda agahdariyan a her endamê çalak ê ku daxuyanî venemirandine. Piştî şandinê nikare were paşvekişandin.",
+    "announcementTitle": "Sernav",
+    "announcementBody": "Nivîs",
+    "announcementLink": "Girêdan",
+    "announcementLinkHint": "Vebijêrkî. Rûpeleke vê malperê, bi xêzeke xwar dest pê dike, wekî /live.",
+    "linkInvalid": "Rûpeleke vê malperê binivîsin, bi xêzeke xwar dest pê dike.",
+    "send": "Ji hemû endaman re bişîne",
+    "queued": "Daxuyanî di rê de ye. Endamên ku wê bistînin: {{formatted}}",
+    "history": "Daxuyaniyên dawî",
+    "historyEmpty": "Hîn tu daxuyanî nehatiye şandin",
+    "sentAt": "Hat şandin",
+    "recipients": "Wergir",
+    "jobStatus": {
+      "Queued": "Li bendê ye",
+      "Running": "Tê gihandin",
+      "Succeeded": "Hat gihandin",
+      "Failed": "Têkçûyî"
+    }
+  },
+  "editorial": {
+    "subtitle": "Tiştên li benda nirxandinê, yên pejirandî û hîn neweşandî, û yên berbiçav.",
+    "summary": "Nêrîna giştî ya edîtoriyê",
+    "counts": {
+      "inReview": "Li benda nirxandinê ye",
+      "approved": "Pejirandî, hîn nehatiye weşandin",
+      "scheduled": "Hatiye plankirin",
+      "drafts": "Pêşnûme",
+      "featured": "Bijarte"
+    },
+    "approvalOn": "Berî weşandina hêmanekê pejirandina nirxînerekî pêwîst e.",
+    "approvalOff": "Berî weşandina hêmanekê pejirandina nirxînerekî ne pêwîst e.",
+    "changeSetting": "Vê mîhengê biguherîne",
+    "queue": "Li benda nirxandinê ye",
+    "queueEmpty": "Tiştek li benda nirxandinê nîne",
+    "approvedQueue": "Pejirandî û li benda weşandinê ye",
+    "approvedEmpty": "Tiştekî pejirandî li benda weşandinê nîne"
+  },
+  "analytics": {
+    "subtitle": "Hejmarên ku ji tiştên li ser platformê tomarkirî hatine hejmartin, ji bo heyama ku hûn hildibijêrin.",
+    "period": {
+      "label": "Dewr",
+      "week": "7 rojên dawî",
+      "month": "30 rojên dawî",
+      "quarter": "90 rojên dawî",
+      "year": "365 rojên dawî",
+      "custom": "Rojan hilbijêre",
+      "from": "Ji",
+      "to": "Heta",
+      "apply": "Nîşan bide",
+      "reversed": "Heyam berî ku dest pê bike diqede.",
+      "tooLong": "Heyamek herî zêde 366 rojan digire.",
+      "shown": "Ji {{from}} heta {{to}}"
+    },
+    "members": {
+      "title": "Endam",
+      "active": "Di heyamê de çalak",
+      "new": "Di heyamê de tevlî bûn"
+    },
+    "views": {
+      "title": "Dîtinên di heyamê de",
+      "allTime": "Hemû dîtinên ku heta niha hatine hejmartin"
+    },
+    "watch": {
+      "title": "Dema temaşekirinê di heyamê de",
+      "hint": "Ji aliyê lêdera vîdyoyê ya platformê bi xwe ve tê hejmartin. Deng, vîdyoyên ku ji malperên din hatine bicihkirin, podkast û weşanên zindî tê de nînin."
+    },
+    "library": {
+      "title": "Vîdyoyên weşandî",
+      "documentaries": "Belgefîlm",
+      "series": "Rêzefîlm",
+      "channels": "Kanal",
+      "podcasts": "Podkast"
+    },
+    "live": {
+      "title": "Niha zindî temaşe dikin",
+      "onAir": "Weşanên li ser hewayê"
+    },
+    "charts": {
+      "views": "Dîtin di rojê de",
+      "registrations": "Endamên nû di rojê de",
+      "summary": "Bi giştî {{total}}. Roja herî bilind: {{peak}} di {{day}} de.",
+      "none": "Di vê heyamê de tiştek nehat hejmartin.",
+      "table": "Hejmaran wekî tabloyê nîşan bide",
+      "day": "Roj",
+      "count": "Hejmar"
+    },
+    "top": {
+      "content": "Yên herî zêde hatine dîtin di heyamê de",
+      "contentEmpty": "Di vê heyamê de tiştek nehat dîtin.",
+      "channels": "Kanalên herî zêde tên şopandin",
+      "channelsEmpty": "Hîn tu kanal ne xwedî şopîner û ne jî dîtin e."
+    },
+    "columns": {
+      "views": "Dîtin",
+      "watchTime": "Dema temaşekirinê",
+      "followers": "Şopîner",
+      "items": "Tiştên weşandî",
+      "members": "Endam",
+      "country": "Welat",
+      "language": "Ziman"
+    },
+    "countries": {
+      "title": "Welatên herî çalak",
+      "hint": "Li gorî welatê ku hêman li ser e û welatê ku endaman di profîla xwe de hilbijartiye.",
+      "empty": "Hîn tu hêman an endam bi welatekî ve nehatiye girêdan."
+    },
+    "languages": {
+      "title": "Ziman",
+      "hint": "Li gorî zimanê hêmanan û zimanê ku endaman hilbijartiye.",
+      "empty": "Hîn tiştek nehatiye weşandin."
+    },
+    "media": {
+      "title": "Barkirin û pêvajokirin",
+      "ready": "Vîdyoyên amade",
+      "processing": "Tê pêvajokirin",
+      "failed": "Pêvajokirin têk çû",
+      "openUploads": "Barkirinên didomin",
+      "waitingJobs": "Karên li bendê",
+      "failedJobs": "Karên têkçûyî",
+      "empty": "Hîn tu vîdyo nehatiye barkirin."
+    },
+    "applications": {
+      "title": "Serlêdanên nûnertiyê",
+      "new": "Di heyamê de hatine wergirtin",
+      "empty": "Hîn tu serlêdan nehatiye wergirtin."
+    }
+  },
+  "errorCodes": {
+    "episode_in_other_series": "Ev hêman jixwe ya rêzefîlmeke din e. Pêşî wê ji wir rakin.",
+    "first_part_required": "Divê beşa yekem a pelê berî yên din bigihîje. Barkirinê ji nû ve dest pê bikin.",
+    "live_camera_status": "Weşana kamerayê ji studyoyê tê destpêkirin û rawestandin.",
+    "live_external_source": "Weşan herikîneke derveyî nîşan dide. Pêşî çavkaniya wê bikin kamera.",
+    "live_no_recording": "Tomareke qediyayî ya weşanê tune ye.",
+    "live_not_on_air": "Weşan ne li ser hewayê ye.",
+    "live_restart_required": "Server êdî vê danişînê nagire. Herikînê ji nû ve dest pê bikin.",
+    "live_session_replaced": "Weşan ji pencere an amûreke din didome.",
+    "live_source_on_air": "Weşan li ser hewayê ye. Ji bo guhertina çavkaniya wê guherkera çavkaniyê bi kar bînin.",
+    "media_not_replaceable": "Pelên deng û vîdyoyê nikarin werin guhertin. Pelê nû bar bikin û li şûna wê wî hilbijêrin.",
+    "media_not_video": "Tenê vîdyo dikare ji bo weşana herikbar were amadekirin.",
+    "processing_disabled": "Veguherandina vîdyoyê li ser vê serverê girtî ye.",
+    "processing_running": "Vîdyo jixwe tê amadekirin.",
+    "season_not_empty": "Di demsalê de hîn beş hene. Pêşî wan biguhezînin an rakin.",
+    "too_many_tracks": "Vîdyo gihîşt hejmara pelên jêrnivîsan ên ku dikare hilgire.",
+    "too_many_uploads": "Gelek barkirin vekirî ne. Pêşî yekê biqedînin an betal bikin.",
+    "track_exists": "Vîdyo jixwe bi vî zimanî ev cure nivîs heye. Pêşî wê rakin.",
+    "upload_busy": "Pel tê berhevkirin. Piştî demeke kurt dîsa biceribînin.",
+    "upload_closed": "Barkirin êdî ne vekirî ye. Ji nû ve dest pê bikin.",
+    "upload_not_assembled": "Pel nehat berhevkirin. Biceribînin ku barkirinê dîsa biqedînin."
   }
 }

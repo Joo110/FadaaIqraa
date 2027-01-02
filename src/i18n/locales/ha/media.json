@@ -34,7 +34,8 @@
     "endedBody": "Babu naɗinsa da ake da shi.",
     "recordingTitle": "Naɗin watsa shirin",
     "openEpisode": "Buɗe kashin fodkas",
-    "noBroadcasts": "Babu watsa shirye-shiryen da aka tsara a yanzu"
+    "noBroadcasts": "Babu watsa shirye-shiryen da aka tsara a yanzu",
+    "backToLive": "Koma zuwa kai tsaye"
   },
   "events": {
     "title": "Taruka",
@@ -51,7 +52,49 @@
     "unavailableTitle": "Midiya ba ta samuwa",
     "unavailableBody": "Ba a ƙara tushen kunnawa ga wannan abun cikin ba tukuna.",
     "errorBody": "Ba a iya kunna wannan tushen a burauza ba.",
-    "openSource": "Buɗe tushen"
+    "openSource": "Buɗe tushen",
+    "videoTitle": "Mai kunna bidiyo: {{title}}",
+    "loading": "Ana loda bidiyon…",
+    "replay": "Sake kallo",
+    "back": "Baya daƙiƙa {{seconds}}",
+    "forward": "Gaba daƙiƙa {{seconds}}",
+    "volume": "Ƙarar sauti",
+    "timeOf": "{{current}} cikin {{total}}",
+    "captions": "Rubutun ƙasa",
+    "captionsOff": "A kashe",
+    "settings": "Saituna",
+    "speedNormal": "Na al'ada",
+    "quality": "Inganci",
+    "qualityAuto": "Ta atomatik",
+    "qualityAutoNow": "Ta atomatik ({{quality}})",
+    "audio": "Harshen sauti",
+    "autoplayNext": "Kunna kashi na gaba da kansa",
+    "pictureInPicture": "Hoto a cikin hoto",
+    "theatre": "Faffadan kallo",
+    "fullscreen": "Cikakken allo",
+    "exitFullscreen": "Fita daga cikakken allo",
+    "previousEpisode": "Kashi na baya",
+    "nextEpisode": "Kashi na gaba",
+    "resumed": "An ci gaba daga",
+    "startOver": "Fara daga farko",
+    "upNext": "Mai zuwa",
+    "nextIn": "Zai fara cikin {{seconds}}",
+    "playNext": "Kunna yanzu",
+    "stoppedTitle": "Bidiyon ya tsaya",
+    "stoppedBody": "Haɗin ya katse ko kuma ba a iya kunna bidiyon ba. Sake gwadawa don ci gaba daga inda ya tsaya.",
+    "shortcuts": {
+      "title": "Gajerun hanyoyin madannai",
+      "playPause": "Kunna ko dakatar",
+      "seek": "Baya ko gaba daƙiƙa {{seconds}}",
+      "volume": "Ƙara ko rage sauti",
+      "mute": "Kunna ko kashe sauti",
+      "fullscreen": "Cikakken allo",
+      "theatre": "Faffadan kallo",
+      "captions": "Kunna ko kashe rubutun ƙasa",
+      "jump": "Tsallaka zuwa kashi ɗaya cikin goma na bidiyon",
+      "speed": "A hankali ko da sauri",
+      "episodes": "Kashi na gaba ko na baya"
+    }
   },
   "content": {
     "searchLabel": "Bincika a abun ciki",
@@ -72,7 +115,16 @@
     "openFile": "Buɗe fayil",
     "fileUnavailable": "Ba a ƙara fayil ga wannan abin ba tukuna.",
     "latestByType": "Abun ciki na baya-bayan nan",
-    "featured": "Fitaccen abun ciki"
+    "featured": "Fitaccen abun ciki",
+    "activeFilters": "Matatun da hanyar da kuka bi ta saita",
+    "onlyStation": "Tasha: {{name}}",
+    "people": "Tare da",
+    "submittedBy": "Wanda ya shirya",
+    "warning": "Gargaɗi",
+    "sourcesTitle": "Tushe da madogara",
+    "references": "Madogarai",
+    "source": "Tushe",
+    "surah": "Suratu {{name}}"
   },
   "podcasts": {
     "title": "Fodkas",
@@ -177,5 +229,43 @@
       "replyMissing": "Sharhin da kuke amsawa ba ya nan kuma."
     },
     "notStarted": "Ana buɗe sharhi lokacin da watsa shirin ya fara."
+  },
+  "discover": {
+    "title": "Gano",
+    "subtitle": "Dukkan kundin a wuri guda: zaɓi nau’i, rukuni ko harshe."
+  },
+  "series": {
+    "title": "Jerin shirye-shirye da shirye-shirye",
+    "subtitle": "Jerin shirye-shirye, fina-finan gaskiya da shirye-shirye da ake bi kashi-kashi.",
+    "searchLabel": "Bincika jerin shirye-shirye",
+    "kindLabel": "Nau'i",
+    "allKinds": "Dukkan nau'o'i",
+    "types": {
+      "Series": "Jerin shirye-shirye",
+      "Documentary": "Jerin shirin gaskiya",
+      "Program": "Shiri"
+    },
+    "empty": "Ba a wallafa wani jerin shiri ba tukuna",
+    "emptyHint": "Jerin shirye-shirye suna bayyana a nan da zarar an wallafa su daga allon sarrafawa.",
+    "seasonsCount": "Zanguna: {{formatted}}",
+    "episodesCount": "Kashi: {{formatted}}",
+    "episodes": "Kashi",
+    "season": "Zango",
+    "seasonNumber": "Zango na {{number}}",
+    "seasonEpisodes": "Kashin zango na {{number}}",
+    "episodeLabel": "Zango na {{season}}, kashi na {{episode}}",
+    "watchFirst": "Kalli kashi na farko",
+    "continueEpisode": "Ci gaba: zango na {{season}}, kashi na {{episode}}",
+    "nextEpisode": "Na gaba: zango na {{season}}, kashi na {{episode}}",
+    "previousEpisode": "Kashi na baya",
+    "nextEpisodeShort": "Kashi na gaba",
+    "nowPlaying": "Ana kunnawa yanzu",
+    "watched": "An kalla",
+    "noEpisodes": "Ba a wallafa wani kashi a wannan zangon ba tukuna",
+    "noEpisodesHint": "Kashi suna bayyana a nan yayin da ake wallafa su.",
+    "about": "Game da jerin shirin",
+    "similar": "Jerin shirye-shirye makamanta",
+    "trailer": "Tallan shiri",
+    "trailerOf": "Tallan shiri: {{title}}"
   }
 }

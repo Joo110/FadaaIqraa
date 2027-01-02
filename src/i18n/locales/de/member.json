@@ -1,0 +1,121 @@
+{
+  "library": {
+    "title": "Meine Bibliothek",
+    "subtitle": "Alles, was Sie gespeichert haben, dem Sie folgen und das Sie begonnen haben, an einem Ort.",
+    "shelvesLabel": "Was meine Bibliothek enthält",
+    "shelves": {
+      "inProgress": "Begonnen",
+      "watchLater": "Später ansehen",
+      "favorites": "Favoriten",
+      "playlists": "Playlists",
+      "history": "Angesehen",
+      "following": "Gefolgte Kanäle",
+      "people": "Gefolgte Gelehrte"
+    },
+    "empty": "Ihre Bibliothek ist leer",
+    "emptyHint": "Speichern Sie einen Beitrag, folgen Sie einem Kanal oder beginnen Sie mit dem Ansehen – dann erscheint es hier.",
+    "continueWatching": "Weiter ansehen",
+    "recommended": "Für Sie empfohlen",
+    "recommendedHint": "Ausgewählt nach dem, was Sie verfolgen, ansehen und als Themen gewählt haben."
+  },
+  "playlists": {
+    "title": "Meine Playlists",
+    "subtitle": "Private Listen, die Sie selbst ordnen. Nur Sie können sie sehen.",
+    "empty": "Noch keine Playlists",
+    "emptyHint": "Legen Sie eine Playlist an und fügen Sie dann Videos und Vorträge von deren Seiten hinzu.",
+    "name": "Name der Playlist",
+    "nameHint": "Ein Name, den Sie noch nicht für eine andere Playlist verwenden.",
+    "rename": "Umbenennen",
+    "delete": "Playlist löschen",
+    "deleteBody": "Die Playlist „{{name}}“ löschen? Die Beiträge selbst werden nicht gelöscht.",
+    "noItems": "Diese Playlist ist leer",
+    "noItemsHint": "Öffnen Sie ein Video oder einen Vortrag und wählen Sie „In einer Playlist speichern“.",
+    "position": "Nr. {{formatted}}",
+    "moveUp": "Nach oben",
+    "moveDown": "Nach unten",
+    "removeItem": "Aus der Playlist entfernen"
+  },
+  "recommendations": {
+    "title": "Für Sie empfohlen",
+    "subtitle": "Bei jedem Beitrag steht, warum er vorgeschlagen wird. Die Regeln sind einfach und Sie bestimmen sie.",
+    "manage": "Einstellungen für Empfehlungen",
+    "empty": "Noch nichts zu empfehlen",
+    "emptyHint": "Folgen Sie Kanälen oder Gelehrten oder wählen Sie Themen in Ihren Einstellungen."
+  },
+  "preferences": {
+    "title": "Einstellungen",
+    "subtitle": "Wählen Sie, was Ihnen empfohlen wird und welche Benachrichtigungen Sie erhalten.",
+    "recommendations": "Empfehlungen",
+    "recommendationsHint": "Empfehlungen folgen festen Regeln: wem Sie folgen, welche Themen Sie wählen, Ihre Sprachen, Ihr Land und, wenn Sie es erlauben, was Sie angesehen haben.",
+    "languages": "Sprachen der Inhalte",
+    "languagesHint": "Inhalte in diesen Sprachen empfehlen. Wählen Sie keine aus, um alle Sprachen zu erhalten. Bis zu {{formatted}}.",
+    "topics": "Themen",
+    "topicsHint": "Themen, von denen Sie mehr sehen möchten. Bis zu {{formatted}}.",
+    "country": "Land",
+    "countryHint": "Inhalte aus Ihrem Land werden Ihnen vorgeschlagen. Diese Auswahl wird sofort gespeichert.",
+    "noCountry": "Kein Land",
+    "useHistory": "Verwenden, was ich angesehen habe",
+    "useHistoryHint": "Beiträge vorschlagen, die dem ähneln, was Sie angesehen haben. Schalten Sie dies aus, um Ihren Wiedergabeverlauf aus den Empfehlungen herauszuhalten.",
+    "saveRecommendations": "Einstellungen für Empfehlungen speichern",
+    "seeRecommendations": "Meine Empfehlungen ansehen",
+    "notifications": "Benachrichtigungen",
+    "notificationsHint": "Sie werden nur über das benachrichtigt, was Sie hier einschalten.",
+    "kinds": "Mich benachrichtigen über",
+    "notify": {
+      "series": {
+        "label": "Neue Folgen",
+        "hint": "Von Serien, die Sie gespeichert haben."
+      },
+      "channels": {
+        "label": "Neue Inhalte von Kanälen",
+        "hint": "Von Kanälen, denen Sie folgen."
+      },
+      "people": {
+        "label": "Neue Inhalte von Gelehrten",
+        "hint": "Von Gelehrten und Moderatoren, denen Sie folgen."
+      },
+      "reminders": {
+        "label": "Erinnerungen an Übertragungen",
+        "hint": "Wenn eine Übertragung beginnt, an die Sie erinnert werden wollten."
+      },
+      "allLive": {
+        "label": "Jede Liveübertragung",
+        "hint": "Wenn eine Übertragung geplant wird oder beginnt."
+      },
+      "documentaries": {
+        "label": "Neue Dokumentationen",
+        "hint": "Immer wenn eine Dokumentation veröffentlicht wird."
+      },
+      "announcements": {
+        "label": "Ankündigungen der Plattform",
+        "hint": "Wichtige Neuigkeiten von Fadaa Iqraa."
+      },
+      "applications": {
+        "label": "Bewerbung als Vertreter",
+        "hint": "Wenn Ihre Bewerbung als Vertreter von Fadaa Iqraa beantwortet wird."
+      }
+    },
+    "delivery": "Wie sie mich erreichen",
+    "email": {
+      "label": "Auch per E-Mail",
+      "hint": "Eine kurze E-Mail zu jeder Benachrichtigung an die Adresse Ihres Kontos.",
+      "unavailable": "E-Mail-Benachrichtigungen sind auf dieser Plattform noch nicht verfügbar."
+    },
+    "inAppNote": "Benachrichtigungen erscheinen immer unter der Glocke oben auf der Seite.",
+    "saveNotifications": "Benachrichtigungseinstellungen speichern"
+  },
+  "notifications": {
+    "title": "Benachrichtigungen",
+    "subtitle": "Neuigkeiten zu dem, was Sie verfolgen, gespeichert haben und woran Sie erinnert werden wollten.",
+    "tabs": {
+      "all": "Alle",
+      "unread": "Ungelesen"
+    },
+    "markRead": "Als gelesen markieren",
+    "deleteRead": "Gelesene Benachrichtigungen löschen",
+    "deleteReadBody": "Alle gelesenen Benachrichtigungen löschen? Ungelesene bleiben erhalten.",
+    "settings": "Benachrichtigungseinstellungen",
+    "noUnread": "Sie haben alles gelesen",
+    "emptyHint": "Folgen Sie einem Kanal oder einem Gelehrten, speichern Sie eine Serie oder setzen Sie eine Erinnerung für eine Übertragung, um hier benachrichtigt zu werden."
+  }
+}

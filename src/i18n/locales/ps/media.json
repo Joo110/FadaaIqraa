@@ -34,7 +34,8 @@
     "endedBody": "ثبت یې نشته.",
     "recordingTitle": "د خپرونې ثبت",
     "openEpisode": "د پوډکاسټ برخه پرانیزئ",
-    "noBroadcasts": "اوس مهال هېڅ خپرونه نه ده ټاکل شوې"
+    "noBroadcasts": "اوس مهال هېڅ خپرونه نه ده ټاکل شوې",
+    "backToLive": "ژوندۍ خپرونې ته ستنېدل"
   },
   "events": {
     "title": "غونډې",
@@ -51,7 +52,49 @@
     "unavailableTitle": "میډیا شتون نه لري",
     "unavailableBody": "د دې منځپانګې لپاره لا د غږولو سرچینه نه ده زیاته شوې.",
     "errorBody": "دا سرچینه په براوزر کې ونه غږول شوه.",
-    "openSource": "سرچینه پرانیزئ"
+    "openSource": "سرچینه پرانیزئ",
+    "videoTitle": "ویډیو پلېیر: {{title}}",
+    "loading": "ویډیو بارېږي…",
+    "replay": "بیا یې وګورئ",
+    "back": "{{seconds}} ثانیې شاته",
+    "forward": "{{seconds}} ثانیې مخکې",
+    "volume": "د غږ کچه",
+    "timeOf": "له {{total}} څخه {{current}}",
+    "captions": "لاندلیکونه",
+    "captionsOff": "بند",
+    "settings": "تنظیمات",
+    "speedNormal": "عادي",
+    "quality": "کیفیت",
+    "qualityAuto": "اتوماتیک",
+    "qualityAutoNow": "اتومات ({{quality}})",
+    "audio": "د غږ ژبه",
+    "autoplayNext": "بله برخه پخپله وغږوئ",
+    "pictureInPicture": "انځور په انځور کې",
+    "theatre": "پراخه لید",
+    "fullscreen": "بشپړه پرده",
+    "exitFullscreen": "له بشپړې پردې ووځئ",
+    "previousEpisode": "مخکینۍ برخه",
+    "nextEpisode": "بله برخه",
+    "resumed": "له دې ځایه دوام:",
+    "startOver": "له پیله یې پیل کړئ",
+    "upNext": "ورپسې",
+    "nextIn": "په {{seconds}} کې پیلېږي",
+    "playNext": "اوس یې وغږوئ",
+    "stoppedTitle": "ویډیو ودرېده",
+    "stoppedBody": "اړیکه پرې شوه یا ویډیو ونه غږېده. بیا هڅه وکړئ څو له هغه ځایه دوام ورکړئ چې درېدلې وه.",
+    "shortcuts": {
+      "title": "د کیبورډ لنډلارې",
+      "playPause": "غږول یا ځنډول",
+      "seek": "{{seconds}} ثانیې شاته یا مخکې",
+      "volume": "لوړ یا ټیټ غږ",
+      "mute": "غږ چالان یا بند",
+      "fullscreen": "بشپړه پرده",
+      "theatre": "پراخه لید",
+      "captions": "لاندلیکونه چالان یا بند",
+      "jump": "د ویډیو لسمې برخې ته ټوپ",
+      "speed": "ورو یا ګړندی",
+      "episodes": "بله یا مخکینۍ برخه"
+    }
   },
   "content": {
     "searchLabel": "په منځپانګه کې لټون",
@@ -72,7 +115,16 @@
     "openFile": "فایل پرانیزئ",
     "fileUnavailable": "د دې توکي لپاره لا فایل نه دی زیات شوی.",
     "latestByType": "وروستۍ منځپانګه",
-    "featured": "ځانګړې منځپانګه"
+    "featured": "ځانګړې منځپانګه",
+    "activeFilters": "هغه فلټرونه چې ستاسو تعقیب شوي لینک ټاکلي",
+    "onlyStation": "چینل: {{name}}",
+    "people": "ګډونوال",
+    "submittedBy": "چمتو کوونکی",
+    "warning": "خبرداری",
+    "sourcesTitle": "سرچینه او حوالې",
+    "references": "مراجع",
+    "source": "سرچینه",
+    "surah": "سورت {{name}}"
   },
   "podcasts": {
     "title": "پوډکاسټ",
@@ -177,5 +229,43 @@
       "replyMissing": "هغه تبصره چې تاسو یې ځواب ورکوئ نور نشته."
     },
     "notStarted": "تبصرې د خپرونې له پیل سره پرانیستل کېږي."
+  },
+  "discover": {
+    "title": "کشف",
+    "subtitle": "ټول کتلاګ په یوه ځای کې: ډول، کټګوري یا ژبه وټاکئ."
+  },
+  "series": {
+    "title": "لړۍ او خپرونې",
+    "subtitle": "لړۍ، مستندونه او خپرونې چې برخه په برخه تعقیبېږي.",
+    "searchLabel": "په لړیو کې لټون",
+    "kindLabel": "ډول",
+    "allKinds": "ټول ډولونه",
+    "types": {
+      "Series": "لړۍ",
+      "Documentary": "مستنده لړۍ",
+      "Program": "خپرونه"
+    },
+    "empty": "تر اوسه هېڅ لړۍ نه ده خپره شوې",
+    "emptyHint": "لړۍ دلته هغه وخت څرګندېږي چې د کنټرول پینل له لارې خپرې شي.",
+    "seasonsCount": "فصلونه: {{formatted}}",
+    "episodesCount": "برخې: {{formatted}}",
+    "episodes": "برخې",
+    "season": "فصل",
+    "seasonNumber": "{{number}} فصل",
+    "seasonEpisodes": "د {{number}} فصل برخې",
+    "episodeLabel": "{{season}} فصل، {{episode}} برخه",
+    "watchFirst": "لومړۍ برخه وګورئ",
+    "continueEpisode": "دوام: {{season}} فصل، {{episode}} برخه",
+    "nextEpisode": "ورپسې: {{season}} فصل، {{episode}} برخه",
+    "previousEpisode": "مخکینۍ برخه",
+    "nextEpisodeShort": "بله برخه",
+    "nowPlaying": "اوس غږېږي",
+    "watched": "لیدل شوې",
+    "noEpisodes": "په دې فصل کې تر اوسه هېڅ برخه نه ده خپره شوې",
+    "noEpisodesHint": "برخې چې خپرېږي دلته څرګندېږي.",
+    "about": "د لړۍ په اړه",
+    "similar": "ورته لړۍ",
+    "trailer": "ټرېلر",
+    "trailerOf": "ټرېلر: {{title}}"
   }
 }

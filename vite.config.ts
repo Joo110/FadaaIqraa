@@ -1,9 +1,18 @@
 import { fileURLToPath, URL } from 'node:url';
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
+import { loadEnv } from 'vite';
+import type { Plugin } from 'vite';
 import { defineConfig } from 'vitest/config';
 
+import { robotsText, sitemapUrl } from './src/shared/seo/robots.ts';
+
 const APPLICATION_CODE = /[\\/]src[\\/](?!i18n[\\/]locales[\\/]).+\.tsx?$/;
+/**
+ * The same without the pages themselves. A page that two addresses lead to is shared code as well, but in the chunk
+ * every page fetches it would bring along whatever it needs itself (the station page its player) for all of them.
+ */
+const SHARED_CODE = /[\\/]src[\\/](?!i18n[\\/]locales[\\/])(?!.*[\\/]pages[\\/]).+\.tsx?$/;
 const DASHBOARD_ROUTES = /[\\/]src[\\/]app[\\/]router[\\/](?:adminRoutes|AdminIndex)\.tsx$/;
 
 const FORM_LIBRARIES = /node_modules[\\/](?:react-hook-form|@hookform|zod)[\\/]/;
@@ -73,8 +82,28 @@ function sharedBy(audience: 'public' | 'dashboard') {
   };
 }
 
-export default defineConfig({
-  plugins: [react(), tailwindcss()],
+/**
+ * Writes `robots.txt` into the build. It names the sitemap the API serves, whose address is only known here:
+ * `VITE_API_BASE_URL` when the API has an address of its own, otherwise `VITE_SITE_URL` (the site passes `/api` on).
+ */
+function robotsFile(mode: string): Plugin {
+  const env = loadEnv(mode, process.cwd(), 'VITE_');
+
+  return {
+    name: 'fadaa-iqraa-robots',
+    apply: 'build',
+    generateBundle() {
+      if (!sitemapUrl(env.VITE_API_BASE_URL, env.VITE_SITE_URL)) {
+        this.warn('robots.txt names no sitemap: set VITE_SITE_URL (or VITE_API_BASE_URL) to an address such as https://example.org.');
+      }
+
+      this.emitFile({ type: 'asset', fileName: 'robots.txt', source: robotsText(env.VITE_API_BASE_URL, env.VITE_SITE_URL) });
+    },
+  };
+}
+
+export default defineConfig(({ mode }) => ({
+  plugins: [react(), tailwindcss(), robotsFile(mode)],
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),
@@ -98,15 +127,31 @@ export default defineConfig({
             { name: 'vendor-data', test: /node_modules[\\/](@tanstack|axios)[\\/]/, priority: 30 },
             { name: 'vendor-i18n', test: /node_modules[\\/](i18next|react-i18next)[\\/]/, priority: 30 },
             { name: 'vendor-forms', test: /node_modules[\\/](react-hook-form|@hookform|zod)[\\/]/, priority: 30 },
-            { name: 'vendor-icons', test: /node_modules[\\/]lucide-react[\\/]/, priority: 30 },
+            // The icons of the first screen travel with it; the many icons only other pages and the dashboard use
+            // are fetched with the first of those pages instead of by every visitor.
+            { name: 'vendor-icons', test: /node_modules[\\/]lucide-react[\\/]/, tags: ['$initial'], priority: 31 },
+            { name: 'vendor-icons-more', test: /node_modules[\\/]lucide-react[\\/]/, priority: 30 },
             // Left to itself the bundler gives every module that several pages share a file of its own, which made
             // the home page ask for more than thirty scripts of about a kilobyte each. Three files replace them.
             // `app`: everything the application imports before it can draw anything.
             { name: 'app', test: APPLICATION_CODE, tags: ['$initial'], priority: 20 },
+            // Large parts that only some pages need are kept out of `site`, which every public page fetches: the
+            // players, the comments of a live broadcast, the upload fields and the sign-in buttons of other providers.
+            // Each takes its own files only (`includeDependenciesRecursively: false`): what those files share with
+            // other pages stays where every page finds it, so that a page never fetches a player for a helper.
+            { name: 'player', test: /[\\/]src[\\/]shared[\\/]components[\\/]media[\\/]/, priority: 18, includeDependenciesRecursively: false },
+            { name: 'live-chat', test: /[\\/]src[\\/]modules[\\/]live[\\/]chat[\\/]/, priority: 18, includeDependenciesRecursively: false },
+            { name: 'uploads', test: /[\\/]src[\\/]modules[\\/]mediaLibrary[\\/]/, minShareCount: 2, priority: 18, includeDependenciesRecursively: false },
+            {
+              name: 'sign-in',
+              test: /[\\/]src[\\/]modules[\\/]authentication[\\/](?:components[\\/](?:ProviderButtons|SocialSignIn|PasswordField)|hooks[\\/]useExternalAuth|services[\\/]providerSdk)\./,
+              priority: 18,
+              includeDependenciesRecursively: false,
+            },
             // `site`: what lazily loaded pages share when a public page is among them.
-            { name: sharedBy('public'), debugName: 'site', test: APPLICATION_CODE, minShareCount: 2, priority: 15 },
+            { name: sharedBy('public'), debugName: 'site', test: SHARED_CODE, minShareCount: 2, priority: 15 },
             // `admin`: what only pages of the dashboard share, so that visitors never download it.
-            { name: sharedBy('dashboard'), debugName: 'admin', test: APPLICATION_CODE, minShareCount: 2, priority: 10 },
+            { name: sharedBy('dashboard'), debugName: 'admin', test: SHARED_CODE, minShareCount: 2, priority: 10 },
           ],
         },
       },
@@ -119,4 +164,4 @@ export default defineConfig({
     restoreMocks: true,
     include: ['src/**/*.test.{ts,tsx}'],
   },
-});
+}));

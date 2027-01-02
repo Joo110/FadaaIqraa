@@ -1,0 +1,207 @@
+{
+  "countries": {
+    "title": "Fadaa Iqraa li her welatî",
+    "subtitle": "Her welatek rûpela xwe heye: naverok, alim, kanal û nûnerên wî.",
+    "searchLabel": "Li welatekî bigere",
+    "continentLabel": "Parzemîn",
+    "allContinents": "Hemû parzemîn",
+    "sortLabel": "Rêz",
+    "sort": {
+      "Featured": "Yên berbiçav pêşî",
+      "Name": "Li gorî nav",
+      "Content": "Naveroka herî zêde"
+    },
+    "withContentOnly": "Tenê welatên bi naverok",
+    "featuredTitle": "Welatên berbiçav",
+    "allTitle": "Hemû welat",
+    "count": "Welat: {{formatted}}",
+    "empty": "Tu welat li hev nayê",
+    "card": {
+      "content": "Hêman: {{formatted}}",
+      "channels": "Kanal: {{formatted}}",
+      "people": "Alim: {{formatted}}",
+      "representatives": "Nûner: {{formatted}}"
+    },
+    "mine": {
+      "label": "Welatê we",
+      "open": "Rûpela wî veke",
+      "forget": "Hilbijartina min ji bîr bike",
+      "choose": "Welatê xwe hilbijêrin",
+      "chooseHint": "Hilbijartina we naveroka welatê we nêzîkî we dike. Ew li ser vê amûrê, û dema ku hûn têketî bin di hesabê we de tê hilanîn.",
+      "suggest": "Ma hûn li vî welatî ne: {{country}}?",
+      "suggestHint": "Ji mîhengên zimanê geroka we hatiye pêşniyarkirin. Tiştek nayê şandin û cihê we nayê xwestin.",
+      "accept": "Erê, bila bibe welatê min",
+      "decline": "Ne niha"
+    }
+  },
+  "country": {
+    "title": "Fadaa Iqraa {{country}}",
+    "description": "Naverok, alim, kanal û nûnerên Fadaa Iqraa – {{country}}.",
+    "makeMine": "Bila bibe welatê min",
+    "isMine": "Welatê we",
+    "announcement": "Daxuyanî",
+    "about": "Derbar",
+    "languages": "Zimanên naveroka wî",
+    "stats": {
+      "content": "Tiştên weşandî",
+      "channels": "Kanal",
+      "people": "Alim û pêşkêşvan",
+      "representatives": "Nûner"
+    },
+    "statsTitle": "Welat bi hejmaran",
+    "sections": {
+      "representatives": "Nûner – {{country}}",
+      "channels": "Kanal",
+      "live": "Weşanên zindî",
+      "content": "Naverok – {{country}}",
+      "series": "Rêzefîlm û belgefîlm",
+      "podcasts": "Podkast",
+      "people": "Alim û pêşkêşvan",
+      "academies": "Sazî û akademî"
+    },
+    "emptyTitle": "Hîn ji bo vî welatî tiştek nehatiye weşandin: {{country}}",
+    "emptyBody": "Fadaa Iqraa li her welatî li nûneran digere. Hûn dikarin li vir yê yekem bin.",
+    "becomeRepresentative": "Bibin nûner"
+  },
+  "people": {
+    "title": "Alim û pêşkêşvan",
+    "subtitle": "Alim, qarî, mamoste, pêşkêşvan û mêvanên ku li Fadaa Iqraa xuya dibin.",
+    "searchLabel": "Li gorî nav an pisporiyê bigere",
+    "kindLabel": "Cure",
+    "allKinds": "Her kes",
+    "allCountries": "Hemû welat",
+    "languageLabel": "Diaxive",
+    "allLanguages": "Her ziman",
+    "verifiedOnly": "Tenê profîlên piştrastkirî",
+    "sortLabel": "Rêz",
+    "sort": {
+      "Featured": "Yên berbiçav pêşî",
+      "Name": "Li gorî nav",
+      "Latest": "Yên herî nû",
+      "Followers": "Yên herî zêde tên şopandin"
+    },
+    "empty": "Hîn profîl tune ne",
+    "emptyHint": "Profîl gava ku edîtor wan zêde dikin li vir xuya dibin.",
+    "card": {
+      "content": "Hêman: {{formatted}}"
+    },
+    "verifiedHint": "Ji aliyê rêveberiya Fadaa Iqraa ve hatiye piştrastkirin",
+    "about": "Jînenîgarî",
+    "noBio": "Hîn jînenîgarî nehatiye zêdekirin.",
+    "speaks": "Ziman",
+    "channels": "Xuya dibe di",
+    "work": "Ders û naverok",
+    "series": "Rêzefîlm",
+    "podcasts": "Podkast",
+    "stats": {
+      "content": "Hêman",
+      "series": "Rêzefîlm",
+      "podcasts": "Podkast"
+    },
+    "statsTitle": "Profîl bi hejmaran",
+    "followed": {
+      "title": "Alimên ku ez dişopînim",
+      "subtitle": "Profîlên ku hûn dişopînin, yên herî nû pêşî.",
+      "empty": "Hûn hîn kesî naşopînin",
+      "emptyHint": "Rêberê vekin û alimên ku hûn dixwazin xebata wan bişopînin bişopînin.",
+      "browse": "Rêberê veke"
+    }
+  },
+  "representatives": {
+    "title": "Nûnerên Cîhanî yên Fadaa Iqraa",
+    "subtitle": "Kesên ku Fadaa Iqraa li welatên xwe temsîl dikin û peyama wê nêzîkî civakên xwe dikin.",
+    "searchLabel": "Li gorî nav, bajar an rolê bigere",
+    "empty": "Hîn nûner tune ne",
+    "emptyHint": "Nûner piştî ku rêveberî wan destnîşan dike li vir xuya dibin.",
+    "applyCta": "Serlêdan bikin da ku bibin nûner",
+    "applyTeaser": "Ma hûn dixwazin Fadaa Iqraa li welatê xwe temsîl bikin?",
+    "profile": {
+      "about": "Derbar",
+      "expertise": "Qadên pisporiyê",
+      "responsibilities": "Berpirsiyarî",
+      "contact": "Têkilî",
+      "countries": "Welat",
+      "languages": "Ziman",
+      "channels": "Kanal",
+      "content": "Naveroka weşandî",
+      "noBio": "Hîn jînenîgarî nehatiye zêdekirin."
+    },
+    "apply": {
+      "title": "Serlêdan bikin da ku Fadaa Iqraa temsîl bikin",
+      "subtitle": "Ji me re behsa xwe bikin. Rêveberî her serlêdanê dixwîne û bersivê dide.",
+      "privacy": "Tiştê ku hûn li vir dinivîsin tenê rêveberî dixwîne. Tiştek jê li ser rûpeleke giştî xuya nabe.",
+      "email": "E-nameya têkiliyê",
+      "languages": "Zimanên ku hûn pê diaxivin",
+      "background": "Paşxaneya pîşeyî",
+      "experience": "Ezmûna têkildar",
+      "motivation": "Çima hûn dixwazin Fadaa Iqraa temsîl bikin?",
+      "contribution": "Hûn pêşniyar dikin ku çi tevkariyê bikin?",
+      "documents": "Girêdan bo belgeyên piştgir",
+      "documentsHint": "Vebijarkî: girêdanek bo CV an peldankeke belgeyan.",
+      "send": "Serlêdanê bişîne",
+      "sent": "Serlêdana we hat şandin",
+      "withdraw": "Serlêdanê paşve bikişîne",
+      "withdrawn": "Serlêdana we hat paşvekişandin",
+      "withdrawConfirm": "Serlêdana we were paşvekişandin? Hûn dikarin paşê dîsa serlêdan bikin.",
+      "statusTitle": "Serlêdana we",
+      "submittedAt": "Di {{date}} de hat şandin",
+      "status": {
+        "Pending": "Li benda nirxandinê ye",
+        "UnderReview": "Di vekolînê de",
+        "Approved": "Hat pejirandin",
+        "Rejected": "Nehat qebûlkirin",
+        "Suspended": "Hat rawestandin"
+      },
+      "statusBody": {
+        "Pending": "Rêveberiyê serlêdana we wergirtiye û wê bixwîne.",
+        "UnderReview": "Rêveberî serlêdana we dinirxîne.",
+        "Approved": "Hûn nûnertiya Fadaa Iqraa dikin. Qada xebatê ya xwe vekin da ku ji bo welatên xwe binivîsin.",
+        "Rejected": "Ev serlêdan nehat qebûlkirin. Hûn dikarin yeke nû bişînin.",
+        "Suspended": "Xebata we ya nûnertiyê hatiye rawestandin. Ji bo hûragahiyan bi rêveberiyê re têkilî daynin."
+      },
+      "openWorkspace": "Qada xebatê ya min veke"
+    },
+    "workspace": {
+      "title": "Qada xebatê ya nûner",
+      "subtitle": "Ji bo welatên ku hûn nûnertiya wan dikin binivîsin. Rêveberî tiştên ku hûn dişînin dinirxîne û diweşîne.",
+      "countries": "Welatên we",
+      "publicProfile": "Profîla min a giştî",
+      "new": "Pêşnûmeya nû",
+      "edit": "Pêşnûmeyê biguherîne",
+      "empty": "We hîn tiştek nenivîsandiye",
+      "emptyHint": "Bi pêşnûmeyekê dest pê bikin. Heta ku hûn wê ji bo nirxandinê neşînin ew ya we dimîne.",
+      "status": {
+        "Draft": "Pêşnûme",
+        "InReview": "Di nirxandinê de",
+        "Published": "Weşandî",
+        "Archived": "Arşîvkirî",
+        "Approved": "Hat pejirandin"
+      },
+      "counts": {
+        "drafts": "Pêşnûme",
+        "inReview": "Di nirxandinê de",
+        "published": "Weşandî"
+      },
+      "submit": "Ji bo nirxandinê bişîne",
+      "withdraw": "Ji nirxandinê paşve bistîne",
+      "view": "Li malperê bibîne",
+      "statusChanged": "Rewş hat nûkirin",
+      "deleteConfirm": "Pêşnûmeya “{{name}}” were jêbirin? Nikare were vegerandin.",
+      "suspended": "Xebata we ya nûnertiyê hatiye rawestandin, loma niha tiştek nikare were guhertin.",
+      "notRepresentative": "Ev rûpel ji bo nûnerên Fadaa Iqraa ye.",
+      "lockedHint": "Şandiyeke ku tê nirxandin nikare were guhertin. Pêşî wê paşve bistînin.",
+      "listLabel": "Şandiyên we",
+      "form": {
+        "kind": "Cure",
+        "channel": "Kanal",
+        "channelHint": "Kanala ku hêman li ser tê weşandin. Rêveberî dikare wê biguherîne.",
+        "thumbnail": "Girêdana wêneyê",
+        "media": "Girêdana vîdyo an dengê",
+        "mediaHint": "Girêdanek ber bi YouTube, Vimeo an pelekî medyayê ve.",
+        "minutes": "Dirêjahî bi deqîqeyan",
+        "notice": "Pêşnûme heta ku hûn wê ji bo nirxandinê neşînin ya we dimîne. Rêveberî biryar dide ka çi tê weşandin."
+      },
+      "approvedHint": "Nirxînerekî ev hêman pejirand. Ew li benda weşandinê ye."
+    }
+  }
+}

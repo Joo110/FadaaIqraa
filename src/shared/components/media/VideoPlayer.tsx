@@ -1,4 +1,4 @@
-import { ArrowUpRight, MonitorOff } from 'lucide-react';
+import { ArrowUpRight, MonitorOff, Radio } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
@@ -64,6 +64,17 @@ const LIVE_RETRIES = 12;
 const LIVE_RETRY_DELAY_MS = 2500;
 /** After this many failures in a row without a moment of playback, the other way of playing HLS is tried once. */
 const FAILURES_BEFORE_OTHER_ENGINE = 2;
+/** A viewer this far behind the newest part of a live stream is offered the way back to it. */
+const LIVE_BEHIND_SECONDS = 25;
+/** Where the viewer lands when going back to live: a little before the very end, so playback does not stall. */
+const LIVE_EDGE_MARGIN_SECONDS = 4;
+
+/** The newest moment of a live stream the browser can show, or `null` when it does not say. */
+function seekableEnd(video: HTMLVideoElement): number | null {
+  const ranges = video.seekable as TimeRanges | undefined;
+
+  return ranges && ranges.length > 0 && Number.isFinite(ranges.end(ranges.length - 1)) ? ranges.end(ranges.length - 1) : null;
+}
 
 /** Safari, and every browser on an iPhone or iPad, plays HLS itself and does it better than a script can. */
 function playsHlsItself(video: HTMLVideoElement): boolean {
@@ -81,10 +92,14 @@ export function VideoPlayer({ url, title, poster, live = false, unavailableTitle
   const reportedPlay = useRef(false);
   /** What an error of the video element leads to while a stream is played: another attempt, another engine, or the end. */
   const errorHandler = useRef<(() => void) | null>(null);
+  /** Where hls.js would place a viewer who just joined the live stream. Unset when the browser plays the stream itself. */
+  const liveSyncPosition = useRef<(() => number | null) | null>(null);
   const [failed, setFailed] = useState(false);
+  const [behindLive, setBehindLive] = useState(false);
 
   useEffect(() => {
     setFailed(false);
+    setBehindLive(false);
     reportedPlay.current = false;
   }, [url]);
 
@@ -221,7 +236,11 @@ export function VideoPlayer({ url, title, poster, live = false, unavailableTitle
           });
           hls.loadSource(url);
           hls.attachMedia(video);
-          release = () => hls.destroy();
+          liveSyncPosition.current = () => hls.liveSyncPosition ?? null;
+          release = () => {
+            liveSyncPosition.current = null;
+            hls.destroy();
+          };
         })
         .catch(otherwise);
     };
@@ -237,10 +256,29 @@ export function VideoPlayer({ url, title, poster, live = false, unavailableTitle
     return () => {
       disposed = true;
       errorHandler.current = null;
+      liveSyncPosition.current = null;
       window.clearTimeout(retryTimer);
       release?.();
     };
   }, [source, live]);
+
+  /** The moment to jump to for the newest part of the live stream. */
+  const liveEdge = (video: HTMLVideoElement): number | null => {
+    const end = seekableEnd(video);
+
+    return liveSyncPosition.current?.() ?? (end === null ? null : Math.max(end - LIVE_EDGE_MARGIN_SECONDS, 0));
+  };
+
+  const backToLive = () => {
+    const video = videoRef.current;
+    const edge = video ? liveEdge(video) : null;
+
+    if (video && edge !== null) {
+      video.currentTime = edge;
+      setBehindLive(false);
+      void video.play().catch(() => undefined);
+    }
+  };
 
   const reportPlay = () => {
     if (!reportedPlay.current) {
@@ -280,6 +318,15 @@ export function VideoPlayer({ url, title, poster, live = false, unavailableTitle
           src={source.kind === 'file' ? source.url : undefined}
           onError={() => (errorHandler.current ? errorHandler.current() : setFailed(true))}
           onPlay={reportPlay}
+          onTimeUpdate={
+            live
+              ? (event) => {
+                  const end = seekableEnd(event.currentTarget);
+
+                  setBehindLive(end !== null && end - event.currentTarget.currentTime > LIVE_BEHIND_SECONDS);
+                }
+              : undefined
+          }
           className="absolute inset-0 size-full bg-black"
         />
       )}
@@ -287,6 +334,16 @@ export function VideoPlayer({ url, title, poster, live = false, unavailableTitle
         <Badge tone="live" className="pointer-events-none absolute start-4 top-4">
           {t('live.badge')}
         </Badge>
+      ) : null}
+      {live && behindLive ? (
+        <button
+          type="button"
+          onClick={backToLive}
+          className="absolute end-4 top-4 inline-flex items-center gap-2 rounded-full bg-black/70 px-4 py-2 text-sm font-bold text-white backdrop-blur hover:bg-danger focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+        >
+          <Radio aria-hidden="true" className="size-4" />
+          {t('live.backToLive')}
+        </button>
       ) : null}
     </div>
   );

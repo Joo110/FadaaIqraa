@@ -1,0 +1,121 @@
+{
+  "library": {
+    "title": "Kutubxonam",
+    "subtitle": "Saqlagan, kuzatayotgan va koʻrishni boshlagan hamma narsangiz bir joyda.",
+    "shelvesLabel": "Kutubxonamda nimalar bor",
+    "shelves": {
+      "inProgress": "Davom etayotganlar",
+      "watchLater": "Keyinroq koʻrish",
+      "favorites": "Sevimlilar",
+      "playlists": "Pleylistlar",
+      "history": "Koʻrilgan",
+      "following": "Kuzatilayotgan kanallar",
+      "people": "Kuzatilayotgan olimlar"
+    },
+    "empty": "Kutubxonangiz boʻsh",
+    "emptyHint": "Elementni saqlang, kanalni kuzating yoki koʻrishni boshlang, u shu yerda paydo boʻladi.",
+    "continueWatching": "Koʻrishni davom ettirish",
+    "recommended": "Siz uchun tavsiya etilgan",
+    "recommendedHint": "Kuzatayotgan, koʻrayotgan va mavzu sifatida tanlagan narsalaringiz asosida tanlandi."
+  },
+  "playlists": {
+    "title": "Pleylistlarim",
+    "subtitle": "Oʻzingiz tartiblaydigan shaxsiy roʻyxatlar. Ularni faqat siz koʻra olasiz.",
+    "empty": "Hali pleylistlar yoʻq",
+    "emptyHint": "Pleylist yarating, soʻng unga video va maʼruzalarni ularning sahifalaridan qoʻshing.",
+    "name": "Pleylist nomi",
+    "nameHint": "Boshqa pleylist uchun ishlatmayotgan nomingiz.",
+    "rename": "Nomini oʻzgartirish",
+    "delete": "Pleylistni oʻchirish",
+    "deleteBody": "“{{name}}” pleylisti oʻchirilsinmi? Elementlarning oʻzi oʻchirilmaydi.",
+    "noItems": "Bu pleylist boʻsh",
+    "noItemsHint": "Video yoki maʼruzani oching va “Pleylistga saqlash” tugmasini bosing.",
+    "position": "№ {{formatted}}",
+    "moveUp": "Yuqoriga surish",
+    "moveDown": "Pastga surish",
+    "removeItem": "Pleylistdan olib tashlash"
+  },
+  "recommendations": {
+    "title": "Siz uchun tavsiya etilgan",
+    "subtitle": "Har bir elementda nima uchun taklif etilgani yozilgan. Qoidalar oddiy va ularni oʻzingiz boshqarasiz.",
+    "manage": "Tavsiya afzalliklari",
+    "empty": "Hali tavsiya qiladigan narsa yoʻq",
+    "emptyHint": "Kanallar yoki olimlarni kuzating yoki afzalliklaringizda mavzularni tanlang."
+  },
+  "preferences": {
+    "title": "Afzalliklar",
+    "subtitle": "Sizga nima tavsiya etilishini va qaysi bildirishnomalarni olishingizni tanlang.",
+    "recommendations": "Tavsiyalar",
+    "recommendationsHint": "Tavsiyalar qatʼiy qoidalarga asoslanadi: nimalarni kuzatishingiz, tanlagan mavzularingiz, tillaringiz, mamlakatingiz va ruxsat bersangiz, koʻrganlaringiz.",
+    "languages": "Kontent tillari",
+    "languagesHint": "Shu tillardagi kontentni tavsiya qilish. Barcha tillar uchun hech birini tanlamang. Koʻpi bilan {{formatted}}.",
+    "topics": "Mavzular",
+    "topicsHint": "Koʻproq koʻrishni istagan mavzularingiz. Koʻpi bilan {{formatted}}.",
+    "country": "Mamlakat",
+    "countryHint": "Mamlakatingizdagi kontent sizga taklif etiladi. Bu tanlov darhol saqlanadi.",
+    "noCountry": "Mamlakat yoʻq",
+    "useHistory": "Koʻrganlarimdan foydalanish",
+    "useHistoryHint": "Koʻrganlaringizga oʻxshash elementlar taklif etilsin. Koʻrish tarixingizni tavsiyalardan chetda saqlash uchun oʻchiring.",
+    "saveRecommendations": "Tavsiya afzalliklarini saqlash",
+    "seeRecommendations": "Tavsiyalarimni koʻrish",
+    "notifications": "Bildirishnomalar",
+    "notificationsHint": "Sizga faqat shu yerda yoqqan narsalaringiz haqida xabar beriladi.",
+    "kinds": "Menga xabar berilsin",
+    "notify": {
+      "series": {
+        "label": "Yangi epizodlar",
+        "hint": "Saqlagan seriallaringizdan."
+      },
+      "channels": {
+        "label": "Kanallardan yangi kontent",
+        "hint": "Siz kuzatayotgan kanallardan."
+      },
+      "people": {
+        "label": "Olimlardan yangi kontent",
+        "hint": "Siz kuzatayotgan olimlar va boshlovchilardan."
+      },
+      "reminders": {
+        "label": "Efir eslatmalari",
+        "hint": "Eslatishni soʻragan efiringiz boshlanganda."
+      },
+      "allLive": {
+        "label": "Har bir jonli efir",
+        "hint": "Istalgan efir rejalashtirilganda yoki boshlanganda."
+      },
+      "documentaries": {
+        "label": "Yangi hujjatli filmlar",
+        "hint": "Hujjatli film nashr qilinganda."
+      },
+      "announcements": {
+        "label": "Platforma eʼlonlari",
+        "hint": "Fadaa Iqraa dan muhim yangiliklar."
+      },
+      "applications": {
+        "label": "Vakillik arizasi",
+        "hint": "Fadaa Iqraa vakili boʻlish arizangizga javob berilganda."
+      }
+    },
+    "delivery": "Menga qanday yetib kelsin",
+    "email": {
+      "label": "Elektron pochta orqali ham",
+      "hint": "Har bir bildirishnoma uchun hisobingiz manziliga qisqa xat.",
+      "unavailable": "Elektron pochta bildirishnomalari bu platformada hali mavjud emas."
+    },
+    "inAppNote": "Bildirishnomalar har doim sayt tepasidagi qoʻngʻiroqcha ostida koʻrinadi.",
+    "saveNotifications": "Bildirishnoma afzalliklarini saqlash"
+  },
+  "notifications": {
+    "title": "Bildirishnomalar",
+    "subtitle": "Kuzatayotgan, saqlagan va eslatishni soʻragan narsalaringiz haqidagi yangiliklar.",
+    "tabs": {
+      "all": "Hammasi",
+      "unread": "Oʻqilmagan"
+    },
+    "markRead": "Oʻqilgan deb belgilash",
+    "deleteRead": "Oʻqilgan bildirishnomalarni oʻchirish",
+    "deleteReadBody": "Oʻqigan barcha bildirishnomalaringiz oʻchirilsinmi? Oʻqilmaganlari saqlanadi.",
+    "settings": "Bildirishnoma afzalliklari",
+    "noUnread": "Hammasini oʻqib boʻldingiz",
+    "emptyHint": "Shu yerda xabar olish uchun kanal yoki olimni kuzating, serialni saqlang yoki efir uchun eslatma oʻrnating."
+  }
+}

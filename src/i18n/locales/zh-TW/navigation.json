@@ -14,7 +14,21 @@
     "children": "兒童",
     "events": "活動",
     "search": "搜尋",
-    "podcasts": "Podcast 節目"
+    "podcasts": "Podcast 節目",
+    "discover": "探索",
+    "documentaries": "紀錄片",
+    "knowledge": "伊斯蘭知識",
+    "channels": "頻道",
+    "myLibrary": "我的資料庫",
+    "more": "更多",
+    "series": "系列",
+    "countries": "國家",
+    "scholars": "學者與主持人",
+    "representatives": "代表",
+    "world": "世界各地",
+    "hajj": "朝覲與副朝",
+    "family": "兒童與家庭",
+    "ramadan": "齋月"
   },
   "account": {
     "login": "登入",
@@ -25,7 +39,15 @@
     "logout": "登出",
     "viewSite": "檢視網站",
     "favorites": "我的收藏",
-    "following": "追蹤中"
+    "following": "追蹤中",
+    "watchLater": "稍後觀看",
+    "history": "觀看紀錄",
+    "representative": "代表工作區",
+    "people": "我追蹤的學者",
+    "library": "我的媒體庫總覽",
+    "playlists": "我的播放清單",
+    "notifications": "通知",
+    "preferences": "偏好設定"
   },
   "footer": {
     "about": "一個平台，匯集直播、隨選觀看、音訊頻道、學院和數位圖書館。",
@@ -34,5 +56,93 @@
     "contact": "聯絡我們",
     "follow": "追蹤我們",
     "rights": "版權所有"
+  },
+  "menu": {
+    "discover": {
+      "title": "所有內容",
+      "hint": "依類型、分類和語言瀏覽所有內容"
+    },
+    "watch": {
+      "hint": "影片和影像節目"
+    },
+    "listen": {
+      "hint": "音訊講座和誦讀"
+    },
+    "events": {
+      "hint": "會議、課程和紀念活動"
+    },
+    "children": {
+      "hint": "適合小觀眾的安全內容"
+    },
+    "sunnah": {
+      "hint": "先知聖訓頻道"
+    },
+    "academies": {
+      "hint": "專業學院及其課程"
+    },
+    "learn": {
+      "hint": "依單元循序漸進的課程"
+    },
+    "library": {
+      "hint": "可供閱讀的文章和書籍"
+    },
+    "questions": {
+      "hint": "提問，並閱讀已獲解答的問題"
+    },
+    "favorites": {
+      "hint": "您儲存的所有內容"
+    },
+    "watchLater": {
+      "hint": "您留待稍後觀看的內容"
+    },
+    "following": {
+      "hint": "您追蹤的頻道及其新動態"
+    },
+    "myCourses": {
+      "hint": "您報名的課程"
+    },
+    "myQuestions": {
+      "hint": "您提出的問題"
+    },
+    "series": {
+      "hint": "系列和節目，一集一集地看"
+    },
+    "history": {
+      "hint": "您看過的內容和停下的位置"
+    },
+    "countries": {
+      "hint": "每個國家一個頁面：該國的內容、學者和頻道"
+    },
+    "scholars": {
+      "hint": "學者、誦讀者、教師和主持人"
+    },
+    "representatives": {
+      "hint": "在各自國家代表 Fadaa Iqraa 的人士"
+    },
+    "people": {
+      "hint": "您追蹤的學者與主持人"
+    },
+    "libraryHome": {
+      "hint": "您保存的一切，一目了然"
+    },
+    "playlists": {
+      "hint": "由您自己整理的私人清單"
+    },
+    "hajj": {
+      "hint": "為朝覲者提供的指引和報導"
+    },
+    "family": {
+      "hint": "為兒童和家庭挑選"
+    },
+    "ramadan": {
+      "hint": "吉慶之月的節目"
+    },
+    "knowledgeHub": {
+      "title": "講座與講課",
+      "hint": "依主題和學者瀏覽伊斯蘭知識"
+    }
+  },
+  "bottomBar": {
+    "label": "快速導覽"
   }
 }

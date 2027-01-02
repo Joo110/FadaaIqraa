@@ -24,7 +24,8 @@
     "show": "Show",
     "hide": "Hide",
     "open": "Open",
-    "backHome": "Back to home"
+    "backHome": "Back to home",
+    "removeNamed": "Remove {{name}}"
   },
   "state": {
     "loading": "Loading…",
@@ -114,7 +115,24 @@
     "assistant_disabled": "The assistant is not available right now.",
     "assistant_sign_in_required": "Sign in to use the assistant.",
     "assistant_daily_limit": "You have reached today's number of questions. Come back tomorrow.",
-    "knowledge_duplicate": "A source with exactly the same text already exists."
+    "knowledge_duplicate": "A source with exactly the same text already exists.",
+    "watch_later_limit_reached": "Your watch later list is full. Remove some items first.",
+    "too_many_rows": "The home page already holds as many sections as it can. Delete one before adding another.",
+    "already_representative": "This account already represents Fadaa Iqraa.",
+    "application_open": "There is already an application waiting for an answer.",
+    "not_representative": "This is available to the representatives of Fadaa Iqraa only.",
+    "representative_suspended": "The work of this representative is suspended, so nothing can be changed for now.",
+    "country_not_assigned": "This country is not one of the countries assigned to the representative.",
+    "submission_locked": "Only a draft can be changed. Take the submission back from review first.",
+    "submission_not_in_review": "Only a submission that is waiting for review can be taken back.",
+    "country_in_use": "The country cannot be deleted because content, channels, profiles or representatives use it. Hide it instead.",
+    "representative_role_missing": "The representative role is missing on the server. Contact the technical administrator.",
+    "playlist_limit_reached": "You have reached the largest number of playlists. Delete one first.",
+    "playlist_full": "This playlist is full. Remove some items first.",
+    "playlist_name_taken": "You already have a playlist with this name.",
+    "broadcast_not_upcoming": "A reminder can only be set for a broadcast that has not started yet.",
+    "reminder_limit_reached": "You have reached the largest number of reminders.",
+    "approval_required": "This item must be approved by a reviewer before it is published."
   },
   "validation": {
     "required": "This field is required",
@@ -143,7 +161,10 @@
     "serverDuplicate": "The same item appears more than once.",
     "link": "Enter a path that starts with / or a full link that starts with http or https",
     "streamUrl": "Use an HLS (.m3u8), YouTube or Vimeo link, or a direct link to a media file.",
-    "mediaRequired": "Add a recording, or a link to one, before publishing."
+    "mediaRequired": "Add a recording, or a link to one, before publishing.",
+    "countryCode": "Enter the two-letter code of the country, such as EG",
+    "serverTaken": "This value is already in use. Choose another one.",
+    "serverFixed": "This value cannot be changed once it has been saved."
   },
   "fields": {
     "name": "Name",
@@ -200,7 +221,11 @@
     "logo": "Logo",
     "coverImage": "Cover image",
     "thumbnail": "Thumbnail",
-    "avatar": "Profile picture"
+    "avatar": "Profile picture",
+    "duration": "Duration",
+    "noCountry": "No country",
+    "city": "City",
+    "verified": "Verified"
   },
   "enums": {
     "contentType": {
@@ -217,7 +242,8 @@
       "Draft": "Draft",
       "InReview": "In review",
       "Published": "Published",
-      "Archived": "Archived"
+      "Archived": "Archived",
+      "Approved": "Approved"
     },
     "rightsType": {
       "OriginalProduction": "Original production",
@@ -259,6 +285,22 @@
       "Draft": "Draft",
       "Published": "Published",
       "Archived": "Archived"
+    },
+    "personType": {
+      "Scholar": "Scholar",
+      "Reciter": "Reciter",
+      "Teacher": "Teacher",
+      "Presenter": "Presenter",
+      "Guest": "Guest"
+    },
+    "continent": {
+      "Africa": "Africa",
+      "Asia": "Asia",
+      "Europe": "Europe",
+      "NorthAmerica": "North America",
+      "SouthAmerica": "South America",
+      "Oceania": "Oceania",
+      "Antarctica": "Antarctica"
     }
   },
   "pagination": {
@@ -318,7 +360,76 @@
     "questions": "Questions and answers",
     "emptyTitle": "No matching results",
     "emptyBody": "Try other words or a shorter phrase.",
-    "startTitle": "Search the platform"
+    "startTitle": "Search the platform",
+    "suggestions": "Search suggestions",
+    "recent": "Recent searches",
+    "trending": "Trending searches",
+    "searchFor": "Search for “{{query}}”",
+    "clearRecent": "Clear recent searches",
+    "forget": "Remove “{{query}}” from recent searches",
+    "kinds": {
+      "Content": "Item",
+      "Series": "Series",
+      "Podcast": "Podcast",
+      "Station": "Channel",
+      "Person": "Scholar or presenter",
+      "Country": "Country",
+      "Course": "Course",
+      "Category": "Topic",
+      "Broadcast": "Live broadcast"
+    },
+    "broadcasts": "Live broadcasts",
+    "allBroadcasts": "All broadcasts",
+    "series": "Series",
+    "categories": "Topics",
+    "more": "Show more",
+    "corrected": "Showing results for “{{query}}”.",
+    "searchInstead": "Search for “{{query}}” instead",
+    "filters": {
+      "scope": "What to search in",
+      "type": "Type of item",
+      "allTypes": "All types",
+      "duration": "Duration",
+      "anyDuration": "Any duration",
+      "period": "Published",
+      "anyTime": "Any time",
+      "quality": "Video quality",
+      "anyQuality": "Any quality",
+      "language": "Language",
+      "anyLanguage": "Any language",
+      "country": "Country",
+      "anyCountry": "Any country",
+      "sort": "Order",
+      "clear": "Clear filters",
+      "contentOnly": "The filters apply to videos, audio and articles; other results are hidden while a filter is on."
+    },
+    "scopes": {
+      "All": "Everything",
+      "Recorded": "Recorded",
+      "Live": "Live"
+    },
+    "durations": {
+      "Short": "Under 5 minutes",
+      "Medium": "5 to 20 minutes",
+      "Long": "20 to 60 minutes",
+      "Feature": "Over an hour"
+    },
+    "periods": {
+      "1": "Last 24 hours",
+      "7": "This week",
+      "30": "This month",
+      "365": "This year"
+    },
+    "qualities": {
+      "Hd": "HD (720p) or better",
+      "FullHd": "Full HD (1080p) or better",
+      "UltraHd": "4K"
+    },
+    "sorts": {
+      "Relevance": "Most relevant",
+      "Latest": "Newest",
+      "Popular": "Most watched"
+    }
   },
   "translations": {
     "title": "Translations",
@@ -365,7 +476,8 @@
       "Content": "Videos and lectures",
       "Podcast": "Podcasts",
       "Episode": "Episodes",
-      "Station": "Channels"
+      "Station": "Channels",
+      "Series": "Series"
     },
     "followingTitle": "Following",
     "followingSubtitle": "The channels you follow and their latest content.",
@@ -375,7 +487,30 @@
     "followedChannels": "Channels you follow",
     "latestFromFollowed": "Latest from these channels",
     "feedEmpty": "These channels have not published anything yet",
-    "followers": "Followers: {{formatted}}"
+    "followers": "Followers: {{formatted}}",
+    "watchLater": "Watch later",
+    "removeFromLater": "Remove from watch later",
+    "inWatchLater": "Saved for later",
+    "savedForLater": "Saved to watch later",
+    "removedFromLater": "Removed from watch later",
+    "watchLaterTitle": "Watch later",
+    "watchLaterSubtitle": "What you saved to watch when you have the time.",
+    "watchLaterEmpty": "Nothing saved for later yet",
+    "watchLaterEmptyHint": "Press the clock on any video or lecture to keep it here.",
+    "watchedShare": "Watched: {{formatted}}%",
+    "historyTitle": "Viewing history",
+    "historySubtitle": "What you watched, most recent first. Open an item to go on from where you stopped.",
+    "historyEmpty": "Nothing watched yet",
+    "historyEmptyHint": "Videos you start appear here, so that you can go on watching them later.",
+    "historyRemove": "Remove",
+    "historyRemoved": "Removed from your viewing history",
+    "historyClear": "Clear the history",
+    "historyClearBody": "Clear your whole viewing history? The places you stopped at are forgotten too.",
+    "historyCleared": "Your viewing history was cleared",
+    "watchedFully": "Watched to the end on",
+    "watchedOn": "Watched on",
+    "followedPerson": "You now follow this profile",
+    "unfollowedPerson": "You no longer follow this profile"
   },
   "prayer": {
     "title": "Prayer times",
@@ -444,7 +579,8 @@
       "sound": {
         "blocked": "The browser blocked the sound. Press the button again.",
         "failed": "The sound could not be played on this device."
-      }
+      },
+      "countryCities": "Cities in {{country}}"
     },
     "methods": {
       "MuslimWorldLeague": "Muslim World League",
@@ -516,5 +652,82 @@
     "deleteBody": "What is deleted cannot be brought back.",
     "deleted": "The conversation was deleted",
     "deletedAll": "All conversations were deleted"
+  },
+  "announcement": {
+    "label": "Announcement",
+    "beta": "Beta",
+    "feedback": "Send feedback",
+    "dismiss": "Close the announcement",
+    "feedbackTitle": "Your feedback",
+    "feedbackHint": "Tell us what you liked, what did not work, and what you would like to see.",
+    "category": "Kind of feedback",
+    "categories": {
+      "Suggestion": "Suggestion",
+      "Problem": "Problem",
+      "Content": "About the content",
+      "Other": "Something else"
+    },
+    "message": "Your message",
+    "messageTooShort": "Write at least {{formatted}} characters.",
+    "email": "Email address for a reply (optional)",
+    "emailHint": "It is only used to answer this message.",
+    "thanks": "Thank you. Your feedback was received.",
+    "thanksHint": "We read every message and use it to improve the platform."
+  },
+  "countryNames": {
+    "PS": "Palestine"
+  },
+  "badges": {
+    "verified": "Verified",
+    "verifiedChannel": "Verified channel",
+    "representative": "Official representative"
+  },
+  "playlists": {
+    "save": "Save to a playlist",
+    "listLabel": "My playlists",
+    "none": "You have no playlists yet. Create the first one below.",
+    "newName": "Name of a new playlist",
+    "createAndAdd": "Create and add",
+    "create": "New playlist",
+    "created": "The playlist was created",
+    "renamed": "The playlist was renamed",
+    "deleted": "The playlist was deleted",
+    "added": "Added to “{{name}}”",
+    "removed": "Removed from “{{name}}”",
+    "itemRemoved": "Removed from the playlist",
+    "itemCount": "Items: {{formatted}}",
+    "manage": "Manage my playlists"
+  },
+  "notifications": {
+    "markAllRead": "Mark all as read",
+    "allRead": "All notifications were marked as read",
+    "deleted": "The notification was deleted",
+    "readDeleted": "The notifications you read were deleted",
+    "empty": "No notifications yet",
+    "viewAll": "See all notifications",
+    "unread": "Unread",
+    "remind": "Remind me",
+    "reminderOn": "Reminder set",
+    "removeReminder": "Remove the reminder",
+    "reminderSet": "You will be notified when the broadcast starts",
+    "reminderRemoved": "The reminder was removed",
+    "kinds": {
+      "NewEpisode": "New episode",
+      "ChannelContent": "New on a channel you follow",
+      "PersonContent": "New from a scholar you follow",
+      "LiveScheduled": "Upcoming live broadcast",
+      "LiveStarted": "Live now",
+      "NewDocumentary": "New documentary",
+      "Announcement": "Announcement",
+      "ApplicationUpdate": "Representative application"
+    },
+    "application": {
+      "Pending": "Your application was received",
+      "UnderReview": "Your application is being reviewed",
+      "Approved": "Your application was approved",
+      "Rejected": "Your application was not accepted",
+      "Suspended": "Your application was put on hold",
+      "other": "Your application was updated"
+    }
   }
 }

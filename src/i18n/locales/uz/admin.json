@@ -14,7 +14,8 @@
       "broadcast": "Kanallar va kontent",
       "learning": "Taʼlim",
       "community": "Savol-javoblar",
-      "administration": "Maʼmuriyat"
+      "administration": "Maʼmuriyat",
+      "directory": "Mamlakatlar va kishilar"
     },
     "collapseSidebar": "Yon panelni yigʻish",
     "expandSidebar": "Yon panelni yoyish"
@@ -42,7 +43,16 @@
     "podcasts": "Podkastlar",
     "podcastCategories": "Podkast toifalari",
     "live": "Jonli efirlar",
-    "assistant": "Yordamchi"
+    "assistant": "Yordamchi",
+    "announcement": "Eʼlon paneli",
+    "feedback": "Tashrif buyuruvchilar fikrlari",
+    "series": "Seriallar",
+    "countries": "Mamlakatlar",
+    "people": "Olimlar va boshlovchilar",
+    "representatives": "Vakillar",
+    "editorial": "Tahririy koʻrib chiqish",
+    "notifications": "Bildirishnomalar",
+    "analytics": "Hisobotlar"
   },
   "dashboard": {
     "subtitle": "Platforma maʼlumotlar bazasidan olingan joriy koʻrsatkichlar.",
@@ -144,7 +154,9 @@
     "linksHint": "Kanal sahifasida koʻrsatiladigan ixtiyoriy havolalar.",
     "website": "Veb-sayt",
     "hidesSubchannels": "Asosiy kanalni yashirish uning quyi kanallari va ularning kontentini ham tashrif buyuruvchilardan yashiradi.",
-    "subchannels": "Quyi kanallar"
+    "subchannels": "Quyi kanallar",
+    "countryHint": "Mamlakati koʻrsatilgan kanal oʻsha mamlakat sahifasida koʻrsatiladi.",
+    "verifiedHint": "Kanal nomi yonida tasdiq belgisini koʻrsatadi."
   },
   "categories": {
     "add": "Toifa qoʻshish",
@@ -201,7 +213,9 @@
       "media": "Media",
       "schedule": "Sanalar",
       "rights": "Huquqlar va koʻrsatish",
-      "seo": "Qidiruv tizimlari"
+      "seo": "Qidiruv tizimlari",
+      "people": "Kishilar va mamlakat",
+      "editorial": "Manba va havolalar"
     },
     "actions": {
       "submit": "Koʻrib chiqishga yuborish",
@@ -211,8 +225,59 @@
       "archive": "Arxivlash",
       "restore": "Arxivdan tiklash",
       "feature": "Tanlanganlarga qoʻshish",
-      "unfeature": "Tanlanganlardan olib tashlash"
-    }
+      "unfeature": "Tanlanganlardan olib tashlash",
+      "approve": "Tasdiqlash",
+      "requestChanges": "Oʻzgartirish soʻrash"
+    },
+    "libraryVideo": "Video fayli",
+    "libraryVideoHint": "Videoni shu qurilmadan yuklang yoki media kutubxonasidan birini tanlang. U har qanday ulanishda yaxshi ijro etilishi uchun bir nechta oʻlchamga oʻgiriladi.",
+    "libraryAudio": "Audio fayli",
+    "libraryAudioHint": "Yozuvni shu qurilmadan yuklang yoki media kutubxonasidan birini tanlang.",
+    "externalMedia": "Boshqa joyda saqlanadigan mediaga havola",
+    "externalMediaHint": "Faqat yuqorida fayl tanlanmagan boʻlsa: YouTube yoki Vimeo manzili, oqim (.m3u8) yoki faylga toʻgʻridan-toʻgʻri havola.",
+    "episodeOf": "{{season}}-mavsum, {{episode}}-epizod — serial:",
+    "videoProcessing": "Video oʻgirilmoqda: {{percent}}%",
+    "videoProcessingNotice": "Bu elementning videosi hali oʻgirilmoqda. Oʻgirish tugashi bilan uni nashr qilish mumkin; bu sahifa buni oʻzi kuzatadi.",
+    "videoFailedNotice": "Bu element videosini oʻgirish amalga oshmadi, shuning uchun uni nashr qilib boʻlmaydi. Sababini koʻrish va qayta oʻgirish uchun quyida fayl tafsilotlarini oching yoki boshqa fayl tanlang.",
+    "countryHint": "Bu qaysi mamlakat haqida yoki qaysi mamlakatdan ekani. Element oʻsha mamlakat sahifasida koʻrsatiladi.",
+    "submittedBy": "Vakil {{name}} tomonidan yuborilgan.",
+    "fromRepresentative": "Vakil {{name}} dan",
+    "source": "Manba",
+    "sourceRepresentatives": "Vakillar yuborganlari",
+    "sourceEditors": "Muharrirlar qoʻshganlari",
+    "oneRepresentative": "Faqat bitta vakil yuborganlari koʻrsatilmoqda.",
+    "showAll": "Hammasini koʻrsatish",
+    "review": {
+      "approveTitle": "Bu elementni tasdiqlash",
+      "requestChangesTitle": "Oʻzgartirish uchun qaytarish",
+      "note": "Izoh",
+      "noteOptionalHint": "Ixtiyoriy. Elementning nashr tarixida saqlanadi.",
+      "noteRequiredHint": "Nima oʻzgarishi kerakligini yozing. Muallif bu izohni nashr tarixida oʻqiydi.",
+      "approvalNeeded": "Bu element nashr qilinishidan oldin koʻrib chiquvchi uni tasdiqlashi kerak.",
+      "history": "Nashr tarixi",
+      "steps": {
+        "Submitted": "Koʻrib chiqishga yuborilgan",
+        "Approved": "Tasdiqlangan",
+        "ChangesRequested": "Oʻzgartirish soʻralgan",
+        "Published": "Nashr qilingan",
+        "Scheduled": "Nashr uchun rejalashtirilgan",
+        "Unpublished": "Nashrdan olingan",
+        "Archived": "Arxivlangan",
+        "Restored": "Arxivdan tiklangan",
+        "Withdrawn": "Koʻrib chiqishdan qaytarib olingan"
+      }
+    },
+    "sourceName": "Manba",
+    "sourceNameHint": "Material kimga tegishli ekani: ishlab chiqaruvchi, noshir yoki asl kanal.",
+    "sourceUrl": "Manbaga havola",
+    "contentWarning": "Tomoshabinlar uchun ogohlantirish",
+    "contentWarningHint": "Element ustida koʻrsatiladi, masalan unda bolalarga mos kelmaydigan sahnalar boʻlganda.",
+    "references": "Diniy manbalar",
+    "referencesHint": "Element tayanadigan oyatlar, hadislar va kitoblar, tashrifchilar oʻqiydigan koʻrinishda. Ularni manbalarida qanday boʻlsa, aynan shunday yozing.",
+    "surah": "Sura",
+    "surahHint": "Bitta sura haqidagi tilovat, tafsir yoki dars uchun. Shunda element Qurʼon sahifasida oʻsha sura ostida koʻrsatiladi.",
+    "noSurah": "Sura yoʻq",
+    "featuredOnly": "Faqat tanlanganlar"
   },
   "media": {
     "subtitle": "Platformaga yuklangan rasmlar: yuklang, qidiring, almashtiring va ishlatilmayotganlarini oʻchiring.",
@@ -258,7 +323,8 @@
       "HeroBanner": "Asosiy banner",
       "Podcast": "Podkast",
       "PodcastEpisode": "Epizod",
-      "LiveBroadcast": "Jonli efir"
+      "LiveBroadcast": "Jonli efir",
+      "Series": "Seriallar"
     },
     "copyUrl": "Manzilni nusxalash",
     "copied": "Manzil nusxalandi",
@@ -298,7 +364,17 @@
       "changeFile": "Faylni almashtirish",
       "removeFile": "Faylni olib tashlash",
       "noFile": "Fayl tanlanmagan",
-      "externalFile": "Tashqi manzil"
+      "externalFile": "Tashqi manzil",
+      "missing": "Tanlangan fayl endi media kutubxonasida yoʻq. Boshqasini tanlang.",
+      "uploading": "Yuklanmoqda: {{percent}}%",
+      "uploadHint": "Shaklni toʻldirishda davom etishingiz mumkin. Boshqaruv panelining boshqa sahifasini ochsangiz ham yuklash davom etadi.",
+      "emptyAudio": "Hali yozuv tanlanmagan. Shu qurilmadan birini yuklang yoki shu yerga tashlang.",
+      "emptyVideo": "Hali video tanlanmagan. Shu qurilmadan birini yuklang yoki shu yerga tashlang.",
+      "emptyReadOnly": "Fayl tanlanmagan.",
+      "processing": "Video oʻgirilmoqda. Elementni hozir saqlash, oʻgirish tugagach esa nashr qilish mumkin.",
+      "failed": "Bu videoni oʻgirish amalga oshmadi:",
+      "uploadOther": "Boshqa fayl yuklash",
+      "details": "Fayl tafsilotlari"
     },
     "crop": {
       "title": "Rasmni qirqish",
@@ -329,10 +405,75 @@
     "fileDetails": "Fayl tafsilotlari",
     "duration": "Davomiyligi",
     "fileUploaded": "Fayl yuklandi",
-    "fileDeleteInUse": "Foydalanilayotgan faylni oʻchirib boʻlmaydi. Avval uni ijro etadigan epizodlardan olib tashlang."
+    "fileDeleteInUse": "Foydalanilayotgan faylni oʻchirib boʻlmaydi. Avval uni ijro etadigan epizodlardan olib tashlang.",
+    "uploads": {
+      "title": "Yuklashlar",
+      "titleActive": "Yuklanmoqda: {{formatted}}",
+      "waiting": "Navbatini kutmoqda",
+      "paused": "{{percent}}% da toʻxtatilgan",
+      "finishing": "Fayl yigʻilmoqda…",
+      "done": "Yuklandi",
+      "cancelled": "Bekor qilingan",
+      "sent": "{{sent}} / {{total}}",
+      "speed": "soniyasiga {{speed}}",
+      "remaining": "taxminan {{time}} qoldi",
+      "resumed": "toʻxtagan joyidan davom etdi",
+      "pause": "{{name}} yuklanishini toʻxtatib turish",
+      "resume": "{{name}} yuklanishini davom ettirish",
+      "retry": "{{name}} yuklanishini qayta urinish",
+      "cancel": "{{name}} yuklanishini bekor qilish",
+      "dismiss": "{{name}} ni roʻyxatdan olib tashlash",
+      "progressOf": "{{name}} yuklanishining borishi",
+      "expand": "Yuklashlarni koʻrsatish",
+      "collapse": "Yuklashlarni yashirish",
+      "tooMany": "Tugallanmagan yuklashlar juda koʻp. Ulardan birini tugating yoki bekor qiling, soʻng qayta urinib koʻring.",
+      "closed": "Bu yuklash yopilgan yoki muddati oʻtgan. Uni qaytadan boshlang.",
+      "tooLarge": "Fayl server qabul qiladiganidan katta."
+    },
+    "video": {
+      "converting": "Videolar oʻgirilmoqda",
+      "convertingCount": "Oʻgirilayotgan videolar: {{formatted}}. Ular bu yerda oʻz-oʻzidan tayyor boʻlib koʻrinadi.",
+      "statusProcessing": "Oʻgirilmoqda {{percent}}%",
+      "statusFailed": "Oʻgirish amalga oshmadi",
+      "statusReady": "Ijroga tayyor",
+      "statusOriginal": "Asl fayl",
+      "conversionHint": "yuklangandan soʻng video {{height}}p gacha oʻlchamlarga oʻgiriladi",
+      "noConversionHint": "videolar yuklangan holida saqlanadi",
+      "requeued": "Video oʻgirish navbatiga qoʻyildi",
+      "convert": "Oqim uchun oʻgirish",
+      "convertAgain": "Qayta oʻgirish",
+      "processing": "Oʻgirilmoqda: {{percent}}%",
+      "progressLabel": "Oʻgirishning borishi",
+      "processingHint": "Video bir nechta oʻlchamga oʻgirilmoqda. Bu sahifadan chiqishingiz mumkin; jarayon oʻzi davom etadi.",
+      "failed": "Oʻgirish amalga oshmadi:",
+      "ready": "Ushbu oʻlchamlarda ijroga tayyor:",
+      "original": "Bu video yuklangan holida saqlanadi va bitta oʻlchamda ijro etiladi. Uni oʻgirish sekin ulanishlarda ham yaxshi ijro etilishini taʼminlaydi.",
+      "originalNoConversion": "Bu video yuklangan holida saqlanadi. Bu serverda oʻgirish oʻchirilgan.",
+      "poster": "Afisha rasmi",
+      "posterHint": "Video boshlanishidan oldin koʻrsatiladigan kadr. Videodan olingan lahzalardan birini tanlang.",
+      "posterChoose": "{{number}}-kadrni afisha sifatida ishlatish",
+      "tracks": "Subtitrlar",
+      "noTracks": "Hali subtitr qoʻshilmagan.",
+      "trackKinds": {
+        "Subtitles": "Tarjima",
+        "Captions": "Eshitishida qiyinchilik borlar uchun subtitrlar"
+      },
+      "trackDefault": "Sukut boʻyicha koʻrsatiladi",
+      "trackRemove": "Subtitrlarni olib tashlash: {{name}}",
+      "trackKind": "Turi",
+      "trackLabel": "Pleyerdagi nomi",
+      "trackLabelHint": "Boʻsh qoldirilsa, til nomi ishlatiladi.",
+      "trackDefaultField": "Sukut boʻyicha koʻrsatish",
+      "trackUpload": "Subtitr faylini yuklash",
+      "trackFormats": "WebVTT (.vtt) yoki SubRip (.srt), koʻpi bilan {{size}}.",
+      "trackUnreadable": "Fayl oʻqiladigan subtitr fayli emas.",
+      "trackExists": "Bu videoda shu tilda shu turdagi subtitrlar allaqachon bor. Avval ularni olib tashlang.",
+      "trackLimit": "Bu video subtitr fayllarining eng koʻp soniga yetdi.",
+      "trackTooLarge": "Subtitr fayli {{size}} dan katta."
+    }
   },
   "home": {
-    "subtitle": "Asosiy bannerlar hamda bosh sahifa boʻlimlarining tartibi va jadvali.",
+    "subtitle": "Asosiy bannerlar, bosh sahifa tartibi va uni toʻldiradigan boʻlimlar.",
     "banners": {
       "title": "Asosiy bannerlar",
       "hint": "Bannerlar bosh sahifaning yuqorisida shu yerda koʻrsatilgan tartibda chiqadi. Koʻrsatilayotgan banner boʻlmasa, standart sarlavha chiqadi.",
@@ -346,7 +487,27 @@
       "watchUrl": "“Hozir tomosha qilish” tugmasi havolasi",
       "moreUrl": "“Batafsil” tugmasi havolasi",
       "linkHint": "Shu saytdagi / bilan boshlanadigan yoʻl yoki https bilan boshlanadigan toʻliq havola. Tugmani yashirish uchun boʻsh qoldiring.",
-      "links": "Kanal va tugmalar"
+      "links": "Kanal va tugmalar",
+      "layout": "Joylashuv",
+      "layouts": {
+        "Cinematic": "Kinematografik: rasm sahifaning yuqori qismini toʻldiradi",
+        "Split": "Klassik: ramkali rasm yonida matn"
+      },
+      "mobileImage": "Telefonlar uchun rasm",
+      "mobileImageHint": "Tor ekranlar uchun tik rasm. U boʻlmasa, asosiy rasm ishlatiladi.",
+      "previewVideo": "Oldindan koʻrish videosi havolasi",
+      "previewVideoHint": "Qisqa ovozsiz lavha. U faqat keng ekranlarda, banner biroz koʻrsatilgandan keyin yuklanadi va sahifa ochilayotganda hech qachon yuklanmaydi.",
+      "featured": "Banner nimani ajratib koʻrsatadi",
+      "featuredHint": "Nashr qilingan elementni yoki jonli efirni bogʻlang: uning tafsilotlari hamda sevimlilar va “Keyinroq koʻrish” tugmalari bannerda koʻrinadi, element ommaga ochiq boʻlmaganda esa banner yashiriladi.",
+      "featuredNothing": "Hech narsa: oʻz havolalariga ega banner",
+      "featuredContent": "Kontent elementi",
+      "featuredBroadcast": "Jonli efir",
+      "chosen": "Tanlangan element",
+      "choose": "Tanlash",
+      "chooseItem": "“{{title}}”ni tanlash",
+      "clearItem": "Tanlangan elementni olib tashlash",
+      "broadcast": "Efir",
+      "itemRequired": "Banner ajratib koʻrsatadigan elementni tanlang."
     },
     "schedule": {
       "title": "Jadval",
@@ -369,8 +530,6 @@
     "enable": "Yoqish",
     "disable": "Oʻchirib qoʻyish",
     "sections": {
-      "title": "Bosh sahifa boʻlimlari",
-      "hint": "Boʻlimlarni strelkalar bilan tartiblang, koʻrinmasligi kerak boʻlganlarini oʻchiring yoki jadval belgilang. Koʻrsatadigan narsasi yoʻq boʻlim tashrif buyuruvchilarga koʻrsatilmaydi.",
       "names": {
         "live": "Hozir jonli efirda",
         "stations": "Kanallar",
@@ -381,35 +540,137 @@
       }
     },
     "rows": {
-      "title": "Kontent qatorlari",
-      "hint": "Kontent vitrinasi ostida, shu yerda koʻrsatilgan tartibda chiqadigan qoʻshimcha qatorlar. Koʻrsatadigan narsasi boʻlmagan qator tashrif buyuruvchilarga koʻrsatilmaydi, kontent vitrinasini oʻchirish esa bu qatorlarni ham yashiradi.",
-      "add": "Qator qoʻshish",
-      "edit": "Qatorni tahrirlash",
-      "empty": "Hozircha qatorlar yoʻq",
-      "content": "Qator mazmuni",
-      "selection": "Qator qanday toʻldiriladi",
+      "content": "Boʻlim mazmuni",
+      "selection": "Boʻlim qanday toʻldiriladi",
       "selections": {
         "Manual": "Qoʻlda tanlangan",
         "Latest": "Eng yangi kontent, avtomatik",
-        "Popular": "Eng koʻp koʻrilgan kontent, avtomatik"
+        "Popular": "Eng koʻp koʻrilgan kontent, avtomatik",
+        "Trending": "Trendda: soʻnggi kunlarda eng koʻp koʻrilganlar",
+        "Featured": "Tanlangan kontent",
+        "LiveNow": "Hozir efirda boʻlgan jonli efirlar",
+        "UpcomingLive": "Kelgusi jonli efirlar",
+        "LiveReplays": "Jonli efirlarning takrorlari",
+        "Podcasts": "Podkastlar",
+        "PodcastEpisodes": "Eng yangi podkast epizodlari",
+        "Favorites": "Shaxsiy: aʼzoning sevimlilari",
+        "FollowedChannels": "Shaxsiy: aʼzo kuzatayotgan kanallardagi yangiliklar",
+        "WatchLater": "Shaxsiy: aʼzoning “Keyinroq koʻrish” roʻyxati",
+        "ContinueWatching": "Koʻrishni davom ettirish (aʼzoning oʻziniki)",
+        "Series": "Seriallar va koʻrsatuvlar",
+        "Recommended": "Aʼzo uchun tavsiya etilgan",
+        "FromCountry": "Tashrifchining mamlakatidan"
       },
       "contentType": "Kontent turi",
       "allTypes": "Barcha turlar",
       "allStations": "Barcha kanallar",
       "itemCount": "Elementlar soni",
-      "itemCountHint": "1 dan 50 gacha. Qoʻlda tanlangan qator oʻz elementlaridan koʻpi bilan shunchasini koʻrsatadi.",
-      "items": "Qator elementlari",
+      "itemCountHint": "1 dan 50 gacha. Qoʻlda tanlangan boʻlim elementlaridan koʻpi bilan shunchasini koʻrsatadi.",
+      "items": "Boʻlim elementlari",
       "itemsHint": "Chop etilgan kontentdan qidiring va chiqishi kerak boʻlganini qoʻshing, soʻng strelkalar bilan tartiblang.",
       "search": "Chop etilgan kontentdan qidirish",
       "addShort": "Qoʻshish",
-      "addItem": "«{{title}}» ni qatorga qoʻshish",
+      "addItem": "“{{title}}”ni boʻlimga qoʻshish",
       "added": "Qoʻshilgan",
-      "removeItem": "«{{title}}» ni qatordan olib tashlash",
+      "removeItem": "“{{title}}”ni boʻlimdan olib tashlash",
       "noItems": "Hozircha element tanlanmagan",
       "notPublished": "Chop etilmagan: tashrif buyuruvchilar koʻrmaydi",
       "shownCount": "Hozir koʻrsatilayotgan elementlar: {{formatted}}",
-      "emptyNow": "Hozir koʻrsatadigan narsa yoʻq, shuning uchun tashrif buyuruvchilar bu qatorni koʻrmaydi.",
-      "activeHint": "Oʻchirilgan qator jadvali qanday boʻlishidan qatʼi nazar tashrif buyuruvchilarga koʻrsatilmaydi."
+      "emptyNow": "Hozir koʻrsatadigan narsa yoʻq, shuning uchun tashrif buyuruvchilar bu boʻlimni koʻrmaydi.",
+      "activeHint": "Oʻchirib qoʻyilgan boʻlim jadvali qanday boʻlishidan qatʼi nazar tashrif buyuruvchilarga koʻrsatilmaydi.",
+      "style": "Kartochka uslubi",
+      "styles": {
+        "Standard": "Standart kartochkalar",
+        "Cinematic": "Keng kinematografik kadrlar",
+        "Poster": "Tik posterlar",
+        "Featured": "Katta tanlangan kartochkalar",
+        "Ranked": "Raqamlangan roʻyxat"
+      },
+      "filters": "Roʻyxatni toraytirish",
+      "allCategories": "Barcha toifalar",
+      "contentLanguage": "Kontent tili",
+      "allLanguages": "Barcha tillar",
+      "age": "Auditoriya yoshi",
+      "anyAge": "Hamma",
+      "children": "Har qanday yoshdagi bolalar",
+      "rights": "Huquqlar",
+      "anyRights": "Istalgan",
+      "minDuration": "Eng qisqa davomiylik, daqiqalarda",
+      "maxDuration": "Eng uzun davomiylik, daqiqalarda",
+      "durationOrder": "Eng uzun davomiylik eng qisqasidan kam boʻlmasligi kerak.",
+      "periodDays": "Hisobga olinadigan kunlar",
+      "periodHint": "Tartibni soʻnggi kunlardagi koʻrishlar belgilaydi. 1 dan 90 gacha.",
+      "podcastCategory": "Podkastlar va efirlar toifasi",
+      "personalHint": "Bu boʻlim tizimga kirgan har bir aʼzoning oʻz roʻyxatlaridan toʻldiriladi va tashrif buyuruvchilarga koʻrsatilmaydi.",
+      "sectionTitle": "Boʻlim"
+    },
+    "audience": {
+      "title": "Kim koʻradi",
+      "languages": "Interfeys tillari",
+      "languagesHint": "Barcha tillarda koʻrsatish uchun hech birini belgilamang."
+    },
+    "layout": {
+      "title": "Bosh sahifa tartibi",
+      "hint": "Bloklar va boʻlimlar tashrif buyuruvchilar koʻradigan tartibda. Qatorni koʻchirish uchun uni sudrang yoki strelkalaridan foydalaning. Koʻrsatadigan narsasi yoʻq boʻlim sahifadan oʻz-oʻzidan tushirib qoldiriladi, oʻzidan yuqoridagi roʻyxatni takrorlaydigan avtomatik roʻyxat ham shunday.",
+      "block": "Oʻrnatilgan blok",
+      "drag": "“{{name}}”ni koʻchirish uchun sudrang",
+      "addSection": "Boʻlim qoʻshish",
+      "editSection": "Boʻlimni tahrirlash",
+      "addRecommended": "Tavsiya etilgan boʻlimlarni qoʻshish",
+      "recommendedHint": "Koʻpchilik tashrif buyuruvchilar kutadigan boʻlimlarni (tanlanganlar, trenddagilar, yaqinda qoʻshilganlar, jonli efir, podkastlar va shaxsiy boʻlimlar) qolgan hamma narsaning ustiga qoʻshadi. Allaqachon mavjud boʻlimlar oʻtkazib yuboriladi.",
+      "recommendedAdded": "Qoʻshilgan boʻlimlar: {{formatted}}",
+      "recommendedNone": "Tavsiya etilgan barcha boʻlimlar allaqachon sahifada",
+      "settings": "Sahifa sozlamalari",
+      "maxSections": "Koʻrsatiladigan boʻlimlarning eng koʻp soni",
+      "maxSectionsHint": "1 dan 40 gacha. Bu sondan keyingi boʻlimlar koʻrsatilmaydi; oʻrnatilgan bloklar va shaxsiy boʻlimlar hisobga olinmaydi.",
+      "autoFeatured": "Hech qanday banner koʻrsatilmayotganda sahifaning yuqori qismini tanlangan kontent bilan toʻldirish",
+      "autoFeaturedHint": "Rasmi bor tanlangan elementlar kinematografik bannerlar sifatida koʻrsatiladi. Standart koʻrinishni saqlab qolish uchun buni oʻchiring.",
+      "empty": "Hozircha boʻlimlar yoʻq"
+    },
+    "templates": {
+      "title": "Boʻlim tanlang",
+      "hint": "Shablon oʻz qoidasi, kartochka uslubi va barcha tillardagi sarlavhasi bilan keladi. Keyin hammasini oʻzgartirish mumkin.",
+      "custom": "Boʻsh boʻlimdan boshlash",
+      "add": "Qoʻshish",
+      "added": "Sahifada",
+      "recommended": "Tavsiya etiladi",
+      "needs": {
+        "category": "Toifani tanlang",
+        "station": "Kanalni tanlang",
+        "language": "Tilni tanlang",
+        "items": "Elementlarini qoʻshgandan keyin tanlaysiz."
+      },
+      "groups": {
+        "discovery": "Kashfiyot",
+        "library": "Kontent turi boʻyicha",
+        "documentary": "Hujjatli filmlar",
+        "audience": "Auditoriyalar",
+        "seasonal": "Mavsumlar va munosabatlar",
+        "live": "Jonli efir",
+        "personal": "Shaxsiy",
+        "custom": "Oʻz maʼlumotlaringizdan"
+      }
+    },
+    "pages": {
+      "label": "Sahifa",
+      "names": {
+        "home": "Bosh sahifa",
+        "quran": "Qurʼon",
+        "knowledge": "Islomiy ilmlar",
+        "hajj": "Haj va Umra",
+        "family": "Bolalar va oila",
+        "ramadan": "Ramazon"
+      }
+    },
+    "hub": {
+      "title": "Sahifa boʻlimlari",
+      "hint": "Mavzuli sahifa bosh sahifa kabi boʻlimlardan tuziladi. Boʻlimlaridan birida kontent paydo boʻlishi bilan menyuda koʻrinadi.",
+      "ramadanHint": "Ramazon sahifasi va uning boʻlimlari faqat sozlamalarda Ramazon mavsumi yoqilgan paytda koʻrsatiladi. Mavsum davomida uning boʻlimlari bosh sahifaning boshida ham turadi.",
+      "quranHint": "Qurʼon sahifasida nashr qilingan elementlar belgilangan suralar va katalogdagi qorilar ham koʻrsatiladi.",
+      "open": "Sahifani ochish",
+      "empty": "Bu sahifada hali boʻlimlar yoʻq",
+      "emptyHint": "Sahifa saytda paydo boʻlishi uchun boʻlim qoʻshing.",
+      "seasonSettings": "Mavsum sozlamalari"
     }
   },
   "academies": {
@@ -419,7 +680,8 @@
     "courseCount": "Kurslar soni",
     "openCourses": "Akademiya kurslari",
     "presentation": "Koʻrsatish",
-    "visibleHint": "Yashirin akademiya ommaviy saytda koʻrinmaydi."
+    "visibleHint": "Yashirin akademiya ommaviy saytda koʻrinmaydi.",
+    "countryHint": "Mamlakati koʻrsatilgan akademiya oʻsha mamlakat sahifasida koʻrsatiladi."
   },
   "courses": {
     "subtitle": "Kurslarni, ularning modul va darslarini hamda nashr qilinishini boshqaring.",
@@ -545,7 +807,9 @@
       "ContentManager": "Kontent menejeri",
       "AcademyManager": "Akademiya menejeri",
       "Specialist": "Mutaxassis",
-      "Member": "Aʼzo"
+      "Member": "Aʼzo",
+      "Representative": "Vakil",
+      "Reviewer": "Koʻrib chiquvchi"
     },
     "groups": {
       "Dashboard": "Maʼlumotlar paneli",
@@ -563,7 +827,12 @@
       "Media": "Media kutubxonasi",
       "Podcasts": "Podkastlar",
       "Live": "Jonli efirlar",
-      "Assistant": "Yordamchi"
+      "Assistant": "Yordamchi",
+      "Feedback": "Fikrlar",
+      "Countries": "Mamlakatlar",
+      "People": "Olimlar va boshlovchilar",
+      "Representatives": "Vakillar",
+      "Notifications": "Bildirishnomalar"
     },
     "permissionNames": {
       "dashboard_view": "Maʼlumotlar paneli koʻrsatkichlarini koʻrish",
@@ -602,7 +871,19 @@
       "live_broadcast": "Studiyadan efirga chiqish va efirni tugatish",
       "live_moderate": "Jonli izohlarni boshqarish: oʻchirish, qadash, shaxslarni cheklash hamda izohlarni yoqish yoki oʻchirib qoʻyish",
       "assistant_view": "Yordamchining sozlamalari, manbalari va foydalanilishini koʻrish",
-      "assistant_manage": "Yordamchini boshqarish: sozlamalar, tasdiqlangan manbalar va indekslash"
+      "assistant_manage": "Yordamchini boshqarish: sozlamalar, tasdiqlangan manbalar va indekslash",
+      "feedback_view": "Tashrif buyuruvchilar yuborgan fikrlarni oʻqish",
+      "feedback_manage": "Fikrni koʻrib chiqilgan deb belgilash, arxivlash va oʻchirish",
+      "countries_view": "Barcha mamlakatlarni, jumladan yashirilganlarini koʻrish",
+      "countries_manage": "Mamlakat sahifalarini tahrirlash: nomlar, muqova, kirish, eʼlon va koʻrinish",
+      "people_view": "Olimlar va boshlovchilarni har qanday holatda koʻrish",
+      "people_manage": "Olimlar va boshlovchilar profillarini qoʻshish, tahrirlash, nashr qilish va oʻchirish",
+      "people_verify": "Olim yoki boshlovchini tasdiqlangan deb belgilash",
+      "representatives_view": "Vakillik arizalari va profillarini oʻqish",
+      "representatives_manage": "Arizalar boʻyicha qaror qabul qilish, vakil profillarini tahrirlash, mamlakatlarni biriktirish va toʻxtatib qoʻyish",
+      "representatives_submit": "Biriktirilgan mamlakatlar doirasida kontentni koʻrib chiqishga yuborish",
+      "content_review": "Kontentni nashrdan oldin tasdiqlash yoki oʻzgartirish uchun qaytarish",
+      "notifications_send": "Barcha aʼzolarga eʼlon yuborish"
     }
   },
   "settings": {
@@ -618,7 +899,10 @@
       "homepage": "Bosh sahifa",
       "live": "Jonli izohlar",
       "prayer": "Namoz vaqtlari",
-      "assistant": "Yordamchi"
+      "assistant": "Yordamchi",
+      "player": "Video pleyer",
+      "editorial": "Tahririy ish jarayoni",
+      "season": "Mavsumlar"
     },
     "labels": {
       "platform_website": "Ommaviy sayt manzili",
@@ -654,7 +938,14 @@
       "assistant_enabled": "Yordamchi tashrif buyuruvchilarga javob beradi",
       "assistant_instructions": "Yordamchi amal qiladigan qoʻshimcha koʻrsatmalar",
       "assistant_dailyLimitMember": "Aʼzo kuniga bera oladigan savollar soni",
-      "assistant_dailyLimitGuest": "Tashrif buyuruvchi kuniga bera oladigan savollar soni (0 yordamchini tashrif buyuruvchilar uchun yopadi)"
+      "assistant_dailyLimitGuest": "Tashrif buyuruvchi kuniga bera oladigan savollar soni (0 yordamchini tashrif buyuruvchilar uchun yopadi)",
+      "homepage_maxSections": "Bosh sahifada koʻrsatiladigan boʻlimlarning eng koʻp soni",
+      "homepage_autoFeaturedHero": "Hech qanday banner koʻrsatilmayotganda sahifaning yuqori qismini tanlangan kontent bilan toʻldirish",
+      "player_autoplayNext": "Epizod tugaganda keyingisini oʻzi boshlash",
+      "editorial_requireApproval": "Nashr qilishdan oldin koʻrib chiquvchining tasdigʻini talab qilish",
+      "season_ramadan_enabled": "Ramazon mavsumi yoqilgan",
+      "season_ramadan_startsAt": "Ramazon mavsumi boshlanishi",
+      "season_ramadan_endsAt": "Ramazon mavsumi tugashi"
     },
     "localized": {
       "title": "Boshqa tillardagi matnlar",
@@ -662,6 +953,13 @@
       "text": "Matn",
       "add": "Qoʻshish",
       "allAdded": "Bu matn barcha yoqilgan tillarda allaqachon mavjud."
+    },
+    "dateError": "Sanani kiriting.",
+    "maintenance": {
+      "title": "Texnik xizmat",
+      "searchHint": "Qidiruv indeksi boshqaruv panelida qilingan har bir oʻzgarishni kuzatib boradi. Uni faqat maʼlumotlar bevosita maʼlumotlar bazasida oʻzgartirilgandan keyin qayta tuzing.",
+      "rebuild": "Qidiruv indeksini qayta tuzish",
+      "rebuilt": "Qidiruv indeksi qayta tuzildi. Yozuvlar: {{formatted}}"
     }
   },
   "languages": {
@@ -714,7 +1012,8 @@
       "publishAt": "Eʼlon qilish vaqti",
       "scheduleHint": "Epizod shu vaqtda saytda oʻzi paydo boʻladi.",
       "scheduleFuture": "Kelajakdagi vaqtni tanlang"
-    }
+    },
+    "peopleHint": "Profili bor boshlovchilar. Birinchisi birinchi koʻrsatiladi."
   },
   "live": {
     "subtitle": "Studiya kamerasidan yoki tashqi oqimdan jonli efirlar: rejalashtirish, saytda koʻrsatish, yozib olish va yozuvlarni epizodlarga aylantirish.",
@@ -910,5 +1209,447 @@
     "outputTokens": "Qabul qilingan tokenlar",
     "noUsage": "Bu davrda savol yoʻq",
     "usageHint": "Bu yerda faqat sonlar saqlanadi. Odamlar nimani soʻraganini faqat oʻzlari koʻradi."
+  },
+  "announcement": {
+    "subtitle": "Sayt asosiy menyusining ustida koʻrsatiladigan satr, barcha tillarda.",
+    "text": "Eʼlon matni",
+    "textTitle": "Matn",
+    "appearance": "Panelda nima koʻrsatiladi",
+    "showBadge": "“Beta” belgisini koʻrsatish",
+    "showFeedback": "Fikr tugmasini koʻrsatish",
+    "dismissible": "Tashrif buyuruvchilar eʼlonni yopishi mumkin",
+    "dismissibleHint": "Uni yopgan tashrif buyuruvchi siz quyida soʻramaguningizcha uni qayta koʻrmaydi.",
+    "active": "Eʼlonni koʻrsatish",
+    "activeHint": "Oʻchirib qoʻyilgan eʼlon jadvali qanday boʻlishidan qatʼi nazar koʻrsatilmaydi.",
+    "showAgain": "Uni yopgan tashrif buyuruvchilarga qayta koʻrsatish",
+    "showAgainHint": "Matn oʻzgargan boʻlsa va uni hamma oʻqishi kerak boʻlsa, buni belgilang.",
+    "preview": "Koʻrinishi",
+    "state": "Holat",
+    "textHint": "Qisqa bir gap eng yaxshi oʻqiladi. Ikki satrdan uzun matn qisqartiriladi va bosilganda toʻliq koʻrsatiladi."
+  },
+  "feedback": {
+    "subtitle": "Tashrif buyuruvchilar va aʼzolar fikr tugmasi orqali yozganlari.",
+    "message": "Xabar",
+    "from": "Kimdan",
+    "visitor": "Tashrif buyuruvchi",
+    "page": "Sahifa",
+    "received": "Qabul qilingan",
+    "statuses": {
+      "New": "Yangi",
+      "Reviewed": "Koʻrib chiqilgan",
+      "Archived": "Arxivlangan"
+    },
+    "markReviewed": "Koʻrib chiqilgan deb belgilash",
+    "markNew": "Yangi deb belgilash",
+    "archive": "Arxivlash",
+    "search": "Xabarlar va manzillardan qidirish",
+    "empty": "Hozircha fikrlar yoʻq",
+    "counts": "Yangi: {{new}} · Koʻrib chiqilgan: {{reviewed}} · Arxivlangan: {{archived}}"
+  },
+  "series": {
+    "subtitle": "Seriallar, qismli hujjatli filmlar va koʻrsatuvlar: ularning mavsumlari va har birining epizodlari.",
+    "add": "Serial qoʻshish",
+    "addSubtitle": "Avval serialni tavsiflang. Saqlagandan soʻng uning mavsumlari va epizodlarini qoʻshasiz.",
+    "edit": "Serialni tahrirlash",
+    "backToList": "Seriallarga qaytish",
+    "backToSeries": "Seriallarga qaytish",
+    "empty": "Hali seriallar yoʻq",
+    "emptyHint": "Birinchi serialni qoʻshing, soʻng epizodlarini mavsumlarga joylang.",
+    "deleteBody": "“{{name}}” seriali oʻchirilsinmi? Uning epizodlari serialsiz holda kontent kutubxonasida qoladi.",
+    "draftNotice": "Yangi serial qoralama sifatida saqlanadi. Tashrifchilar uni nashr qilingandan keyin koʻradi.",
+    "kind": "Turi",
+    "types": {
+      "Series": "Seriallar",
+      "Documentary": "Hujjatli serial",
+      "Program": "Koʻrsatuv"
+    },
+    "releaseYear": "Chiqarilgan yili",
+    "yearRange": "{{from}} va {{to}} oraligʻidagi yilni kiriting.",
+    "sections": {
+      "basics": "Serial",
+      "pictures": "Rasmlar va treyler",
+      "presentation": "Taqdimot"
+    },
+    "poster": "Tik afisha",
+    "posterHint": "Kartalarda va sarlavha yonida koʻrsatiladi. Eni ikki, boʻyi uch qism boʻlgan nisbat eng mos keladi.",
+    "backdrop": "Keng fon rasmi",
+    "backdropHint": "Serial sahifasining yuqori qismini toʻldiradi. Matnsiz keng rasm eng mos keladi.",
+    "trailer": "Treyler",
+    "trailerHint": "Serialni tanishtiruvchi qisqa videoga havola: YouTube, Vimeo, oqim yoki fayl.",
+    "featuredHint": "Tanlangan seriallar bosh sahifaning seriallar roʻyxati boʻlimlarida birinchi turadi.",
+    "seasons": {
+      "heading": "Mavsumlar",
+      "hint": "Epizodlar kontent kutubxonasining elementlaridir. Bu yerda ularga mavsum va tartib beriladi; epizodni nashr qilish uning oʻz sahifasida bajariladi.",
+      "none": "Bu serialda hali mavsum yoʻq. Unga epizodlar berish uchun mavsum qoʻshing.",
+      "add": "Mavsum qoʻshish",
+      "edit": "Mavsumni tahrirlash",
+      "editNamed": "{{number}}-mavsumni tahrirlash",
+      "removeNamed": "{{number}}-mavsumni oʻchirish",
+      "removeBody": "{{number}}-mavsum oʻchirilsinmi? Faqat epizodlari boʻlmagan mavsumni oʻchirish mumkin.",
+      "name": "{{number}}-mavsum",
+      "number": "Mavsum raqami",
+      "numberInvalid": "1 dan {{max}} gacha butun son kiriting.",
+      "numberTaken": "Serialda bu raqamli mavsum allaqachon bor.",
+      "title": "Mavsum nomi",
+      "titleHint": "Ixtiyoriy, masalan “Makka davri”."
+    },
+    "episodes": {
+      "heading": "Epizodlar",
+      "count": "Epizodlar: {{formatted}}",
+      "publishedOf": "{{total}} tadan {{published}} tasi nashr qilingan",
+      "empty": "Bu mavsumda hali epizodlar yoʻq.",
+      "addExisting": "Kontent kutubxonasidan qoʻshish",
+      "addNew": "Yangi epizod yaratish",
+      "pickTitle": "Kontent kutubxonasidan epizod qoʻshish",
+      "addThis": "Epizod sifatida qoʻshish",
+      "alreadyHere": "Allaqachon shu serialning epizodi",
+      "inOther": "Boshqa serialning epizodi:",
+      "moveUp": "“{{name}}” ni bir oʻrin oldinga surish",
+      "moveDown": "“{{name}}” ni bir oʻrin keyinga surish",
+      "moveTo": "“{{name}}” uchun mavsum",
+      "remove": "“{{name}}” ni serialdan chiqarish",
+      "videoProcessing": "Video oʻgirilmoqda",
+      "newNotice": "Saqlangandan soʻng bu element {{number}}-mavsumning oxirgi epizodi boʻladi, serial:",
+      "pickDone": "Amal muvaffaqiyatli bajarildi"
+    }
+  },
+  "countries": {
+    "subtitle": "Har bir mamlakatning saytda sahifasi bor. Qaysilari koʻrsatilishi va ajratib koʻrsatilishini tanlang hamda sahifalarida nima yozilishini yozing.",
+    "add": "Hudud qoʻshish",
+    "edit": "Mamlakatni tahrirlash",
+    "searchLabel": "Nom yoki kod boʻyicha qidirish",
+    "continent": "Qitʼa",
+    "usage": "Foydalanuvchi boʻlimlar",
+    "unused": "Hali hech narsa yoʻq",
+    "counts": {
+      "content": "Elementlar: {{formatted}}",
+      "channels": "Kanallar: {{formatted}}",
+      "people": "Profillar: {{formatted}}",
+      "representatives": "Vakillar: {{formatted}}"
+    },
+    "featuredOnly": "Faqat tanlanganlar",
+    "feature": "Tanlanganlarga qoʻshish",
+    "unfeature": "Tanlanganlardan chiqarish",
+    "openPage": "Mamlakat sahifasini ochish",
+    "code": "Mamlakat kodi",
+    "codeHint": "ISO 3166-1 dagidek ikkita lotin harfi. Keyinchalik oʻzgartirib boʻlmaydi.",
+    "codeFixed": "Kodni oʻzgartirib boʻlmaydi: kontent va profillar unga tayanadi.",
+    "slugHint": "Sahifa manzilining oxiri. Boʻsh qoldirilsa, inglizcha nomdan yasaladi.",
+    "intro": "Kirish",
+    "announcement": "Eʼlon",
+    "introAr": "Arabcha kirish",
+    "announcementAr": "Arabcha eʼlon",
+    "announcementHint": "Mamlakat sahifasining yuqorisida koʻrsatiladigan qisqa xabar. Eʼlon qiladigan narsa boʻlmasa, boʻsh qoldiring.",
+    "translationsHint": "Boshqa tillardagi nom, kirish va eʼlon. Inglizcha nom majburiy. Oʻz nomi boʻlmagan tilda tashrifchi brauzeri mamlakat uchun biladigan nom koʻrsatiladi.",
+    "englishNameRequired": "Mamlakatning inglizcha nomini ingliz tili varagʻida kiriting.",
+    "visibleHint": "Yashirilgan mamlakatning sahifasi boʻlmaydi va u hech bir roʻyxatda taklif qilinmaydi.",
+    "featuredHint": "Tanlangan mamlakatlar birinchi turadi va muqova rasmi bilan koʻrsatiladi.",
+    "orderHint": "Tanlangan mamlakatlar orasida kichik sonlar birinchi turadi.",
+    "inUseNotice": "Kontent, kanallar, profillar yoki vakillar bu mamlakatga tayanadi, shuning uchun uni yashirish mumkin, lekin oʻchirib boʻlmaydi.",
+    "sections": {
+      "identity": "Identifikatsiya",
+      "page": "Sahifa",
+      "publishing": "Koʻrsatish"
+    }
+  },
+  "people": {
+    "subtitle": "Kontentda nomi keltirilgan olimlar, qorilar, oʻqituvchilar, boshlovchilar va mehmonlar. Tasdiq belgisini kim olishini faqat maʼmuriyat hal qiladi.",
+    "add": "Profil qoʻshish",
+    "edit": "Profilni tahrirlash",
+    "searchLabel": "Ism yoki mutaxassislik boʻyicha qidirish",
+    "kind": "Turi",
+    "published": "Nashr qilingan",
+    "unpublished": "Nashr qilinmagan",
+    "publishedHint": "Nashr qilinmagan profil boshqaruv panelida saqlanadi va saytda koʻrsatilmaydi.",
+    "featuredHint": "Tanlangan profillar katalogda birinchi turadi.",
+    "verification": "Tasdiqlash",
+    "notVerified": "Tasdiqlanmagan",
+    "verify": "Tasdiqlash belgisini berish",
+    "unverify": "Tasdiqni olib tashlash",
+    "verifyConfirm": "“{{name}}” tasdiqlangan deb belgilansinmi? Belgi tashrifchilarga maʼmuriyat bu shaxs kimligini tasdiqlaganini bildiradi.",
+    "unverifyConfirm": "“{{name}}” dan tasdiq belgisi olib tashlansinmi?",
+    "verifyHint": "Tasdiqlash alohida qaror: profilni saqlash uni hech qachon tasdiqlamaydi. Qatordagi belgi amalidan foydalaning.",
+    "verifyRestricted": "Tasdiq belgisini faqat tasdiqlash ruxsatiga ega administratorlar berishi yoki olib tashlashi mumkin.",
+    "verificationNotice": "Tasdiq belgisi bu yerda oʻrnatilmaydi. Vakolatli administrator uni roʻyxatdan beradi.",
+    "openProfile": "Ochiq profilni ochish",
+    "contentCount": "Elementlar",
+    "followerCount": "Kuzatuvchilar",
+    "bioAr": "Arabcha tarjimai hol",
+    "languages": "Soʻzlashadigan tillari",
+    "photo": "Surat",
+    "slugHint": "Profil manzilining oxiri. Boʻsh qoldirilsa, ismdan yasaladi.",
+    "sections": {
+      "identity": "Profil",
+      "publishing": "Koʻrsatish"
+    },
+    "picker": {
+      "search": "Profil qoʻshish uchun ism yozing",
+      "full": "{{max}} tadan ortiq profil koʻrsatib boʻlmaydi",
+      "failed": "Qidiruv ishlamadi. Qayta urinib koʻring.",
+      "none": "Mos profil yoʻq. Avval uni “Olimlar va boshlovchilar” boʻlimida qoʻshing.",
+      "results": "Mos profillar",
+      "legend": "Olimlar va boshlovchilar",
+      "hint": "Bu elementda ishtirok etadigan kishilar. Birinchisi birinchi koʻrsatiladi."
+    }
+  },
+  "representatives": {
+    "subtitle": "Fadaa Iqraa vakili boʻlish uchun arizalar va vakillarning oʻzlari. Vakil faqat oʻz mamlakatlari uchun yozadi; nashr qilish maʼmuriyatda qoladi.",
+    "tabs": {
+      "applications": "Arizalar",
+      "representatives": "Vakillar"
+    },
+    "reviewQueue": "Koʻrib chiqishni kutayotgan materiallar",
+    "appoint": "Vakil tayinlash",
+    "edit": "Vakilni tahrirlash",
+    "applicant": "Ariza beruvchi",
+    "representative": "Vakil",
+    "submittedOn": "Yuborilgan sana",
+    "searchApplications": "Ism, e-pochta yoki shahar boʻyicha qidirish",
+    "searchRepresentatives": "Ism, e-pochta yoki vazifa boʻyicha qidirish",
+    "noApplications": "Hali arizalar yoʻq",
+    "noRepresentatives": "Hali vakillar yoʻq",
+    "reviewApplication": "Arizani koʻrib chiqish",
+    "applicationStatus": {
+      "Pending": "Kutmoqda",
+      "UnderReview": "Oʻrganilmoqda",
+      "Approved": "Tasdiqlangan",
+      "Rejected": "Rad etilgan",
+      "Suspended": "Toʻxtatilgan"
+    },
+    "status": {
+      "Active": "Faol",
+      "Suspended": "Toʻxtatilgan"
+    },
+    "submissions": "Yuborilgan materiallar",
+    "pendingCount": "Koʻrib chiqilmoqda: {{formatted}}",
+    "publishedCount": "Nashr qilingan: {{formatted}}",
+    "alsoCovers": "Shuningdek qamraydi",
+    "countryCount": "Mamlakatlar: {{formatted}}",
+    "openProfile": "Ochiq profilni ochish",
+    "openSubmissions": "Bu vakil yuborgan materiallarni ochish",
+    "suspend": "Toʻxtatib qoʻyish",
+    "reinstate": "Tiklash",
+    "remove": "Vakilni olib tashlash",
+    "suspendConfirm": "“{{name}}” toʻxtatib qoʻyilsinmi? Ochiq profil yashiriladi va hisob tiklanmaguncha kontent yubora olmaydi.",
+    "reinstateConfirm": "“{{name}}” tiklansinmi? Ochiq profil yana koʻrsatiladi va hisob kontent yubora oladi.",
+    "removeConfirm": "“{{name}}” vakillar qatoridan olib tashlansinmi? Hisob aʼzoligini saqlab qoladi, avval nashr qilinganlar esa nashrda qoladi.",
+    "application": {
+      "title": "{{name}} arizasi",
+      "submittedAt": "Yuborilgan sana: {{date}}",
+      "privacy": "Bu maʼlumot maxfiy. Uning hech bir qismi ochiq sahifada koʻrsatilmaydi; ochiq profil tasdiqlangandan keyin alohida yoziladi.",
+      "account": "Hisob",
+      "accountEmail": "Hisob elektron pochtasi",
+      "contactEmail": "Aloqa uchun e-pochta",
+      "motivation": "Nima uchun Fadaa Iqraa vakili boʻlishni xohlaydi",
+      "background": "Kasbiy tajriba",
+      "experience": "Tegishli tajriba",
+      "contribution": "Taklif etilgan hissa",
+      "documents": "Tasdiqlovchi hujjatlar",
+      "reviewNote": "Koʻrib chiquvchining izohi",
+      "reviewedAt": "Qaror sanasi",
+      "startReview": "Koʻrib chiqishni boshlash",
+      "approve": "Tasdiqlash…",
+      "reject": "Rad etish…",
+      "approveTitle": "Arizani tasdiqlash",
+      "approveHint": "Tasdiqlash vakil profilini yaratadi va hisobga cheklangan vakil rolini beradi: hisob quyidagi mamlakatlar uchun kontent yubora oladi, boshqaruv panelida boshqa hech narsa qila olmaydi.",
+      "rejectTitle": "Arizani rad etish",
+      "note": "Ichki izoh",
+      "noteHint": "Maʼmuriyat uchun ariza bilan birga saqlanadi. Ariza beruvchi uni koʻrmaydi.",
+      "confirmApprove": "Tasdiqlash va tayinlash",
+      "confirmReject": "Arizani rad etish"
+    },
+    "sections": {
+      "account": "Hisob",
+      "profile": "Ochiq profil",
+      "publishing": "Aloqa va koʻrinish"
+    },
+    "form": {
+      "userEmail": "Aʼzo hisobining elektron pochtasi",
+      "userEmailHint": "Aʼzoning platformada allaqachon hisobi boʻlishi kerak.",
+      "roleNotice": "Hisob cheklangan vakil rolini oladi. Administrator ruxsatlarini olmaydi.",
+      "displayName": "Ochiq ism",
+      "roleTitle": "Lavozim yoki unvon",
+      "roleTitleHint": "Masalan: Fadaa Iqraa ning Indoneziyadagi vakili.",
+      "homeCountry": "Oʻz mamlakati",
+      "countries": "Qamrab olingan mamlakatlar",
+      "countriesHint": "Vakil faqat shu mamlakatlar uchun kontent yubora oladi. Oʻz mamlakati har doim kiritilgan.",
+      "addCountry": "Mamlakat qoʻshish…",
+      "slugHint": "Profil manzilining oxiri. Boʻsh qoldirilsa, ochiq ismdan yasaladi.",
+      "bio": "Tarjimai hol",
+      "expertise": "Mutaxassislik sohalari",
+      "responsibilities": "Masʼuliyatlar",
+      "languages": "Soʻzlashadigan tillari",
+      "photo": "Surat",
+      "publicContact": "Ochiq aloqa",
+      "publicContactHint": "Jamoatchilik uchun moʻljallangan elektron pochta manzili yoki havola. Hech qachon arizadagi shaxsiy maʼlumotlar emas.",
+      "showContact": "Aloqani ochiq profilda koʻrsatish",
+      "showContactHint": "Faqat vakilning roziligi bilan.",
+      "contactHidden": "Aloqa maʼlumoti maʼmuriyat uchun saqlanadi va ochiq profilda koʻrsatilmaydi.",
+      "verifiedHint": "Vakil ismi yonida tasdiq belgisini koʻrsatadi."
+    }
+  },
+  "notifications": {
+    "title": "Bildirishnomalar",
+    "subtitle": "Barcha aʼzolarga eʼlon yuboring va bildirishnomalar yetkazilayotganini koʻring.",
+    "delivery": "Yetkazish",
+    "workerOffWarning": "Bu oʻrnatmada fon ishlovchisi oʻchirilgan, shuning uchun bildirishnomalar navbatga qoʻyiladi, lekin yetkazilmaydi. Serverning Jobs:Enabled sozlamasini yoqing.",
+    "worker": "Fon ishlovchisi",
+    "workerOn": "Ishlamoqda",
+    "workerOff": "Oʻchirilgan",
+    "email": "Elektron pochta",
+    "emailOn": "Sozlangan",
+    "emailOff": "Sozlanmagan: bildirishnomalar sayt ichida qoladi",
+    "sentLastDay": "Soʻnggi 24 soatdagi bildirishnomalar",
+    "waiting": "Kutayotgan yetkazishlar",
+    "failed": "Muvaffaqiyatsiz yetkazishlar",
+    "announce": "Eʼlon yuborish",
+    "announceHint": "Eʼlon eʼlonlarni oʻchirmagan har bir faol aʼzoning bildirishnomalar markaziga yetib boradi. Yuborilgach, uni qaytarib olib boʻlmaydi.",
+    "announcementTitle": "Sarlavha",
+    "announcementBody": "Matn",
+    "announcementLink": "Havola",
+    "announcementLinkHint": "Ixtiyoriy. Ushbu saytning qiyshiq chiziq bilan boshlanadigan sahifasi, masalan /live.",
+    "linkInvalid": "Ushbu saytning qiyshiq chiziq bilan boshlanadigan sahifasini kiriting.",
+    "send": "Barcha aʼzolarga yuborish",
+    "queued": "Eʼlon yoʻlda. Uni oladigan aʼzolar: {{formatted}}",
+    "history": "Soʻnggi eʼlonlar",
+    "historyEmpty": "Hali hech qanday eʼlon yuborilmagan",
+    "sentAt": "Yuborilgan",
+    "recipients": "Oluvchilar",
+    "jobStatus": {
+      "Queued": "Kutmoqda",
+      "Running": "Yetkazilmoqda",
+      "Succeeded": "Yetkazilgan",
+      "Failed": "Muvaffaqiyatsiz"
+    }
+  },
+  "editorial": {
+    "subtitle": "Koʻrib chiqishni kutayotganlar, tasdiqlanib hali nashr qilinmaganlar va tanlanganlar.",
+    "summary": "Tahririyat umumiy koʻrinishi",
+    "counts": {
+      "inReview": "Koʻrib chiqilishi kutilmoqda",
+      "approved": "Tasdiqlangan, hali nashr qilinmagan",
+      "scheduled": "Rejalashtirilgan",
+      "drafts": "Qoralamalar",
+      "featured": "Tanlangan"
+    },
+    "approvalOn": "Element nashr qilinishidan oldin koʻrib chiquvchining tasdigʻi talab qilinadi.",
+    "approvalOff": "Element nashr qilinishidan oldin koʻrib chiquvchining tasdigʻi talab qilinmaydi.",
+    "changeSetting": "Bu sozlamani oʻzgartirish",
+    "queue": "Koʻrib chiqilishi kutilmoqda",
+    "queueEmpty": "Koʻrib chiqishni kutayotgan narsa yoʻq",
+    "approvedQueue": "Tasdiqlangan va nashr qilinishini kutmoqda",
+    "approvedEmpty": "Tasdiqlanib nashr qilinishini kutayotgan narsa yoʻq"
+  },
+  "analytics": {
+    "subtitle": "Siz tanlagan davr uchun platformada saqlangan maʼlumotlardan hisoblangan raqamlar.",
+    "period": {
+      "label": "Davr",
+      "week": "Soʻnggi 7 kun",
+      "month": "Soʻnggi 30 kun",
+      "quarter": "Soʻnggi 90 kun",
+      "year": "Soʻnggi 365 kun",
+      "custom": "Kunlarni tanlash",
+      "from": "Kimdan",
+      "to": "Gacha",
+      "apply": "Koʻrsatish",
+      "reversed": "Davr boshlanishidan oldin tugayapti.",
+      "tooLong": "Bir davr koʻpi bilan 366 kunni qamraydi.",
+      "shown": "{{from}} – {{to}}"
+    },
+    "members": {
+      "title": "Aʼzolar",
+      "active": "Davrda faol boʻlganlar",
+      "new": "Davrda qoʻshilganlar"
+    },
+    "views": {
+      "title": "Davrdagi koʻrishlar",
+      "allTime": "Hozirgacha hisoblangan barcha koʻrishlar"
+    },
+    "watch": {
+      "title": "Davrdagi tomosha vaqti",
+      "hint": "Platformaning oʻz video pleyeri tomonidan hisoblanadi. Audio, boshqa saytlardan joylashtirilgan videolar, podkastlar va jonli efirlar kirmaydi."
+    },
+    "library": {
+      "title": "Nashr qilingan videolar",
+      "documentaries": "Hujjatli filmlar",
+      "series": "Seriallar",
+      "channels": "Kanallar",
+      "podcasts": "Podkastlar"
+    },
+    "live": {
+      "title": "Hozir jonli tomosha qilayotganlar",
+      "onAir": "Efirdagi koʻrsatuvlar"
+    },
+    "charts": {
+      "views": "Kunlik koʻrishlar",
+      "registrations": "Kunlik yangi aʼzolar",
+      "summary": "Jami {{total}}. Eng yuqori kun: {{day}} kuni {{peak}}.",
+      "none": "Bu davrda hech narsa hisoblanmadi.",
+      "table": "Raqamlarni jadval koʻrinishida koʻrsatish",
+      "day": "Kun",
+      "count": "Soni"
+    },
+    "top": {
+      "content": "Davrda eng koʻp koʻrilganlar",
+      "contentEmpty": "Bu davrda hech narsa koʻrilmadi.",
+      "channels": "Eng koʻp kuzatilgan kanallar",
+      "channelsEmpty": "Hali hech bir kanalning kuzatuvchisi yoki koʻrishi yoʻq."
+    },
+    "columns": {
+      "views": "Koʻrishlar",
+      "watchTime": "Tomosha vaqti",
+      "followers": "Kuzatuvchilar",
+      "items": "Chop etilgan materiallar",
+      "members": "Aʼzolar",
+      "country": "Mamlakat",
+      "language": "Til"
+    },
+    "countries": {
+      "title": "Eng faol mamlakatlar",
+      "hint": "Element qaysi mamlakat haqida ekani va aʼzolar profilida tanlagan mamlakat boʻyicha.",
+      "empty": "Hali hech bir element yoki aʼzo mamlakatga bogʻlanmagan."
+    },
+    "languages": {
+      "title": "Tillar",
+      "hint": "Elementlar tili va aʼzolar tanlagan til boʻyicha.",
+      "empty": "Hali hech narsa nashr qilinmagan."
+    },
+    "media": {
+      "title": "Yuklashlar va qayta ishlash",
+      "ready": "Tayyor videolar",
+      "processing": "Qayta ishlanmoqda",
+      "failed": "Qayta ishlash muvaffaqiyatsiz",
+      "openUploads": "Davom etayotgan yuklashlar",
+      "waitingJobs": "Kutayotgan vazifalar",
+      "failedJobs": "Muvaffaqiyatsiz vazifalar",
+      "empty": "Hali hech qanday video yuklanmagan."
+    },
+    "applications": {
+      "title": "Vakillik arizalari",
+      "new": "Davrda qabul qilinganlar",
+      "empty": "Hali hech qanday ariza qabul qilinmagan."
+    }
+  },
+  "errorCodes": {
+    "episode_in_other_series": "Bu element allaqachon boshqa serialga tegishli. Avval uni oʻsha yerdan olib tashlang.",
+    "first_part_required": "Faylning birinchi qismi boshqalaridan oldin yetib kelishi kerak. Yuklashni qaytadan boshlang.",
+    "live_camera_status": "Kamera efiri studiyadan boshlanadi va toʻxtatiladi.",
+    "live_external_source": "Efir tashqi oqimni koʻrsatmoqda. Avval uning manbasini kameraga oʻtkazing.",
+    "live_no_recording": "Efirning tugallangan yozuvi yoʻq.",
+    "live_not_on_air": "Efir hozir efirda emas.",
+    "live_restart_required": "Server bu seansni endi saqlamayapti. Oqimni qaytadan boshlang.",
+    "live_session_replaced": "Efir boshqa oyna yoki qurilmadan davom etmoqda.",
+    "live_source_on_air": "Efir ketmoqda. Manbasini oʻzgartirish uchun manba almashtirgichidan foydalaning.",
+    "media_not_replaceable": "Audio va video fayllarni almashtirib boʻlmaydi. Yangi faylni yuklang va uning oʻrniga shuni tanlang.",
+    "media_not_video": "Faqat videoni oqim uchun tayyorlash mumkin.",
+    "processing_disabled": "Videoni oʻgirish bu serverda oʻchirilgan.",
+    "processing_running": "Video allaqachon tayyorlanmoqda.",
+    "season_not_empty": "Mavsumda hali epizodlar bor. Avval ularni koʻchiring yoki olib tashlang.",
+    "too_many_tracks": "Video sigʻdira oladigan subtitr fayllari soniga yetdi.",
+    "too_many_uploads": "Juda koʻp yuklash ochiq. Avval bittasini tugating yoki bekor qiling.",
+    "track_exists": "Videoda bu tilda bunday turdagi matn allaqachon bor. Avval uni olib tashlang.",
+    "upload_busy": "Fayl yigʻilmoqda. Birozdan keyin qayta urinib koʻring.",
+    "upload_closed": "Yuklash endi ochiq emas. Uni qaytadan boshlang.",
+    "upload_not_assembled": "Faylni yigʻib boʻlmadi. Yuklashni qaytadan tugatishga urinib koʻring."
   }
 }

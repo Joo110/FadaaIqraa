@@ -1,0 +1,121 @@
+{
+  "library": {
+    "title": "Moja biblioteka",
+    "subtitle": "Sve što ste sačuvali, što pratite i što ste počeli gledati, na jednom mjestu.",
+    "shelvesLabel": "Šta sadrži moja biblioteka",
+    "shelves": {
+      "inProgress": "U toku",
+      "watchLater": "Gledaj kasnije",
+      "favorites": "Omiljeno",
+      "playlists": "Liste",
+      "history": "Pogledano",
+      "following": "Kanali koje pratite",
+      "people": "Učenjaci koje pratite"
+    },
+    "empty": "Vaša biblioteka je prazna",
+    "emptyHint": "Sačuvajte stavku, zapratite kanal ili počnite gledati, i pojavit će se ovdje.",
+    "continueWatching": "Nastavite gledati",
+    "recommended": "Preporučeno za vas",
+    "recommendedHint": "Odabrano na osnovu onoga što pratite, gledate i što ste izabrali kao teme."
+  },
+  "playlists": {
+    "title": "Moje liste",
+    "subtitle": "Privatne liste koje sami uređujete. Samo ih vi možete vidjeti.",
+    "empty": "Još nema lista",
+    "emptyHint": "Napravite listu, a zatim u nju dodajte videozapise i predavanja s njihovih stranica.",
+    "name": "Naziv liste",
+    "nameHint": "Naziv koji već ne koristite za drugu listu.",
+    "rename": "Preimenuj",
+    "delete": "Izbrišite listu",
+    "deleteBody": "Izbrisati listu „{{name}}“? Same stavke se ne brišu.",
+    "noItems": "Ova lista je prazna",
+    "noItemsHint": "Otvorite videozapis ili predavanje i pritisnite „Sačuvaj u listu“.",
+    "position": "Br. {{formatted}}",
+    "moveUp": "Pomjeri gore",
+    "moveDown": "Pomjeri dolje",
+    "removeItem": "Ukloni iz liste"
+  },
+  "recommendations": {
+    "title": "Preporučeno za vas",
+    "subtitle": "Uz svaku stavku piše zašto se predlaže. Pravila su jednostavna i vi njima upravljate.",
+    "manage": "Postavke preporuka",
+    "empty": "Još nema ničega za preporučiti",
+    "emptyHint": "Zapratite kanale ili učenjake, ili odaberite teme u svojim postavkama."
+  },
+  "preferences": {
+    "title": "Postavke",
+    "subtitle": "Odaberite šta vam se preporučuje i koja obavještenja primate.",
+    "recommendations": "Preporuke",
+    "recommendationsHint": "Preporuke slijede utvrđena pravila: šta pratite, teme koje odaberete, vaše jezike, vašu zemlju i, ako to dozvolite, ono što ste gledali.",
+    "languages": "Jezici sadržaja",
+    "languagesHint": "Preporučujte sadržaj na ovim jezicima. Ne odaberite nijedan za sve jezike. Najviše {{formatted}}.",
+    "topics": "Teme",
+    "topicsHint": "Teme kojih želite vidjeti više. Najviše {{formatted}}.",
+    "country": "Država",
+    "countryHint": "Predlaže vam se sadržaj iz vaše zemlje. Ovaj izbor se odmah čuva.",
+    "noCountry": "Bez države",
+    "useHistory": "Koristi ono što sam gledao/la",
+    "useHistoryHint": "Predlažite stavke slične onima koje ste gledali. Isključite da historija gledanja ne ulazi u preporuke.",
+    "saveRecommendations": "Sačuvajte postavke preporuka",
+    "seeRecommendations": "Pogledajte moje preporuke",
+    "notifications": "Obavijesti",
+    "notificationsHint": "Obavještenja dobijate samo o onome što ovdje uključite.",
+    "kinds": "Obavijesti me o",
+    "notify": {
+      "series": {
+        "label": "Nove epizode",
+        "hint": "Serija koje ste sačuvali."
+      },
+      "channels": {
+        "label": "Novi sadržaj s kanala",
+        "hint": "S kanala koje pratite."
+      },
+      "people": {
+        "label": "Novi sadržaj od učenjaka",
+        "hint": "Od učenjaka i voditelja koje pratite."
+      },
+      "reminders": {
+        "label": "Podsjetnici za prijenose",
+        "hint": "Kada počne prijenos za koji ste tražili podsjetnik."
+      },
+      "allLive": {
+        "label": "Svaki prijenos uživo",
+        "hint": "Kada se bilo koji prijenos zakaže ili počne."
+      },
+      "documentaries": {
+        "label": "Novi dokumentarni filmovi",
+        "hint": "Kad god se objavi dokumentarni film."
+      },
+      "announcements": {
+        "label": "Objave platforme",
+        "hint": "Važne vijesti od Fadaa Iqraa."
+      },
+      "applications": {
+        "label": "Prijava za predstavnika",
+        "hint": "Kada stigne odgovor na vašu prijavu za predstavnika Fadaa Iqraa."
+      }
+    },
+    "delivery": "Kako mi stižu",
+    "email": {
+      "label": "I e-poštom",
+      "hint": "Kratka poruka e-pošte za svako obavještenje, na adresu vašeg računa.",
+      "unavailable": "Obavještenja e-poštom još nisu dostupna na ovoj platformi."
+    },
+    "inAppNote": "Obavještenja se uvijek pojavljuju ispod zvona na vrhu stranice.",
+    "saveNotifications": "Sačuvajte postavke obavještenja"
+  },
+  "notifications": {
+    "title": "Obavijesti",
+    "subtitle": "Novosti o onome što pratite, što ste sačuvali i za šta ste tražili podsjetnik.",
+    "tabs": {
+      "all": "Sve",
+      "unread": "Nepročitano"
+    },
+    "markRead": "Označi kao pročitano",
+    "deleteRead": "Izbrišite pročitana obavještenja",
+    "deleteReadBody": "Izbrisati sva obavještenja koja ste pročitali? Nepročitana ostaju.",
+    "settings": "Postavke obavještenja",
+    "noUnread": "Sve ste pročitali",
+    "emptyHint": "Zapratite kanal ili učenjaka, sačuvajte seriju ili postavite podsjetnik za prijenos da biste ovdje dobijali obavještenja."
+  }
+}

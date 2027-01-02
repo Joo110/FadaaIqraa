@@ -14,7 +14,21 @@
     "children": "Djeca",
     "events": "Događaji",
     "search": "Pretraga",
-    "podcasts": "Podcast"
+    "podcasts": "Podcast",
+    "discover": "Otkrijte",
+    "documentaries": "Dokumentarni filmovi",
+    "knowledge": "Islamsko znanje",
+    "channels": "Kanali",
+    "myLibrary": "Moja biblioteka",
+    "more": "Više",
+    "series": "Serije",
+    "countries": "Države",
+    "scholars": "Učenjaci i voditelji",
+    "representatives": "Predstavnici",
+    "world": "Širom svijeta",
+    "hajj": "Hadž i umra",
+    "family": "Djeca i porodica",
+    "ramadan": "Ramazan"
   },
   "account": {
     "login": "Prijava",
@@ -25,7 +39,15 @@
     "logout": "Odjava",
     "viewSite": "Pogledaj web-stranicu",
     "favorites": "Moji omiljeni",
-    "following": "Pratite"
+    "following": "Pratite",
+    "watchLater": "Gledaj kasnije",
+    "history": "Historija gledanja",
+    "representative": "Radni prostor predstavnika",
+    "people": "Učenjaci koje pratim",
+    "library": "Pregled biblioteke",
+    "playlists": "Moje liste",
+    "notifications": "Obavijesti",
+    "preferences": "Postavke"
   },
   "footer": {
     "about": "Jedna platforma koja objedinjuje prijenos uživo, gledanje na zahtjev, audio kanale, akademije i digitalne biblioteke.",
@@ -34,5 +56,93 @@
     "contact": "Kontaktirajte nas",
     "follow": "Pratite nas",
     "rights": "Sva prava zadržana"
+  },
+  "menu": {
+    "discover": {
+      "title": "Sav sadržaj",
+      "hint": "Pregledajte sve po vrsti, kategoriji i jeziku"
+    },
+    "watch": {
+      "hint": "Videi i vizuelni programi"
+    },
+    "listen": {
+      "hint": "Audio predavanja i učenja Kur’ana"
+    },
+    "events": {
+      "hint": "Konferencije, kursevi i posebne prilike"
+    },
+    "children": {
+      "hint": "Siguran sadržaj za mlade gledaoce"
+    },
+    "sunnah": {
+      "hint": "Kanal Poslanikovog sunneta"
+    },
+    "academies": {
+      "hint": "Specijalizirane akademije i njihovi programi"
+    },
+    "learn": {
+      "hint": "Kursevi s lekcijama koje se prate korak po korak"
+    },
+    "library": {
+      "hint": "Članci i knjige za čitanje"
+    },
+    "questions": {
+      "hint": "Postavite pitanje i čitajte pitanja na koja je odgovoreno"
+    },
+    "favorites": {
+      "hint": "Sve što ste sačuvali"
+    },
+    "watchLater": {
+      "hint": "Ono što ste ostavili za kasnije"
+    },
+    "following": {
+      "hint": "Kanali koje pratite i šta je novo na njima"
+    },
+    "myCourses": {
+      "hint": "Kursevi na koje ste se upisali"
+    },
+    "myQuestions": {
+      "hint": "Pitanja koja ste postavili"
+    },
+    "series": {
+      "hint": "Serije i emisije, epizodu po epizodu"
+    },
+    "history": {
+      "hint": "Šta ste gledali i gdje ste stali"
+    },
+    "countries": {
+      "hint": "Stranica za svaku zemlju: njen sadržaj, učenjaci i kanali"
+    },
+    "scholars": {
+      "hint": "Učenjaci, učači, predavači i voditelji"
+    },
+    "representatives": {
+      "hint": "Ljudi koji predstavljaju Fadaa Iqraa u svojim zemljama"
+    },
+    "people": {
+      "hint": "Učenjaci i voditelji koje pratite"
+    },
+    "libraryHome": {
+      "hint": "Sve što čuvate, na jednom mjestu"
+    },
+    "playlists": {
+      "hint": "Privatne liste koje sami uređujete"
+    },
+    "hajj": {
+      "hint": "Upute i izvještaji za hadžije"
+    },
+    "family": {
+      "hint": "Odabrano za djecu i porodicu"
+    },
+    "ramadan": {
+      "hint": "Emisije mubarek mjeseca"
+    },
+    "knowledgeHub": {
+      "title": "Predavanja i lekcije",
+      "hint": "Islamsko znanje po temama i po učenjacima"
+    }
+  },
+  "bottomBar": {
+    "label": "Brza navigacija"
   }
 }

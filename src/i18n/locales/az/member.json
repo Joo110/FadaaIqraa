@@ -1,0 +1,121 @@
+{
+  "library": {
+    "title": "Kitabxanam",
+    "subtitle": "Saxladığınız, izlədiyiniz və yarımçıq qoyduğunuz hər şey bir yerdə.",
+    "shelvesLabel": "Kitabxanamda nə var",
+    "shelves": {
+      "inProgress": "Davam edənlər",
+      "watchLater": "Sonra izlə",
+      "favorites": "Seçilmişlər",
+      "playlists": "Pleylistlər",
+      "history": "İzlənilib",
+      "following": "İzlənilən kanallar",
+      "people": "İzlənilən alimlər"
+    },
+    "empty": "Kitabxananız boşdur",
+    "emptyHint": "Bir elementi saxlayın, kanalı izləyin və ya baxmağa başlayın, o, burada görünəcək.",
+    "continueWatching": "Baxmağa davam et",
+    "recommended": "Sizin üçün tövsiyə olunanlar",
+    "recommendedHint": "İzlədiklərinizə, baxdıqlarınıza və mövzu kimi seçdiklərinizə görə seçilib."
+  },
+  "playlists": {
+    "title": "Pleylistlərim",
+    "subtitle": "Özünüz tərtib etdiyiniz şəxsi siyahılar. Onları yalnız siz görə bilərsiniz.",
+    "empty": "Hələ pleylist yoxdur",
+    "emptyHint": "Pleylist yaradın, sonra videoları və mühazirələri öz səhifələrindən ona əlavə edin.",
+    "name": "Pleylistin adı",
+    "nameHint": "Başqa pleylist üçün istifadə etmədiyiniz ad.",
+    "rename": "Adını dəyiş",
+    "delete": "Pleylisti sil",
+    "deleteBody": "“{{name}}” pleylisti silinsin? Elementlərin özü silinmir.",
+    "noItems": "Bu pleylist boşdur",
+    "noItemsHint": "Video və ya mühazirə açın və “Pleylistdə saxla” düyməsini basın.",
+    "position": "№ {{formatted}}",
+    "moveUp": "Yuxarı apar",
+    "moveDown": "Aşağı apar",
+    "removeItem": "Pleylistdən çıxar"
+  },
+  "recommendations": {
+    "title": "Sizin üçün tövsiyə olunanlar",
+    "subtitle": "Hər elementdə onun niyə təklif edildiyi yazılır. Qaydalar sadədir və onlara siz nəzarət edirsiniz.",
+    "manage": "Tövsiyə tərcihləri",
+    "empty": "Hələ tövsiyə ediləcək heç nə yoxdur",
+    "emptyHint": "Kanalları və ya alimləri izləyin, yaxud tərcihlərinizdə mövzular seçin."
+  },
+  "preferences": {
+    "title": "Tərcihlər",
+    "subtitle": "Sizə nəyin tövsiyə olunacağını və hansı bildirişləri alacağınızı seçin.",
+    "recommendations": "Tövsiyələr",
+    "recommendationsHint": "Tövsiyələr sabit qaydalara əsaslanır: izlədikləriniz, seçdiyiniz mövzular, dilləriniz, ölkəniz və icazə versəniz, baxdıqlarınız.",
+    "languages": "Məzmun dilləri",
+    "languagesHint": "Bu dillərdə məzmun tövsiyə et. Bütün dillər üçün heç birini seçməyin. Ən çoxu {{formatted}}.",
+    "topics": "Mövzular",
+    "topicsHint": "Daha çox görmək istədiyiniz mövzular. Ən çoxu {{formatted}}.",
+    "country": "Ölkə",
+    "countryHint": "Ölkənizdən olan məzmun sizə təklif edilir. Bu seçim dərhal yadda saxlanılır.",
+    "noCountry": "Ölkə yoxdur",
+    "useHistory": "Baxdıqlarımdan istifadə et",
+    "useHistoryHint": "Baxdıqlarınıza bənzər elementlər təklif edilsin. Baxış tarixçənizi tövsiyələrdən kənarda saxlamaq üçün söndürün.",
+    "saveRecommendations": "Tövsiyə tərcihlərini yadda saxla",
+    "seeRecommendations": "Tövsiyələrimə bax",
+    "notifications": "Bildirişlər",
+    "notificationsHint": "Sizə yalnız burada aktiv etdikləriniz barədə bildiriş gəlir.",
+    "kinds": "Mənə bunlar barədə bildir",
+    "notify": {
+      "series": {
+        "label": "Yeni bölümlər",
+        "hint": "Saxladığınız seriallardan."
+      },
+      "channels": {
+        "label": "Kanallardan yeni məzmun",
+        "hint": "İzlədiyiniz kanallardan."
+      },
+      "people": {
+        "label": "Alimlərdən yeni məzmun",
+        "hint": "İzlədiyiniz alimlərdən və aparıcılardan."
+      },
+      "reminders": {
+        "label": "Yayım xatırlatmaları",
+        "hint": "Xatırladılmasını istədiyiniz yayım başlayanda."
+      },
+      "allLive": {
+        "label": "Bütün canlı yayımlar",
+        "hint": "Hər hansı yayım planlaşdırılanda və ya başlayanda."
+      },
+      "documentaries": {
+        "label": "Yeni sənədli filmlər",
+        "hint": "Sənədli film dərc ediləndə."
+      },
+      "announcements": {
+        "label": "Platforma elanları",
+        "hint": "Fadaa Iqraa-dan vacib xəbərlər."
+      },
+      "applications": {
+        "label": "Nümayəndəlik müraciəti",
+        "hint": "Fadaa Iqraa-nı təmsil etmək üçün müraciətinizə cavab veriləndə."
+      }
+    },
+    "delivery": "Mənə necə çatsın",
+    "email": {
+      "label": "Həmçinin e-poçtla",
+      "hint": "Hər bildiriş üçün hesabınızın ünvanına qısa e-poçt məktubu.",
+      "unavailable": "E-poçt bildirişləri bu platformada hələ mövcud deyil."
+    },
+    "inAppNote": "Bildirişlər həmişə saytın yuxarısındakı zəngin altında görünür.",
+    "saveNotifications": "Bildiriş tərcihlərini yadda saxla"
+  },
+  "notifications": {
+    "title": "Bildirişlər",
+    "subtitle": "İzlədikləriniz, saxladıqlarınız və xatırladılmasını istədikləriniz barədə xəbərlər.",
+    "tabs": {
+      "all": "Hamısı",
+      "unread": "Oxunmamış"
+    },
+    "markRead": "Oxunmuş kimi işarələ",
+    "deleteRead": "Oxunmuş bildirişləri sil",
+    "deleteReadBody": "Oxuduğunuz bütün bildirişlər silinsin? Oxunmamışlar saxlanılır.",
+    "settings": "Bildiriş tərcihləri",
+    "noUnread": "Hamısını oxumusunuz",
+    "emptyHint": "Burada bildiriş almaq üçün kanalı və ya alimi izləyin, serialı saxlayın, yaxud yayım üçün xatırlatma qurun."
+  }
+}

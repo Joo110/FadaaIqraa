@@ -1,0 +1,121 @@
+{
+  "library": {
+    "title": "Ma bibliothèque",
+    "subtitle": "Tout ce que vous avez enregistré, suivez et avez commencé, au même endroit.",
+    "shelvesLabel": "Ce que contient ma bibliothèque",
+    "shelves": {
+      "inProgress": "En cours",
+      "watchLater": "À regarder plus tard",
+      "favorites": "Favoris",
+      "playlists": "Listes de lecture",
+      "history": "Vu",
+      "following": "Chaînes suivies",
+      "people": "Savants suivis"
+    },
+    "empty": "Votre bibliothèque est vide",
+    "emptyHint": "Enregistrez un élément, suivez une chaîne ou commencez à regarder, et cela apparaîtra ici.",
+    "continueWatching": "Reprendre la lecture",
+    "recommended": "Recommandé pour vous",
+    "recommendedHint": "Choisi d'après ce que vous suivez, regardez et avez sélectionné comme thèmes."
+  },
+  "playlists": {
+    "title": "Mes listes de lecture",
+    "subtitle": "Des listes privées que vous organisez vous-même. Vous seul pouvez les voir.",
+    "empty": "Aucune liste de lecture pour le moment",
+    "emptyHint": "Créez une liste de lecture, puis ajoutez-y des vidéos et des conférences depuis leurs pages.",
+    "name": "Nom de la liste de lecture",
+    "nameHint": "Un nom que vous n'utilisez pas déjà pour une autre liste de lecture.",
+    "rename": "Renommer",
+    "delete": "Supprimer la liste de lecture",
+    "deleteBody": "Supprimer la liste de lecture « {{name}} » ? Les éléments eux-mêmes ne sont pas supprimés.",
+    "noItems": "Cette liste de lecture est vide",
+    "noItemsHint": "Ouvrez une vidéo ou une conférence et appuyez sur « Enregistrer dans une liste de lecture ».",
+    "position": "N° {{formatted}}",
+    "moveUp": "Monter",
+    "moveDown": "Descendre",
+    "removeItem": "Retirer de la liste de lecture"
+  },
+  "recommendations": {
+    "title": "Recommandé pour vous",
+    "subtitle": "Chaque élément indique pourquoi il est suggéré. Les règles sont simples et c'est vous qui les contrôlez.",
+    "manage": "Préférences de recommandation",
+    "empty": "Rien à recommander pour le moment",
+    "emptyHint": "Suivez des chaînes ou des savants, ou choisissez des thèmes dans vos préférences."
+  },
+  "preferences": {
+    "title": "Préférences",
+    "subtitle": "Choisissez ce qui vous est recommandé et les notifications que vous recevez.",
+    "recommendations": "Recommandations",
+    "recommendationsHint": "Les recommandations suivent des règles fixes : ce que vous suivez, les thèmes que vous choisissez, vos langues, votre pays et, si vous l'autorisez, ce que vous avez regardé.",
+    "languages": "Langues du contenu",
+    "languagesHint": "Recommander du contenu dans ces langues. N'en choisissez aucune pour toutes les langues. Jusqu'à {{formatted}}.",
+    "topics": "Thèmes",
+    "topicsHint": "Les thèmes que vous souhaitez voir davantage. Jusqu'à {{formatted}}.",
+    "country": "Pays",
+    "countryHint": "Le contenu de votre pays vous est suggéré. Ce choix est enregistré immédiatement.",
+    "noCountry": "Aucun pays",
+    "useHistory": "Utiliser ce que j'ai regardé",
+    "useHistoryHint": "Suggérer des éléments semblables à ceux que vous avez regardés. Désactivez cette option pour exclure votre historique de visionnage des recommandations.",
+    "saveRecommendations": "Enregistrer les préférences de recommandation",
+    "seeRecommendations": "Voir mes recommandations",
+    "notifications": "Notifications",
+    "notificationsHint": "Vous n'êtes averti que de ce que vous activez ici.",
+    "kinds": "M'avertir à propos de",
+    "notify": {
+      "series": {
+        "label": "Nouveaux épisodes",
+        "hint": "Des séries que vous avez enregistrées."
+      },
+      "channels": {
+        "label": "Nouveaux contenus des chaînes",
+        "hint": "Des chaînes que vous suivez."
+      },
+      "people": {
+        "label": "Nouveaux contenus des savants",
+        "hint": "Des savants et présentateurs que vous suivez."
+      },
+      "reminders": {
+        "label": "Rappels de diffusion",
+        "hint": "Quand une diffusion pour laquelle vous avez demandé un rappel commence."
+      },
+      "allLive": {
+        "label": "Toutes les diffusions en direct",
+        "hint": "Quand une diffusion est programmée ou commence."
+      },
+      "documentaries": {
+        "label": "Nouveaux documentaires",
+        "hint": "Chaque fois qu'un documentaire est publié."
+      },
+      "announcements": {
+        "label": "Annonces de la plateforme",
+        "hint": "Les nouvelles importantes de Fadaa Iqraa."
+      },
+      "applications": {
+        "label": "Candidature de représentant",
+        "hint": "Quand votre candidature pour représenter Fadaa Iqraa reçoit une réponse."
+      }
+    },
+    "delivery": "Comment elles me parviennent",
+    "email": {
+      "label": "Aussi par e-mail",
+      "hint": "Un court e-mail pour chaque notification, à l'adresse de votre compte.",
+      "unavailable": "Les notifications par e-mail ne sont pas encore disponibles sur cette plateforme."
+    },
+    "inAppNote": "Les notifications apparaissent toujours sous la cloche en haut du site.",
+    "saveNotifications": "Enregistrer les préférences de notification"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "subtitle": "Des nouvelles de ce que vous suivez, avez enregistré et pour quoi vous avez demandé un rappel.",
+    "tabs": {
+      "all": "Tout",
+      "unread": "Non lues"
+    },
+    "markRead": "Marquer comme lu",
+    "deleteRead": "Supprimer les notifications lues",
+    "deleteReadBody": "Supprimer toutes les notifications que vous avez lues ? Les non lues sont conservées.",
+    "settings": "Préférences de notification",
+    "noUnread": "Vous avez tout lu",
+    "emptyHint": "Suivez une chaîne ou un savant, enregistrez une série ou définissez un rappel pour une diffusion afin d'être averti ici."
+  }
+}

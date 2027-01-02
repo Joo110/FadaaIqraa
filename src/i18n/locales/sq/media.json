@@ -34,7 +34,8 @@
     "endedBody": "Nuk ka regjistrim të tij.",
     "recordingTitle": "Regjistrimi i transmetimit",
     "openEpisode": "Hap episodin e podkastit",
-    "noBroadcasts": "Për momentin nuk ka transmetime të planifikuara"
+    "noBroadcasts": "Për momentin nuk ka transmetime të planifikuara",
+    "backToLive": "Kthehu te transmetimi i drejtpërdrejtë"
   },
   "events": {
     "title": "Ngjarje",
@@ -51,7 +52,49 @@
     "unavailableTitle": "Media s’është e disponueshme",
     "unavailableBody": "Për këtë përmbajtje s’është shtuar ende burim luajtjeje.",
     "errorBody": "Ky burim s’u luajt dot në shfletues.",
-    "openSource": "Hape burimin"
+    "openSource": "Hape burimin",
+    "videoTitle": "Luajtësi i videos: {{title}}",
+    "loading": "Videoja po ngarkohet…",
+    "replay": "Shiko sërish",
+    "back": "Prapa {{seconds}} sekonda",
+    "forward": "Përpara {{seconds}} sekonda",
+    "volume": "Volumi",
+    "timeOf": "{{current}} nga {{total}}",
+    "captions": "Titra",
+    "captionsOff": "Fikur",
+    "settings": "Cilësime",
+    "speedNormal": "Normale",
+    "quality": "Cilësia",
+    "qualityAuto": "Automatike",
+    "qualityAutoNow": "Automatike ({{quality}})",
+    "audio": "Gjuha e audios",
+    "autoplayNext": "Luaj vetë episodin tjetër",
+    "pictureInPicture": "Figurë në figurë",
+    "theatre": "Pamje e gjerë",
+    "fullscreen": "Ekran i plotë",
+    "exitFullscreen": "Dil nga ekrani i plotë",
+    "previousEpisode": "Episodi i mëparshëm",
+    "nextEpisode": "Episodi tjetër",
+    "resumed": "Vazhduar nga",
+    "startOver": "Fillo nga fillimi",
+    "upNext": "Në vazhdim",
+    "nextIn": "Fillon pas {{seconds}}",
+    "playNext": "Luaj tani",
+    "stoppedTitle": "Videoja u ndal",
+    "stoppedBody": "Lidhja u ndërpre ose videoja nuk mund të luhej. Provoni sërish për të vazhduar nga aty ku u ndal.",
+    "shortcuts": {
+      "title": "Shkurtore të tastierës",
+      "playPause": "Luaj ose ndalo",
+      "seek": "Prapa ose përpara {{seconds}} sekonda",
+      "volume": "Më lart ose më ulët",
+      "mute": "Zëri i ndezur ose i fikur",
+      "fullscreen": "Ekran i plotë",
+      "theatre": "Pamje e gjerë",
+      "captions": "Titrat të ndezura ose të fikura",
+      "jump": "Kalo te një e dhjeta e videos",
+      "speed": "Më ngadalë ose më shpejt",
+      "episodes": "Episodi tjetër ose i mëparshëm"
+    }
   },
   "content": {
     "searchLabel": "Kërkoni në përmbajtje",
@@ -72,7 +115,16 @@
     "openFile": "Hape skedarin",
     "fileUnavailable": "Për këtë element s’është shtuar ende skedar.",
     "latestByType": "Përmbajtja më e re",
-    "featured": "Përmbajtje e veçuar"
+    "featured": "Përmbajtje e veçuar",
+    "activeFilters": "Filtra të vendosur nga lidhja që ndoqët",
+    "onlyStation": "Kanali: {{name}}",
+    "people": "Me pjesëmarrjen e",
+    "submittedBy": "Përgatitur nga",
+    "warning": "Vërejtje",
+    "sourcesTitle": "Burimi dhe referencat",
+    "references": "Referenca",
+    "source": "Burimi",
+    "surah": "Surja {{name}}"
   },
   "podcasts": {
     "title": "Podkast",
@@ -177,5 +229,43 @@
       "replyMissing": "Komenti të cilit i përgjigjeni nuk ekziston më."
     },
     "notStarted": "Komentet hapen kur fillon transmetimi."
+  },
+  "discover": {
+    "title": "Zbulo",
+    "subtitle": "I gjithë katalogu në një vend: zgjidhni një lloj, një kategori ose një gjuhë."
+  },
+  "series": {
+    "title": "Seriale dhe programe",
+    "subtitle": "Seriale, dokumentarë dhe programe për t'u ndjekur episod pas episodi.",
+    "searchLabel": "Kërko te serialet",
+    "kindLabel": "Lloji",
+    "allKinds": "Të gjitha llojet",
+    "types": {
+      "Series": "Seriale",
+      "Documentary": "Serial dokumentar",
+      "Program": "Program"
+    },
+    "empty": "Ende nuk ka seriale të publikuara",
+    "emptyHint": "Serialet shfaqen këtu sapo publikohen nga paneli i kontrollit.",
+    "seasonsCount": "Sezone: {{formatted}}",
+    "episodesCount": "Episode: {{formatted}}",
+    "episodes": "Episode",
+    "season": "Sezoni",
+    "seasonNumber": "Sezoni {{number}}",
+    "seasonEpisodes": "Episodet e sezonit {{number}}",
+    "episodeLabel": "Sezoni {{season}}, episodi {{episode}}",
+    "watchFirst": "Shiko episodin e parë",
+    "continueEpisode": "Vazhdo: sezoni {{season}}, episodi {{episode}}",
+    "nextEpisode": "Tjetri: sezoni {{season}}, episodi {{episode}}",
+    "previousEpisode": "Episodi i mëparshëm",
+    "nextEpisodeShort": "Episodi tjetër",
+    "nowPlaying": "Po luhet tani",
+    "watched": "Parë",
+    "noEpisodes": "Ende nuk ka episode të publikuara në këtë sezon",
+    "noEpisodesHint": "Episodet shfaqen këtu ndërsa publikohen.",
+    "about": "Rreth serialit",
+    "similar": "Seriale të ngjashme",
+    "trailer": "Trailer",
+    "trailerOf": "Traileri: {{title}}"
   }
 }

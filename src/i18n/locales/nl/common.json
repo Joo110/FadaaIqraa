@@ -24,7 +24,8 @@
     "show": "Tonen",
     "hide": "Verbergen",
     "open": "Openen",
-    "backHome": "Terug naar de startpagina"
+    "backHome": "Terug naar de startpagina",
+    "removeNamed": "{{name}} verwijderen"
   },
   "state": {
     "loading": "Laden…",
@@ -114,7 +115,24 @@
     "assistant_disabled": "De assistent is nu niet beschikbaar.",
     "assistant_sign_in_required": "Log in om de assistent te gebruiken.",
     "assistant_daily_limit": "U hebt het aantal vragen van vandaag bereikt. Kom morgen terug.",
-    "knowledge_duplicate": "Er bestaat al een bron met precies dezelfde tekst."
+    "knowledge_duplicate": "Er bestaat al een bron met precies dezelfde tekst.",
+    "watch_later_limit_reached": "Uw lijst ‘Later bekijken’ is vol. Verwijder eerst enkele items.",
+    "too_many_rows": "De startpagina bevat al zoveel onderdelen als mogelijk is. Verwijder er een voordat u er nog een toevoegt.",
+    "already_representative": "Dit account vertegenwoordigt Fadaa Iqraa al.",
+    "application_open": "Er wacht al een aanmelding op antwoord.",
+    "not_representative": "Dit is alleen beschikbaar voor de vertegenwoordigers van Fadaa Iqraa.",
+    "representative_suspended": "Het werk van deze vertegenwoordiger is opgeschort, dus er kan nu niets worden gewijzigd.",
+    "country_not_assigned": "Dit land hoort niet bij de landen die aan de vertegenwoordiger zijn toegewezen.",
+    "submission_locked": "Alleen een concept kan worden gewijzigd. Neem de inzending eerst terug uit beoordeling.",
+    "submission_not_in_review": "Alleen een inzending die op beoordeling wacht, kan worden teruggenomen.",
+    "country_in_use": "Het land kan niet worden verwijderd omdat inhoud, kanalen, profielen of vertegenwoordigers het gebruiken. Verberg het in plaats daarvan.",
+    "representative_role_missing": "De rol van vertegenwoordiger ontbreekt op de server. Neem contact op met de technische beheerder.",
+    "playlist_limit_reached": "U hebt het maximale aantal afspeellijsten bereikt. Verwijder er eerst een.",
+    "playlist_full": "Deze afspeellijst is vol. Verwijder eerst enkele items.",
+    "playlist_name_taken": "U hebt al een afspeellijst met deze naam.",
+    "broadcast_not_upcoming": "Een herinnering kan alleen worden ingesteld voor een uitzending die nog niet is begonnen.",
+    "reminder_limit_reached": "U hebt het maximale aantal herinneringen bereikt.",
+    "approval_required": "Dit item moet door een beoordelaar worden goedgekeurd voordat het wordt gepubliceerd."
   },
   "validation": {
     "required": "Dit veld is verplicht",
@@ -143,7 +161,10 @@
     "serverDuplicate": "Hetzelfde item komt meer dan één keer voor.",
     "link": "Voer een pad in dat begint met / of een volledige link die begint met http of https",
     "streamUrl": "Gebruik een HLS-link (.m3u8), een YouTube- of Vimeo-link, of een directe link naar een mediabestand.",
-    "mediaRequired": "Voeg vóór het publiceren een opname of een link ernaar toe."
+    "mediaRequired": "Voeg vóór het publiceren een opname of een link ernaar toe.",
+    "countryCode": "Voer de tweeletterige code van het land in, bijvoorbeeld EG",
+    "serverTaken": "Deze waarde is al in gebruik. Kies een andere.",
+    "serverFixed": "Deze waarde kan na het opslaan niet meer worden gewijzigd."
   },
   "fields": {
     "name": "Naam",
@@ -200,7 +221,11 @@
     "logo": "Logo",
     "coverImage": "Omslagafbeelding",
     "thumbnail": "Miniatuur",
-    "avatar": "Profielfoto"
+    "avatar": "Profielfoto",
+    "duration": "Duur",
+    "noCountry": "Geen land",
+    "city": "Stad",
+    "verified": "Geverifieerd"
   },
   "enums": {
     "contentType": {
@@ -217,7 +242,8 @@
       "Draft": "Concept",
       "InReview": "In beoordeling",
       "Published": "Gepubliceerd",
-      "Archived": "Gearchiveerd"
+      "Archived": "Gearchiveerd",
+      "Approved": "Goedgekeurd"
     },
     "rightsType": {
       "OriginalProduction": "Eigen productie",
@@ -259,6 +285,22 @@
       "Draft": "Concept",
       "Published": "Gepubliceerd",
       "Archived": "Gearchiveerd"
+    },
+    "personType": {
+      "Scholar": "Geleerde",
+      "Reciter": "Recitator",
+      "Teacher": "Docent",
+      "Presenter": "Presentator",
+      "Guest": "Gast"
+    },
+    "continent": {
+      "Africa": "Afrika",
+      "Asia": "Azië",
+      "Europe": "Europa",
+      "NorthAmerica": "Noord-Amerika",
+      "SouthAmerica": "Zuid-Amerika",
+      "Oceania": "Oceanië",
+      "Antarctica": "Antarctica"
     }
   },
   "pagination": {
@@ -318,7 +360,76 @@
     "questions": "Vragen en antwoorden",
     "emptyTitle": "Geen overeenkomende resultaten",
     "emptyBody": "Probeer andere woorden of een kortere zoekterm.",
-    "startTitle": "Zoeken op het platform"
+    "startTitle": "Zoeken op het platform",
+    "suggestions": "Zoeksuggesties",
+    "recent": "Recente zoekopdrachten",
+    "trending": "Populaire zoekopdrachten",
+    "searchFor": "Zoeken naar “{{query}}”",
+    "clearRecent": "Recente zoekopdrachten wissen",
+    "forget": "“{{query}}” uit recente zoekopdrachten verwijderen",
+    "kinds": {
+      "Content": "Item",
+      "Series": "Series",
+      "Podcast": "Podcast",
+      "Station": "Kanaal",
+      "Person": "Geleerde of presentator",
+      "Country": "Land",
+      "Course": "Cursus",
+      "Category": "Onderwerp",
+      "Broadcast": "Live-uitzending"
+    },
+    "broadcasts": "Live-uitzendingen",
+    "allBroadcasts": "Alle uitzendingen",
+    "series": "Series",
+    "categories": "Onderwerpen",
+    "more": "Meer tonen",
+    "corrected": "Resultaten voor “{{query}}” worden getoond.",
+    "searchInstead": "In plaats daarvan zoeken naar “{{query}}”",
+    "filters": {
+      "scope": "Waarin zoeken",
+      "type": "Soort item",
+      "allTypes": "Alle soorten",
+      "duration": "Duur",
+      "anyDuration": "Elke duur",
+      "period": "Gepubliceerd",
+      "anyTime": "Elke periode",
+      "quality": "Videokwaliteit",
+      "anyQuality": "Elke kwaliteit",
+      "language": "Taal",
+      "anyLanguage": "Elke taal",
+      "country": "Land",
+      "anyCountry": "Elk land",
+      "sort": "Volgorde",
+      "clear": "Filters wissen",
+      "contentOnly": "De filters gelden voor video's, audio en artikelen; andere resultaten zijn verborgen zolang een filter actief is."
+    },
+    "scopes": {
+      "All": "Alles",
+      "Recorded": "Opgenomen",
+      "Live": "Live"
+    },
+    "durations": {
+      "Short": "Korter dan 5 minuten",
+      "Medium": "5 tot 20 minuten",
+      "Long": "20 tot 60 minuten",
+      "Feature": "Langer dan een uur"
+    },
+    "periods": {
+      "1": "Afgelopen 24 uur",
+      "7": "Deze week",
+      "30": "Deze maand",
+      "365": "Dit jaar"
+    },
+    "qualities": {
+      "Hd": "HD (720p) of beter",
+      "FullHd": "Full HD (1080p) of beter",
+      "UltraHd": "4K"
+    },
+    "sorts": {
+      "Relevance": "Meest relevant",
+      "Latest": "Nieuwste",
+      "Popular": "Meest bekeken"
+    }
   },
   "translations": {
     "title": "Vertalingen",
@@ -365,7 +476,8 @@
       "Content": "Video’s en lezingen",
       "Podcast": "Podcasts",
       "Episode": "Afleveringen",
-      "Station": "Kanalen"
+      "Station": "Kanalen",
+      "Series": "Series"
     },
     "followingTitle": "Volgend",
     "followingSubtitle": "De kanalen die u volgt en hun nieuwste inhoud.",
@@ -375,7 +487,30 @@
     "followedChannels": "Kanalen die u volgt",
     "latestFromFollowed": "Nieuwste van deze kanalen",
     "feedEmpty": "Deze kanalen hebben nog niets gepubliceerd",
-    "followers": "Volgers: {{formatted}}"
+    "followers": "Volgers: {{formatted}}",
+    "watchLater": "Later bekijken",
+    "removeFromLater": "Verwijderen uit ‘Later bekijken’",
+    "inWatchLater": "Bewaard voor later",
+    "savedForLater": "Toegevoegd aan ‘Later bekijken’",
+    "removedFromLater": "Verwijderd uit ‘Later bekijken’",
+    "watchLaterTitle": "Later bekijken",
+    "watchLaterSubtitle": "Wat u hebt bewaard om te bekijken wanneer u tijd hebt.",
+    "watchLaterEmpty": "Nog niets bewaard voor later",
+    "watchLaterEmptyHint": "Tik op de klok bij een video of lezing om die hier te bewaren.",
+    "watchedShare": "Bekeken: {{formatted}}%",
+    "historyTitle": "Kijkgeschiedenis",
+    "historySubtitle": "Wat u hebt bekeken, het meest recente eerst. Open een item om verder te gaan waar u was gebleven.",
+    "historyEmpty": "Nog niets bekeken",
+    "historyEmptyHint": "Video's die u start, verschijnen hier, zodat u ze later verder kunt bekijken.",
+    "historyRemove": "Verwijderen",
+    "historyRemoved": "Verwijderd uit uw kijkgeschiedenis",
+    "historyClear": "De geschiedenis wissen",
+    "historyClearBody": "Uw hele kijkgeschiedenis wissen? De plaatsen waar u was gebleven, worden ook vergeten.",
+    "historyCleared": "Uw kijkgeschiedenis is gewist",
+    "watchedFully": "Tot het einde bekeken op",
+    "watchedOn": "Bekeken op",
+    "followedPerson": "U volgt dit profiel nu",
+    "unfollowedPerson": "U volgt dit profiel niet meer"
   },
   "prayer": {
     "title": "Gebedstijden",
@@ -444,7 +579,8 @@
       "sound": {
         "blocked": "De browser heeft het geluid geblokkeerd. Druk opnieuw op de knop.",
         "failed": "Het geluid kon op dit apparaat niet worden afgespeeld."
-      }
+      },
+      "countryCities": "Steden in {{country}}"
     },
     "methods": {
       "MuslimWorldLeague": "Moslim Wereldliga",
@@ -516,5 +652,82 @@
     "deleteBody": "Wat is verwijderd, kan niet worden teruggehaald.",
     "deleted": "Het gesprek is verwijderd",
     "deletedAll": "Alle gesprekken zijn verwijderd"
+  },
+  "announcement": {
+    "label": "Mededeling",
+    "beta": "Bèta",
+    "feedback": "Feedback sturen",
+    "dismiss": "Mededeling sluiten",
+    "feedbackTitle": "Uw feedback",
+    "feedbackHint": "Vertel ons wat u goed vond, wat niet werkte en wat u graag zou zien.",
+    "category": "Soort feedback",
+    "categories": {
+      "Suggestion": "Suggestie",
+      "Problem": "Probleem",
+      "Content": "Over de inhoud",
+      "Other": "Iets anders"
+    },
+    "message": "Uw bericht",
+    "messageTooShort": "Schrijf minstens {{formatted}} tekens.",
+    "email": "E-mailadres voor een antwoord (optioneel)",
+    "emailHint": "Het wordt alleen gebruikt om dit bericht te beantwoorden.",
+    "thanks": "Dank u. Uw feedback is ontvangen.",
+    "thanksHint": "We lezen elk bericht en gebruiken het om het platform te verbeteren."
+  },
+  "countryNames": {
+    "PS": "Palestina"
+  },
+  "badges": {
+    "verified": "Geverifieerd",
+    "verifiedChannel": "Geverifieerd kanaal",
+    "representative": "Officiële vertegenwoordiger"
+  },
+  "playlists": {
+    "save": "Opslaan in een afspeellijst",
+    "listLabel": "Mijn afspeellijsten",
+    "none": "U hebt nog geen afspeellijsten. Maak hieronder de eerste aan.",
+    "newName": "Naam van een nieuwe afspeellijst",
+    "createAndAdd": "Aanmaken en toevoegen",
+    "create": "Nieuwe afspeellijst",
+    "created": "De afspeellijst is aangemaakt",
+    "renamed": "De naam van de afspeellijst is gewijzigd",
+    "deleted": "De afspeellijst is verwijderd",
+    "added": "Toegevoegd aan “{{name}}”",
+    "removed": "Verwijderd uit “{{name}}”",
+    "itemRemoved": "Verwijderd uit de afspeellijst",
+    "itemCount": "Items: {{formatted}}",
+    "manage": "Mijn afspeellijsten beheren"
+  },
+  "notifications": {
+    "markAllRead": "Alles als gelezen markeren",
+    "allRead": "Alle meldingen zijn als gelezen gemarkeerd",
+    "deleted": "De melding is verwijderd",
+    "readDeleted": "De meldingen die u hebt gelezen zijn verwijderd",
+    "empty": "Nog geen meldingen",
+    "viewAll": "Alle meldingen bekijken",
+    "unread": "Ongelezen",
+    "remind": "Herinner mij",
+    "reminderOn": "Herinnering ingesteld",
+    "removeReminder": "Herinnering verwijderen",
+    "reminderSet": "U krijgt een melding wanneer de uitzending begint",
+    "reminderRemoved": "De herinnering is verwijderd",
+    "kinds": {
+      "NewEpisode": "Nieuwe aflevering",
+      "ChannelContent": "Nieuw op een kanaal dat u volgt",
+      "PersonContent": "Nieuw van een geleerde die u volgt",
+      "LiveScheduled": "Aankomende live-uitzending",
+      "LiveStarted": "Nu live",
+      "NewDocumentary": "Nieuwe documentaire",
+      "Announcement": "Mededeling",
+      "ApplicationUpdate": "Aanvraag als vertegenwoordiger"
+    },
+    "application": {
+      "Pending": "Uw aanvraag is ontvangen",
+      "UnderReview": "Uw aanvraag wordt beoordeeld",
+      "Approved": "Uw aanvraag is goedgekeurd",
+      "Rejected": "Uw aanvraag is niet geaccepteerd",
+      "Suspended": "Uw aanvraag is aangehouden",
+      "other": "Uw aanvraag is bijgewerkt"
+    }
   }
 }

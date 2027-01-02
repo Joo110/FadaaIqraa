@@ -1,7 +1,19 @@
 import type MockAdapter from 'axios-mock-adapter';
 
 import { HOME_SECTION_KEYS } from '@/modules/home/types/home.types';
-import type { AdminHeroBanner, AdminHomeRow, AdminHomeSection, HomeSectionInput, SaveHeroBannerRequest, SaveHomeRowRequest } from '@/modules/home/types/home.types';
+import type {
+  AdminHeroBanner,
+  AdminHomeLayout,
+  AdminHomeLayoutEntry,
+  AdminHomeRow,
+  AdminHomeSection,
+  CreateFromTemplateRequest,
+  HomeLayoutOrderEntry,
+  HomeSectionInput,
+  HomeSectionTemplate,
+  SaveHeroBannerRequest,
+  SaveHomeRowRequest,
+} from '@/modules/home/types/home.types';
 
 import { fail, ok } from './harness';
 
@@ -17,6 +29,14 @@ export function adminBanner(id: string, overrides: Partial<AdminHeroBanner> = {}
     stationNameAr: null,
     watchUrl: null,
     moreUrl: null,
+    layout: 'Split',
+    mobileImageUrl: null,
+    previewVideoUrl: null,
+    contentItemId: null,
+    contentTitle: null,
+    liveBroadcastId: null,
+    broadcastTitle: null,
+    targetLanguages: [],
     startsAt: null,
     endsAt: null,
     isActive: true,
@@ -38,6 +58,22 @@ export function adminRow(id: string, overrides: Partial<AdminHomeRow> = {}): Adm
     contentType: null,
     stationId: null,
     stationName: null,
+    style: 'Standard',
+    itemKind: 'Content',
+    isPersonal: false,
+    categoryId: null,
+    categoryName: null,
+    contentLanguage: null,
+    ageGroup: null,
+    childrenOnly: false,
+    rightsType: null,
+    minDurationSeconds: null,
+    maxDurationSeconds: null,
+    periodDays: null,
+    podcastCategoryId: null,
+    podcastCategoryName: null,
+    targetLanguages: [],
+    templateKey: null,
     itemCount: 12,
     startsAt: null,
     endsAt: null,
@@ -58,10 +94,34 @@ export const ROW_CONTENT = [
   { id: 'content-3', title: 'مقال عن آداب الصيام', type: 'Article', status: 'Published' },
 ] as const;
 
+/** The content categories, podcast categories and broadcasts the editors of the home page choose from. */
+export const HOME_CATEGORIES = [
+  { id: 'category-quran', name: 'القرآن الكريم', slug: 'quran' },
+  { id: 'category-seerah', name: 'السيرة النبوية', slug: 'seerah' },
+] as const;
+
+export const HOME_PODCAST_CATEGORIES = [{ id: 'podcast-category-1', name: 'حوارات', slug: 'talks' }] as const;
+
+export const HOME_BROADCASTS = [{ id: 'broadcast-1', slug: 'friday-khutbah', title: 'خطبة الجمعة من المسجد الحرام', status: 'Scheduled' }] as const;
+
+/** The section templates the API offers: its own list is longer, the shapes are the same. */
+export const HOME_TEMPLATES: readonly Omit<HomeSectionTemplate, 'alreadyAdded'>[] = [
+  { key: 'featured', group: 'discovery', title: 'مختارات مميزة', selection: 'Featured', style: 'Featured', itemKind: 'Content', isPersonal: false, itemCount: 10, needs: null, recommended: true },
+  { key: 'trending', group: 'discovery', title: 'الرائج الآن', selection: 'Trending', style: 'Cinematic', itemKind: 'Content', isPersonal: false, itemCount: 12, needs: null, recommended: true },
+  { key: 'live-now', group: 'live', title: 'يبث الآن', selection: 'LiveNow', style: 'Standard', itemKind: 'Broadcast', isPersonal: false, itemCount: 12, needs: null, recommended: true },
+  { key: 'favorites', group: 'personal', title: 'مفضلتي', selection: 'Favorites', style: 'Standard', itemKind: 'Content', isPersonal: true, itemCount: 12, needs: null, recommended: true },
+  { key: 'ramadan', group: 'seasonal', title: 'مختارات رمضان', selection: 'Manual', style: 'Poster', itemKind: 'Content', isPersonal: false, itemCount: 12, needs: 'items', recommended: false },
+  { key: 'category', group: 'custom', title: 'من تصنيف تختاره', selection: 'Latest', style: 'Standard', itemKind: 'Content', isPersonal: false, itemCount: 12, needs: 'category', recommended: false },
+];
+
 export interface HomeBackend {
   banners: AdminHeroBanner[];
   sections: AdminHomeSection[];
   rows: AdminHomeRow[];
+  /** The lines of the page in the order visitors get them: `block:<key>` or `section:<id>`. */
+  order: string[];
+  maxSections: number;
+  autoFeaturedHero: boolean;
   /** What the next save of a banner is answered with, instead of storing it. */
   nextBannerError: [number, unknown] | null;
 }
@@ -78,7 +138,35 @@ export function mockAdminHome(mock: MockAdapter, banners: AdminHeroBanner[] = []
     banners: [...banners],
     rows: [...rows],
     sections: HOME_SECTION_KEYS.map((key, index) => ({ key, displayOrder: index + 1, isEnabled: true, startsAt: null, endsAt: null, isShownNow: true })),
+    order: [...HOME_SECTION_KEYS.map((key) => `block:${key}`), ...[...rows].sort((a, b) => a.displayOrder - b.displayOrder).map((row) => `section:${row.id}`)],
+    maxSections: 12,
+    autoFeaturedHero: false,
     nextBannerError: null,
+  };
+
+  // One order for blocks and sections, as the API keeps it: a line that is not in the list yet goes to the end.
+  const layout = (): AdminHomeLayout => {
+    const entries = backend.order.flatMap((key, index): AdminHomeLayoutEntry[] => {
+      const block = backend.sections.find((section) => `block:${section.key}` === key);
+      const row = backend.rows.find((candidate) => `section:${candidate.id}` === key);
+
+      return block ? [{ kind: 'block', block: { ...block, displayOrder: index + 1 }, row: null }] : row ? [{ kind: 'section', block: null, row: { ...row, displayOrder: index + 1 } }] : [];
+    });
+
+    return {
+      entries,
+      maxSections: backend.maxSections,
+      autoFeaturedHero: backend.autoFeaturedHero,
+      bannerCount: backend.banners.length,
+      shownBannerCount: backend.banners.filter((banner) => banner.isShownNow).length,
+    };
+  };
+
+  /** Puts the lines of one kind into a new order among themselves; the places the other kind holds stay theirs. */
+  const reorderWithin = (prefix: 'block:' | 'section:', keys: string[]) => {
+    const queue = [...keys];
+
+    backend.order = backend.order.map((key) => (key.startsWith(prefix) ? (queue.shift() ?? key) : key));
   };
 
   const refused = (): [number, unknown] | null => {
@@ -159,9 +247,90 @@ export function mockAdminHome(mock: MockAdapter, banners: AdminHeroBanner[] = []
     const { items } = JSON.parse(config.data as string) as { items: HomeSectionInput[] };
 
     backend.sections = items.map((item, index) => ({ ...item, displayOrder: index + 1, isShownNow: shownNow(item, item.isEnabled) }));
+    reorderWithin(
+      'block:',
+      items.map((item) => `block:${item.key}`),
+    );
 
     return [200, ok(backend.sections)];
   });
+
+  mock.onGet('/admin/home/layout').reply(() => [200, ok(layout())]);
+
+  mock.onPut('/admin/home/layout/order').reply((config) => {
+    const { entries } = JSON.parse(config.data as string) as { entries: HomeLayoutOrderEntry[] };
+
+    backend.order = entries.map((entry) => (entry.kind === 'block' ? `block:${entry.key}` : `section:${entry.id}`));
+
+    return [200, ok(layout())];
+  });
+
+  const templates = (): HomeSectionTemplate[] => HOME_TEMPLATES.map((template) => ({ ...template, alreadyAdded: backend.rows.some((row) => row.templateKey === template.key) }));
+
+  const fromTemplate = (template: Omit<HomeSectionTemplate, 'alreadyAdded'>, request: Partial<CreateFromTemplateRequest> = {}): AdminHomeRow => {
+    sequence += 1;
+
+    const category = HOME_CATEGORIES.find((candidate) => candidate.id === request.categoryId);
+
+    return adminRow(`row-${sequence}`, {
+      title: category ? category.name : template.title,
+      titleAr: category ? category.name : template.title,
+      selection: template.selection,
+      style: template.style,
+      itemKind: template.itemKind,
+      isPersonal: template.isPersonal,
+      itemCount: template.itemCount,
+      categoryId: category?.id ?? null,
+      categoryName: category?.name ?? null,
+      templateKey: template.key,
+      shownItemCount: template.selection === 'Manual' || template.isPersonal ? 0 : 3,
+    });
+  };
+
+  mock.onGet('/admin/home/section-templates').reply(() => [200, ok(templates())]);
+
+  mock.onPost('/admin/home/rows/from-template').reply((config) => {
+    const request = JSON.parse(config.data as string) as CreateFromTemplateRequest;
+    const template = HOME_TEMPLATES.find((candidate) => candidate.key === request.key);
+
+    if (!template) {
+      return [404, fail('not_found', 'The template was not found.')];
+    }
+
+    const created = fromTemplate(template, request);
+    backend.rows.push(created);
+    backend.order.push(`section:${created.id}`);
+
+    return [201, ok(created)];
+  });
+
+  // The recommended sections go above everything else, and the ones that are already there are skipped.
+  mock.onPost('/admin/home/layout/recommended').reply(() => {
+    const created = HOME_TEMPLATES.filter((template) => template.recommended && !backend.rows.some((row) => row.templateKey === template.key)).map((template) => fromTemplate(template));
+
+    backend.rows.push(...created);
+    backend.order = [...created.map((row) => `section:${row.id}`), ...backend.order];
+
+    return [200, ok(created)];
+  });
+
+  mock.onPut('/admin/settings').reply((config) => {
+    const { settings } = JSON.parse(config.data as string) as { settings: { key: string; value: string | null }[] };
+
+    for (const setting of settings) {
+      if (setting.key === 'homepage.maxSections') {
+        backend.maxSections = Number(setting.value);
+      } else if (setting.key === 'homepage.autoFeaturedHero') {
+        backend.autoFeaturedHero = setting.value === 'true';
+      }
+    }
+
+    return [200, ok([])];
+  });
+
+  mock.onGet('/categories/content').reply(200, ok(HOME_CATEGORIES));
+  mock.onGet('/podcast-categories').reply(200, ok(HOME_PODCAST_CATEGORIES));
+  mock.onGet('/live-broadcasts').reply(200, ok({ items: HOME_BROADCASTS, page: 1, pageSize: 50, totalCount: HOME_BROADCASTS.length, totalPages: 1, hasPreviousPage: false, hasNextPage: false }));
 
   // Rows: what the API does with a save. A row chosen by hand keeps its items; an automatic one has none of its own.
   const findRow = (url: string | undefined) => backend.rows.find((row) => url?.endsWith(`/admin/home/rows/${row.id}`));
@@ -175,6 +344,8 @@ export function mockAdminHome(mock: MockAdapter, banners: AdminHeroBanner[] = []
           })
         : [];
 
+    const personal = request.selection === 'Favorites' || request.selection === 'FollowedChannels' || request.selection === 'WatchLater';
+
     return {
       ...target,
       titleAr: request.titleAr,
@@ -182,12 +353,26 @@ export function mockAdminHome(mock: MockAdapter, banners: AdminHeroBanner[] = []
       selection: request.selection,
       contentType: request.contentType,
       stationId: request.stationId,
+      style: request.style,
+      isPersonal: personal,
+      categoryId: request.categoryId,
+      categoryName: HOME_CATEGORIES.find((category) => category.id === request.categoryId)?.name ?? null,
+      contentLanguage: request.contentLanguage,
+      ageGroup: request.ageGroup,
+      childrenOnly: request.childrenOnly,
+      rightsType: request.rightsType,
+      minDurationSeconds: request.minDurationSeconds,
+      maxDurationSeconds: request.maxDurationSeconds,
+      periodDays: request.periodDays,
+      podcastCategoryId: request.podcastCategoryId,
+      podcastCategoryName: HOME_PODCAST_CATEGORIES.find((category) => category.id === request.podcastCategoryId)?.name ?? null,
+      targetLanguages: request.targetLanguages,
       itemCount: request.itemCount,
       startsAt: request.startsAt,
       endsAt: request.endsAt,
       isActive: request.isActive,
       isShownNow: shownNow(request, request.isActive),
-      shownItemCount: request.selection === 'Manual' ? Math.min(items.length, request.itemCount) : Math.min(3, request.itemCount),
+      shownItemCount: request.selection === 'Manual' ? Math.min(items.length, request.itemCount) : personal ? 0 : Math.min(3, request.itemCount),
       items,
       translations: request.translations,
     };
@@ -199,6 +384,7 @@ export function mockAdminHome(mock: MockAdapter, banners: AdminHeroBanner[] = []
     sequence += 1;
     const created = applyRow(adminRow(`row-${sequence}`, { displayOrder: backend.rows.length + 1 }), JSON.parse(config.data as string) as SaveHomeRowRequest);
     backend.rows.push(created);
+    backend.order.push(`section:${created.id}`);
 
     return [201, ok(created)];
   });
@@ -207,6 +393,10 @@ export function mockAdminHome(mock: MockAdapter, banners: AdminHeroBanner[] = []
     const { ids } = JSON.parse(config.data as string) as { ids: string[] };
 
     backend.rows = backend.rows.map((row) => ({ ...row, displayOrder: ids.indexOf(row.id) + 1 }));
+    reorderWithin(
+      'section:',
+      ids.map((id) => `section:${id}`),
+    );
 
     return [204];
   });
@@ -232,6 +422,7 @@ export function mockAdminHome(mock: MockAdapter, banners: AdminHeroBanner[] = []
     }
 
     backend.rows = backend.rows.filter((row) => row.id !== target.id);
+    backend.order = backend.order.filter((key) => key !== `section:${target.id}`);
 
     return [204];
   });

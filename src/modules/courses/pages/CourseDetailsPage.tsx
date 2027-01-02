@@ -9,6 +9,8 @@ import { PageHero } from '@/shared/components/PageHero';
 import { QueryState } from '@/shared/components/QueryState';
 import { Seo } from '@/shared/components/Seo';
 import { useFormatters } from '@/shared/hooks/useFormatters';
+import { courseData } from '@/shared/seo/structuredData';
+import { usePageIdentity } from '@/shared/seo/usePageIdentity';
 import { Badge, Button, ConfirmDialog, EmptyState, LinkButton, SectionHeading } from '@/shared/ui';
 
 import { ProgressBar } from '../components/CourseCard';
@@ -147,10 +149,22 @@ function CourseView({ course }: { course: CourseDetails }) {
   const text = contentTextAttributes(shownLanguage);
   const modules = course.modules.map((module) => ({ ...module, lessons: module.lessons.filter((lesson) => lesson.isPublished) }));
   const hasLessons = modules.some((module) => module.lessons.length > 0);
+  const identity = usePageIdentity();
 
   return (
     <>
-      <Seo title={course.title} description={course.summary ?? course.description} image={course.thumbnailUrl} />
+      <Seo
+        title={course.title}
+        description={course.summary ?? course.description}
+        image={course.thumbnailUrl}
+        structuredData={courseData(identity.site, {
+          title: course.title,
+          description: course.summary ?? course.description,
+          url: identity.url,
+          imageUrl: course.thumbnailUrl,
+          languageCode: course.languageCode,
+        })}
+      />
       <PageHero
         title={course.title}
         subtitle={course.summary}

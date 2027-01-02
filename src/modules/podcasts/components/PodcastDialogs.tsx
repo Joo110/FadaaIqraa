@@ -4,7 +4,11 @@ import { Controller, useForm, useWatch } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 import { z } from 'zod';
 
+import { PERMISSIONS, usePermissions } from '@/modules/authentication';
+import { CountrySelect } from '@/modules/countries';
 import { ImageUploadField, MediaFileField, parseDuration } from '@/modules/mediaLibrary';
+import { PeoplePickerField } from '@/modules/people/components/PeoplePickerField';
+import type { PersonRef } from '@/modules/people/types/people.types';
 import { FormNotice, FormSection } from '@/shared/components/admin/FormSection';
 import { TranslationsField } from '@/shared/components/admin/TranslationsEditor';
 import { useServerFieldErrors } from '@/shared/hooks/useApiMutation';
@@ -118,6 +122,8 @@ export function PodcastDialog({ podcast, onClose, onSaved }: { podcast: AdminPod
   const applyFieldErrors = useServerFieldErrors();
   const categories = useAdminPodcastCategories();
   const save = useSavePodcast();
+  // The profiles are looked up in the dashboard's own list, which takes the right to see it.
+  const canPickPeople = usePermissions().has(PERMISSIONS.peopleView);
 
   const schema = useMemo(
     () =>
@@ -129,6 +135,8 @@ export function PodcastDialog({ podcast, onClose, onSaved }: { podcast: AdminPod
         categoryId: rules.optionalId(),
         hosts: rules.optionalText(FIELD_LIMITS.keywords),
         slug: rules.optionalSlug(),
+        countryCode: z.string(),
+        people: z.array(z.custom<PersonRef>()),
       }),
     [rules, messages, translationFields],
   );
@@ -151,6 +159,8 @@ export function PodcastDialog({ podcast, onClose, onSaved }: { podcast: AdminPod
       categoryId: podcast?.categoryId ?? '',
       hosts: podcast?.hosts ?? '',
       slug: podcast?.slug ?? '',
+      countryCode: podcast?.countryCode ?? '',
+      people: podcast?.people ?? [],
     },
   });
 
@@ -169,6 +179,9 @@ export function PodcastDialog({ podcast, onClose, onSaved }: { podcast: AdminPod
           hosts: emptyToNull(values.hosts),
           displayOrder: podcast?.displayOrder ?? null,
           translations: toTranslationPayload(values.translations, TEXT_KEYS),
+          countryCode: emptyToNull(values.countryCode),
+          // Without the list in hand nothing is sent, and the API keeps the people the podcast already names.
+          personIds: canPickPeople ? values.people.map((person) => person.id) : undefined,
         },
       },
       {
@@ -203,13 +216,35 @@ export function PodcastDialog({ podcast, onClose, onSaved }: { podcast: AdminPod
               {...register('categoryId')}
             />
             <TextField label={t('podcasts.hosts')} maxLength={FIELD_LIMITS.keywords} hint={t('podcasts.namesHint')} error={errors.hosts?.message} {...register('hosts')} />
+            {canPickPeople ? (
+              <Controller
+                control={control}
+                name="people"
+                render={({ field }) => (
+                  <PeoplePickerField
+                    legend={t('people.picker.legend')}
+                    hint={t('podcasts.peopleHint')}
+                    value={field.value}
+                    onChange={field.onChange}
+                    error={errors.people?.message}
+                    className="sm:col-span-2"
+                  />
+                )}
+              />
+            ) : null}
+            <CountrySelect
+              label={t('common:fields.country')}
+              emptyLabel={t('common:fields.noCountry')}
+              hint={t('content.countryHint')}
+              error={errors.countryCode?.message}
+              {...register('countryCode')}
+            />
             <TextField
               label={t('common:fields.slug')}
               dir="ltr"
               maxLength={FIELD_LIMITS.slug}
               hint={t('content.slugHint')}
               error={errors.slug?.message}
-              containerClassName="sm:col-span-2"
               {...register('slug')}
             />
             <Controller

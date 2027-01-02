@@ -10,9 +10,12 @@ export const adminContentKeys = {
   root: ['admin', 'content'] as const,
   list: (query: AdminContentListQuery) => ['admin', 'content', 'list', query] as const,
   detail: (id: string) => ['admin', 'content', 'detail', id] as const,
+  history: (id: string) => ['admin', 'content', 'history', id] as const,
+  editorial: ['admin', 'content', 'editorial'] as const,
 };
 
-const CONTENT_INVALIDATIONS = [adminContentKeys.root, ['content'], ['home'], ['search'], ['admin', 'dashboard'], ['admin', 'stations']] as const;
+/** What an edit can change elsewhere: the public lists, the home page and the themed pages, the search and the counts of the dashboard. */
+const CONTENT_INVALIDATIONS = [adminContentKeys.root, ['content'], ['home'], ['hubs'], ['quran'], ['search'], ['admin', 'dashboard'], ['admin', 'stations']] as const;
 
 export function useAdminContentList(query: AdminContentListQuery) {
   return useQuery({
@@ -40,13 +43,33 @@ export function useSaveContent() {
   });
 }
 
+/** Takes an editorial step. The two steps of a reviewer carry a note: optional with an approval, required with a request for changes. */
 export function useContentAction() {
   const { t } = useTranslation();
 
-  return useApiMutation<AdminContent, { id: string; action: ContentWorkflowAction }>({
-    mutationFn: ({ id, action }) => adminContentService.runAction(id, action),
+  return useApiMutation<AdminContent, { id: string; action: ContentWorkflowAction; note?: string | null }>({
+    mutationFn: ({ id, action, note }) => adminContentService.runAction(id, action, note),
     invalidate: CONTENT_INVALIDATIONS,
     successMessage: t('feedback.done'),
+  });
+}
+
+/** The publishing history of an item: every step with who took it and the note that came with it. */
+export function useContentHistory(id: string | undefined) {
+  return useQuery({
+    queryKey: adminContentKeys.history(id ?? ''),
+    queryFn: ({ signal }) => adminContentService.history(id ?? '', signal),
+    enabled: Boolean(id),
+  });
+}
+
+/** How much content waits at each editorial step, and whether approval is required before publishing. */
+export function useEditorialSummary(enabled = true) {
+  return useQuery({
+    queryKey: adminContentKeys.editorial,
+    queryFn: ({ signal }) => adminContentService.editorialSummary(signal),
+    enabled,
+    staleTime: 60_000,
   });
 }
 

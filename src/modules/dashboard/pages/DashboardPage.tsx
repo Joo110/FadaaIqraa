@@ -17,9 +17,10 @@ import { MeterList, StatCard } from '../components/StatCard';
 import { useDashboardStatistics, useRecentContent } from '../hooks/useDashboard';
 import type { DashboardStatistics, RecentContent } from '../types/dashboard.types';
 
-const STATUS_COUNT_KEYS: Record<ContentStatus, 'draft' | 'inReview' | 'published' | 'archived'> = {
+const STATUS_COUNT_KEYS: Record<ContentStatus, 'draft' | 'inReview' | 'approved' | 'published' | 'archived'> = {
   Draft: 'draft',
   InReview: 'inReview',
+  Approved: 'approved',
   Published: 'published',
   Archived: 'archived',
 };
@@ -100,7 +101,7 @@ function StatisticsView({ data }: { data: DashboardStatistics }) {
             rows={CONTENT_STATUSES.map((status) => ({
               key: status,
               label: t(`common:enums.contentStatus.${status}`),
-              value: data.content[STATUS_COUNT_KEYS[status]],
+              value: data.content[STATUS_COUNT_KEYS[status]] ?? 0,
               to: canSeeContent ? `/admin/content?status=${status}` : undefined,
             }))}
           />

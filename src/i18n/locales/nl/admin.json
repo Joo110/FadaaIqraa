@@ -14,7 +14,8 @@
       "broadcast": "Kanalen en inhoud",
       "learning": "Leren",
       "community": "Vragen en antwoorden",
-      "administration": "Beheer"
+      "administration": "Beheer",
+      "directory": "Landen en personen"
     },
     "collapseSidebar": "Zijbalk inklappen",
     "expandSidebar": "Zijbalk uitklappen"
@@ -42,7 +43,16 @@
     "podcasts": "Podcasts",
     "podcastCategories": "Podcastcategorieën",
     "live": "Live-uitzendingen",
-    "assistant": "Assistent"
+    "assistant": "Assistent",
+    "announcement": "Mededelingenbalk",
+    "feedback": "Feedback van bezoekers",
+    "series": "Series",
+    "countries": "Landen",
+    "people": "Geleerden en presentatoren",
+    "representatives": "Vertegenwoordigers",
+    "editorial": "Redactionele beoordeling",
+    "notifications": "Meldingen",
+    "analytics": "Rapporten"
   },
   "dashboard": {
     "subtitle": "Actuele cijfers uit de database van het platform.",
@@ -144,7 +154,9 @@
     "linksHint": "Optionele links die op de kanaalpagina worden getoond.",
     "website": "Website",
     "hidesSubchannels": "Een hoofdkanaal verbergen verbergt ook zijn subkanalen en hun inhoud voor bezoekers.",
-    "subchannels": "Subkanalen"
+    "subchannels": "Subkanalen",
+    "countryHint": "Een kanaal met een land staat op de pagina van dat land.",
+    "verifiedHint": "Toont het verificatieteken naast de naam van het kanaal."
   },
   "categories": {
     "add": "Categorie toevoegen",
@@ -201,7 +213,9 @@
       "media": "Media",
       "schedule": "Data",
       "rights": "Rechten en weergave",
-      "seo": "Zoekmachines"
+      "seo": "Zoekmachines",
+      "people": "Personen en land",
+      "editorial": "Bron en verwijzingen"
     },
     "actions": {
       "submit": "Ter beoordeling verzenden",
@@ -211,8 +225,59 @@
       "archive": "Archiveren",
       "restore": "Terugzetten uit het archief",
       "feature": "Uitlichten",
-      "unfeature": "Niet meer uitlichten"
-    }
+      "unfeature": "Niet meer uitlichten",
+      "approve": "Goedkeuren",
+      "requestChanges": "Wijzigingen vragen"
+    },
+    "libraryVideo": "Videobestand",
+    "libraryVideoHint": "Upload de video vanaf dit apparaat of kies er een uit de mediabibliotheek. Hij wordt omgezet naar meerdere formaten, zodat hij op elke verbinding goed afspeelt.",
+    "libraryAudio": "Audiobestand",
+    "libraryAudioHint": "Upload de opname vanaf dit apparaat of kies er een uit de mediabibliotheek.",
+    "externalMedia": "Link naar media die elders staan",
+    "externalMediaHint": "Alleen als hierboven geen bestand is gekozen: een YouTube- of Vimeo-adres, een stream (.m3u8) of een directe link naar een bestand.",
+    "episodeOf": "Aflevering {{episode}} van seizoen {{season}} van",
+    "videoProcessing": "Video wordt omgezet: {{percent}}%",
+    "videoProcessingNotice": "De video van dit item wordt nog omgezet. Het kan worden gepubliceerd zodra de omzetting klaar is; deze pagina volgt dat vanzelf.",
+    "videoFailedNotice": "De omzetting van de video van dit item is mislukt, dus het kan niet worden gepubliceerd. Open hieronder de bestandsgegevens om de reden te zien en opnieuw om te zetten, of kies een ander bestand.",
+    "countryHint": "Het land waar dit over gaat of vandaan komt. Het item staat op de pagina van dat land.",
+    "submittedBy": "Ingestuurd door vertegenwoordiger {{name}}.",
+    "fromRepresentative": "Van vertegenwoordiger {{name}}",
+    "source": "Bron",
+    "sourceRepresentatives": "Ingestuurd door vertegenwoordigers",
+    "sourceEditors": "Toegevoegd door de redactie",
+    "oneRepresentative": "Alleen wat één vertegenwoordiger heeft ingestuurd wordt getoond.",
+    "showAll": "Alles tonen",
+    "review": {
+      "approveTitle": "Dit item goedkeuren",
+      "requestChangesTitle": "Terugsturen voor wijzigingen",
+      "note": "Opmerking",
+      "noteOptionalHint": "Optioneel. Ze wordt bewaard in de publicatiegeschiedenis van het item.",
+      "noteRequiredHint": "Schrijf wat er moet veranderen. De auteur leest deze opmerking in de publicatiegeschiedenis.",
+      "approvalNeeded": "Een beoordelaar moet dit item goedkeuren voordat het kan worden gepubliceerd.",
+      "history": "Publicatiegeschiedenis",
+      "steps": {
+        "Submitted": "Ingediend ter beoordeling",
+        "Approved": "Goedgekeurd",
+        "ChangesRequested": "Wijzigingen gevraagd",
+        "Published": "Gepubliceerd",
+        "Scheduled": "Gepland voor publicatie",
+        "Unpublished": "Publicatie ingetrokken",
+        "Archived": "Gearchiveerd",
+        "Restored": "Teruggezet uit het archief",
+        "Withdrawn": "Teruggenomen uit de beoordeling"
+      }
+    },
+    "sourceName": "Bron",
+    "sourceNameHint": "Aan wie het materiaal wordt toegeschreven: de producent, de uitgever of het oorspronkelijke kanaal.",
+    "sourceUrl": "Link naar de bron",
+    "contentWarning": "Mededeling voor kijkers",
+    "contentWarningHint": "Wordt boven het item getoond, bijvoorbeeld wanneer het scènes bevat die niet geschikt zijn voor kinderen.",
+    "references": "Religieuze verwijzingen",
+    "referencesHint": "De verzen, hadiths en boeken waarop het item steunt, zoals bezoekers ze zullen lezen. Schrijf ze precies zoals ze in hun bronnen staan.",
+    "surah": "Soera",
+    "surahHint": "Voor een recitatie, een tafsir of een les over één soera. Het item staat dan onder die soera op de Koranpagina.",
+    "noSurah": "Geen soera",
+    "featuredOnly": "Alleen uitgelicht"
   },
   "media": {
     "subtitle": "Afbeeldingen die naar het platform zijn geüpload: uploaden, zoeken, vervangen en verwijderen wat niet wordt gebruikt.",
@@ -258,7 +323,8 @@
       "HeroBanner": "Hoofdbanner",
       "Podcast": "Podcast",
       "PodcastEpisode": "Aflevering",
-      "LiveBroadcast": "Live-uitzending"
+      "LiveBroadcast": "Live-uitzending",
+      "Series": "Series"
     },
     "copyUrl": "Adres kopiëren",
     "copied": "Adres gekopieerd",
@@ -298,7 +364,17 @@
       "changeFile": "Bestand wijzigen",
       "removeFile": "Bestand weghalen",
       "noFile": "Geen bestand geselecteerd",
-      "externalFile": "Extern adres"
+      "externalFile": "Extern adres",
+      "missing": "Het gekozen bestand staat niet meer in de mediabibliotheek. Kies een ander bestand.",
+      "uploading": "Bezig met uploaden: {{percent}}%",
+      "uploadHint": "U kunt het formulier verder invullen. De upload gaat ook door als u een andere pagina van het beheerpaneel opent.",
+      "emptyAudio": "Nog geen opname gekozen. Upload er een vanaf dit apparaat of sleep hem hierheen.",
+      "emptyVideo": "Nog geen video gekozen. Upload er een vanaf dit apparaat of sleep hem hierheen.",
+      "emptyReadOnly": "Geen bestand gekozen.",
+      "processing": "De video wordt omgezet. Het item kan nu worden opgeslagen en worden gepubliceerd zodra de omzetting klaar is.",
+      "failed": "De omzetting van deze video is mislukt:",
+      "uploadOther": "Een ander bestand uploaden",
+      "details": "Bestandsgegevens"
     },
     "crop": {
       "title": "Afbeelding bijsnijden",
@@ -329,10 +405,75 @@
     "fileDetails": "Bestandsgegevens",
     "duration": "Duur",
     "fileUploaded": "Bestand geüpload",
-    "fileDeleteInUse": "Een bestand dat in gebruik is, kan niet worden verwijderd. Haal het eerst weg uit de afleveringen die het afspelen."
+    "fileDeleteInUse": "Een bestand dat in gebruik is, kan niet worden verwijderd. Haal het eerst weg uit de afleveringen die het afspelen.",
+    "uploads": {
+      "title": "Uploads",
+      "titleActive": "Bezig met uploaden: {{formatted}}",
+      "waiting": "Wacht op zijn beurt",
+      "paused": "Gepauzeerd op {{percent}}%",
+      "finishing": "Het bestand wordt samengevoegd…",
+      "done": "Geüpload",
+      "cancelled": "Geannuleerd",
+      "sent": "{{sent}} van {{total}}",
+      "speed": "{{speed}} per seconde",
+      "remaining": "nog ongeveer {{time}}",
+      "resumed": "hervat waar het was gestopt",
+      "pause": "De upload van {{name}} pauzeren",
+      "resume": "De upload van {{name}} hervatten",
+      "retry": "De upload van {{name}} opnieuw proberen",
+      "cancel": "De upload van {{name}} annuleren",
+      "dismiss": "{{name}} van de lijst halen",
+      "progressOf": "Voortgang van de upload van {{name}}",
+      "expand": "De uploads tonen",
+      "collapse": "De uploads verbergen",
+      "tooMany": "Te veel onvoltooide uploads. Rond er een af of annuleer er een en probeer het daarna opnieuw.",
+      "closed": "Deze upload is gesloten of verlopen. Begin opnieuw.",
+      "tooLarge": "Het bestand is groter dan de server accepteert."
+    },
+    "video": {
+      "converting": "Video's worden omgezet",
+      "convertingCount": "Video's die worden omgezet: {{formatted}}. Ze verschijnen hier vanzelf als gereed.",
+      "statusProcessing": "Omzetten {{percent}}%",
+      "statusFailed": "Omzetten mislukt",
+      "statusReady": "Klaar om af te spelen",
+      "statusOriginal": "Oorspronkelijk bestand",
+      "conversionHint": "na het uploaden wordt een video omgezet naar formaten tot {{height}}p",
+      "noConversionHint": "video's blijven zoals ze zijn geüpload",
+      "requeued": "De video is in de wachtrij gezet voor omzetting",
+      "convert": "Omzetten voor streaming",
+      "convertAgain": "Opnieuw omzetten",
+      "processing": "Omzetten: {{percent}}%",
+      "progressLabel": "Voortgang van de omzetting",
+      "processingHint": "De video wordt omgezet naar meerdere formaten. U kunt deze pagina verlaten; het gaat vanzelf verder.",
+      "failed": "De omzetting is mislukt:",
+      "ready": "Klaar om af te spelen in deze formaten:",
+      "original": "Deze video blijft zoals hij is geüpload en wordt in één formaat afgespeeld. Door hem om te zetten speelt hij ook goed af op trage verbindingen.",
+      "originalNoConversion": "Deze video blijft zoals hij is geüpload. Omzetten is op deze server uitgeschakeld.",
+      "poster": "Posterafbeelding",
+      "posterHint": "Het stilstaande beeld dat wordt getoond voordat de video begint. Kies een van de momenten uit de video.",
+      "posterChoose": "Beeld {{number}} als poster gebruiken",
+      "tracks": "Ondertitels",
+      "noTracks": "Er zijn nog geen ondertitels toegevoegd.",
+      "trackKinds": {
+        "Subtitles": "Vertaling",
+        "Captions": "Ondertitels voor slechthorenden"
+      },
+      "trackDefault": "Standaard getoond",
+      "trackRemove": "De ondertitels verwijderen: {{name}}",
+      "trackKind": "Soort",
+      "trackLabel": "Naam in de speler",
+      "trackLabelHint": "Als dit leeg blijft, wordt de naam van de taal gebruikt.",
+      "trackDefaultField": "Standaard tonen",
+      "trackUpload": "Een ondertitelbestand uploaden",
+      "trackFormats": "WebVTT (.vtt) of SubRip (.srt), tot {{size}}.",
+      "trackUnreadable": "Het bestand is geen leesbaar ondertitelbestand.",
+      "trackExists": "Deze video heeft al ondertitels van deze soort in deze taal. Verwijder die eerst.",
+      "trackLimit": "Deze video heeft het maximale aantal ondertitelbestanden bereikt.",
+      "trackTooLarge": "Het ondertitelbestand is groter dan {{size}}."
+    }
   },
   "home": {
-    "subtitle": "Hoofdbanners, en de volgorde en planning van de onderdelen van de startpagina.",
+    "subtitle": "Hoofdbanners, de volgorde van de startpagina en de onderdelen die haar vullen.",
     "banners": {
       "title": "Hoofdbanners",
       "hint": "Banners verschijnen bovenaan de startpagina in de hier getoonde volgorde. Als er geen banner wordt getoond, verschijnt de standaardkop.",
@@ -346,7 +487,27 @@
       "watchUrl": "Link van de knop ‘Nu kijken’",
       "moreUrl": "Link van de knop ‘Meer informatie’",
       "linkHint": "Een pad op deze site dat begint met /, of een volledige link die begint met https. Laat leeg om de knop te verbergen.",
-      "links": "Kanaal en knoppen"
+      "links": "Kanaal en knoppen",
+      "layout": "Indeling",
+      "layouts": {
+        "Cinematic": "Filmisch: de afbeelding vult de bovenkant van de pagina",
+        "Split": "Klassiek: tekst naast een ingelijste afbeelding"
+      },
+      "mobileImage": "Afbeelding voor telefoons",
+      "mobileImageHint": "Een staande afbeelding voor smalle schermen. Zonder deze afbeelding wordt de hoofdafbeelding gebruikt.",
+      "previewVideo": "Link van de voorbeeldvideo",
+      "previewVideoHint": "Een korte clip zonder geluid. Die wordt alleen op brede schermen opgehaald, nadat de banner even is getoond, en nooit bij het openen van de pagina.",
+      "featured": "Wat de banner uitlicht",
+      "featuredHint": "Koppel een gepubliceerd item of een live-uitzending: de gegevens ervan en de knoppen voor favorieten en ‘Later bekijken’ verschijnen op de banner, en de banner wordt verborgen zolang het item niet openbaar is.",
+      "featuredNothing": "Niets: een banner met eigen links",
+      "featuredContent": "Een inhoudsitem",
+      "featuredBroadcast": "Een live-uitzending",
+      "chosen": "Gekozen item",
+      "choose": "Kiezen",
+      "chooseItem": "‘{{title}}’ kiezen",
+      "clearItem": "Het gekozen item verwijderen",
+      "broadcast": "Uitzending",
+      "itemRequired": "Kies het item dat de banner uitlicht."
     },
     "schedule": {
       "title": "Planning",
@@ -369,8 +530,6 @@
     "enable": "Inschakelen",
     "disable": "Uitschakelen",
     "sections": {
-      "title": "Onderdelen van de startpagina",
-      "hint": "Orden de onderdelen met de pijlen, schakel uit wat niet moet verschijnen of geef het een planning. Een onderdeel dat niets te tonen heeft, wordt niet aan bezoekers getoond.",
       "names": {
         "live": "Nu live",
         "stations": "Kanalen",
@@ -381,35 +540,137 @@
       }
     },
     "rows": {
-      "title": "Inhoudsrijen",
-      "hint": "Extra rijen die onder het inhoudsoverzicht staan, in de volgorde die hier wordt getoond. Een rij die niets te tonen heeft, wordt niet aan bezoekers getoond, en wie het inhoudsoverzicht uitschakelt, verbergt ook deze rijen.",
-      "add": "Rij toevoegen",
-      "edit": "Rij bewerken",
-      "empty": "Nog geen rijen",
-      "content": "Inhoud van de rij",
-      "selection": "Hoe de rij wordt gevuld",
+      "content": "Inhoud van het onderdeel",
+      "selection": "Hoe het onderdeel wordt gevuld",
       "selections": {
         "Manual": "Met de hand gekozen",
         "Latest": "Nieuwste inhoud, automatisch",
-        "Popular": "Meest bekeken inhoud, automatisch"
+        "Popular": "Meest bekeken inhoud, automatisch",
+        "Trending": "Trending: het meest bekeken in de afgelopen dagen",
+        "Featured": "Uitgelichte inhoud",
+        "LiveNow": "Live-uitzendingen die nu bezig zijn",
+        "UpcomingLive": "Komende live-uitzendingen",
+        "LiveReplays": "Herhalingen van live-uitzendingen",
+        "Podcasts": "Podcasts",
+        "PodcastEpisodes": "Nieuwste podcastafleveringen",
+        "Favorites": "Persoonlijk: de favorieten van het lid",
+        "FollowedChannels": "Persoonlijk: nieuw van de kanalen die het lid volgt",
+        "WatchLater": "Persoonlijk: de lijst ‘Later bekijken’ van het lid",
+        "ContinueWatching": "Verder kijken (van het lid zelf)",
+        "Series": "Series en programma's",
+        "Recommended": "Aanbevolen voor het lid",
+        "FromCountry": "Uit het land van de bezoeker"
       },
       "contentType": "Soort inhoud",
       "allTypes": "Alle soorten",
       "allStations": "Alle kanalen",
       "itemCount": "Aantal items",
-      "itemCountHint": "Van 1 tot 50. Een met de hand gekozen rij toont hoogstens zoveel van haar items.",
-      "items": "Items van de rij",
+      "itemCountHint": "Van 1 tot 50. Een met de hand gekozen onderdeel toont hoogstens dit aantal van zijn items.",
+      "items": "Items van het onderdeel",
       "itemsHint": "Zoek in de gepubliceerde inhoud en voeg toe wat moet verschijnen; zet het daarna met de pijlen in volgorde.",
       "search": "Zoeken in de gepubliceerde inhoud",
       "addShort": "Toevoegen",
-      "addItem": "‘{{title}}’ aan de rij toevoegen",
+      "addItem": "‘{{title}}’ aan het onderdeel toevoegen",
       "added": "Toegevoegd",
-      "removeItem": "‘{{title}}’ uit de rij verwijderen",
+      "removeItem": "‘{{title}}’ uit het onderdeel verwijderen",
       "noItems": "Nog geen items gekozen",
       "notPublished": "Niet gepubliceerd: bezoekers zien het niet",
       "shownCount": "Items die nu worden getoond: {{formatted}}",
-      "emptyNow": "Er is nu niets te tonen, dus bezoekers zien deze rij niet.",
-      "activeHint": "Een uitgeschakelde rij wordt niet aan bezoekers getoond, wat de planning ook is."
+      "emptyNow": "Er is nu niets te tonen, dus bezoekers zien dit onderdeel niet.",
+      "activeHint": "Een uitgeschakeld onderdeel wordt niet aan bezoekers getoond, ongeacht de planning.",
+      "style": "Kaartstijl",
+      "styles": {
+        "Standard": "Standaardkaarten",
+        "Cinematic": "Brede filmische beelden",
+        "Poster": "Staande posters",
+        "Featured": "Grote uitgelichte kaarten",
+        "Ranked": "Genummerde lijst"
+      },
+      "filters": "De lijst verfijnen",
+      "allCategories": "Elke categorie",
+      "contentLanguage": "Taal van de inhoud",
+      "allLanguages": "Elke taal",
+      "age": "Leeftijd van het publiek",
+      "anyAge": "Iedereen",
+      "children": "Kinderen van elke leeftijd",
+      "rights": "Rechten",
+      "anyRights": "Alle",
+      "minDuration": "Kortste duur, in minuten",
+      "maxDuration": "Langste duur, in minuten",
+      "durationOrder": "De langste duur mag niet korter zijn dan de kortste.",
+      "periodDays": "Dagen die meetellen",
+      "periodHint": "De weergaven van de afgelopen dagen bepalen de volgorde. Van 1 tot 90.",
+      "podcastCategory": "Categorie van podcasts en uitzendingen",
+      "personalHint": "Dit onderdeel wordt gevuld vanuit de lijsten van elk aangemeld lid en wordt niet aan bezoekers getoond.",
+      "sectionTitle": "Rubriek"
+    },
+    "audience": {
+      "title": "Wie het ziet",
+      "languages": "Talen van de interface",
+      "languagesHint": "Laat alles uitgevinkt om het in elke taal te tonen."
+    },
+    "layout": {
+      "title": "Volgorde van de startpagina",
+      "hint": "Blokken en onderdelen in de volgorde waarin bezoekers ze zien. Sleep een regel, of gebruik de pijlen ervan, om die te verplaatsen. Een onderdeel dat niets te tonen heeft, wordt vanzelf weggelaten, net als een automatische lijst die de lijst erboven herhaalt.",
+      "block": "Ingebouwd blok",
+      "drag": "Sleep om ‘{{name}}’ te verplaatsen",
+      "addSection": "Onderdeel toevoegen",
+      "editSection": "Onderdeel bewerken",
+      "addRecommended": "De aanbevolen onderdelen toevoegen",
+      "recommendedHint": "Voegt de onderdelen toe die de meeste bezoekers verwachten (uitgelicht, trending, onlangs toegevoegd, live, podcasts en de persoonlijke) boven al het andere. Onderdelen die er al zijn, worden overgeslagen.",
+      "recommendedAdded": "Toegevoegde onderdelen: {{formatted}}",
+      "recommendedNone": "Alle aanbevolen onderdelen staan al op de pagina",
+      "settings": "Pagina-instellingen",
+      "maxSections": "Maximaal aantal getoonde onderdelen",
+      "maxSectionsHint": "Van 1 tot 40. Onderdelen na dit aantal worden weggelaten; ingebouwde blokken en persoonlijke onderdelen tellen niet mee.",
+      "autoFeatured": "De bovenkant van de pagina vullen met uitgelichte inhoud zolang er geen banner wordt getoond",
+      "autoFeaturedHint": "Uitgelichte items met een afbeelding worden als filmische banners getoond. Schakel dit uit om de standaardkop te behouden.",
+      "empty": "Nog geen onderdelen"
+    },
+    "templates": {
+      "title": "Een onderdeel kiezen",
+      "hint": "Een sjabloon heeft al een regel, een kaartstijl en een titel in elke taal. Alles kan daarna worden gewijzigd.",
+      "custom": "Met een leeg onderdeel beginnen",
+      "add": "Toevoegen",
+      "added": "Op de pagina",
+      "recommended": "Aanbevolen",
+      "needs": {
+        "category": "Kies de categorie",
+        "station": "Kies het kanaal",
+        "language": "Kies de taal",
+        "items": "U kiest de items nadat u het hebt toegevoegd."
+      },
+      "groups": {
+        "discovery": "Ontdekken",
+        "library": "Op soort inhoud",
+        "documentary": "Documentaires",
+        "audience": "Doelgroepen",
+        "seasonal": "Seizoenen en gelegenheden",
+        "live": "Live",
+        "personal": "Persoonlijk",
+        "custom": "Uit uw eigen gegevens"
+      }
+    },
+    "pages": {
+      "label": "Pagina",
+      "names": {
+        "home": "Startpagina",
+        "quran": "Koran",
+        "knowledge": "Islamitische kennis",
+        "hajj": "Hadj en Oemra",
+        "family": "Kinderen en gezin",
+        "ramadan": "Ramadan"
+      }
+    },
+    "hub": {
+      "title": "Secties van de pagina",
+      "hint": "Een themapagina is opgebouwd uit secties, net als de startpagina. Ze verschijnt in het menu zodra een van haar secties inhoud heeft.",
+      "ramadanHint": "De Ramadanpagina en haar secties worden alleen getoond zolang het Ramadanseizoen in de instellingen is ingeschakeld. Tijdens het seizoen staan haar secties ook bovenaan de startpagina.",
+      "quranHint": "De Koranpagina toont ook de soera's waaraan gepubliceerde items zijn gekoppeld en de recitatoren uit de gids.",
+      "open": "Pagina openen",
+      "empty": "Deze pagina heeft nog geen secties",
+      "emptyHint": "Voeg een sectie toe om de pagina op de site te laten verschijnen.",
+      "seasonSettings": "Seizoensinstellingen"
     }
   },
   "academies": {
@@ -419,7 +680,8 @@
     "courseCount": "Cursussen",
     "openCourses": "Cursussen van de academie",
     "presentation": "Weergave",
-    "visibleHint": "Een verborgen academie verschijnt niet op de openbare site."
+    "visibleHint": "Een verborgen academie verschijnt niet op de openbare site.",
+    "countryHint": "Een academie met een land staat op de pagina van dat land."
   },
   "courses": {
     "subtitle": "Beheer cursussen, hun modules en lessen, en hun publicatie.",
@@ -545,7 +807,9 @@
       "ContentManager": "Inhoudsbeheerder",
       "AcademyManager": "Academiebeheerder",
       "Specialist": "Specialist",
-      "Member": "Lid"
+      "Member": "Lid",
+      "Representative": "Vertegenwoordiger",
+      "Reviewer": "Beoordelaar"
     },
     "groups": {
       "Dashboard": "Dashboard",
@@ -563,7 +827,12 @@
       "Media": "Mediabibliotheek",
       "Podcasts": "Podcasts",
       "Live": "Live-uitzendingen",
-      "Assistant": "Assistent"
+      "Assistant": "Assistent",
+      "Feedback": "Feedback",
+      "Countries": "Landen",
+      "People": "Geleerden en presentatoren",
+      "Representatives": "Vertegenwoordigers",
+      "Notifications": "Meldingen"
     },
     "permissionNames": {
       "dashboard_view": "Dashboardcijfers bekijken",
@@ -602,7 +871,19 @@
       "live_broadcast": "Vanuit de studio de lucht in gaan en een uitzending beëindigen",
       "live_moderate": "Livereacties modereren: verwijderen, vastzetten, personen beperken en reacties in- of uitschakelen",
       "assistant_view": "De instellingen, bronnen en het gebruik van de assistent bekijken",
-      "assistant_manage": "De assistent beheren: instellingen, goedgekeurde bronnen en indexering"
+      "assistant_manage": "De assistent beheren: instellingen, goedgekeurde bronnen en indexering",
+      "feedback_view": "De feedback lezen die bezoekers sturen",
+      "feedback_manage": "Feedback als beoordeeld markeren, archiveren en verwijderen",
+      "countries_view": "Alle landen bekijken, ook verborgen landen",
+      "countries_manage": "Landenpagina's bewerken: namen, omslag, inleiding, aankondiging en zichtbaarheid",
+      "people_view": "Geleerden en presentatoren in elke status bekijken",
+      "people_manage": "Profielen van geleerden en presentatoren toevoegen, bewerken, publiceren en verwijderen",
+      "people_verify": "Een geleerde of presentator als geverifieerd markeren",
+      "representatives_view": "Aanvragen en profielen van vertegenwoordigers lezen",
+      "representatives_manage": "Over aanvragen beslissen, profielen van vertegenwoordigers bewerken, landen toewijzen en schorsen",
+      "representatives_submit": "Inhoud ter beoordeling indienen, binnen de toegewezen landen",
+      "content_review": "Inhoud goedkeuren vóór publicatie of terugsturen voor wijzigingen",
+      "notifications_send": "Een aankondiging naar alle leden versturen"
     }
   },
   "settings": {
@@ -618,7 +899,10 @@
       "homepage": "Startpagina",
       "live": "Livereacties",
       "prayer": "Gebedstijden",
-      "assistant": "Assistent"
+      "assistant": "Assistent",
+      "player": "Videospeler",
+      "editorial": "Redactionele werkwijze",
+      "season": "Seizoenen"
     },
     "labels": {
       "platform_website": "Adres van de openbare website",
@@ -654,7 +938,14 @@
       "assistant_enabled": "De assistent beantwoordt bezoekers",
       "assistant_instructions": "Aanvullende richtlijnen die de assistent volgt",
       "assistant_dailyLimitMember": "Vragen die een lid per dag mag stellen",
-      "assistant_dailyLimitGuest": "Vragen die een bezoeker per dag mag stellen (0 sluit de assistent voor bezoekers)"
+      "assistant_dailyLimitGuest": "Vragen die een bezoeker per dag mag stellen (0 sluit de assistent voor bezoekers)",
+      "homepage_maxSections": "Maximaal aantal onderdelen op de startpagina",
+      "homepage_autoFeaturedHero": "De bovenkant van de pagina vullen met uitgelichte inhoud zolang er geen banner wordt getoond",
+      "player_autoplayNext": "De volgende aflevering vanzelf starten wanneer een aflevering eindigt",
+      "editorial_requireApproval": "Goedkeuring van een beoordelaar vereisen vóór publicatie",
+      "season_ramadan_enabled": "Het Ramadanseizoen is ingeschakeld",
+      "season_ramadan_startsAt": "Het Ramadanseizoen begint op",
+      "season_ramadan_endsAt": "Het Ramadanseizoen eindigt op"
     },
     "localized": {
       "title": "Teksten in andere talen",
@@ -662,6 +953,13 @@
       "text": "Tekst",
       "add": "Toevoegen",
       "allAdded": "Deze tekst bestaat al in elke ingeschakelde taal."
+    },
+    "dateError": "Voer een datum in.",
+    "maintenance": {
+      "title": "Onderhoud",
+      "searchHint": "De zoekindex volgt elke wijziging die in het beheerpaneel wordt gemaakt. Bouw hem alleen opnieuw op nadat gegevens rechtstreeks in de database zijn gewijzigd.",
+      "rebuild": "Zoekindex opnieuw opbouwen",
+      "rebuilt": "De zoekindex is opnieuw opgebouwd. Items: {{formatted}}"
     }
   },
   "languages": {
@@ -714,7 +1012,8 @@
       "publishAt": "Publiceren op",
       "scheduleHint": "De aflevering verschijnt op dat tijdstip vanzelf op de site.",
       "scheduleFuture": "Kies een tijdstip in de toekomst"
-    }
+    },
+    "peopleHint": "De presentatoren die een profiel hebben. De eerste wordt als eerste getoond."
   },
   "live": {
     "subtitle": "Live-uitzendingen vanaf de studiocamera of een externe stream: inplannen, op de site tonen, opnemen en opnamen omzetten in afleveringen.",
@@ -910,5 +1209,447 @@
     "outputTokens": "Ontvangen tokens",
     "noUsage": "Geen vragen in deze periode",
     "usageHint": "Hier worden alleen aantallen bewaard. Wat mensen vragen, is alleen voor henzelf zichtbaar."
+  },
+  "announcement": {
+    "subtitle": "De regel die boven het hoofdmenu van de site wordt getoond, in elke taal.",
+    "text": "Tekst van de mededeling",
+    "textTitle": "Tekst",
+    "appearance": "Wat de balk toont",
+    "showBadge": "Het label ‘Bèta’ tonen",
+    "showFeedback": "De feedbackknop tonen",
+    "dismissible": "Bezoekers kunnen de mededeling sluiten",
+    "dismissibleHint": "Een bezoeker die haar heeft gesloten, ziet haar pas weer als u dat hieronder vraagt.",
+    "active": "De mededeling tonen",
+    "activeHint": "Een uitgeschakelde mededeling wordt niet getoond, ongeacht de planning.",
+    "showAgain": "Opnieuw tonen aan bezoekers die haar hebben gesloten",
+    "showAgainHint": "Vink dit aan als de tekst is gewijzigd en iedereen die moet lezen.",
+    "preview": "Zo ziet het eruit",
+    "state": "Status",
+    "textHint": "Eén korte zin leest het best. Een tekst van meer dan twee regels wordt afgekapt en volledig getoond wanneer erop wordt gedrukt."
+  },
+  "feedback": {
+    "subtitle": "Wat bezoekers en leden via de feedbackknop hebben geschreven.",
+    "message": "Bericht",
+    "from": "Van",
+    "visitor": "Bezoeker",
+    "page": "Pagina",
+    "received": "Ontvangen",
+    "statuses": {
+      "New": "Nieuw",
+      "Reviewed": "Beoordeeld",
+      "Archived": "Gearchiveerd"
+    },
+    "markReviewed": "Als beoordeeld markeren",
+    "markNew": "Als nieuw markeren",
+    "archive": "Archiveren",
+    "search": "Zoeken in de berichten en adressen",
+    "empty": "Nog geen feedback",
+    "counts": "Nieuw: {{new}} · Beoordeeld: {{reviewed}} · Gearchiveerd: {{archived}}"
+  },
+  "series": {
+    "subtitle": "Series, meerdelige documentaires en programma's: hun seizoenen en de afleveringen van elk seizoen.",
+    "add": "Een serie toevoegen",
+    "addSubtitle": "Beschrijf eerst de serie. Na het opslaan voegt u de seizoenen en afleveringen toe.",
+    "edit": "De serie bewerken",
+    "backToList": "Terug naar de series",
+    "backToSeries": "Terug naar de series",
+    "empty": "Nog geen series",
+    "emptyHint": "Voeg de eerste serie toe en verdeel daarna de afleveringen over seizoenen.",
+    "deleteBody": "De serie “{{name}}” verwijderen? De afleveringen blijven zonder serie in de inhoudsbibliotheek staan.",
+    "draftNotice": "Een nieuwe serie wordt als concept opgeslagen. Bezoekers zien haar nadat ze is gepubliceerd.",
+    "kind": "Soort",
+    "types": {
+      "Series": "Series",
+      "Documentary": "Documentairereeks",
+      "Program": "Programma"
+    },
+    "releaseYear": "Jaar van uitgave",
+    "yearRange": "Voer een jaar in tussen {{from}} en {{to}}.",
+    "sections": {
+      "basics": "De serie",
+      "pictures": "Afbeeldingen en trailer",
+      "presentation": "Presentatie"
+    },
+    "poster": "Staande poster",
+    "posterHint": "Wordt getoond op kaarten en naast de titel. Een verhouding van twee breed bij drie hoog past het best.",
+    "backdrop": "Brede achtergrondafbeelding",
+    "backdropHint": "Vult de bovenkant van de pagina van de serie. Een brede afbeelding zonder tekst past het best.",
+    "trailer": "Trailer",
+    "trailerHint": "Een link naar een korte video die de serie introduceert: YouTube, Vimeo, een stream of een bestand.",
+    "featuredHint": "Uitgelichte series komen eerst in de onderdelen van de startpagina die series tonen.",
+    "seasons": {
+      "heading": "Seizoenen",
+      "hint": "Afleveringen zijn items van de inhoudsbibliotheek. Hier krijgen ze hun seizoen en hun volgorde; een aflevering publiceren gebeurt op haar eigen pagina.",
+      "none": "Deze serie heeft nog geen seizoen. Voeg er een toe om er afleveringen aan te geven.",
+      "add": "Een seizoen toevoegen",
+      "edit": "Het seizoen bewerken",
+      "editNamed": "Seizoen {{number}} bewerken",
+      "removeNamed": "Seizoen {{number}} verwijderen",
+      "removeBody": "Seizoen {{number}} verwijderen? Alleen een seizoen zonder afleveringen kan worden verwijderd.",
+      "name": "Seizoen {{number}}",
+      "number": "Seizoensnummer",
+      "numberInvalid": "Voer een geheel getal in tussen 1 en {{max}}.",
+      "numberTaken": "De serie heeft al een seizoen met dit nummer.",
+      "title": "Naam van het seizoen",
+      "titleHint": "Optioneel, bijvoorbeeld “De Mekkaanse periode”."
+    },
+    "episodes": {
+      "heading": "Afleveringen",
+      "count": "Afleveringen: {{formatted}}",
+      "publishedOf": "{{published}} van {{total}} gepubliceerd",
+      "empty": "Dit seizoen heeft nog geen afleveringen.",
+      "addExisting": "Toevoegen uit de inhoudsbibliotheek",
+      "addNew": "Een nieuwe aflevering maken",
+      "pickTitle": "Een aflevering toevoegen uit de inhoudsbibliotheek",
+      "addThis": "Als aflevering toevoegen",
+      "alreadyHere": "Al een aflevering van deze serie",
+      "inOther": "Een aflevering van een andere serie:",
+      "moveUp": "“{{name}}” één plaats naar voren verplaatsen",
+      "moveDown": "“{{name}}” één plaats naar achteren verplaatsen",
+      "moveTo": "Seizoen van “{{name}}”",
+      "remove": "“{{name}}” uit de serie halen",
+      "videoProcessing": "Video wordt omgezet",
+      "newNotice": "Na het opslaan wordt dit item de laatste aflevering van seizoen {{number}} van",
+      "pickDone": "Gereed"
+    }
+  },
+  "countries": {
+    "subtitle": "Elk land heeft een pagina op de site. Kies welke worden getoond en uitgelicht, en schrijf wat er op hun pagina's staat.",
+    "add": "Een gebied toevoegen",
+    "edit": "Het land bewerken",
+    "searchLabel": "Zoeken op naam of code",
+    "continent": "Continent",
+    "usage": "In gebruik door",
+    "unused": "Nog niets",
+    "counts": {
+      "content": "Items: {{formatted}}",
+      "channels": "Kanalen: {{formatted}}",
+      "people": "Profielen: {{formatted}}",
+      "representatives": "Vertegenwoordigers: {{formatted}}"
+    },
+    "featuredOnly": "Alleen uitgelicht",
+    "feature": "Uitlichten",
+    "unfeature": "Niet meer uitlichten",
+    "openPage": "De pagina van het land openen",
+    "code": "Landcode",
+    "codeHint": "Twee Latijnse letters, zoals in ISO 3166-1. De code kan later niet worden gewijzigd.",
+    "codeFixed": "De code kan niet worden gewijzigd: inhoud en profielen verwijzen ernaar.",
+    "slugHint": "Het einde van het pagina-adres. Als dit leeg blijft, wordt het gemaakt van de Engelse naam.",
+    "intro": "Inleiding",
+    "announcement": "Mededeling",
+    "introAr": "Inleiding in het Arabisch",
+    "announcementAr": "Mededeling in het Arabisch",
+    "announcementHint": "Een korte melding bovenaan de pagina van het land. Laat dit leeg als er niets mee te delen is.",
+    "translationsHint": "De naam, inleiding en mededeling in andere talen. De Engelse naam is verplicht. Een taal zonder eigen naam toont de naam die de browser van de bezoeker voor het land kent.",
+    "englishNameRequired": "Voer de Engelse naam van het land in op het tabblad Engels.",
+    "visibleHint": "Een verborgen land heeft geen pagina en wordt in geen enkele lijst aangeboden.",
+    "featuredHint": "Uitgelichte landen komen eerst en worden met hun omslagafbeelding getoond.",
+    "orderHint": "Lagere getallen komen eerst onder de uitgelichte landen.",
+    "inUseNotice": "Inhoud, kanalen, profielen of vertegenwoordigers verwijzen naar dit land, dus het kan worden verborgen maar niet verwijderd.",
+    "sections": {
+      "identity": "Identiteit",
+      "page": "Pagina",
+      "publishing": "Weergave"
+    }
+  },
+  "people": {
+    "subtitle": "De geleerden, recitatoren, docenten, presentatoren en gasten die bij inhoud worden genoemd. Alleen het beheer beslist wie het verificatiebadge draagt.",
+    "add": "Een profiel toevoegen",
+    "edit": "Het profiel bewerken",
+    "searchLabel": "Zoeken op naam of specialisatie",
+    "kind": "Soort",
+    "published": "Gepubliceerd",
+    "unpublished": "Niet gepubliceerd",
+    "publishedHint": "Een profiel dat niet is gepubliceerd, blijft in het beheerpaneel en wordt niet op de site getoond.",
+    "featuredHint": "Uitgelichte profielen komen eerst in het overzicht.",
+    "verification": "Verificatie",
+    "notVerified": "Niet geverifieerd",
+    "verify": "Verifiëren",
+    "unverify": "Verificatie verwijderen",
+    "verifyConfirm": "“{{name}}” als geverifieerd markeren? Het badge vertelt bezoekers dat het beheer heeft bevestigd wie dit is.",
+    "unverifyConfirm": "Het verificatiebadge van “{{name}}” verwijderen?",
+    "verifyHint": "Verificatie is een aparte beslissing: een profiel opslaan verifieert het nooit. Gebruik de badge-actie in een rij.",
+    "verifyRestricted": "Alleen beheerders met het verificatierecht kunnen het verificatiebadge toekennen of verwijderen.",
+    "verificationNotice": "Het verificatiebadge wordt hier niet ingesteld. Een bevoegde beheerder kent het toe vanuit de lijst.",
+    "openProfile": "Het openbare profiel openen",
+    "contentCount": "Items",
+    "followerCount": "Volgers",
+    "bioAr": "Biografie in het Arabisch",
+    "languages": "Gesproken talen",
+    "photo": "Foto",
+    "slugHint": "Het einde van het profieladres. Als dit leeg blijft, wordt het gemaakt van de naam.",
+    "sections": {
+      "identity": "Profiel",
+      "publishing": "Weergave"
+    },
+    "picker": {
+      "search": "Typ een naam om een profiel toe te voegen",
+      "full": "Er kunnen niet meer dan {{max}} profielen worden genoemd",
+      "failed": "Het zoeken is niet gelukt. Probeer het opnieuw.",
+      "none": "Geen profiel komt overeen. Voeg het eerst toe onder “Geleerden en presentatoren”.",
+      "results": "Overeenkomende profielen",
+      "legend": "Geleerden en presentatoren",
+      "hint": "De personen die in dit item voorkomen. De eerste wordt als eerste getoond."
+    }
+  },
+  "representatives": {
+    "subtitle": "Aanmeldingen om Fadaa Iqraa te vertegenwoordigen, en de vertegenwoordigers zelf. Een vertegenwoordiger schrijft alleen voor zijn landen; publiceren blijft bij het beheer.",
+    "tabs": {
+      "applications": "Aanmeldingen",
+      "representatives": "Vertegenwoordigers"
+    },
+    "reviewQueue": "Inzendingen die op beoordeling wachten",
+    "appoint": "Een vertegenwoordiger benoemen",
+    "edit": "De vertegenwoordiger bewerken",
+    "applicant": "Aanmelder",
+    "representative": "Vertegenwoordiger",
+    "submittedOn": "Verzonden op",
+    "searchApplications": "Zoeken op naam, e-mail of stad",
+    "searchRepresentatives": "Zoeken op naam, e-mail of functie",
+    "noApplications": "Nog geen aanmeldingen",
+    "noRepresentatives": "Nog geen vertegenwoordigers",
+    "reviewApplication": "Aanvraag beoordelen",
+    "applicationStatus": {
+      "Pending": "Wacht",
+      "UnderReview": "In behandeling",
+      "Approved": "Goedgekeurd",
+      "Rejected": "Afgewezen",
+      "Suspended": "Opgeschort"
+    },
+    "status": {
+      "Active": "Actief",
+      "Suspended": "Opgeschort"
+    },
+    "submissions": "Inzendingen",
+    "pendingCount": "In beoordeling: {{formatted}}",
+    "publishedCount": "Gepubliceerd: {{formatted}}",
+    "alsoCovers": "Behandelt ook",
+    "countryCount": "Landen: {{formatted}}",
+    "openProfile": "Het openbare profiel openen",
+    "openSubmissions": "Openen wat deze vertegenwoordiger heeft ingestuurd",
+    "suspend": "Schorsen",
+    "reinstate": "Herstellen",
+    "remove": "Vertegenwoordiger verwijderen",
+    "suspendConfirm": "“{{name}}” schorsen? Het openbare profiel wordt verborgen en het account kan geen inhoud meer insturen totdat het is hersteld.",
+    "reinstateConfirm": "“{{name}}” herstellen? Het openbare profiel wordt weer getoond en het account kan inhoud insturen.",
+    "removeConfirm": "“{{name}}” uit de vertegenwoordigers verwijderen? Het account behoudt zijn lidmaatschap, en wat al is gepubliceerd blijft gepubliceerd.",
+    "application": {
+      "title": "Aanvraag van {{name}}",
+      "submittedAt": "Verstuurd op {{date}}",
+      "privacy": "Deze gegevens zijn privé. Niets ervan wordt op een openbare pagina getoond; het openbare profiel wordt na de goedkeuring apart geschreven.",
+      "account": "Account",
+      "accountEmail": "E-mailadres van het account",
+      "contactEmail": "Contact-e-mailadres",
+      "motivation": "Waarom deze persoon Fadaa Iqraa wil vertegenwoordigen",
+      "background": "Professionele achtergrond",
+      "experience": "Relevante ervaring",
+      "contribution": "Voorgestelde bijdrage",
+      "documents": "Ondersteunende documenten",
+      "reviewNote": "Opmerking van de beoordelaar",
+      "reviewedAt": "Besloten op",
+      "startReview": "Beoordeling starten",
+      "approve": "Goedkeuren…",
+      "reject": "Afwijzen…",
+      "approveTitle": "Aanvraag goedkeuren",
+      "approveHint": "Bij goedkeuring wordt het vertegenwoordigersprofiel aangemaakt en krijgt het account de beperkte rol van vertegenwoordiger: het kan inhoud insturen voor de onderstaande landen, en verder niets in het beheerpaneel.",
+      "rejectTitle": "Aanvraag afwijzen",
+      "note": "Interne opmerking",
+      "noteHint": "Wordt voor het beheer bij de aanvraag bewaard. De aanvrager ziet deze niet.",
+      "confirmApprove": "Goedkeuren en benoemen",
+      "confirmReject": "Aanvraag afwijzen"
+    },
+    "sections": {
+      "account": "Account",
+      "profile": "Openbaar profiel",
+      "publishing": "Contact en weergave"
+    },
+    "form": {
+      "userEmail": "E-mailadres van het account van het lid",
+      "userEmailHint": "Het lid moet al een account op het platform hebben.",
+      "roleNotice": "Het account krijgt de beperkte rol van vertegenwoordiger. Het krijgt geen beheerdersrechten.",
+      "displayName": "Openbare naam",
+      "roleTitle": "Functie of titel",
+      "roleTitleHint": "Bijvoorbeeld: Vertegenwoordiger van Fadaa Iqraa in Indonesië.",
+      "homeCountry": "Thuisland",
+      "countries": "Behandelde landen",
+      "countriesHint": "De vertegenwoordiger kan alleen voor deze landen inhoud insturen. Het thuisland is altijd inbegrepen.",
+      "addCountry": "Land toevoegen…",
+      "slugHint": "Het einde van het profieladres. Als dit leeg blijft, wordt het gevormd uit de openbare naam.",
+      "bio": "Biografie",
+      "expertise": "Expertisegebieden",
+      "responsibilities": "Verantwoordelijkheden",
+      "languages": "Gesproken talen",
+      "photo": "Foto",
+      "publicContact": "Openbaar contact",
+      "publicContactHint": "Een e-mailadres of een link bedoeld voor het publiek. Nooit de privégegevens uit de aanvraag.",
+      "showContact": "Contact tonen op het openbare profiel",
+      "showContactHint": "Alleen met instemming van de vertegenwoordiger.",
+      "contactHidden": "Het contact wordt voor het beheer bewaard en niet op het openbare profiel getoond.",
+      "verifiedHint": "Toont het verificatieteken naast de naam van de vertegenwoordiger."
+    }
+  },
+  "notifications": {
+    "title": "Meldingen",
+    "subtitle": "Stuur een aankondiging naar alle leden en bekijk of meldingen worden afgeleverd.",
+    "delivery": "Aflevering",
+    "workerOffWarning": "De achtergrondverwerking is in deze installatie uitgeschakeld, waardoor meldingen in de wachtrij komen maar niet worden afgeleverd. Schakel de serverinstelling Jobs:Enabled in.",
+    "worker": "Achtergrondverwerking",
+    "workerOn": "Actief",
+    "workerOff": "Uitgeschakeld",
+    "email": "E-mail",
+    "emailOn": "Ingesteld",
+    "emailOff": "Niet ingesteld: meldingen blijven binnen de site",
+    "sentLastDay": "Meldingen in de afgelopen 24 uur",
+    "waiting": "Wachtende afleveringen",
+    "failed": "Mislukte afleveringen",
+    "announce": "Een aankondiging versturen",
+    "announceHint": "De aankondiging bereikt het meldingencentrum van elk actief lid dat aankondigingen niet heeft uitgezet. Na het versturen kan ze niet meer worden teruggenomen.",
+    "announcementTitle": "Titel",
+    "announcementBody": "Tekst",
+    "announcementLink": "Link",
+    "announcementLinkHint": "Optioneel. Een pagina van deze site, beginnend met een schuine streep, zoals /live.",
+    "linkInvalid": "Voer een pagina van deze site in, beginnend met een schuine streep.",
+    "send": "Naar alle leden versturen",
+    "queued": "De aankondiging is onderweg. Leden die haar ontvangen: {{formatted}}",
+    "history": "Laatste aankondigingen",
+    "historyEmpty": "Er is nog geen aankondiging verstuurd",
+    "sentAt": "Verstuurd",
+    "recipients": "Ontvangers",
+    "jobStatus": {
+      "Queued": "Wacht",
+      "Running": "Wordt afgeleverd",
+      "Succeeded": "Afgeleverd",
+      "Failed": "Mislukt"
+    }
+  },
+  "editorial": {
+    "subtitle": "Wat op beoordeling wacht, wat is goedgekeurd en nog moet worden gepubliceerd, en wat is uitgelicht.",
+    "summary": "Redactioneel overzicht",
+    "counts": {
+      "inReview": "Wacht op beoordeling",
+      "approved": "Goedgekeurd, nog niet gepubliceerd",
+      "scheduled": "Gepland",
+      "drafts": "Concepten",
+      "featured": "Uitgelicht"
+    },
+    "approvalOn": "Goedkeuring door een beoordelaar is vereist voordat een item wordt gepubliceerd.",
+    "approvalOff": "Goedkeuring door een beoordelaar is niet vereist voordat een item wordt gepubliceerd.",
+    "changeSetting": "Deze instelling wijzigen",
+    "queue": "Wacht op beoordeling",
+    "queueEmpty": "Niets wacht op beoordeling",
+    "approvedQueue": "Goedgekeurd en wachtend op publicatie",
+    "approvedEmpty": "Niets dat is goedgekeurd wacht op publicatie"
+  },
+  "analytics": {
+    "subtitle": "Cijfers geteld uit wat op het platform is opgeslagen, voor de periode die u kiest.",
+    "period": {
+      "label": "Periode",
+      "week": "Afgelopen 7 dagen",
+      "month": "Afgelopen 30 dagen",
+      "quarter": "Afgelopen 90 dagen",
+      "year": "Afgelopen 365 dagen",
+      "custom": "Dagen kiezen",
+      "from": "Van",
+      "to": "Tot",
+      "apply": "Tonen",
+      "reversed": "De periode eindigt voordat ze begint.",
+      "tooLong": "Een periode beslaat ten hoogste 366 dagen.",
+      "shown": "Van {{from}} tot {{to}}"
+    },
+    "members": {
+      "title": "Leden",
+      "active": "Actief in de periode",
+      "new": "Lid geworden in de periode"
+    },
+    "views": {
+      "title": "Weergaven in de periode",
+      "allTime": "Alle ooit getelde weergaven"
+    },
+    "watch": {
+      "title": "Kijktijd in de periode",
+      "hint": "Geteld door de eigen videospeler van het platform. Audio, video's die vanaf andere sites zijn ingesloten, podcasts en live-uitzendingen zijn niet inbegrepen."
+    },
+    "library": {
+      "title": "Gepubliceerde video's",
+      "documentaries": "Documentaires",
+      "series": "Series",
+      "channels": "Kanalen",
+      "podcasts": "Podcasts"
+    },
+    "live": {
+      "title": "Kijken nu live",
+      "onAir": "Uitzendingen in de lucht"
+    },
+    "charts": {
+      "views": "Weergaven per dag",
+      "registrations": "Nieuwe leden per dag",
+      "summary": "{{total}} in totaal. Hoogste dag: {{peak}} op {{day}}.",
+      "none": "In deze periode is niets geteld.",
+      "table": "Cijfers als tabel tonen",
+      "day": "Dag",
+      "count": "Aantal"
+    },
+    "top": {
+      "content": "Meest bekeken in de periode",
+      "contentEmpty": "In deze periode is niets bekeken.",
+      "channels": "Meest gevolgde kanalen",
+      "channelsEmpty": "Nog geen enkel kanaal heeft volgers of weergaven."
+    },
+    "columns": {
+      "views": "Weergaven",
+      "watchTime": "Kijktijd",
+      "followers": "Volgers",
+      "items": "Gepubliceerde items",
+      "members": "Leden",
+      "country": "Land",
+      "language": "Taal"
+    },
+    "countries": {
+      "title": "Meest actieve landen",
+      "hint": "Op basis van het land waar een item over gaat en het land dat leden in hun profiel hebben gekozen.",
+      "empty": "Nog geen item of lid is aan een land gekoppeld."
+    },
+    "languages": {
+      "title": "Talen",
+      "hint": "Op basis van de taal van de items en de taal die leden hebben gekozen.",
+      "empty": "Er is nog niets gepubliceerd."
+    },
+    "media": {
+      "title": "Uploads en verwerking",
+      "ready": "Video's gereed",
+      "processing": "Wordt verwerkt",
+      "failed": "Verwerking mislukt",
+      "openUploads": "Lopende uploads",
+      "waitingJobs": "Wachtende taken",
+      "failedJobs": "Mislukte taken",
+      "empty": "Er is nog geen video geüpload."
+    },
+    "applications": {
+      "title": "Aanvragen van vertegenwoordigers",
+      "new": "Ontvangen in de periode",
+      "empty": "Er is nog geen aanvraag ontvangen."
+    }
+  },
+  "errorCodes": {
+    "episode_in_other_series": "Dit item hoort al bij een andere serie. Verwijder het daar eerst.",
+    "first_part_required": "Het eerste deel van het bestand moet vóór de andere delen aankomen. Start de upload opnieuw.",
+    "live_camera_status": "Een camera-uitzending wordt vanuit de studio gestart en gestopt.",
+    "live_external_source": "De uitzending toont een externe stream. Schakel de bron eerst over naar de camera.",
+    "live_no_recording": "De uitzending heeft geen voltooide opname.",
+    "live_not_on_air": "De uitzending is niet in de lucht.",
+    "live_restart_required": "De server houdt deze sessie niet meer vast. Start de stream opnieuw.",
+    "live_session_replaced": "De uitzending gaat verder vanuit een ander venster of apparaat.",
+    "live_source_on_air": "De uitzending is in de lucht. Gebruik de bronschakelaar om de bron te wijzigen.",
+    "media_not_replaceable": "Audio- en videobestanden kunnen niet worden vervangen. Upload het nieuwe bestand en kies dat in plaats daarvan.",
+    "media_not_video": "Alleen een video kan voor streaming worden voorbereid.",
+    "processing_disabled": "Video-omzetting is op deze server uitgeschakeld.",
+    "processing_running": "De video wordt al voorbereid.",
+    "season_not_empty": "Het seizoen bevat nog afleveringen. Verplaats of verwijder ze eerst.",
+    "too_many_tracks": "De video heeft het aantal ondertitelbestanden bereikt dat hij kan bevatten.",
+    "too_many_uploads": "Er staan te veel uploads open. Rond er eerst een af of annuleer er een.",
+    "track_exists": "De video heeft dit soort tekst al in deze taal. Verwijder die eerst.",
+    "upload_busy": "Het bestand wordt samengesteld. Probeer het zo meteen opnieuw.",
+    "upload_closed": "De upload staat niet meer open. Start hem opnieuw.",
+    "upload_not_assembled": "Het bestand kon niet worden samengesteld. Probeer de upload opnieuw af te ronden."
   }
 }

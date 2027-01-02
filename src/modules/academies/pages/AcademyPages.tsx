@@ -2,12 +2,15 @@ import { GraduationCap } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { useParams } from 'react-router-dom';
 
+import { CountryLabel } from '@/modules/countries';
 import { CourseGrid } from '@/modules/courses/components/CourseCard';
 import { PageHero } from '@/shared/components/PageHero';
 import { PatternArt } from '@/shared/components/PatternArt';
 import { QueryState } from '@/shared/components/QueryState';
 import { Seo } from '@/shared/components/Seo';
 import { SmartImage } from '@/shared/components/SmartImage';
+import { academyData } from '@/shared/seo/structuredData';
+import { usePageIdentity } from '@/shared/seo/usePageIdentity';
 import { Badge, CardGridSkeleton, EmptyState, SectionHeading } from '@/shared/ui';
 
 import { AcademyGrid } from '../components/AcademyCard';
@@ -42,10 +45,16 @@ function AcademyView({ academy }: { academy: AcademyDetails }) {
   const name = academy.name;
   const specialization = academy.specialization;
   const description = academy.description ?? '';
+  const identity = usePageIdentity();
 
   return (
     <>
-      <Seo title={name} description={description || specialization} image={academy.coverImageUrl ?? academy.logoUrl} />
+      <Seo
+        title={name}
+        description={description || specialization}
+        image={academy.coverImageUrl ?? academy.logoUrl}
+        structuredData={academyData(identity.site, { name, description: description || specialization, url: identity.url, logoUrl: academy.logoUrl })}
+      />
       <PageHero
         title={name}
         subtitle={specialization}
@@ -58,6 +67,11 @@ function AcademyView({ academy }: { academy: AcademyDetails }) {
           <>
             <Badge tone="onDeep">{t('academies.number', { number: academy.number })}</Badge>
             <Badge tone="onDeep">{t('academies.courseCount', { count: academy.courses.length })}</Badge>
+            {academy.countryCode ? (
+              <Badge tone="onDeep">
+                <CountryLabel code={academy.countryCode} linked flagClassName="w-5" />
+              </Badge>
+            ) : null}
           </>
         }
         aside={

@@ -24,7 +24,8 @@
     "show": "表示する",
     "hide": "非表示にする",
     "open": "開く",
-    "backHome": "ホームに戻る"
+    "backHome": "ホームに戻る",
+    "removeNamed": "{{name}} を削除"
   },
   "state": {
     "loading": "読み込み中…",
@@ -114,7 +115,24 @@
     "assistant_disabled": "アシスタントは現在ご利用いただけません。",
     "assistant_sign_in_required": "アシスタントを利用するにはログインしてください。",
     "assistant_daily_limit": "本日の質問回数の上限に達しました。明日またお越しください。",
-    "knowledge_duplicate": "まったく同じ本文のソースがすでに存在します。"
+    "knowledge_duplicate": "まったく同じ本文のソースがすでに存在します。",
+    "watch_later_limit_reached": "「あとで見る」リストがいっぱいです。先にいくつか削除してください。",
+    "too_many_rows": "ホームページのセクション数が上限に達しています。追加する前にひとつ削除してください。",
+    "already_representative": "このアカウントはすでに Fadaa Iqraa の代表者です。",
+    "application_open": "回答待ちの応募がすでにあります。",
+    "not_representative": "これは Fadaa Iqraa の代表者だけが利用できます。",
+    "representative_suspended": "この代表者の活動は停止されているため、現在は何も変更できません。",
+    "country_not_assigned": "この国は、代表者に割り当てられた国ではありません。",
+    "submission_locked": "変更できるのは下書きだけです。先に投稿を審査から取り戻してください。",
+    "submission_not_in_review": "取り戻せるのは審査待ちの投稿だけです。",
+    "country_in_use": "コンテンツ、チャンネル、プロフィール、または代表者が使用しているため、この国は削除できません。代わりに非表示にしてください。",
+    "representative_role_missing": "サーバーに代表者のロールがありません。技術管理者にお問い合わせください。",
+    "playlist_limit_reached": "再生リストの上限数に達しました。先に1つ削除してください。",
+    "playlist_full": "この再生リストはいっぱいです。先にいくつかの項目を削除してください。",
+    "playlist_name_taken": "この名前の再生リストはすでにあります。",
+    "broadcast_not_upcoming": "リマインダーを設定できるのは、まだ始まっていない配信だけです。",
+    "reminder_limit_reached": "リマインダーの上限数に達しました。",
+    "approval_required": "この項目は、公開前に審査担当者の承認が必要です。"
   },
   "validation": {
     "required": "この項目は必須です",
@@ -143,7 +161,10 @@
     "serverDuplicate": "同じ項目が複数回含まれています。",
     "link": "/ で始まるパス、または http か https で始まる完全なリンクを入力してください",
     "streamUrl": "HLS（.m3u8）、YouTube、Vimeo のリンク、またはメディアファイルへの直接リンクを使用してください。",
-    "mediaRequired": "公開する前に、録音・録画またはそのリンクを追加してください。"
+    "mediaRequired": "公開する前に、録音・録画またはそのリンクを追加してください。",
+    "countryCode": "国の2文字コードを入力してください（例: EG）",
+    "serverTaken": "この値はすでに使われています。別の値を選んでください。",
+    "serverFixed": "この値は保存後に変更できません。"
   },
   "fields": {
     "name": "名称",
@@ -200,7 +221,11 @@
     "logo": "ロゴ",
     "coverImage": "カバー画像",
     "thumbnail": "サムネイル",
-    "avatar": "プロフィール画像"
+    "avatar": "プロフィール画像",
+    "duration": "再生時間",
+    "noCountry": "国なし",
+    "city": "都市",
+    "verified": "認証済み"
   },
   "enums": {
     "contentType": {
@@ -217,7 +242,8 @@
       "Draft": "下書き",
       "InReview": "審査中",
       "Published": "公開済み",
-      "Archived": "アーカイブ済み"
+      "Archived": "アーカイブ済み",
+      "Approved": "承認済み"
     },
     "rightsType": {
       "OriginalProduction": "オリジナル制作",
@@ -259,6 +285,22 @@
       "Draft": "下書き",
       "Published": "公開済み",
       "Archived": "アーカイブ済み"
+    },
+    "personType": {
+      "Scholar": "学者",
+      "Reciter": "朗誦者",
+      "Teacher": "教師",
+      "Presenter": "司会者",
+      "Guest": "ゲスト"
+    },
+    "continent": {
+      "Africa": "アフリカ",
+      "Asia": "アジア",
+      "Europe": "ヨーロッパ",
+      "NorthAmerica": "北アメリカ",
+      "SouthAmerica": "南アメリカ",
+      "Oceania": "オセアニア",
+      "Antarctica": "南極"
     }
   },
   "pagination": {
@@ -318,7 +360,76 @@
     "questions": "質問と回答",
     "emptyTitle": "一致する結果がありません",
     "emptyBody": "別の言葉や、より短い語句をお試しください。",
-    "startTitle": "プラットフォーム内を検索"
+    "startTitle": "プラットフォーム内を検索",
+    "suggestions": "検索候補",
+    "recent": "最近の検索",
+    "trending": "人気の検索",
+    "searchFor": "「{{query}}」を検索",
+    "clearRecent": "最近の検索を消去",
+    "forget": "「{{query}}」を最近の検索から削除",
+    "kinds": {
+      "Content": "項目",
+      "Series": "シリーズ",
+      "Podcast": "ポッドキャスト",
+      "Station": "チャンネル",
+      "Person": "学者または司会者",
+      "Country": "国",
+      "Course": "コース",
+      "Category": "トピック",
+      "Broadcast": "ライブ配信"
+    },
+    "broadcasts": "ライブ配信",
+    "allBroadcasts": "すべての配信",
+    "series": "シリーズ",
+    "categories": "トピック",
+    "more": "もっと見る",
+    "corrected": "「{{query}}」の結果を表示しています。",
+    "searchInstead": "代わりに「{{query}}」を検索",
+    "filters": {
+      "scope": "検索対象",
+      "type": "項目の種類",
+      "allTypes": "すべての種類",
+      "duration": "再生時間",
+      "anyDuration": "すべての長さ",
+      "period": "公開済み",
+      "anyTime": "すべての期間",
+      "quality": "動画の画質",
+      "anyQuality": "すべての画質",
+      "language": "言語",
+      "anyLanguage": "すべての言語",
+      "country": "国",
+      "anyCountry": "すべての国",
+      "sort": "並び順",
+      "clear": "フィルターを解除",
+      "contentOnly": "フィルターは動画、音声、記事に適用されます。フィルターが有効な間、ほかの結果は表示されません。"
+    },
+    "scopes": {
+      "All": "すべて",
+      "Recorded": "録画",
+      "Live": "ライブ配信"
+    },
+    "durations": {
+      "Short": "5分未満",
+      "Medium": "5〜20分",
+      "Long": "20〜60分",
+      "Feature": "1時間以上"
+    },
+    "periods": {
+      "1": "過去24時間",
+      "7": "今週",
+      "30": "今月",
+      "365": "今年"
+    },
+    "qualities": {
+      "Hd": "HD (720p) 以上",
+      "FullHd": "フル HD (1080p) 以上",
+      "UltraHd": "4K"
+    },
+    "sorts": {
+      "Relevance": "関連度順",
+      "Latest": "新しい順",
+      "Popular": "視聴回数順"
+    }
   },
   "translations": {
     "title": "翻訳",
@@ -365,7 +476,8 @@
       "Content": "動画と講義",
       "Podcast": "ポッドキャスト",
       "Episode": "エピソード",
-      "Station": "チャンネル"
+      "Station": "チャンネル",
+      "Series": "シリーズ"
     },
     "followingTitle": "フォロー中",
     "followingSubtitle": "フォロー中のチャンネルと、その最新コンテンツ。",
@@ -375,7 +487,30 @@
     "followedChannels": "フォロー中のチャンネル",
     "latestFromFollowed": "これらのチャンネルの最新コンテンツ",
     "feedEmpty": "これらのチャンネルはまだ何も公開していません",
-    "followers": "フォロワー：{{formatted}}"
+    "followers": "フォロワー：{{formatted}}",
+    "watchLater": "あとで見る",
+    "removeFromLater": "「あとで見る」から削除",
+    "inWatchLater": "あとで見るために保存済み",
+    "savedForLater": "「あとで見る」に保存しました",
+    "removedFromLater": "「あとで見る」から削除しました",
+    "watchLaterTitle": "あとで見る",
+    "watchLaterSubtitle": "時間があるときに見るために保存したもの。",
+    "watchLaterEmpty": "あとで見るために保存したものはまだありません",
+    "watchLaterEmptyHint": "動画や講義の時計を押すと、ここに保存されます。",
+    "watchedShare": "視聴済み: {{formatted}}%",
+    "historyTitle": "視聴履歴",
+    "historySubtitle": "視聴したものが新しい順に並びます。項目を開くと、止めたところから続きを見られます。",
+    "historyEmpty": "まだ何も視聴していません",
+    "historyEmptyHint": "見始めた動画がここに表示され、あとで続きを見られます。",
+    "historyRemove": "削除",
+    "historyRemoved": "視聴履歴から削除しました",
+    "historyClear": "履歴を消去",
+    "historyClearBody": "視聴履歴をすべて消去しますか？ 止めた位置も消えます。",
+    "historyCleared": "視聴履歴を消去しました",
+    "watchedFully": "最後まで視聴した日:",
+    "watchedOn": "視聴した日:",
+    "followedPerson": "このプロフィールをフォローしました",
+    "unfollowedPerson": "このプロフィールのフォローを解除しました"
   },
   "prayer": {
     "title": "礼拝時刻",
@@ -444,7 +579,8 @@
       "sound": {
         "blocked": "ブラウザーが音をブロックしました。もう一度ボタンを押してください。",
         "failed": "この端末では音を再生できませんでした。"
-      }
+      },
+      "countryCities": "{{country}} の都市"
     },
     "methods": {
       "MuslimWorldLeague": "ムスリム世界連盟",
@@ -516,5 +652,82 @@
     "deleteBody": "削除したものは元に戻せません。",
     "deleted": "会話を削除しました",
     "deletedAll": "すべての会話を削除しました"
+  },
+  "announcement": {
+    "label": "お知らせ",
+    "beta": "ベータ",
+    "feedback": "フィードバックを送る",
+    "dismiss": "お知らせを閉じる",
+    "feedbackTitle": "ご意見・ご感想",
+    "feedbackHint": "気に入った点、うまく動かなかった点、今後見たいものをお聞かせください。",
+    "category": "フィードバックの種類",
+    "categories": {
+      "Suggestion": "提案",
+      "Problem": "不具合",
+      "Content": "コンテンツについて",
+      "Other": "その他"
+    },
+    "message": "メッセージ",
+    "messageTooShort": "{{formatted}} 文字以上で入力してください。",
+    "email": "返信用メールアドレス（任意）",
+    "emailHint": "このメッセージへの返信にのみ使用します。",
+    "thanks": "ありがとうございます。フィードバックを受け付けました。",
+    "thanksHint": "すべてのメッセージに目を通し、プラットフォームの改善に役立てています。"
+  },
+  "countryNames": {
+    "PS": "パレスチナ"
+  },
+  "badges": {
+    "verified": "認証済み",
+    "verifiedChannel": "認証済みチャンネル",
+    "representative": "公式代表者"
+  },
+  "playlists": {
+    "save": "再生リストに保存",
+    "listLabel": "マイ再生リスト",
+    "none": "再生リストはまだありません。下で最初のリストを作成してください。",
+    "newName": "新しい再生リストの名前",
+    "createAndAdd": "作成して追加",
+    "create": "新しい再生リスト",
+    "created": "再生リストを作成しました",
+    "renamed": "再生リストの名前を変更しました",
+    "deleted": "再生リストを削除しました",
+    "added": "「{{name}}」に追加しました",
+    "removed": "「{{name}}」から削除しました",
+    "itemRemoved": "再生リストから削除しました",
+    "itemCount": "項目: {{formatted}}",
+    "manage": "マイ再生リストを管理"
+  },
+  "notifications": {
+    "markAllRead": "すべて既読にする",
+    "allRead": "すべての通知を既読にしました",
+    "deleted": "通知を削除しました",
+    "readDeleted": "既読の通知を削除しました",
+    "empty": "通知はまだありません",
+    "viewAll": "すべての通知を見る",
+    "unread": "未読",
+    "remind": "リマインダーを設定",
+    "reminderOn": "リマインダーを設定しました",
+    "removeReminder": "リマインダーを解除",
+    "reminderSet": "配信が始まるとお知らせします",
+    "reminderRemoved": "リマインダーを解除しました",
+    "kinds": {
+      "NewEpisode": "新しいエピソード",
+      "ChannelContent": "フォロー中のチャンネルの新着",
+      "PersonContent": "フォロー中の学者の新着",
+      "LiveScheduled": "まもなくライブ配信",
+      "LiveStarted": "ライブ配信中",
+      "NewDocumentary": "新しいドキュメンタリー",
+      "Announcement": "お知らせ",
+      "ApplicationUpdate": "代表者への応募"
+    },
+    "application": {
+      "Pending": "応募を受け付けました",
+      "UnderReview": "応募を審査しています",
+      "Approved": "応募が承認されました",
+      "Rejected": "応募は採用されませんでした",
+      "Suspended": "応募は保留になりました",
+      "other": "応募が更新されました"
+    }
   }
 }

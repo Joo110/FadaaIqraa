@@ -63,6 +63,38 @@
     "next": "Boodhka xiga",
     "pause": "Jooji is-beddelka tooska ah",
     "play": "Sii wad is-beddelka tooska ah",
-    "more": "Wax badan ka ogow"
+    "more": "Wax badan ka ogow",
+    "choose": "Dooro boodh"
+  },
+  "sections": {
+    "rank": "Lambarka {{formatted}}",
+    "more": "Muuji qaybo kale"
+  },
+  "country": {
+    "title": "Ka yimid {{country}}",
+    "open": "Fur bogga dalka",
+    "empty": "Weli waxba lagama daabicin {{country}}"
+  },
+  "recommended": {
+    "reasons": {
+      "followedPerson": "Ka yimid caalim aad raacdo",
+      "followedChannel": "Sababtoo ah waxaad raacdaa {{subject}}",
+      "followedChannelPlain": "Ka yimid kanaal aad raacdo",
+      "series": "Ka yimid taxane aad daawanayso",
+      "interest": "Sababtoo ah waxaad dooratay {{subject}}",
+      "interestPlain": "Ka yimid mawduuc aad dooratay",
+      "history": "Sababtoo ah waxaad daawataa {{subject}}",
+      "historyPlain": "La mid ah wixii aad daawatay",
+      "country": "Ka yimid {{country}}",
+      "countryPlain": "Ka yimid dalkaaga",
+      "popular": "Caan ka ah Fadaa Iqraa"
+    }
+  },
+  "season": {
+    "ramadan": {
+      "title": "Ramadaan Mubaarak",
+      "body": "Barnaamijyo iyo taxaneyaal loo doortay bisha barakaysan.",
+      "open": "Bogga Ramadaan"
+    }
   }
 }

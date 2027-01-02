@@ -34,7 +34,8 @@
     "endedBody": "इसकी कोई रिकॉर्डिंग उपलब्ध नहीं है।",
     "recordingTitle": "प्रसारण की रिकॉर्डिंग",
     "openEpisode": "पॉडकास्ट एपिसोड खोलें",
-    "noBroadcasts": "इस समय कोई प्रसारण निर्धारित नहीं है"
+    "noBroadcasts": "इस समय कोई प्रसारण निर्धारित नहीं है",
+    "backToLive": "सीधे प्रसारण पर वापस जाएँ"
   },
   "events": {
     "title": "कार्यक्रम",
@@ -51,7 +52,49 @@
     "unavailableTitle": "मीडिया उपलब्ध नहीं",
     "unavailableBody": "इस सामग्री के लिए अभी कोई प्लेबैक स्रोत नहीं जोड़ा गया है।",
     "errorBody": "यह स्रोत ब्राउज़र में नहीं चल सका।",
-    "openSource": "स्रोत खोलें"
+    "openSource": "स्रोत खोलें",
+    "videoTitle": "वीडियो प्लेयर: {{title}}",
+    "loading": "वीडियो लोड हो रहा है…",
+    "replay": "फिर से देखें",
+    "back": "{{seconds}} सेकंड पीछे",
+    "forward": "{{seconds}} सेकंड आगे",
+    "volume": "आवाज़",
+    "timeOf": "{{total}} में से {{current}}",
+    "captions": "उपशीर्षक",
+    "captionsOff": "बंद",
+    "settings": "सेटिंग",
+    "speedNormal": "सामान्य",
+    "quality": "गुणवत्ता",
+    "qualityAuto": "स्वचालित",
+    "qualityAutoNow": "स्वचालित ({{quality}})",
+    "audio": "ऑडियो की भाषा",
+    "autoplayNext": "अगला एपिसोड अपने आप चलाएँ",
+    "pictureInPicture": "चित्र में चित्र",
+    "theatre": "चौड़ा दृश्य",
+    "fullscreen": "पूर्ण स्क्रीन",
+    "exitFullscreen": "पूर्ण स्क्रीन से बाहर निकलें",
+    "previousEpisode": "पिछला एपिसोड",
+    "nextEpisode": "अगला एपिसोड",
+    "resumed": "यहाँ से जारी:",
+    "startOver": "शुरू से आरंभ करें",
+    "upNext": "आगे",
+    "nextIn": "{{seconds}} में शुरू होगा",
+    "playNext": "अभी चलाएँ",
+    "stoppedTitle": "वीडियो रुक गया",
+    "stoppedBody": "कनेक्शन टूट गया या वीडियो चलाया नहीं जा सका। जहाँ रुका था वहीं से जारी रखने के लिए फिर प्रयास करें।",
+    "shortcuts": {
+      "title": "कीबोर्ड शॉर्टकट",
+      "playPause": "चलाएँ या रोकें",
+      "seek": "{{seconds}} सेकंड पीछे या आगे",
+      "volume": "आवाज़ तेज़ या धीमी",
+      "mute": "आवाज़ चालू या बंद",
+      "fullscreen": "पूर्ण स्क्रीन",
+      "theatre": "चौड़ा दृश्य",
+      "captions": "उपशीर्षक चालू या बंद",
+      "jump": "वीडियो के दसवें हिस्से पर जाएँ",
+      "speed": "धीमा या तेज़",
+      "episodes": "अगला या पिछला एपिसोड"
+    }
   },
   "content": {
     "searchLabel": "सामग्री में खोजें",
@@ -72,7 +115,16 @@
     "openFile": "फ़ाइल खोलें",
     "fileUnavailable": "इस आइटम के लिए अभी कोई फ़ाइल नहीं जोड़ी गई है।",
     "latestByType": "नवीनतम सामग्री",
-    "featured": "विशेष सामग्री"
+    "featured": "विशेष सामग्री",
+    "activeFilters": "आपके खोले गए लिंक से तय फ़िल्टर",
+    "onlyStation": "चैनल: {{name}}",
+    "people": "इसमें शामिल",
+    "submittedBy": "तैयारकर्ता",
+    "warning": "चेतावनी",
+    "sourcesTitle": "स्रोत और संदर्भ",
+    "references": "संदर्भ",
+    "source": "स्रोत",
+    "surah": "सूरह {{name}}"
   },
   "podcasts": {
     "title": "पॉडकास्ट",
@@ -177,5 +229,43 @@
       "replyMissing": "जिस टिप्पणी का आप उत्तर दे रहे हैं वह अब मौजूद नहीं है।"
     },
     "notStarted": "प्रसारण शुरू होने पर टिप्पणियाँ खुलेंगी।"
+  },
+  "discover": {
+    "title": "अन्वेषण",
+    "subtitle": "पूरा कैटलॉग एक ही जगह: कोई प्रकार, श्रेणी या भाषा चुनें।"
+  },
+  "series": {
+    "title": "सीरीज़ और कार्यक्रम",
+    "subtitle": "एपिसोड दर एपिसोड देखने के लिए सीरीज़, वृत्तचित्र और कार्यक्रम।",
+    "searchLabel": "सीरीज़ में खोजें",
+    "kindLabel": "प्रकार",
+    "allKinds": "सभी प्रकार",
+    "types": {
+      "Series": "सीरीज़",
+      "Documentary": "वृत्तचित्र सीरीज़",
+      "Program": "कार्यक्रम"
+    },
+    "empty": "अभी कोई सीरीज़ प्रकाशित नहीं हुई है",
+    "emptyHint": "नियंत्रण पटल से प्रकाशित होते ही सीरीज़ यहाँ दिखाई देती हैं।",
+    "seasonsCount": "सीज़न: {{formatted}}",
+    "episodesCount": "एपिसोड: {{formatted}}",
+    "episodes": "एपिसोड",
+    "season": "सीज़न",
+    "seasonNumber": "सीज़न {{number}}",
+    "seasonEpisodes": "सीज़न {{number}} के एपिसोड",
+    "episodeLabel": "सीज़न {{season}}, एपिसोड {{episode}}",
+    "watchFirst": "पहला एपिसोड देखें",
+    "continueEpisode": "जारी रखें: सीज़न {{season}}, एपिसोड {{episode}}",
+    "nextEpisode": "अगला: सीज़न {{season}}, एपिसोड {{episode}}",
+    "previousEpisode": "पिछला एपिसोड",
+    "nextEpisodeShort": "अगला एपिसोड",
+    "nowPlaying": "अभी चल रहा है",
+    "watched": "देखा गया",
+    "noEpisodes": "इस सीज़न में अभी कोई एपिसोड प्रकाशित नहीं हुआ है",
+    "noEpisodesHint": "एपिसोड प्रकाशित होते ही यहाँ दिखाई देते हैं।",
+    "about": "सीरीज़ के बारे में",
+    "similar": "मिलती-जुलती सीरीज़",
+    "trailer": "ट्रेलर",
+    "trailerOf": "ट्रेलर: {{title}}"
   }
 }

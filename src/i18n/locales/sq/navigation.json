@@ -14,7 +14,21 @@
     "children": "Fëmijë",
     "events": "Ngjarje",
     "search": "Kërko",
-    "podcasts": "Podkast"
+    "podcasts": "Podkast",
+    "discover": "Zbulo",
+    "documentaries": "Dokumentarë",
+    "knowledge": "Dije islame",
+    "channels": "Kanale",
+    "myLibrary": "Biblioteka ime",
+    "more": "Më shumë",
+    "series": "Seriale",
+    "countries": "Shtete",
+    "scholars": "Dijetarë dhe prezantues",
+    "representatives": "Përfaqësues",
+    "world": "Nëpër botë",
+    "hajj": "Haxhi dhe Umreja",
+    "family": "Fëmijët dhe familja",
+    "ramadan": "Ramazani"
   },
   "account": {
     "login": "Hyni",
@@ -25,7 +39,15 @@
     "logout": "Dilni",
     "viewSite": "Shihni sajtin",
     "favorites": "Të preferuarat e mia",
-    "following": "Po e ndiqni"
+    "following": "Po e ndiqni",
+    "watchLater": "Shiko më vonë",
+    "history": "Historiku i shikimeve",
+    "representative": "Hapësira e përfaqësuesit",
+    "people": "Dijetarët që ndjek",
+    "library": "Pamje e përgjithshme e bibliotekës",
+    "playlists": "Listat e mia",
+    "notifications": "Njoftime",
+    "preferences": "Parapëlqimet"
   },
   "footer": {
     "about": "Një platformë e vetme që bashkon transmetimin e drejtpërdrejtë, shikimin sipas kërkesës, kanalet audio, akademitë dhe bibliotekat dixhitale.",
@@ -34,5 +56,93 @@
     "contact": "Lidhuni me ne",
     "follow": "Na ndiqni",
     "rights": "Të gjitha të drejtat të rezervuara"
+  },
+  "menu": {
+    "discover": {
+      "title": "E gjithë përmbajtja",
+      "hint": "Shfletoni gjithçka sipas llojit, kategorisë dhe gjuhës"
+    },
+    "watch": {
+      "hint": "Video dhe programe pamore"
+    },
+    "listen": {
+      "hint": "Ligjërata audio dhe këndime"
+    },
+    "events": {
+      "hint": "Konferenca, kurse dhe raste të veçanta"
+    },
+    "children": {
+      "hint": "Përmbajtje e sigurt për shikuesit e vegjël"
+    },
+    "sunnah": {
+      "hint": "Kanali i Sunetit profetik"
+    },
+    "academies": {
+      "hint": "Akademi të specializuara dhe programet e tyre"
+    },
+    "learn": {
+      "hint": "Kurse me mësime që ndiqen hap pas hapi"
+    },
+    "library": {
+      "hint": "Artikuj dhe libra për të lexuar"
+    },
+    "questions": {
+      "hint": "Pyetni dhe lexoni pyetjet që kanë marrë përgjigje"
+    },
+    "favorites": {
+      "hint": "Gjithçka që keni ruajtur"
+    },
+    "watchLater": {
+      "hint": "Ajo që keni lënë mënjanë për më vonë"
+    },
+    "following": {
+      "hint": "Kanalet që ndiqni dhe të rejat e tyre"
+    },
+    "myCourses": {
+      "hint": "Kurset ku jeni regjistruar"
+    },
+    "myQuestions": {
+      "hint": "Pyetjet që keni bërë"
+    },
+    "series": {
+      "hint": "Seriale dhe programe, episod pas episodi"
+    },
+    "history": {
+      "hint": "Çfarë keni parë dhe ku keni ndalur"
+    },
+    "countries": {
+      "hint": "Një faqe për çdo vend: përmbajtja, dijetarët dhe kanalet e tij"
+    },
+    "scholars": {
+      "hint": "Dijetarë, recitues, mësues dhe prezantues"
+    },
+    "representatives": {
+      "hint": "Njerëzit që përfaqësojnë Fadaa Iqraa në vendet e tyre"
+    },
+    "people": {
+      "hint": "Dijetarët dhe prezantuesit që ndiqni"
+    },
+    "libraryHome": {
+      "hint": "Gjithçka që ruani, me një shikim"
+    },
+    "playlists": {
+      "hint": "Lista private që i renditni vetë"
+    },
+    "hajj": {
+      "hint": "Udhëzime dhe pasqyrim për haxhilerët"
+    },
+    "family": {
+      "hint": "Zgjedhur për fëmijët dhe familjen"
+    },
+    "ramadan": {
+      "hint": "Programet e muajit të bekuar"
+    },
+    "knowledgeHub": {
+      "title": "Ligjërata dhe mësime",
+      "hint": "Dija islame sipas temës dhe sipas dijetarit"
+    }
+  },
+  "bottomBar": {
+    "label": "Navigim i shpejtë"
   }
 }

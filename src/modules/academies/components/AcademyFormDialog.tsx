@@ -4,6 +4,7 @@ import { Controller, useForm, useWatch } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 import { z } from 'zod';
 
+import { CountrySelect } from '@/modules/countries';
 import { ImageUploadField } from '@/modules/mediaLibrary';
 import { FormSection } from '@/shared/components/admin/FormSection';
 import { TranslationsField } from '@/shared/components/admin/TranslationsEditor';
@@ -45,6 +46,7 @@ export function AcademyFormDialog({ academy, suggestedNumber, onClose }: Academy
         coverImageUrl: rules.optionalUrl(),
         isVisible: z.boolean(),
         displayOrder: rules.nonNegativeInt(),
+        countryCode: z.string(),
       }),
     [rules, messages, translationFields],
   );
@@ -70,6 +72,7 @@ export function AcademyFormDialog({ academy, suggestedNumber, onClose }: Academy
       coverImageUrl: academy?.coverImageUrl ?? '',
       isVisible: academy?.isVisible ?? true,
       displayOrder: academy?.displayOrder ?? suggestedNumber,
+      countryCode: academy?.countryCode ?? '',
     },
   });
 
@@ -90,6 +93,7 @@ export function AcademyFormDialog({ academy, suggestedNumber, onClose }: Academy
           coverImageUrl: emptyToNull(values.coverImageUrl),
           isVisible: values.isVisible,
           displayOrder: values.displayOrder,
+          countryCode: emptyToNull(values.countryCode),
         },
       },
       { onSuccess: onClose, onError: (error) => applyFieldErrors(error, setError) },
@@ -126,6 +130,13 @@ export function AcademyFormDialog({ academy, suggestedNumber, onClose }: Academy
               hint={t('common:fields.slugHint')}
               error={errors.slug?.message}
               {...register('slug')}
+            />
+            <CountrySelect
+              label={t('common:fields.country')}
+              emptyLabel={t('common:fields.noCountry')}
+              hint={t('academies.countryHint')}
+              error={errors.countryCode?.message}
+              {...register('countryCode')}
             />
           </FormSection>
           <FormSection title={t('stations.sections.description')}>

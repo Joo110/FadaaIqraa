@@ -1,0 +1,121 @@
+{
+  "library": {
+    "title": "Biblioteka ime",
+    "subtitle": "Gjithçka që keni ruajtur, ndiqni dhe keni nisur të shikoni, në një vend.",
+    "shelvesLabel": "Çfarë përmban biblioteka ime",
+    "shelves": {
+      "inProgress": "Në vazhdim",
+      "watchLater": "Shiko më vonë",
+      "favorites": "Të preferuarat",
+      "playlists": "Listat",
+      "history": "Parë",
+      "following": "Kanalet e ndjekura",
+      "people": "Dijetarët e ndjekur"
+    },
+    "empty": "Biblioteka juaj është bosh",
+    "emptyHint": "Ruani një element, ndiqni një kanal ose filloni të shikoni, dhe do të shfaqet këtu.",
+    "continueWatching": "Vazhdo shikimin",
+    "recommended": "Të rekomanduara për ju",
+    "recommendedHint": "Zgjedhur nga ajo që ndiqni, shikoni dhe keni përzgjedhur si tema."
+  },
+  "playlists": {
+    "title": "Listat e mia",
+    "subtitle": "Lista private që i renditni vetë. Vetëm ju mund t'i shihni.",
+    "empty": "Ende asnjë listë",
+    "emptyHint": "Krijoni një listë, pastaj shtoni video dhe ligjërata nga faqet e tyre.",
+    "name": "Emri i listës",
+    "nameHint": "Një emër që nuk e përdorni tashmë për një listë tjetër.",
+    "rename": "Riemërto",
+    "delete": "Fshi listën",
+    "deleteBody": "Të fshihet lista “{{name}}”? Vetë elementet nuk fshihen.",
+    "noItems": "Kjo listë është bosh",
+    "noItemsHint": "Hapni një video ose një ligjëratë dhe shtypni “Ruaj në një listë”.",
+    "position": "Nr. {{formatted}}",
+    "moveUp": "Lëviz lart",
+    "moveDown": "Lëviz poshtë",
+    "removeItem": "Hiq nga lista"
+  },
+  "recommendations": {
+    "title": "Të rekomanduara për ju",
+    "subtitle": "Çdo element tregon pse sugjerohet. Rregullat janë të thjeshta dhe i kontrolloni ju.",
+    "manage": "Parapëlqimet e rekomandimeve",
+    "empty": "Ende asgjë për të rekomanduar",
+    "emptyHint": "Ndiqni kanale ose dijetarë, ose zgjidhni tema te parapëlqimet tuaja."
+  },
+  "preferences": {
+    "title": "Parapëlqimet",
+    "subtitle": "Zgjidhni çfarë ju rekomandohet dhe cilat njoftime merrni.",
+    "recommendations": "Rekomandime",
+    "recommendationsHint": "Rekomandimet ndjekin rregulla të caktuara: çfarë ndiqni, temat që zgjidhni, gjuhët tuaja, vendi juaj dhe, nëse e lejoni, çfarë keni shikuar.",
+    "languages": "Gjuhët e përmbajtjes",
+    "languagesHint": "Rekomando përmbajtje në këto gjuhë. Mos zgjidhni asnjë për të gjitha gjuhët. Deri në {{formatted}}.",
+    "topics": "Tema",
+    "topicsHint": "Temat nga të cilat doni të shihni më shumë. Deri në {{formatted}}.",
+    "country": "Vend",
+    "countryHint": "Përmbajtja nga vendi juaj ju sugjerohet. Kjo zgjedhje ruhet menjëherë.",
+    "noCountry": "Pa shtet",
+    "useHistory": "Përdor atë që kam shikuar",
+    "useHistoryHint": "Sugjero elemente të ngjashme me ato që keni shikuar. Çaktivizojeni për ta mbajtur historikun e shikimit jashtë rekomandimeve.",
+    "saveRecommendations": "Ruaj parapëlqimet e rekomandimeve",
+    "seeRecommendations": "Shiko rekomandimet e mia",
+    "notifications": "Njoftime",
+    "notificationsHint": "Njoftoheni vetëm për atë që aktivizoni këtu.",
+    "kinds": "Më njofto për",
+    "notify": {
+      "series": {
+        "label": "Episode të reja",
+        "hint": "Të serialeve që keni ruajtur."
+      },
+      "channels": {
+        "label": "Përmbajtje e re nga kanalet",
+        "hint": "Nga kanalet që ndiqni."
+      },
+      "people": {
+        "label": "Përmbajtje e re nga dijetarët",
+        "hint": "Nga dijetarët dhe prezantuesit që ndiqni."
+      },
+      "reminders": {
+        "label": "Kujtesa për transmetimet",
+        "hint": "Kur fillon një transmetim për të cilin keni kërkuar kujtesë."
+      },
+      "allLive": {
+        "label": "Çdo transmetim i drejtpërdrejtë",
+        "hint": "Kur një transmetim planifikohet ose fillon."
+      },
+      "documentaries": {
+        "label": "Dokumentarë të rinj",
+        "hint": "Sa herë që publikohet një dokumentar."
+      },
+      "announcements": {
+        "label": "Lajmërime të platformës",
+        "hint": "Lajme të rëndësishme nga Fadaa Iqraa."
+      },
+      "applications": {
+        "label": "Aplikim për përfaqësues",
+        "hint": "Kur aplikimi juaj për të përfaqësuar Fadaa Iqraa merr përgjigje."
+      }
+    },
+    "delivery": "Si më arrijnë",
+    "email": {
+      "label": "Edhe me email",
+      "hint": "Një email i shkurtër për çdo njoftim, në adresën e llogarisë suaj.",
+      "unavailable": "Njoftimet me email nuk janë ende të disponueshme në këtë platformë."
+    },
+    "inAppNote": "Njoftimet shfaqen gjithmonë nën zilen në krye të faqes.",
+    "saveNotifications": "Ruaj parapëlqimet e njoftimeve"
+  },
+  "notifications": {
+    "title": "Njoftime",
+    "subtitle": "Të reja për atë që ndiqni, keni ruajtur dhe për të cilën keni kërkuar kujtesë.",
+    "tabs": {
+      "all": "Të gjitha",
+      "unread": "Të palexuara"
+    },
+    "markRead": "Shëno si të lexuar",
+    "deleteRead": "Fshi njoftimet e lexuara",
+    "deleteReadBody": "Të fshihen të gjitha njoftimet që keni lexuar? Të palexuarat ruhen.",
+    "settings": "Parapëlqimet e njoftimeve",
+    "noUnread": "I keni lexuar të gjitha",
+    "emptyHint": "Ndiqni një kanal ose një dijetar, ruani një serial ose vendosni një kujtesë për një transmetim që të njoftoheni këtu."
+  }
+}

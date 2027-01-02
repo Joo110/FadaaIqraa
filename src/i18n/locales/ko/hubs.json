@@ -1,0 +1,45 @@
+{
+  "quran": {
+    "title": "성 꾸란",
+    "subtitle": "수라별, 낭송가별 낭송, 타프시르와 강의.",
+    "channel": "꾸란 채널"
+  },
+  "knowledge": {
+    "title": "이슬람 지식",
+    "subtitle": "주제별, 학자별 강연, 강의와 프로그램."
+  },
+  "hajj": {
+    "title": "핫즈와 움라",
+    "subtitle": "순례자를 위한 안내, 강의와 소식."
+  },
+  "family": {
+    "title": "어린이와 가족",
+    "subtitle": "편집진이 어린이와 온 가족을 위해 고른 콘텐츠."
+  },
+  "ramadan": {
+    "title": "라마단",
+    "subtitle": "축복받은 달을 위한 프로그램과 시리즈."
+  },
+  "surahs": {
+    "title": "수라별로 둘러보기",
+    "hint": "플랫폼에 낭송이나 강의가 있는 수라.",
+    "search": "수라 찾기",
+    "count": "항목: {{formatted}}",
+    "none": "일치하는 수라가 없습니다"
+  },
+  "surah": {
+    "title": "수라 {{name}}",
+    "subtitle": "이 수라에 관한 낭송, 타프시르와 강의.",
+    "number": "전체 {{total}}개 중 {{formatted}}번째 수라",
+    "empty": "이 수라에 관해 아직 게시된 것이 없습니다",
+    "previous": "이전",
+    "next": "다음",
+    "all": "모든 수라"
+  },
+  "reciters": {
+    "title": "낭송가"
+  },
+  "scholars": {
+    "title": "학자"
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "countries": {
+    "title": "Fadaa Iqraa in every country",
+    "subtitle": "Every country has its own page: its content, scholars, channels and representatives.",
+    "searchLabel": "Search for a country",
+    "continentLabel": "Continent",
+    "allContinents": "All continents",
+    "sortLabel": "Order",
+    "sort": {
+      "Featured": "Featured first",
+      "Name": "By name",
+      "Content": "Most content"
+    },
+    "withContentOnly": "Only countries with content",
+    "featuredTitle": "Featured countries",
+    "allTitle": "All countries",
+    "count": "Countries: {{formatted}}",
+    "empty": "No country matches",
+    "card": {
+      "content": "Items: {{formatted}}",
+      "channels": "Channels: {{formatted}}",
+      "people": "Scholars: {{formatted}}",
+      "representatives": "Representatives: {{formatted}}"
+    },
+    "mine": {
+      "label": "Your country",
+      "open": "Open its page",
+      "forget": "Forget my choice",
+      "choose": "Choose your country",
+      "chooseHint": "Your choice brings the content of your country closer. It is kept on this device, and in your account when you are signed in.",
+      "suggest": "Are you in {{country}}?",
+      "suggestHint": "Suggested from the language settings of your browser. Nothing is sent and your location is not requested.",
+      "accept": "Yes, make it my country",
+      "decline": "Not now"
+    }
+  },
+  "country": {
+    "title": "Fadaa Iqraa {{country}}",
+    "description": "Content, scholars, channels and representatives of Fadaa Iqraa in {{country}}.",
+    "makeMine": "Make it my country",
+    "isMine": "Your country",
+    "announcement": "Announcement",
+    "about": "About",
+    "languages": "Languages of its content",
+    "stats": {
+      "content": "Published items",
+      "channels": "Channels",
+      "people": "Scholars and presenters",
+      "representatives": "Representatives"
+    },
+    "statsTitle": "The country in numbers",
+    "sections": {
+      "representatives": "Representatives in {{country}}",
+      "channels": "Channels",
+      "live": "Live broadcasts",
+      "content": "Content from {{country}}",
+      "series": "Series and documentaries",
+      "podcasts": "Podcasts",
+      "people": "Scholars and presenters",
+      "academies": "Institutions and academies"
+    },
+    "emptyTitle": "Nothing has been published from {{country}} yet",
+    "emptyBody": "Fadaa Iqraa is looking for representatives in every country. You can be the first here.",
+    "becomeRepresentative": "Become a representative"
+  },
+  "people": {
+    "title": "Scholars and presenters",
+    "subtitle": "Scholars, reciters, teachers, presenters and guests who appear on Fadaa Iqraa.",
+    "searchLabel": "Search by name or specialization",
+    "kindLabel": "Kind",
+    "allKinds": "Everyone",
+    "allCountries": "All countries",
+    "languageLabel": "Speaks",
+    "allLanguages": "Any language",
+    "verifiedOnly": "Verified profiles only",
+    "sortLabel": "Order",
+    "sort": {
+      "Featured": "Featured first",
+      "Name": "By name",
+      "Latest": "Newest",
+      "Followers": "Most followed"
+    },
+    "empty": "No profiles yet",
+    "emptyHint": "Profiles appear here as the editors add them.",
+    "card": {
+      "content": "Items: {{formatted}}"
+    },
+    "verifiedHint": "Verified by the administration of Fadaa Iqraa",
+    "about": "Biography",
+    "noBio": "No biography has been added yet.",
+    "speaks": "Languages",
+    "channels": "Appears on",
+    "work": "Lectures and content",
+    "series": "Series",
+    "podcasts": "Podcasts",
+    "stats": {
+      "content": "Items",
+      "series": "Series",
+      "podcasts": "Podcasts"
+    },
+    "statsTitle": "The profile in numbers",
+    "followed": {
+      "title": "Scholars I follow",
+      "subtitle": "The profiles you follow, most recent first.",
+      "empty": "You do not follow anyone yet",
+      "emptyHint": "Open the directory and follow the scholars whose work you want to keep up with.",
+      "browse": "Open the directory"
+    }
+  },
+  "representatives": {
+    "title": "Fadaa Iqraa Global Representatives",
+    "subtitle": "The people who represent Fadaa Iqraa in their countries and bring its message closer to their communities.",
+    "searchLabel": "Search by name, city or role",
+    "empty": "No representatives yet",
+    "emptyHint": "Representatives appear here once the administration appoints them.",
+    "applyCta": "Apply to become a representative",
+    "applyTeaser": "Do you want to represent Fadaa Iqraa in your country?",
+    "profile": {
+      "about": "About",
+      "expertise": "Areas of expertise",
+      "responsibilities": "Responsibilities",
+      "contact": "Contact",
+      "countries": "Countries",
+      "languages": "Languages",
+      "channels": "Channels",
+      "content": "Published content",
+      "noBio": "No biography has been added yet."
+    },
+    "apply": {
+      "title": "Apply to represent Fadaa Iqraa",
+      "subtitle": "Tell us about yourself. The administration reads every application and answers it.",
+      "privacy": "What you write here is read by the administration only. None of it appears on a public page.",
+      "email": "Contact e-mail",
+      "languages": "Languages you speak",
+      "background": "Professional background",
+      "experience": "Relevant experience",
+      "motivation": "Why do you want to represent Fadaa Iqraa?",
+      "contribution": "What do you propose to contribute?",
+      "documents": "Link to supporting documents",
+      "documentsHint": "Optional: a link to a CV or a folder of documents.",
+      "send": "Send the application",
+      "sent": "Your application was sent",
+      "withdraw": "Withdraw the application",
+      "withdrawn": "Your application was withdrawn",
+      "withdrawConfirm": "Withdraw your application? You can apply again later.",
+      "statusTitle": "Your application",
+      "submittedAt": "Sent on {{date}}",
+      "status": {
+        "Pending": "Waiting for review",
+        "UnderReview": "Under review",
+        "Approved": "Approved",
+        "Rejected": "Not accepted",
+        "Suspended": "Suspended"
+      },
+      "statusBody": {
+        "Pending": "The administration has received your application and will read it.",
+        "UnderReview": "The administration is reviewing your application.",
+        "Approved": "You represent Fadaa Iqraa. Open your workspace to write for your countries.",
+        "Rejected": "This application was not accepted. You may send a new one.",
+        "Suspended": "Your work as a representative is suspended. Contact the administration for details."
+      },
+      "openWorkspace": "Open my workspace"
+    },
+    "workspace": {
+      "title": "Representative workspace",
+      "subtitle": "Write for the countries you represent. The administration reviews what you send and publishes it.",
+      "countries": "Your countries",
+      "publicProfile": "My public profile",
+      "new": "New draft",
+      "edit": "Edit the draft",
+      "empty": "You have not written anything yet",
+      "emptyHint": "Start with a draft. It stays yours until you send it for review.",
+      "status": {
+        "Draft": "Draft",
+        "InReview": "In review",
+        "Published": "Published",
+        "Archived": "Archived",
+        "Approved": "Approved"
+      },
+      "counts": {
+        "drafts": "Drafts",
+        "inReview": "In review",
+        "published": "Published"
+      },
+      "submit": "Send for review",
+      "withdraw": "Take back from review",
+      "view": "View on the site",
+      "statusChanged": "The status was updated",
+      "deleteConfirm": "Delete the draft “{{name}}”? It cannot be brought back.",
+      "suspended": "Your work as a representative is suspended, so nothing can be changed for now.",
+      "notRepresentative": "This page is for the representatives of Fadaa Iqraa.",
+      "lockedHint": "A submission under review cannot be changed. Take it back first.",
+      "listLabel": "Your submissions",
+      "form": {
+        "kind": "Kind",
+        "channel": "Channel",
+        "channelHint": "The channel the item is published on. The administration may change it.",
+        "thumbnail": "Picture link",
+        "media": "Video or audio link",
+        "mediaHint": "A link to YouTube, Vimeo or a media file.",
+        "minutes": "Length in minutes",
+        "notice": "A draft stays yours until you send it for review. The administration decides what is published."
+      },
+      "approvedHint": "A reviewer approved this item. It is waiting to be published."
+    }
+  }
+}

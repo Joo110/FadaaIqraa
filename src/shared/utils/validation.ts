@@ -24,6 +24,10 @@ export const FIELD_LIMITS = {
   reason: 1000,
   passwordMin: 8,
   passwordMax: 128,
+  announcement: 500,
+  countryName: 120,
+  /** The longest answer of a representative application and the longest text of a representative profile. */
+  profileText: 2000,
 } as const;
 
 export interface ValidationMessages {
@@ -77,6 +81,8 @@ export function createRules(messages: ValidationMessages) {
      */
     optionalSlug: () => text(FIELD_LIMITS.slug),
     email: () => text(FIELD_LIMITS.email).min(1, messages.required).email(messages.email),
+    /** An address that may be left empty, as on a form where an answer by email is offered but not required. */
+    optionalEmail: () => text(FIELD_LIMITS.email).refine((value) => value === '' || z.string().email().safeParse(value).success, messages.email),
     password: () => z.string().min(1, messages.required).refine(isStrongPassword, messages.password),
     requiredId: () => z.string().min(1, messages.required),
     optionalId: () => z.string(),

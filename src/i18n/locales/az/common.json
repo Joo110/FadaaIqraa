@@ -24,7 +24,8 @@
     "show": "Göstər",
     "hide": "Gizlət",
     "open": "Aç",
-    "backHome": "Ana səhifəyə qayıt"
+    "backHome": "Ana səhifəyə qayıt",
+    "removeNamed": "{{name}} silinsin"
   },
   "state": {
     "loading": "Yüklənir…",
@@ -114,7 +115,24 @@
     "assistant_disabled": "Köməkçi hazırda əlçatan deyil.",
     "assistant_sign_in_required": "Köməkçidən istifadə etmək üçün daxil olun.",
     "assistant_daily_limit": "Bugünkü sual sayına çatdınız. Sabah yenidən gəlin.",
-    "knowledge_duplicate": "Tam eyni mətnli mənbə artıq mövcuddur."
+    "knowledge_duplicate": "Tam eyni mətnli mənbə artıq mövcuddur.",
+    "watch_later_limit_reached": "“Sonra izlə” siyahınız doludur. Əvvəlcə bəzi elementləri çıxarın.",
+    "too_many_rows": "Ana səhifədə artıq mümkün qədər çox bölmə var. Yenisini əlavə etməzdən əvvəl birini silin.",
+    "already_representative": "Bu hesab artıq Fadaa Iqraa-nı təmsil edir.",
+    "application_open": "Cavab gözləyən müraciət artıq var.",
+    "not_representative": "Bu yalnız Fadaa Iqraa nümayəndələri üçün əlçatandır.",
+    "representative_suspended": "Bu nümayəndənin fəaliyyəti dayandırılıb, ona görə hələlik heç nə dəyişdirilə bilməz.",
+    "country_not_assigned": "Bu ölkə nümayəndəyə təyin edilmiş ölkələrdən deyil.",
+    "submission_locked": "Yalnız qaralama dəyişdirilə bilər. Əvvəlcə təqdimatı baxışdan geri götürün.",
+    "submission_not_in_review": "Yalnız baxış gözləyən təqdimat geri götürülə bilər.",
+    "country_in_use": "Ölkə silinə bilməz, çünki məzmun, kanallar, profillər və ya nümayəndələr ondan istifadə edir. Əvəzində onu gizlədin.",
+    "representative_role_missing": "Serverdə nümayəndə rolu yoxdur. Texniki administratorla əlaqə saxlayın.",
+    "playlist_limit_reached": "Pleylistlərin ən böyük sayına çatmısınız. Əvvəlcə birini silin.",
+    "playlist_full": "Bu pleylist doludur. Əvvəlcə bəzi elementləri çıxarın.",
+    "playlist_name_taken": "Bu adda pleylistiniz artıq var.",
+    "broadcast_not_upcoming": "Xatırlatma yalnız hələ başlamamış yayım üçün qurula bilər.",
+    "reminder_limit_reached": "Xatırlatmaların ən böyük sayına çatmısınız.",
+    "approval_required": "Bu element dərc edilməzdən əvvəl baxan şəxs tərəfindən təsdiqlənməlidir."
   },
   "validation": {
     "required": "Bu sahə mütləqdir",
@@ -143,7 +161,10 @@
     "serverDuplicate": "Eyni element bir dəfədən çox təkrarlanır.",
     "link": "/ ilə başlayan yol və ya http, yaxud https ilə başlayan tam keçid daxil edin",
     "streamUrl": "HLS (.m3u8), YouTube və ya Vimeo keçidi, yaxud media faylına birbaşa keçid istifadə edin.",
-    "mediaRequired": "Dərc etməzdən əvvəl yazı və ya onun keçidini əlavə edin."
+    "mediaRequired": "Dərc etməzdən əvvəl yazı və ya onun keçidini əlavə edin.",
+    "countryCode": "Ölkənin iki hərfli kodunu daxil edin, məsələn EG",
+    "serverTaken": "Bu dəyər artıq istifadə olunur. Başqasını seçin.",
+    "serverFixed": "Bu dəyər yadda saxlandıqdan sonra dəyişdirilə bilməz."
   },
   "fields": {
     "name": "Ad",
@@ -200,7 +221,11 @@
     "logo": "Loqo",
     "coverImage": "Üz qabığı şəkli",
     "thumbnail": "Kiçik şəkil",
-    "avatar": "Profil şəkli"
+    "avatar": "Profil şəkli",
+    "duration": "Müddət",
+    "noCountry": "Ölkə yoxdur",
+    "city": "Şəhər",
+    "verified": "Təsdiqlənib"
   },
   "enums": {
     "contentType": {
@@ -217,7 +242,8 @@
       "Draft": "Qaralama",
       "InReview": "Yoxlanılır",
       "Published": "Dərc edilib",
-      "Archived": "Arxivləşdirilib"
+      "Archived": "Arxivləşdirilib",
+      "Approved": "Təsdiqləndi"
     },
     "rightsType": {
       "OriginalProduction": "Orijinal istehsal",
@@ -259,6 +285,22 @@
       "Draft": "Qaralama",
       "Published": "Dərc edilib",
       "Archived": "Arxivləşdirilib"
+    },
+    "personType": {
+      "Scholar": "Alim",
+      "Reciter": "Qari",
+      "Teacher": "Müəllim",
+      "Presenter": "Aparıcı",
+      "Guest": "Qonaq"
+    },
+    "continent": {
+      "Africa": "Afrika",
+      "Asia": "Asiya",
+      "Europe": "Avropa",
+      "NorthAmerica": "Şimali Amerika",
+      "SouthAmerica": "Cənubi Amerika",
+      "Oceania": "Okeaniya",
+      "Antarctica": "Antarktida"
     }
   },
   "pagination": {
@@ -318,7 +360,76 @@
     "questions": "Suallar və cavablar",
     "emptyTitle": "Uyğun nəticə yoxdur",
     "emptyBody": "Başqa sözlər və ya daha qısa ifadə yoxlayın.",
-    "startTitle": "Platformada axtar"
+    "startTitle": "Platformada axtar",
+    "suggestions": "Axtarış təklifləri",
+    "recent": "Son axtarışlar",
+    "trending": "Populyar axtarışlar",
+    "searchFor": "“{{query}}” üzrə axtar",
+    "clearRecent": "Son axtarışları təmizlə",
+    "forget": "“{{query}}” sorğusunu son axtarışlardan sil",
+    "kinds": {
+      "Content": "Element",
+      "Series": "Seriallar",
+      "Podcast": "Podkast",
+      "Station": "Kanal",
+      "Person": "Alim və ya aparıcı",
+      "Country": "Ölkə",
+      "Course": "Kurs",
+      "Category": "Mövzu",
+      "Broadcast": "Canlı yayım"
+    },
+    "broadcasts": "Canlı yayımlar",
+    "allBroadcasts": "Bütün yayımlar",
+    "series": "Seriallar",
+    "categories": "Mövzular",
+    "more": "Daha çox göstər",
+    "corrected": "“{{query}}” üzrə nəticələr göstərilir.",
+    "searchInstead": "Əvəzində “{{query}}” üzrə axtar",
+    "filters": {
+      "scope": "Harada axtarılsın",
+      "type": "Elementin növü",
+      "allTypes": "Bütün növlər",
+      "duration": "Müddət",
+      "anyDuration": "İstənilən müddət",
+      "period": "Dərc edilib",
+      "anyTime": "İstənilən vaxt",
+      "quality": "Video keyfiyyəti",
+      "anyQuality": "İstənilən keyfiyyət",
+      "language": "Dil",
+      "anyLanguage": "İstənilən dil",
+      "country": "Ölkə",
+      "anyCountry": "İstənilən ölkə",
+      "sort": "Sıralama",
+      "clear": "Filtrləri təmizlə",
+      "contentOnly": "Filtrlər videolara, audiolara və məqalələrə tətbiq olunur; filtr aktiv olduqda digər nəticələr gizlədilir."
+    },
+    "scopes": {
+      "All": "Hamısı",
+      "Recorded": "Yazılmış",
+      "Live": "Canlı yayım"
+    },
+    "durations": {
+      "Short": "5 dəqiqədən qısa",
+      "Medium": "5–20 dəqiqə",
+      "Long": "20–60 dəqiqə",
+      "Feature": "Bir saatdan uzun"
+    },
+    "periods": {
+      "1": "Son 24 saat",
+      "7": "Bu həftə",
+      "30": "Bu ay",
+      "365": "Bu il"
+    },
+    "qualities": {
+      "Hd": "HD (720p) və ya daha yaxşı",
+      "FullHd": "Full HD (1080p) və ya daha yaxşı",
+      "UltraHd": "4K"
+    },
+    "sorts": {
+      "Relevance": "Ən uyğun",
+      "Latest": "Ən yenilər",
+      "Popular": "Ən çox baxılan"
+    }
   },
   "translations": {
     "title": "Tərcümələr",
@@ -365,7 +476,8 @@
       "Content": "Videolar və mühazirələr",
       "Podcast": "Podkastlar",
       "Episode": "Buraxılışlar",
-      "Station": "Kanallar"
+      "Station": "Kanallar",
+      "Series": "Seriallar"
     },
     "followingTitle": "İzlənilir",
     "followingSubtitle": "İzlədiyiniz kanallar və onların ən yeni məzmunu.",
@@ -375,7 +487,30 @@
     "followedChannels": "İzlədiyiniz kanallar",
     "latestFromFollowed": "Bu kanallardan ən yenilər",
     "feedEmpty": "Bu kanallar hələ heç nə dərc etməyib",
-    "followers": "İzləyici: {{formatted}}"
+    "followers": "İzləyici: {{formatted}}",
+    "watchLater": "Sonra izlə",
+    "removeFromLater": "“Sonra izlə” siyahısından çıxar",
+    "inWatchLater": "Sonraya saxlanılıb",
+    "savedForLater": "“Sonra izlə” siyahısına əlavə edildi",
+    "removedFromLater": "“Sonra izlə” siyahısından çıxarıldı",
+    "watchLaterTitle": "Sonra izlə",
+    "watchLaterSubtitle": "Vaxtınız olanda izləmək üçün saxladıqlarınız.",
+    "watchLaterEmpty": "Hələ sonraya heç nə saxlanılmayıb",
+    "watchLaterEmptyHint": "Burada saxlamaq üçün istənilən videonun və ya mühazirənin üzərindəki saata toxunun.",
+    "watchedShare": "İzlənilib: {{formatted}}%",
+    "historyTitle": "İzləmə tarixçəsi",
+    "historySubtitle": "İzlədikləriniz, ən yenisi əvvəldə. Qaldığınız yerdən davam etmək üçün elementi açın.",
+    "historyEmpty": "Hələ heç nə izlənilməyib",
+    "historyEmptyHint": "Başladığınız videolar burada görünür ki, sonra izləməyə davam edə biləsiniz.",
+    "historyRemove": "Sil",
+    "historyRemoved": "İzləmə tarixçənizdən silindi",
+    "historyClear": "Tarixçəni təmizlə",
+    "historyClearBody": "Bütün izləmə tarixçəniz təmizlənsin? Qaldığınız yerlər də unudulur.",
+    "historyCleared": "İzləmə tarixçəniz təmizləndi",
+    "watchedFully": "Sona qədər izlənilib:",
+    "watchedOn": "İzlənilib:",
+    "followedPerson": "İndi bu profili izləyirsiniz",
+    "unfollowedPerson": "Artıq bu profili izləmirsiniz"
   },
   "prayer": {
     "title": "Namaz vaxtları",
@@ -444,7 +579,8 @@
       "sound": {
         "blocked": "Brauzer səsi blokladı. Düyməni yenidən basın.",
         "failed": "Səs bu cihazda səsləndirilə bilmədi."
-      }
+      },
+      "countryCities": "{{country}} şəhərləri"
     },
     "methods": {
       "MuslimWorldLeague": "Dünya İslam Liqası",
@@ -516,5 +652,82 @@
     "deleteBody": "Silinən bərpa edilə bilməz.",
     "deleted": "Söhbət silindi",
     "deletedAll": "Bütün söhbətlər silindi"
+  },
+  "announcement": {
+    "label": "Elan",
+    "beta": "Beta",
+    "feedback": "Rəy göndər",
+    "dismiss": "Elanı bağla",
+    "feedbackTitle": "Rəyiniz",
+    "feedbackHint": "Nəyi bəyəndiyinizi, nəyin işləmədiyini və nə görmək istədiyinizi bizə yazın.",
+    "category": "Rəyin növü",
+    "categories": {
+      "Suggestion": "Təklif",
+      "Problem": "Problem",
+      "Content": "Məzmun haqqında",
+      "Other": "Başqa bir şey"
+    },
+    "message": "Mesajınız",
+    "messageTooShort": "Ən azı {{formatted}} simvol yazın.",
+    "email": "Cavab üçün e-poçt ünvanı (istəyə bağlı)",
+    "emailHint": "Yalnız bu mesaja cavab vermək üçün istifadə olunur.",
+    "thanks": "Təşəkkür edirik. Rəyiniz qəbul edildi.",
+    "thanksHint": "Hər mesajı oxuyur və platformanı yaxşılaşdırmaq üçün istifadə edirik."
+  },
+  "countryNames": {
+    "PS": "Fələstin"
+  },
+  "badges": {
+    "verified": "Təsdiqlənib",
+    "verifiedChannel": "Təsdiqlənmiş kanal",
+    "representative": "Rəsmi nümayəndə"
+  },
+  "playlists": {
+    "save": "Pleylistdə saxla",
+    "listLabel": "Pleylistlərim",
+    "none": "Hələ pleylistiniz yoxdur. İlkini aşağıda yaradın.",
+    "newName": "Yeni pleylistin adı",
+    "createAndAdd": "Yarat və əlavə et",
+    "create": "Yeni pleylist",
+    "created": "Pleylist yaradıldı",
+    "renamed": "Pleylistin adı dəyişdirildi",
+    "deleted": "Pleylist silindi",
+    "added": "“{{name}}” pleylistinə əlavə edildi",
+    "removed": "“{{name}}” pleylistindən çıxarıldı",
+    "itemRemoved": "Pleylistdən çıxarıldı",
+    "itemCount": "Elementlər: {{formatted}}",
+    "manage": "Pleylistlərimi idarə et"
+  },
+  "notifications": {
+    "markAllRead": "Hamısını oxunmuş kimi işarələ",
+    "allRead": "Bütün bildirişlər oxunmuş kimi işarələndi",
+    "deleted": "Bildiriş silindi",
+    "readDeleted": "Oxuduğunuz bildirişlər silindi",
+    "empty": "Hələ bildiriş yoxdur",
+    "viewAll": "Bütün bildirişlərə bax",
+    "unread": "Oxunmamış",
+    "remind": "Mənə xatırlat",
+    "reminderOn": "Xatırlatma quruldu",
+    "removeReminder": "Xatırlatmanı sil",
+    "reminderSet": "Yayım başlayanda sizə bildiriş gələcək",
+    "reminderRemoved": "Xatırlatma silindi",
+    "kinds": {
+      "NewEpisode": "Yeni bölüm",
+      "ChannelContent": "İzlədiyiniz kanalda yenilik",
+      "PersonContent": "İzlədiyiniz alimdən yenilik",
+      "LiveScheduled": "Qarşıdakı canlı yayım",
+      "LiveStarted": "İndi canlı",
+      "NewDocumentary": "Yeni sənədli film",
+      "Announcement": "Elan",
+      "ApplicationUpdate": "Nümayəndəlik müraciəti"
+    },
+    "application": {
+      "Pending": "Müraciətiniz qəbul edildi",
+      "UnderReview": "Müraciətinizə baxılır",
+      "Approved": "Müraciətiniz təsdiqləndi",
+      "Rejected": "Müraciətiniz qəbul olunmadı",
+      "Suspended": "Müraciətiniz gözləməyə alındı",
+      "other": "Müraciətiniz yeniləndi"
+    }
   }
 }

@@ -14,7 +14,8 @@
       "broadcast": "Stations and content",
       "learning": "Learning",
       "community": "Questions and answers",
-      "administration": "Administration"
+      "administration": "Administration",
+      "directory": "Countries and people"
     },
     "collapseSidebar": "Collapse sidebar",
     "expandSidebar": "Expand sidebar"
@@ -42,7 +43,16 @@
     "podcasts": "Podcasts",
     "podcastCategories": "Podcast categories",
     "live": "Live broadcasts",
-    "assistant": "Assistant"
+    "assistant": "Assistant",
+    "announcement": "Announcement bar",
+    "feedback": "Visitor feedback",
+    "series": "Series",
+    "countries": "Countries",
+    "people": "Scholars and presenters",
+    "representatives": "Representatives",
+    "editorial": "Editorial review",
+    "notifications": "Notifications",
+    "analytics": "Reports"
   },
   "dashboard": {
     "subtitle": "Live figures from the platform database.",
@@ -144,7 +154,9 @@
     "linksHint": "Optional links shown on the channel page.",
     "website": "Website",
     "hidesSubchannels": "Hiding a main channel hides its subchannels and their content from visitors.",
-    "subchannels": "Subchannels"
+    "subchannels": "Subchannels",
+    "countryHint": "A channel with a country is listed on the page of that country.",
+    "verifiedHint": "Shows the verified mark next to the name of the channel."
   },
   "categories": {
     "add": "Add category",
@@ -201,7 +213,9 @@
       "media": "Media",
       "schedule": "Dates",
       "rights": "Rights and display",
-      "seo": "Search engines"
+      "seo": "Search engines",
+      "people": "People and country",
+      "editorial": "Source and references"
     },
     "actions": {
       "submit": "Send for review",
@@ -211,8 +225,59 @@
       "archive": "Archive",
       "restore": "Restore from archive",
       "feature": "Feature",
-      "unfeature": "Remove feature"
-    }
+      "unfeature": "Remove feature",
+      "approve": "Approve",
+      "requestChanges": "Request changes"
+    },
+    "libraryVideo": "Video file",
+    "libraryVideoHint": "Upload the video from this device or choose one from the media library. It is converted into several sizes so that it plays well on every connection.",
+    "libraryAudio": "Audio file",
+    "libraryAudioHint": "Upload the recording from this device or choose one from the media library.",
+    "externalMedia": "Link to media kept elsewhere",
+    "externalMediaHint": "Only when no file is chosen above: a YouTube or Vimeo address, a stream (.m3u8) or a direct link to a file.",
+    "episodeOf": "Episode {{episode}} of season {{season}} of",
+    "videoProcessing": "Video converting: {{percent}}%",
+    "videoProcessingNotice": "The video of this item is still being converted. It can be published as soon as the conversion ends; this page follows it by itself.",
+    "videoFailedNotice": "The conversion of this item's video failed, so it cannot be published. Open the file details below to see the reason and convert it again, or choose another file.",
+    "countryHint": "The country this is about or comes from. It is listed on the page of that country.",
+    "submittedBy": "Sent by the representative {{name}}.",
+    "fromRepresentative": "From the representative {{name}}",
+    "source": "Source",
+    "sourceRepresentatives": "Sent by representatives",
+    "sourceEditors": "Added by the editors",
+    "oneRepresentative": "Only what one representative sent is shown.",
+    "showAll": "Show everything",
+    "review": {
+      "approveTitle": "Approve this item",
+      "requestChangesTitle": "Send back for changes",
+      "note": "Note",
+      "noteOptionalHint": "Optional. It is kept in the publishing history of the item.",
+      "noteRequiredHint": "Say what has to change. The author reads this note in the publishing history.",
+      "approvalNeeded": "A reviewer has to approve this item before it can be published.",
+      "history": "Publishing history",
+      "steps": {
+        "Submitted": "Submitted for review",
+        "Approved": "Approved",
+        "ChangesRequested": "Changes requested",
+        "Published": "Published",
+        "Scheduled": "Scheduled for publication",
+        "Unpublished": "Unpublished",
+        "Archived": "Archived",
+        "Restored": "Restored from the archive",
+        "Withdrawn": "Taken back from review"
+      }
+    },
+    "sourceName": "Source",
+    "sourceNameHint": "Who the material is attributed to: the producer, the publisher or the original channel.",
+    "sourceUrl": "Link to the source",
+    "contentWarning": "Notice for viewers",
+    "contentWarningHint": "Shown above the item, for example when it has scenes that do not suit children.",
+    "references": "Religious references",
+    "referencesHint": "The verses, hadiths and books the item rests on, as visitors will read them. Write them exactly as they are in their sources.",
+    "surah": "Surah",
+    "surahHint": "For a recitation, a tafsir or a lesson about one surah. The item is then listed under that surah on the Quran page.",
+    "noSurah": "No surah",
+    "featuredOnly": "Featured only"
   },
   "media": {
     "subtitle": "Images uploaded to the platform: upload, search, replace, and delete what is not used.",
@@ -258,7 +323,8 @@
       "HeroBanner": "Hero banner",
       "Podcast": "Podcast",
       "PodcastEpisode": "Episode",
-      "LiveBroadcast": "Live broadcast"
+      "LiveBroadcast": "Live broadcast",
+      "Series": "Series"
     },
     "copyUrl": "Copy address",
     "copied": "Address copied",
@@ -298,7 +364,17 @@
       "changeFile": "Change file",
       "removeFile": "Remove file",
       "noFile": "No file selected",
-      "externalFile": "External address"
+      "externalFile": "External address",
+      "missing": "The chosen file is no longer in the media library. Choose another one.",
+      "uploading": "Uploading: {{percent}}%",
+      "uploadHint": "You can go on filling in the form. The upload also continues if you open another page of the dashboard.",
+      "emptyAudio": "No recording chosen yet. Upload one from this device or drop it here.",
+      "emptyVideo": "No video chosen yet. Upload one from this device or drop it here.",
+      "emptyReadOnly": "No file chosen.",
+      "processing": "The video is being converted. The item can be saved now and published once the conversion ends.",
+      "failed": "The conversion of this video failed:",
+      "uploadOther": "Upload another file",
+      "details": "File details"
     },
     "crop": {
       "title": "Crop image",
@@ -329,10 +405,75 @@
     "fileDetails": "File details",
     "duration": "Duration",
     "fileUploaded": "File uploaded",
-    "fileDeleteInUse": "A file in use cannot be deleted. Remove it from the episodes that play it first."
+    "fileDeleteInUse": "A file in use cannot be deleted. Remove it from the episodes that play it first.",
+    "uploads": {
+      "title": "Uploads",
+      "titleActive": "Uploading: {{formatted}}",
+      "waiting": "Waiting for its turn",
+      "paused": "Paused at {{percent}}%",
+      "finishing": "Putting the file together…",
+      "done": "Uploaded",
+      "cancelled": "Cancelled",
+      "sent": "{{sent}} of {{total}}",
+      "speed": "{{speed}} per second",
+      "remaining": "about {{time}} left",
+      "resumed": "continued from where it stopped",
+      "pause": "Pause the upload of {{name}}",
+      "resume": "Continue the upload of {{name}}",
+      "retry": "Try the upload of {{name}} again",
+      "cancel": "Cancel the upload of {{name}}",
+      "dismiss": "Take {{name}} off the list",
+      "progressOf": "Upload progress of {{name}}",
+      "expand": "Show the uploads",
+      "collapse": "Hide the uploads",
+      "tooMany": "Too many unfinished uploads. Finish or cancel one of them, then try again.",
+      "closed": "This upload was closed or has expired. Start it again.",
+      "tooLarge": "The file is larger than the server accepts."
+    },
+    "video": {
+      "converting": "Converting videos",
+      "convertingCount": "Videos being converted: {{formatted}}. They appear as ready here by themselves.",
+      "statusProcessing": "Converting {{percent}}%",
+      "statusFailed": "Conversion failed",
+      "statusReady": "Ready to play",
+      "statusOriginal": "Original file",
+      "conversionHint": "after the upload a video is converted into sizes up to {{height}}p",
+      "noConversionHint": "videos are kept as uploaded",
+      "requeued": "The video was queued for conversion",
+      "convert": "Convert for streaming",
+      "convertAgain": "Convert again",
+      "processing": "Converting: {{percent}}%",
+      "progressLabel": "Progress of the conversion",
+      "processingHint": "The video is being converted into several sizes. You can leave this page; it goes on by itself.",
+      "failed": "The conversion failed:",
+      "ready": "Ready to play in these sizes:",
+      "original": "This video is kept as it was uploaded and plays in one size. Converting it makes it play well on slow connections too.",
+      "originalNoConversion": "This video is kept as it was uploaded. Conversion is switched off on this server.",
+      "poster": "Poster image",
+      "posterHint": "The still shown before the video starts. Choose one of the moments taken from the video.",
+      "posterChoose": "Use still {{number}} as the poster",
+      "tracks": "Subtitles",
+      "noTracks": "No subtitles have been added yet.",
+      "trackKinds": {
+        "Subtitles": "Translation",
+        "Captions": "Captions for the hard of hearing"
+      },
+      "trackDefault": "Shown by default",
+      "trackRemove": "Remove the subtitles: {{name}}",
+      "trackKind": "Kind",
+      "trackLabel": "Name in the player",
+      "trackLabelHint": "Left empty, the name of the language is used.",
+      "trackDefaultField": "Show by default",
+      "trackUpload": "Upload a subtitle file",
+      "trackFormats": "WebVTT (.vtt) or SubRip (.srt), up to {{size}}.",
+      "trackUnreadable": "The file is not a readable subtitle file.",
+      "trackExists": "This video already has subtitles of this kind in this language. Remove them first.",
+      "trackLimit": "This video has reached the largest number of subtitle files.",
+      "trackTooLarge": "The subtitle file is larger than {{size}}."
+    }
   },
   "home": {
-    "subtitle": "Hero banners, and the order and schedule of the home page sections.",
+    "subtitle": "Hero banners, the order of the home page, and the sections that fill it.",
     "banners": {
       "title": "Hero banners",
       "hint": "Banners appear at the top of the home page in the order shown here. When no banner is being shown, the default hero is displayed.",
@@ -346,7 +487,27 @@
       "watchUrl": "Link of the “Watch now” button",
       "moreUrl": "Link of the “Learn more” button",
       "linkHint": "A path on this site that starts with /, or a full link that starts with https. Leave it empty to hide the button.",
-      "links": "Channel and buttons"
+      "links": "Channel and buttons",
+      "layout": "Layout",
+      "layouts": {
+        "Cinematic": "Cinematic: the picture fills the top of the page",
+        "Split": "Classic: text beside a framed picture"
+      },
+      "mobileImage": "Picture for phones",
+      "mobileImageHint": "An upright picture for narrow screens. Without it the main picture is used.",
+      "previewVideo": "Link of the preview video",
+      "previewVideoHint": "A short silent clip. It is fetched only on wide screens, after the banner has been shown for a moment, and never when the page opens.",
+      "featured": "What the banner features",
+      "featuredHint": "Link a published item or a live broadcast: its details and the favorite and watch later buttons appear on the banner, and the banner is hidden while it is not public.",
+      "featuredNothing": "Nothing: a banner with its own links",
+      "featuredContent": "A content item",
+      "featuredBroadcast": "A live broadcast",
+      "chosen": "Chosen item",
+      "choose": "Choose",
+      "chooseItem": "Choose “{{title}}”",
+      "clearItem": "Remove the chosen item",
+      "broadcast": "Broadcast",
+      "itemRequired": "Choose the item the banner features."
     },
     "schedule": {
       "title": "Schedule",
@@ -369,8 +530,6 @@
     "enable": "Switch on",
     "disable": "Switch off",
     "sections": {
-      "title": "Home page sections",
-      "hint": "Order the sections with the arrows, switch off what should not appear, or give it a schedule. A section that has nothing to show is not displayed to visitors.",
       "names": {
         "live": "Live now",
         "stations": "Stations",
@@ -381,35 +540,137 @@
       }
     },
     "rows": {
-      "title": "Content rows",
-      "hint": "Extra rows shown under the content showcase, in the order shown here. A row that has nothing to show is not displayed to visitors, and switching the content showcase off hides these rows with it.",
-      "add": "Add row",
-      "edit": "Edit row",
-      "empty": "No rows yet",
-      "content": "Content of the row",
-      "selection": "How the row is filled",
+      "content": "Content of the section",
+      "selection": "How the section is filled",
       "selections": {
         "Manual": "Chosen by hand",
         "Latest": "Latest content, automatic",
-        "Popular": "Most viewed content, automatic"
+        "Popular": "Most viewed content, automatic",
+        "Trending": "Trending: most viewed in the last days",
+        "Featured": "Featured content",
+        "LiveNow": "Live broadcasts that are on air",
+        "UpcomingLive": "Upcoming live broadcasts",
+        "LiveReplays": "Replays of live broadcasts",
+        "Podcasts": "Podcasts",
+        "PodcastEpisodes": "Latest podcast episodes",
+        "Favorites": "Personal: the member's favorites",
+        "FollowedChannels": "Personal: new from the channels the member follows",
+        "WatchLater": "Personal: the member's watch later list",
+        "ContinueWatching": "Continue watching (the member's own)",
+        "Series": "Series and programmes",
+        "Recommended": "Recommended for the member",
+        "FromCountry": "From the visitor's country"
       },
       "contentType": "Type of content",
       "allTypes": "All types",
       "allStations": "All channels",
       "itemCount": "Number of items",
-      "itemCountHint": "From 1 to 50. A row chosen by hand shows at most this many of its items.",
-      "items": "Items of the row",
+      "itemCountHint": "From 1 to 50. A section chosen by hand shows at most this many of its items.",
+      "items": "Items of the section",
       "itemsHint": "Search the published content and add what should appear, then order it with the arrows.",
       "search": "Search the published content",
       "addShort": "Add",
-      "addItem": "Add “{{title}}” to the row",
+      "addItem": "Add “{{title}}” to the section",
       "added": "Added",
-      "removeItem": "Remove “{{title}}” from the row",
+      "removeItem": "Remove “{{title}}” from the section",
       "noItems": "No items chosen yet",
       "notPublished": "Not published: visitors do not see it",
       "shownCount": "Items shown now: {{formatted}}",
-      "emptyNow": "Nothing to show right now, so visitors do not see this row.",
-      "activeHint": "A row that is switched off is not shown to visitors, whatever its schedule."
+      "emptyNow": "Nothing to show right now, so visitors do not see this section.",
+      "activeHint": "A section that is switched off is not shown to visitors, whatever its schedule.",
+      "style": "Card style",
+      "styles": {
+        "Standard": "Standard cards",
+        "Cinematic": "Wide cinematic stills",
+        "Poster": "Upright posters",
+        "Featured": "Large featured cards",
+        "Ranked": "Numbered list"
+      },
+      "filters": "Narrow the list",
+      "allCategories": "Every category",
+      "contentLanguage": "Content language",
+      "allLanguages": "Every language",
+      "age": "Audience age",
+      "anyAge": "Everyone",
+      "children": "Children of any age",
+      "rights": "Rights",
+      "anyRights": "Any",
+      "minDuration": "Shortest duration, in minutes",
+      "maxDuration": "Longest duration, in minutes",
+      "durationOrder": "The longest duration must not be shorter than the shortest one.",
+      "periodDays": "Days that count",
+      "periodHint": "The views of the last days decide the order. From 1 to 90.",
+      "podcastCategory": "Category of podcasts and broadcasts",
+      "personalHint": "This section is filled from the lists of each signed-in member and is not shown to visitors.",
+      "sectionTitle": "Section"
+    },
+    "audience": {
+      "title": "Who sees it",
+      "languages": "Interface languages",
+      "languagesHint": "Leave everything unticked to show it in every language."
+    },
+    "layout": {
+      "title": "Order of the home page",
+      "hint": "Blocks and sections in the order visitors see them. Drag a line, or use its arrows, to move it. A section that has nothing to show is left out of the page by itself, and so is an automatic list that repeats the list above it.",
+      "block": "Built-in block",
+      "drag": "Drag to move “{{name}}”",
+      "addSection": "Add section",
+      "editSection": "Edit section",
+      "addRecommended": "Add the recommended sections",
+      "recommendedHint": "Adds the sections most visitors expect (featured, trending, recently added, live, podcasts and the personal ones) above everything else. Sections that are already there are skipped.",
+      "recommendedAdded": "Sections added: {{formatted}}",
+      "recommendedNone": "Every recommended section is already on the page",
+      "settings": "Page settings",
+      "maxSections": "Most sections shown",
+      "maxSectionsHint": "From 1 to 40. Sections after this number are left out; built-in blocks and personal sections are not counted.",
+      "autoFeatured": "Fill the hero with featured content while no banner is shown",
+      "autoFeaturedHint": "Featured items that have a picture are shown as cinematic banners. Switch it off to keep the default hero.",
+      "empty": "No sections yet"
+    },
+    "templates": {
+      "title": "Choose a section",
+      "hint": "A template comes with its rule, its card style and its title in every language. Everything can be changed afterwards.",
+      "custom": "Start from an empty section",
+      "add": "Add",
+      "added": "On the page",
+      "recommended": "Recommended",
+      "needs": {
+        "category": "Choose the category",
+        "station": "Choose the channel",
+        "language": "Choose the language",
+        "items": "You choose its items after adding it."
+      },
+      "groups": {
+        "discovery": "Discovery",
+        "library": "By kind of content",
+        "documentary": "Documentaries",
+        "audience": "Audiences",
+        "seasonal": "Seasons and occasions",
+        "live": "Live",
+        "personal": "Personal",
+        "custom": "From your own data"
+      }
+    },
+    "pages": {
+      "label": "Page",
+      "names": {
+        "home": "Home page",
+        "quran": "Quran",
+        "knowledge": "Islamic knowledge",
+        "hajj": "Hajj and Umrah",
+        "family": "Children and family",
+        "ramadan": "Ramadan"
+      }
+    },
+    "hub": {
+      "title": "Sections of the page",
+      "hint": "A themed page is built from sections, like the home page. It appears in the menu as soon as one of its sections has content.",
+      "ramadanHint": "The Ramadan page and its sections are shown only while the Ramadan season is switched on in the settings. During the season its sections also lead the home page.",
+      "quranHint": "The Quran page also lists the surahs that published items are tagged with and the reciters of the directory.",
+      "open": "Open the page",
+      "empty": "This page has no sections yet",
+      "emptyHint": "Add a section to make the page appear on the site.",
+      "seasonSettings": "Season settings"
     }
   },
   "academies": {
@@ -419,7 +680,8 @@
     "courseCount": "Courses",
     "openCourses": "Academy courses",
     "presentation": "Display",
-    "visibleHint": "A hidden academy does not appear on the public site."
+    "visibleHint": "A hidden academy does not appear on the public site.",
+    "countryHint": "An academy with a country is listed on the page of that country."
   },
   "courses": {
     "subtitle": "Manage courses, their modules and lessons, and their publishing.",
@@ -545,7 +807,9 @@
       "ContentManager": "Content manager",
       "AcademyManager": "Academy manager",
       "Specialist": "Specialist",
-      "Member": "Member"
+      "Member": "Member",
+      "Representative": "Representative",
+      "Reviewer": "Reviewer"
     },
     "groups": {
       "Dashboard": "Dashboard",
@@ -563,7 +827,12 @@
       "Media": "Media library",
       "Podcasts": "Podcasts",
       "Live": "Live broadcasts",
-      "Assistant": "Assistant"
+      "Assistant": "Assistant",
+      "Feedback": "Feedback",
+      "Countries": "Countries",
+      "People": "Scholars and presenters",
+      "Representatives": "Representatives",
+      "Notifications": "Notifications"
     },
     "permissionNames": {
       "dashboard_view": "View dashboard figures",
@@ -602,7 +871,19 @@
       "live_broadcast": "Go on air and end a broadcast from the studio",
       "live_moderate": "Moderate live comments: delete, pin, restrict people and switch comments on or off",
       "assistant_view": "View the assistant settings, sources and usage",
-      "assistant_manage": "Manage the assistant: settings, approved sources and indexing"
+      "assistant_manage": "Manage the assistant: settings, approved sources and indexing",
+      "feedback_view": "Read the feedback visitors send",
+      "feedback_manage": "Mark feedback as reviewed, archive and delete it",
+      "countries_view": "View every country, including hidden ones",
+      "countries_manage": "Edit country pages: names, cover, introduction, announcement and visibility",
+      "people_view": "View scholars and presenters in every status",
+      "people_manage": "Add, edit, publish and delete profiles of scholars and presenters",
+      "people_verify": "Mark a scholar or presenter as verified",
+      "representatives_view": "Read representative applications and profiles",
+      "representatives_manage": "Decide applications, edit representative profiles, assign countries and suspend",
+      "representatives_submit": "Submit content for review, within the assigned countries",
+      "content_review": "Approve content before publication or send it back for changes",
+      "notifications_send": "Send an announcement to every member"
     }
   },
   "settings": {
@@ -618,7 +899,10 @@
       "homepage": "Homepage",
       "live": "Live comments",
       "prayer": "Prayer times",
-      "assistant": "Assistant"
+      "assistant": "Assistant",
+      "player": "Video player",
+      "editorial": "Editorial workflow",
+      "season": "Seasons"
     },
     "labels": {
       "platform_website": "Public website address",
@@ -654,7 +938,14 @@
       "assistant_enabled": "The assistant answers visitors",
       "assistant_instructions": "Additional guidance the assistant follows",
       "assistant_dailyLimitMember": "Questions a member may ask each day",
-      "assistant_dailyLimitGuest": "Questions a visitor may ask each day (0 closes the assistant to visitors)"
+      "assistant_dailyLimitGuest": "Questions a visitor may ask each day (0 closes the assistant to visitors)",
+      "homepage_maxSections": "Most sections shown on the homepage",
+      "homepage_autoFeaturedHero": "Fill the hero with featured content while no banner is shown",
+      "player_autoplayNext": "Start the next episode by itself when an episode ends",
+      "editorial_requireApproval": "Require a reviewer's approval before publishing",
+      "season_ramadan_enabled": "Ramadan season is on",
+      "season_ramadan_startsAt": "Ramadan season starts on",
+      "season_ramadan_endsAt": "Ramadan season ends on"
     },
     "localized": {
       "title": "Texts in other languages",
@@ -662,6 +953,13 @@
       "text": "Text",
       "add": "Add",
       "allAdded": "This text already exists in every enabled language."
+    },
+    "dateError": "Enter a date.",
+    "maintenance": {
+      "title": "Maintenance",
+      "searchHint": "The search index follows every change made in the dashboard. Rebuild it only after data was changed directly in the database.",
+      "rebuild": "Rebuild the search index",
+      "rebuilt": "The search index was rebuilt. Entries: {{formatted}}"
     }
   },
   "languages": {
@@ -714,7 +1012,8 @@
       "publishAt": "Publish at",
       "scheduleHint": "The episode appears on the site by itself at this time.",
       "scheduleFuture": "Choose a time in the future"
-    }
+    },
+    "peopleHint": "The hosts who have a profile. The first one is shown first."
   },
   "live": {
     "subtitle": "Live broadcasts from the studio camera or an external stream: schedule them, show them on the site, record them and turn recordings into episodes.",
@@ -910,5 +1209,447 @@
     "outputTokens": "Tokens received",
     "noUsage": "No questions in this period",
     "usageHint": "Only numbers are kept here. What people ask is visible to them alone."
+  },
+  "announcement": {
+    "subtitle": "The line shown above the main menu of the site, in every language.",
+    "text": "Text of the announcement",
+    "textTitle": "Text",
+    "appearance": "What the bar shows",
+    "showBadge": "Show the “Beta” mark",
+    "showFeedback": "Show the feedback button",
+    "dismissible": "Visitors can close the announcement",
+    "dismissibleHint": "A visitor who closed it does not see it again until you ask for it below.",
+    "active": "Show the announcement",
+    "activeHint": "An announcement that is switched off is not shown, whatever its schedule.",
+    "showAgain": "Show it again to visitors who closed it",
+    "showAgainHint": "Tick this when the text changed and everyone should read it.",
+    "preview": "How it looks",
+    "state": "State",
+    "textHint": "One short sentence reads best. A text longer than two lines is cut, and shown in full when it is pressed."
+  },
+  "feedback": {
+    "subtitle": "What visitors and members wrote through the feedback button.",
+    "message": "Message",
+    "from": "From",
+    "visitor": "Visitor",
+    "page": "Page",
+    "received": "Received",
+    "statuses": {
+      "New": "New",
+      "Reviewed": "Reviewed",
+      "Archived": "Archived"
+    },
+    "markReviewed": "Mark as reviewed",
+    "markNew": "Mark as new",
+    "archive": "Archive",
+    "search": "Search in the messages and addresses",
+    "empty": "No feedback yet",
+    "counts": "New: {{new}} · Reviewed: {{reviewed}} · Archived: {{archived}}"
+  },
+  "series": {
+    "subtitle": "Series, documentaries in parts and programmes: their seasons and the episodes of each.",
+    "add": "Add a series",
+    "addSubtitle": "Describe the series first. After saving you add its seasons and episodes.",
+    "edit": "Edit the series",
+    "backToList": "Back to the series",
+    "backToSeries": "Back to the series",
+    "empty": "No series yet",
+    "emptyHint": "Add the first series, then put its episodes into seasons.",
+    "deleteBody": "Delete the series “{{name}}”? Its episodes stay in the content library, without a series.",
+    "draftNotice": "A new series is saved as a draft. Visitors see it after it is published.",
+    "kind": "Kind",
+    "types": {
+      "Series": "Series",
+      "Documentary": "Documentary series",
+      "Program": "Programme"
+    },
+    "releaseYear": "Year of release",
+    "yearRange": "Enter a year between {{from}} and {{to}}.",
+    "sections": {
+      "basics": "The series",
+      "pictures": "Pictures and trailer",
+      "presentation": "Presentation"
+    },
+    "poster": "Upright poster",
+    "posterHint": "Shown on cards and beside the title. Two parts wide to three parts tall suits best.",
+    "backdrop": "Wide background picture",
+    "backdropHint": "Fills the top of the page of the series. A wide picture without text on it suits best.",
+    "trailer": "Trailer",
+    "trailerHint": "A link to a short video that introduces the series: YouTube, Vimeo, a stream or a file.",
+    "featuredHint": "Featured series come first in the sections of the home page that list series.",
+    "seasons": {
+      "heading": "Seasons",
+      "hint": "Episodes are items of the content library. Here they get their season and their order; publishing an episode is done on its own page.",
+      "none": "This series has no season yet. Add one to give it episodes.",
+      "add": "Add a season",
+      "edit": "Edit the season",
+      "editNamed": "Edit season {{number}}",
+      "removeNamed": "Delete season {{number}}",
+      "removeBody": "Delete season {{number}}? Only a season without episodes can be deleted.",
+      "name": "Season {{number}}",
+      "number": "Season number",
+      "numberInvalid": "Enter a whole number between 1 and {{max}}.",
+      "numberTaken": "The series already has a season with this number.",
+      "title": "Name of the season",
+      "titleHint": "Optional, for example “The Meccan period”."
+    },
+    "episodes": {
+      "heading": "Episodes",
+      "count": "Episodes: {{formatted}}",
+      "publishedOf": "{{published}} published of {{total}}",
+      "empty": "This season has no episodes yet.",
+      "addExisting": "Add from the content library",
+      "addNew": "Create a new episode",
+      "pickTitle": "Add an episode from the content library",
+      "addThis": "Add as an episode",
+      "alreadyHere": "Already an episode of this series",
+      "inOther": "An episode of another series:",
+      "moveUp": "Move “{{name}}” one place earlier",
+      "moveDown": "Move “{{name}}” one place later",
+      "moveTo": "Season of “{{name}}”",
+      "remove": "Take “{{name}}” out of the series",
+      "videoProcessing": "Video converting",
+      "newNotice": "After saving, this item becomes the last episode of season {{number}} of",
+      "pickDone": "Done"
+    }
+  },
+  "countries": {
+    "subtitle": "Every country has a page on the site. Choose which ones are shown and featured, and write what their pages say.",
+    "add": "Add a territory",
+    "edit": "Edit the country",
+    "searchLabel": "Search by name or code",
+    "continent": "Continent",
+    "usage": "In use by",
+    "unused": "Nothing yet",
+    "counts": {
+      "content": "Items: {{formatted}}",
+      "channels": "Channels: {{formatted}}",
+      "people": "Profiles: {{formatted}}",
+      "representatives": "Representatives: {{formatted}}"
+    },
+    "featuredOnly": "Featured only",
+    "feature": "Feature",
+    "unfeature": "Stop featuring",
+    "openPage": "Open the page of the country",
+    "code": "Country code",
+    "codeHint": "Two Latin letters, as in ISO 3166-1. It cannot be changed later.",
+    "codeFixed": "The code cannot be changed: content and profiles refer to it.",
+    "slugHint": "The end of the page address. Left empty, it is made from the English name.",
+    "intro": "Introduction",
+    "announcement": "Announcement",
+    "introAr": "Introduction in Arabic",
+    "announcementAr": "Announcement in Arabic",
+    "announcementHint": "A short notice shown at the top of the page of the country. Leave it empty when there is nothing to announce.",
+    "translationsHint": "The name, introduction and announcement in other languages. The English name is required. A language without a name of its own shows the name the visitor's browser knows for the country.",
+    "englishNameRequired": "Enter the English name of the country in the English tab.",
+    "visibleHint": "A hidden country has no page and is not offered in any list.",
+    "featuredHint": "Featured countries come first and are shown with their cover picture.",
+    "orderHint": "Lower numbers come first among featured countries.",
+    "inUseNotice": "Content, channels, profiles or representatives refer to this country, so it can be hidden but not deleted.",
+    "sections": {
+      "identity": "Identity",
+      "page": "Page",
+      "publishing": "Display"
+    }
+  },
+  "people": {
+    "subtitle": "The scholars, reciters, teachers, presenters and guests named on content. Only the administration decides who carries the verified badge.",
+    "add": "Add a profile",
+    "edit": "Edit the profile",
+    "searchLabel": "Search by name or specialization",
+    "kind": "Kind",
+    "published": "Published",
+    "unpublished": "Not published",
+    "publishedHint": "A profile that is not published is kept in the dashboard and is not shown on the site.",
+    "featuredHint": "Featured profiles come first in the directory.",
+    "verification": "Verification",
+    "notVerified": "Not verified",
+    "verify": "Verify",
+    "unverify": "Remove verification",
+    "verifyConfirm": "Mark “{{name}}” as verified? The badge tells visitors that the administration confirmed who this is.",
+    "unverifyConfirm": "Remove the verified badge from “{{name}}”?",
+    "verifyHint": "Verification is a separate decision: saving a profile never verifies it. Use the badge action on a row.",
+    "verifyRestricted": "Only administrators who hold the verification permission can give or remove the verified badge.",
+    "verificationNotice": "The verified badge is not set here. An authorized administrator gives it from the list.",
+    "openProfile": "Open the public profile",
+    "contentCount": "Items",
+    "followerCount": "Followers",
+    "bioAr": "Biography in Arabic",
+    "languages": "Languages spoken",
+    "photo": "Photo",
+    "slugHint": "The end of the profile address. Left empty, it is made from the name.",
+    "sections": {
+      "identity": "Profile",
+      "publishing": "Display"
+    },
+    "picker": {
+      "search": "Type a name to add a profile",
+      "full": "No more than {{max}} profiles can be named",
+      "failed": "The search did not work. Try again.",
+      "none": "No profile matches. Add it under “Scholars and presenters” first.",
+      "results": "Matching profiles",
+      "legend": "Scholars and presenters",
+      "hint": "The people who appear in this item. The first one is shown first."
+    }
+  },
+  "representatives": {
+    "subtitle": "Applications to represent Fadaa Iqraa, and the representatives themselves. A representative writes for their countries only; publishing stays with the administration.",
+    "tabs": {
+      "applications": "Applications",
+      "representatives": "Representatives"
+    },
+    "reviewQueue": "Submissions waiting for review",
+    "appoint": "Appoint a representative",
+    "edit": "Edit the representative",
+    "applicant": "Applicant",
+    "representative": "Representative",
+    "submittedOn": "Sent on",
+    "searchApplications": "Search by name, e-mail or city",
+    "searchRepresentatives": "Search by name, e-mail or role",
+    "noApplications": "No applications yet",
+    "noRepresentatives": "No representatives yet",
+    "reviewApplication": "Review the application",
+    "applicationStatus": {
+      "Pending": "Waiting",
+      "UnderReview": "Under review",
+      "Approved": "Approved",
+      "Rejected": "Rejected",
+      "Suspended": "Suspended"
+    },
+    "status": {
+      "Active": "Active",
+      "Suspended": "Suspended"
+    },
+    "submissions": "Submissions",
+    "pendingCount": "In review: {{formatted}}",
+    "publishedCount": "Published: {{formatted}}",
+    "alsoCovers": "Also covers",
+    "countryCount": "Countries: {{formatted}}",
+    "openProfile": "Open the public profile",
+    "openSubmissions": "Open what this representative sent",
+    "suspend": "Suspend",
+    "reinstate": "Reinstate",
+    "remove": "Remove the representative",
+    "suspendConfirm": "Suspend “{{name}}”? The public profile is hidden and the account can no longer send content until it is reinstated.",
+    "reinstateConfirm": "Reinstate “{{name}}”? The public profile is shown again and the account can send content.",
+    "removeConfirm": "Remove “{{name}}” from the representatives? The account keeps its membership, and what was already published stays published.",
+    "application": {
+      "title": "Application of {{name}}",
+      "submittedAt": "Sent on {{date}}",
+      "privacy": "This information is private. Nothing of it is shown on a public page; the public profile is written separately after approval.",
+      "account": "Account",
+      "accountEmail": "Account e-mail",
+      "contactEmail": "Contact e-mail",
+      "motivation": "Why they want to represent Fadaa Iqraa",
+      "background": "Professional background",
+      "experience": "Relevant experience",
+      "contribution": "Proposed contribution",
+      "documents": "Supporting documents",
+      "reviewNote": "Note of the reviewer",
+      "reviewedAt": "Decided on",
+      "startReview": "Start the review",
+      "approve": "Approve…",
+      "reject": "Reject…",
+      "approveTitle": "Approve the application",
+      "approveHint": "Approving creates the representative profile and gives the account the limited representative role: it can send content for the countries below, and nothing else in the dashboard.",
+      "rejectTitle": "Reject the application",
+      "note": "Internal note",
+      "noteHint": "Kept with the application for the administration. The applicant does not see it.",
+      "confirmApprove": "Approve and appoint",
+      "confirmReject": "Reject the application"
+    },
+    "sections": {
+      "account": "Account",
+      "profile": "Public profile",
+      "publishing": "Contact and display"
+    },
+    "form": {
+      "userEmail": "E-mail of the member's account",
+      "userEmailHint": "The member must already have an account on the platform.",
+      "roleNotice": "The account receives the limited representative role. It does not receive administrator permissions.",
+      "displayName": "Public name",
+      "roleTitle": "Role or title",
+      "roleTitleHint": "For example: Representative of Fadaa Iqraa in Indonesia.",
+      "homeCountry": "Home country",
+      "countries": "Countries covered",
+      "countriesHint": "The representative can send content for these countries only. The home country is always included.",
+      "addCountry": "Add a country…",
+      "slugHint": "The end of the profile address. Left empty, it is made from the public name.",
+      "bio": "Biography",
+      "expertise": "Areas of expertise",
+      "responsibilities": "Responsibilities",
+      "languages": "Languages spoken",
+      "photo": "Photo",
+      "publicContact": "Public contact",
+      "publicContactHint": "An e-mail address or a link meant for the public. Never the private details of the application.",
+      "showContact": "Show the contact on the public profile",
+      "showContactHint": "Only with the agreement of the representative.",
+      "contactHidden": "The contact is kept for the administration and is not shown on the public profile.",
+      "verifiedHint": "Shows the verified mark next to the name of the representative."
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "subtitle": "Send an announcement to every member and see whether notifications are being delivered.",
+    "delivery": "Delivery",
+    "workerOffWarning": "The background worker is switched off in this installation, so notifications are queued but not delivered. Switch on the Jobs:Enabled setting of the server.",
+    "worker": "Background worker",
+    "workerOn": "Running",
+    "workerOff": "Switched off",
+    "email": "E-mail",
+    "emailOn": "Configured",
+    "emailOff": "Not configured: notifications stay inside the site",
+    "sentLastDay": "Notifications in the last 24 hours",
+    "waiting": "Deliveries waiting",
+    "failed": "Deliveries that failed",
+    "announce": "Send an announcement",
+    "announceHint": "The announcement reaches the notification centre of every active member who did not turn announcements off. It cannot be taken back once sent.",
+    "announcementTitle": "Title",
+    "announcementBody": "Text",
+    "announcementLink": "Link",
+    "announcementLinkHint": "Optional. A page of this site, starting with a slash, such as /live.",
+    "linkInvalid": "Enter a page of this site, starting with a slash.",
+    "send": "Send to all members",
+    "queued": "The announcement is on its way. Members who will receive it: {{formatted}}",
+    "history": "Latest announcements",
+    "historyEmpty": "No announcement was sent yet",
+    "sentAt": "Sent",
+    "recipients": "Recipients",
+    "jobStatus": {
+      "Queued": "Waiting",
+      "Running": "Being delivered",
+      "Succeeded": "Delivered",
+      "Failed": "Failed"
+    }
+  },
+  "editorial": {
+    "subtitle": "What waits for review, what is approved and still to be published, and what is featured.",
+    "summary": "Editorial overview",
+    "counts": {
+      "inReview": "Waiting for review",
+      "approved": "Approved, not yet published",
+      "scheduled": "Scheduled",
+      "drafts": "Drafts",
+      "featured": "Featured"
+    },
+    "approvalOn": "Approval by a reviewer is required before an item is published.",
+    "approvalOff": "Approval by a reviewer is not required before an item is published.",
+    "changeSetting": "Change this setting",
+    "queue": "Waiting for review",
+    "queueEmpty": "Nothing is waiting for review",
+    "approvedQueue": "Approved and waiting to be published",
+    "approvedEmpty": "Nothing approved is waiting to be published"
+  },
+  "analytics": {
+    "subtitle": "Numbers counted from what is stored on the platform, for the period you choose.",
+    "period": {
+      "label": "Period",
+      "week": "Last 7 days",
+      "month": "Last 30 days",
+      "quarter": "Last 90 days",
+      "year": "Last 365 days",
+      "custom": "Choose the days",
+      "from": "From",
+      "to": "To",
+      "apply": "Show",
+      "reversed": "The period ends before it starts.",
+      "tooLong": "A period covers at most 366 days.",
+      "shown": "From {{from}} to {{to}}"
+    },
+    "members": {
+      "title": "Members",
+      "active": "Active in the period",
+      "new": "Joined in the period"
+    },
+    "views": {
+      "title": "Views in the period",
+      "allTime": "All views ever counted"
+    },
+    "watch": {
+      "title": "Watch time in the period",
+      "hint": "Counted by the platform's own video player. Audio, videos embedded from other sites, podcasts and live broadcasts are not included."
+    },
+    "library": {
+      "title": "Published videos",
+      "documentaries": "Documentaries",
+      "series": "Series",
+      "channels": "Channels",
+      "podcasts": "Podcasts"
+    },
+    "live": {
+      "title": "Watching live now",
+      "onAir": "Broadcasts on air"
+    },
+    "charts": {
+      "views": "Views per day",
+      "registrations": "New members per day",
+      "summary": "{{total}} in total. Highest day: {{peak}} on {{day}}.",
+      "none": "Nothing was counted in this period.",
+      "table": "Show the numbers as a table",
+      "day": "Day",
+      "count": "Count"
+    },
+    "top": {
+      "content": "Most viewed in the period",
+      "contentEmpty": "Nothing was viewed in this period.",
+      "channels": "Most followed channels",
+      "channelsEmpty": "No channel has followers or views yet."
+    },
+    "columns": {
+      "views": "Views",
+      "watchTime": "Watch time",
+      "followers": "Followers",
+      "items": "Published items",
+      "members": "Members",
+      "country": "Country",
+      "language": "Language"
+    },
+    "countries": {
+      "title": "Most active countries",
+      "hint": "By the country an item is about and the country members chose in their profile.",
+      "empty": "No item or member is tied to a country yet."
+    },
+    "languages": {
+      "title": "Languages",
+      "hint": "By the language of the items and the language members chose.",
+      "empty": "Nothing is published yet."
+    },
+    "media": {
+      "title": "Uploads and processing",
+      "ready": "Videos ready",
+      "processing": "Being processed",
+      "failed": "Processing failed",
+      "openUploads": "Uploads in progress",
+      "waitingJobs": "Jobs waiting",
+      "failedJobs": "Jobs that failed",
+      "empty": "No video has been uploaded yet."
+    },
+    "applications": {
+      "title": "Representative applications",
+      "new": "Received in the period",
+      "empty": "No application has been received yet."
+    }
+  },
+  "errorCodes": {
+    "episode_in_other_series": "This item already belongs to another series. Remove it from there first.",
+    "first_part_required": "The first part of the file has to arrive before the others. Start the upload again.",
+    "live_camera_status": "A camera broadcast is started and stopped from the studio.",
+    "live_external_source": "The broadcast shows an external stream. Switch its source to the camera first.",
+    "live_no_recording": "The broadcast has no finished recording.",
+    "live_not_on_air": "The broadcast is not on air.",
+    "live_restart_required": "The server no longer holds this session. Start the stream again.",
+    "live_session_replaced": "The broadcast continues from another window or device.",
+    "live_source_on_air": "The broadcast is on air. Use the source switch to change its source.",
+    "media_not_replaceable": "Audio and video files cannot be replaced. Upload the new file and choose it instead.",
+    "media_not_video": "Only a video can be prepared for streaming.",
+    "processing_disabled": "Video conversion is switched off on this server.",
+    "processing_running": "The video is already being prepared.",
+    "season_not_empty": "The season still has episodes. Move or remove them first.",
+    "too_many_tracks": "The video has reached the number of subtitle files it can carry.",
+    "too_many_uploads": "Too many uploads are open. Finish or cancel one of them first.",
+    "track_exists": "The video already has this kind of text in this language. Remove it first.",
+    "upload_busy": "The file is being put together. Try again in a moment.",
+    "upload_closed": "The upload is no longer open. Start it again.",
+    "upload_not_assembled": "The file could not be put together. Try to finish the upload again."
   }
 }

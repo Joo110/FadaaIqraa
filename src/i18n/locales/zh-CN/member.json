@@ -1,0 +1,121 @@
+{
+  "library": {
+    "title": "我的库",
+    "subtitle": "您保存的、关注的和正在观看的内容，都在这里。",
+    "shelvesLabel": "我的库里有什么",
+    "shelves": {
+      "inProgress": "进行中",
+      "watchLater": "稍后观看",
+      "favorites": "收藏",
+      "playlists": "播放列表",
+      "history": "已观看",
+      "following": "已关注的频道",
+      "people": "已关注的学者"
+    },
+    "empty": "您的库是空的",
+    "emptyHint": "保存条目、关注频道或开始观看后，它们会显示在这里。",
+    "continueWatching": "继续观看",
+    "recommended": "为您推荐",
+    "recommendedHint": "根据您的关注、观看记录和所选主题挑选。"
+  },
+  "playlists": {
+    "title": "我的播放列表",
+    "subtitle": "由您自己整理的私密列表。只有您能看到。",
+    "empty": "暂无播放列表",
+    "emptyHint": "创建一个播放列表，然后在视频和讲座页面将它们添加进来。",
+    "name": "播放列表名称",
+    "nameHint": "尚未用于其他播放列表的名称。",
+    "rename": "重命名",
+    "delete": "删除播放列表",
+    "deleteBody": "要删除播放列表“{{name}}”吗？条目本身不会被删除。",
+    "noItems": "此播放列表是空的",
+    "noItemsHint": "打开一个视频或讲座，然后点击“保存到播放列表”。",
+    "position": "第 {{formatted}} 项",
+    "moveUp": "上移",
+    "moveDown": "下移",
+    "removeItem": "从播放列表中移除"
+  },
+  "recommendations": {
+    "title": "为您推荐",
+    "subtitle": "每个条目都会说明推荐原因。规则很简单，并且由您掌控。",
+    "manage": "推荐偏好",
+    "empty": "暂无可推荐的内容",
+    "emptyHint": "请关注频道或学者，或在偏好设置中选择主题。"
+  },
+  "preferences": {
+    "title": "偏好设置",
+    "subtitle": "选择向您推荐的内容以及您接收的通知。",
+    "recommendations": "推荐",
+    "recommendationsHint": "推荐遵循固定规则：您的关注、您选择的主题、您的语言、您的国家，以及在您允许时您看过的内容。",
+    "languages": "内容语言",
+    "languagesHint": "推荐这些语言的内容。不选择任何语言即表示所有语言。最多 {{formatted}}。",
+    "topics": "主题",
+    "topicsHint": "您想多看的主题。最多 {{formatted}}。",
+    "country": "国家",
+    "countryHint": "会向您推荐来自您国家的内容。此选择会立即保存。",
+    "noCountry": "无国家",
+    "useHistory": "使用我的观看记录",
+    "useHistoryHint": "推荐与您看过的内容相似的条目。关闭后，观看记录将不用于推荐。",
+    "saveRecommendations": "保存推荐偏好",
+    "seeRecommendations": "查看我的推荐",
+    "notifications": "通知",
+    "notificationsHint": "只有您在这里开启的项目才会通知您。",
+    "kinds": "通知我以下内容",
+    "notify": {
+      "series": {
+        "label": "新的剧集",
+        "hint": "来自您保存的系列。"
+      },
+      "channels": {
+        "label": "频道的新内容",
+        "hint": "来自您关注的频道。"
+      },
+      "people": {
+        "label": "学者的新内容",
+        "hint": "来自您关注的学者和主持人。"
+      },
+      "reminders": {
+        "label": "直播提醒",
+        "hint": "当您设置了提醒的直播开始时。"
+      },
+      "allLive": {
+        "label": "每一场直播",
+        "hint": "当任何直播被安排或开始时。"
+      },
+      "documentaries": {
+        "label": "新纪录片",
+        "hint": "每当有纪录片发布时。"
+      },
+      "announcements": {
+        "label": "平台公告",
+        "hint": "来自 Fadaa Iqraa 的重要消息。"
+      },
+      "applications": {
+        "label": "代表申请",
+        "hint": "当您申请代表 Fadaa Iqraa 得到答复时。"
+      }
+    },
+    "delivery": "通知如何送达",
+    "email": {
+      "label": "同时发送电子邮件",
+      "hint": "每条通知都会向您账号的邮箱发送一封简短的邮件。",
+      "unavailable": "本平台暂不支持电子邮件通知。"
+    },
+    "inAppNote": "通知始终显示在网站顶部的铃铛下方。",
+    "saveNotifications": "保存通知偏好"
+  },
+  "notifications": {
+    "title": "通知",
+    "subtitle": "关于您关注、保存和设置了提醒的内容的消息。",
+    "tabs": {
+      "all": "全部",
+      "unread": "未读"
+    },
+    "markRead": "标为已读",
+    "deleteRead": "删除已读通知",
+    "deleteReadBody": "要删除所有已读通知吗？未读通知会保留。",
+    "settings": "通知偏好",
+    "noUnread": "您已全部读完",
+    "emptyHint": "关注频道或学者、保存系列或为直播设置提醒后，就会在这里收到通知。"
+  }
+}

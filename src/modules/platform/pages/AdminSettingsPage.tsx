@@ -1,11 +1,16 @@
-import { useMemo, useState } from 'react';
+import { RefreshCw } from 'lucide-react';
+import { useCallback, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { useSearchParams } from 'react-router-dom';
 
 import { useSelectableLanguages } from '@/i18n/useLanguages';
 import { PERMISSIONS, usePermissions } from '@/modules/authentication';
+import { useRebuildSearchIndex } from '@/modules/notifications/hooks/useNotifications';
 import { toApiError } from '@/shared/api';
 import { AdminCard, AdminPage } from '@/shared/components/admin/AdminPage';
+import { useFormatters } from '@/shared/hooks/useFormatters';
 import { Button, ErrorState, PageLoader, SelectField } from '@/shared/ui';
+import { useToast } from '@/shared/ui/Toast';
 import { emptyToNull } from '@/shared/utils/format';
 
 import { SettingField, useSettingLabel, validateSetting } from '../components/SettingField';
@@ -13,7 +18,7 @@ import type { SettingProblem } from '../components/SettingField';
 import { useAdminSettings, useUpdateSettings } from '../hooks/useAdminPlatform';
 import type { Setting } from '../types/platform.types';
 
-const KNOWN_GROUPS = ['platform', 'branding', 'contact', 'social', 'homepage', 'live', 'prayer', 'assistant'] as const;
+const KNOWN_GROUPS = ['platform', 'branding', 'contact', 'social', 'homepage', 'live', 'player', 'prayer', 'assistant', 'editorial', 'season'] as const;
 
 type KnownGroup = (typeof KNOWN_GROUPS)[number];
 
@@ -85,6 +90,30 @@ function AddLocalizedSetting({ bases, onAdd }: { bases: LocalizedBase[]; onAdd: 
   );
 }
 
+/** Work that is only needed after something was changed outside the application. */
+function MaintenanceCard() {
+  const { t } = useTranslation('admin');
+  const format = useFormatters();
+  const toast = useToast();
+  const rebuild = useRebuildSearchIndex();
+
+  return (
+    <AdminCard title={t('settings.maintenance.title')}>
+      <p className="text-base text-ink-muted">{t('settings.maintenance.searchHint')}</p>
+      <div>
+        <Button
+          variant="outline"
+          icon={<RefreshCw aria-hidden="true" className="size-5" />}
+          loading={rebuild.isPending}
+          onClick={() => rebuild.mutate(undefined, { onSuccess: (entries) => toast.success(t('settings.maintenance.rebuilt', { formatted: format.number(entries) })) })}
+        >
+          {t('settings.maintenance.rebuild')}
+        </Button>
+      </div>
+    </AdminCard>
+  );
+}
+
 function SettingsForm({ settings: stored }: { settings: Setting[] }) {
   const { t } = useTranslation(['admin', 'common']);
   const permissions = usePermissions();
@@ -93,6 +122,12 @@ function SettingsForm({ settings: stored }: { settings: Setting[] }) {
   const [drafts, setDrafts] = useState<Record<string, string>>({});
   const [added, setAdded] = useState<Setting[]>([]);
   const [serverProblems, setServerProblems] = useState<Record<string, SettingProblem>>({});
+  const [params] = useSearchParams();
+  const wantedGroup = params.get('group')?.toLowerCase() ?? null;
+
+  const scrollToGroup = useCallback((marker: HTMLSpanElement | null) => {
+    marker?.parentElement?.scrollIntoView?.({ block: 'start' });
+  }, []);
 
   // Texts added in a new language exist only here until they are saved; the API creates the setting on demand.
   const settings = useMemo(() => {
@@ -207,7 +242,9 @@ function SettingsForm({ settings: stored }: { settings: Setting[] }) {
   return (
     <div className="flex flex-col gap-6">
       {groups.map(([group, items]) => (
-        <AdminCard key={group} title={isKnownGroup(group) ? t(`settings.groups.${group}`) : group}>
+        <AdminCard key={group} title={isKnownGroup(group) ? t(`settings.groups.${group}`) : group} className={group === wantedGroup ? 'scroll-mt-24 ring-2 ring-gold/60' : undefined}>
+          {/* A link from another page of the dashboard names the group it is about; the page opens on it. */}
+          {group === wantedGroup ? <span ref={scrollToGroup} /> : null}
           <div className="grid gap-4 sm:grid-cols-2">
             {items.map((setting) => (
               <SettingField
@@ -223,6 +260,7 @@ function SettingsForm({ settings: stored }: { settings: Setting[] }) {
         </AdminCard>
       ))}
       {canManage ? <AddLocalizedSetting bases={localizedBases} onAdd={addLocalized} /> : null}
+      {canManage ? <MaintenanceCard /> : null}
       {canManage ? (
         <div className="sticky bottom-0 z-10 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-surface/95 p-4 shadow-raised backdrop-blur">
           <p className="text-base font-medium text-ink-muted">{t('settings.changedCount', { count: changed.length })}</p>

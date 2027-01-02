@@ -8,6 +8,8 @@ export interface DashboardStatistics {
     total: number;
     draft: number;
     inReview: number;
+    /** Items a reviewer approved that wait to be published. An API from before the editorial workflow does not send it. */
+    approved?: number;
     published: number;
     archived: number;
     totalViews: number;

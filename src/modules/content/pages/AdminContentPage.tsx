@@ -1,17 +1,19 @@
-import { EllipsisVertical, Pencil, Plus, ScanEye, Star, Trash2 } from 'lucide-react';
+import { EllipsisVertical, Pencil, Plus, ScanEye, ShieldCheck, Star, Trash2 } from 'lucide-react';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 
 import { PERMISSIONS, usePermissions } from '@/modules/authentication';
+import { CountryLabel } from '@/modules/countries';
 import { useStationOptions } from '@/modules/stations/hooks/useAdminStations';
 import { languageAttributes } from '@/i18n/languages';
 import { AdminPage, AdminToolbar } from '@/shared/components/admin/AdminPage';
+import { FormNotice } from '@/shared/components/admin/FormSection';
 import { RowActions } from '@/shared/components/admin/RowActions';
 import { TranslationBadges } from '@/shared/components/admin/TranslationBadges';
 import { useFormatters } from '@/shared/hooks/useFormatters';
 import { useListParams } from '@/shared/hooks/useListParams';
-import { Badge, ConfirmDialog, DataTable, DropdownMenu, ErrorState, FilterSelect, LinkButton, Pagination, SearchInput } from '@/shared/ui';
+import { Badge, Button, ConfirmDialog, DataTable, DropdownMenu, ErrorState, FilterSelect, FilterToggle, LinkButton, Pagination, SearchInput } from '@/shared/ui';
 import type { Column, MenuItem } from '@/shared/ui';
 
 import { availableContentActions, CONTENT_STATUS_TONES } from '../constants/workflow';
@@ -19,7 +21,7 @@ import { useAdminContentList, useContentAction, useContentFeatured, useDeleteCon
 import { CONTENT_STATUSES, CONTENT_TYPES, isContentType, LIBRARY_CONTENT_TYPES } from '../types/content.types';
 import type { AdminContent, ContentStatus, ContentType } from '../types/content.types';
 
-const FILTER_KEYS = ['q', 'type', 'status', 'station'] as const;
+const FILTER_KEYS = ['q', 'type', 'status', 'station', 'submitted', 'representative', 'featured'] as const;
 
 function isContentStatus(value: string): value is ContentStatus {
   return (CONTENT_STATUSES as readonly string[]).includes(value);
@@ -59,6 +61,9 @@ export function AdminContentPage({ scope = 'all' }: AdminContentPageProps) {
     type: activeType,
     status: isContentStatus(filters.status) ? filters.status : undefined,
     stationId: filters.station || undefined,
+    submitted: filters.submitted === 'true' ? true : filters.submitted === 'false' ? false : undefined,
+    representativeId: filters.representative || undefined,
+    featured: filters.featured === 'true' ? true : undefined,
     page,
     pageSize: 20,
   });
@@ -71,9 +76,18 @@ export function AdminContentPage({ scope = 'all' }: AdminContentPageProps) {
       cell: (row) => (
         <span className="flex items-start gap-2">
           {row.isFeatured ? <Star aria-label={t('common:fields.featured')} className="mt-1 size-4 shrink-0 fill-gold text-gold" /> : null}
-          <Link to={`/admin/content/${row.id}`} {...languageAttributes(row.languageCode)} className="font-bold text-primary hover:underline">
-            {row.title}
-          </Link>
+          <span className="flex min-w-0 flex-col gap-1">
+            <Link to={`/admin/content/${row.id}`} {...languageAttributes(row.languageCode)} className="font-bold text-primary hover:underline">
+              {row.title}
+            </Link>
+            {row.representativeId ? (
+              <span className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-ink-muted">
+                <ShieldCheck aria-hidden="true" className="size-4 shrink-0 text-gold-strong" />
+                {t('content.fromRepresentative', { name: row.representativeName ?? '' })}
+                {row.countryCode ? <CountryLabel code={row.countryCode} flagClassName="w-5" /> : null}
+              </span>
+            ) : null}
+          </span>
         </span>
       ),
     },
@@ -94,7 +108,10 @@ export function AdminContentPage({ scope = 'all' }: AdminContentPageProps) {
   ];
 
   const menuFor = (row: AdminContent): MenuItem[] => {
-    const items: MenuItem[] = availableContentActions(row.status, permissions.has).map((action) => ({
+    // Sending an item back takes a note for its author, which is written on the page of the item.
+    const items: MenuItem[] = availableContentActions(row.status, permissions.has)
+      .filter((action) => action !== 'requestChanges')
+      .map((action) => ({
       key: action,
       label: t(`content.actions.${action}`),
       onSelect: () => runAction.mutate({ id: row.id, action }),
@@ -151,7 +168,29 @@ export function AdminContentPage({ scope = 'all' }: AdminContentPageProps) {
           options={(stations.data ?? []).map((station) => ({ value: station.id, label: station.name }))}
           className="lg:max-w-72"
         />
+        <FilterSelect
+          label={t('content.source')}
+          value={filters.submitted === 'true' || filters.submitted === 'false' ? filters.submitted : ''}
+          onValueChange={(value) => setFilter('submitted', value)}
+          allLabel={t('common:fields.all')}
+          options={[
+            { value: 'true', label: t('content.sourceRepresentatives') },
+            { value: 'false', label: t('content.sourceEditors') },
+          ]}
+        />
+        <FilterToggle label={t('content.featuredOnly')} checked={filters.featured === 'true'} onCheckedChange={(checked) => setFilter('featured', checked ? 'true' : '')} />
       </AdminToolbar>
+
+      {filters.representative ? (
+        <FormNotice tone="info">
+          <span className="flex flex-wrap items-center gap-3">
+            {t('content.oneRepresentative')}
+            <Button variant="outline" size="sm" onClick={() => setFilter('representative', '')}>
+              {t('content.showAll')}
+            </Button>
+          </span>
+        </FormNotice>
+      ) : null}
 
       {content.isError ? (
         <ErrorState error={content.error} onRetry={() => void content.refetch()} />

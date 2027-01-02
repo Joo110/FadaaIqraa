@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom';
 
 import { useAllStations, useStationCount } from '@/modules/stations/hooks/useStations';
 import type { StationSummary } from '@/modules/stations/types/station.types';
-import { SectionHeading } from '@/shared/ui';
+import { SectionHeading } from '@/shared/ui/SectionHeading';
 
 type PortalKey = 'quran' | 'sunnah' | 'children' | 'library' | 'documentaries' | 'atlas';
 

@@ -7,8 +7,10 @@ import type {
   ContentCategory,
   ContentDetails,
   ContentListQuery,
+  ContentReviewEntry,
   ContentSummary,
   ContentWorkflowAction,
+  EditorialSummary,
   SaveContentCategoryRequest,
   SaveContentRequest,
 } from '../types/content.types';
@@ -41,8 +43,20 @@ export const adminContentService = {
   update(id: string, request: SaveContentRequest): Promise<AdminContent> {
     return http.put<AdminContent>(`/admin/content/${id}`, request);
   },
-  runAction(id: string, action: ContentWorkflowAction): Promise<AdminContent> {
+  /** Takes an editorial step. A reviewer's approval or request for changes carries a note. */
+  runAction(id: string, action: ContentWorkflowAction, note?: string | null): Promise<AdminContent> {
+    if (action === 'approve' || action === 'requestChanges') {
+      return http.post<AdminContent>(`/admin/content/${id}/${action === 'approve' ? 'approve' : 'request-changes'}`, { note: note?.trim() || null });
+    }
+
     return http.post<AdminContent>(`/admin/content/${id}/${action}`);
+  },
+  /** Every editorial step of an item with who took it, newest first. */
+  history(id: string, signal?: AbortSignal): Promise<ContentReviewEntry[]> {
+    return http.get<ContentReviewEntry[]>(`/admin/content/${id}/history`, { signal });
+  },
+  editorialSummary(signal?: AbortSignal): Promise<EditorialSummary> {
+    return http.get<EditorialSummary>('/admin/editorial/summary', { signal });
   },
   setFeatured(id: string, isFeatured: boolean): Promise<AdminContent> {
     return http.patch<AdminContent>(`/admin/content/${id}/featured`, { isFeatured });

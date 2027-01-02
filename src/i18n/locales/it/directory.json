@@ -1,0 +1,207 @@
+{
+  "countries": {
+    "title": "Fadaa Iqraa in ogni paese",
+    "subtitle": "Ogni paese ha la propria pagina: i suoi contenuti, studiosi, canali e rappresentanti.",
+    "searchLabel": "Cerca un paese",
+    "continentLabel": "Continente",
+    "allContinents": "Tutti i continenti",
+    "sortLabel": "Ordine",
+    "sort": {
+      "Featured": "Prima quelli in evidenza",
+      "Name": "Per nome",
+      "Content": "Più contenuti"
+    },
+    "withContentOnly": "Solo i paesi con contenuti",
+    "featuredTitle": "Paesi in evidenza",
+    "allTitle": "Tutti i paesi",
+    "count": "Paesi: {{formatted}}",
+    "empty": "Nessun paese corrisponde",
+    "card": {
+      "content": "Elementi: {{formatted}}",
+      "channels": "Canali: {{formatted}}",
+      "people": "Studiosi: {{formatted}}",
+      "representatives": "Rappresentanti: {{formatted}}"
+    },
+    "mine": {
+      "label": "Il tuo paese",
+      "open": "Apri la sua pagina",
+      "forget": "Dimentica la mia scelta",
+      "choose": "Scegli il tuo paese",
+      "chooseHint": "La tua scelta ti avvicina i contenuti del tuo paese. Viene conservata su questo dispositivo e, quando hai effettuato l'accesso, nel tuo account.",
+      "suggest": "Ti trovi in questo paese: {{country}}?",
+      "suggestHint": "Suggerito in base alle impostazioni della lingua del tuo browser. Non viene inviato nulla e la tua posizione non viene richiesta.",
+      "accept": "Sì, impostalo come mio paese",
+      "decline": "Non ora"
+    }
+  },
+  "country": {
+    "title": "Fadaa Iqraa {{country}}",
+    "description": "Contenuti, studiosi, canali e rappresentanti di Fadaa Iqraa – {{country}}.",
+    "makeMine": "Impostalo come mio paese",
+    "isMine": "Il tuo paese",
+    "announcement": "Annuncio",
+    "about": "Informazioni",
+    "languages": "Lingue dei suoi contenuti",
+    "stats": {
+      "content": "Elementi pubblicati",
+      "channels": "Canali",
+      "people": "Studiosi e presentatori",
+      "representatives": "Rappresentanti"
+    },
+    "statsTitle": "Il paese in cifre",
+    "sections": {
+      "representatives": "Rappresentanti – {{country}}",
+      "channels": "Canali",
+      "live": "Dirette",
+      "content": "Contenuti – {{country}}",
+      "series": "Serie e documentari",
+      "podcasts": "Podcast",
+      "people": "Studiosi e presentatori",
+      "academies": "Istituzioni e accademie"
+    },
+    "emptyTitle": "Non è ancora stato pubblicato nulla per questo paese: {{country}}",
+    "emptyBody": "Fadaa Iqraa cerca rappresentanti in ogni paese. Puoi essere il primo qui.",
+    "becomeRepresentative": "Diventa rappresentante"
+  },
+  "people": {
+    "title": "Studiosi e presentatori",
+    "subtitle": "Studiosi, recitatori, insegnanti, presentatori e ospiti che compaiono su Fadaa Iqraa.",
+    "searchLabel": "Cerca per nome o specializzazione",
+    "kindLabel": "Tipo",
+    "allKinds": "Tutti",
+    "allCountries": "Tutti i paesi",
+    "languageLabel": "Parla",
+    "allLanguages": "Qualsiasi lingua",
+    "verifiedOnly": "Solo profili verificati",
+    "sortLabel": "Ordine",
+    "sort": {
+      "Featured": "Prima quelli in evidenza",
+      "Name": "Per nome",
+      "Latest": "Più recenti",
+      "Followers": "Più seguiti"
+    },
+    "empty": "Ancora nessun profilo",
+    "emptyHint": "I profili compaiono qui man mano che la redazione li aggiunge.",
+    "card": {
+      "content": "Elementi: {{formatted}}"
+    },
+    "verifiedHint": "Verificato dall'amministrazione di Fadaa Iqraa",
+    "about": "Biografia",
+    "noBio": "Non è ancora stata aggiunta una biografia.",
+    "speaks": "Lingue",
+    "channels": "Compare in",
+    "work": "Lezioni e contenuti",
+    "series": "Serie",
+    "podcasts": "Podcast",
+    "stats": {
+      "content": "Elementi",
+      "series": "Serie",
+      "podcasts": "Podcast"
+    },
+    "statsTitle": "Il profilo in cifre",
+    "followed": {
+      "title": "Studiosi che seguo",
+      "subtitle": "I profili che segui, dal più recente.",
+      "empty": "Non segui ancora nessuno",
+      "emptyHint": "Apri l'elenco e segui gli studiosi di cui vuoi seguire il lavoro.",
+      "browse": "Apri l'elenco"
+    }
+  },
+  "representatives": {
+    "title": "Rappresentanti globali di Fadaa Iqraa",
+    "subtitle": "Le persone che rappresentano Fadaa Iqraa nei loro paesi e ne avvicinano il messaggio alle loro comunità.",
+    "searchLabel": "Cerca per nome, città o ruolo",
+    "empty": "Ancora nessun rappresentante",
+    "emptyHint": "I rappresentanti compaiono qui dopo la nomina da parte dell'amministrazione.",
+    "applyCta": "Candidati per diventare rappresentante",
+    "applyTeaser": "Vuoi rappresentare Fadaa Iqraa nel tuo paese?",
+    "profile": {
+      "about": "Informazioni",
+      "expertise": "Aree di competenza",
+      "responsibilities": "Responsabilità",
+      "contact": "Contatti",
+      "countries": "Paesi",
+      "languages": "Lingue",
+      "channels": "Canali",
+      "content": "Contenuti pubblicati",
+      "noBio": "Non è ancora stata aggiunta una biografia."
+    },
+    "apply": {
+      "title": "Candidati a rappresentare Fadaa Iqraa",
+      "subtitle": "Parlaci di te. L'amministrazione legge ogni candidatura e risponde.",
+      "privacy": "Ciò che scrivi qui viene letto solo dall'amministrazione. Nulla compare in una pagina pubblica.",
+      "email": "E-mail di contatto",
+      "languages": "Lingue che parli",
+      "background": "Percorso professionale",
+      "experience": "Esperienza pertinente",
+      "motivation": "Perché vuoi rappresentare Fadaa Iqraa?",
+      "contribution": "Che cosa proponi di apportare?",
+      "documents": "Collegamento a documenti di supporto",
+      "documentsHint": "Facoltativo: un collegamento a un curriculum o a una cartella di documenti.",
+      "send": "Invia la candidatura",
+      "sent": "La tua candidatura è stata inviata",
+      "withdraw": "Ritira la candidatura",
+      "withdrawn": "La tua candidatura è stata ritirata",
+      "withdrawConfirm": "Ritirare la candidatura? Potrai candidarti di nuovo più tardi.",
+      "statusTitle": "La tua candidatura",
+      "submittedAt": "Inviata il {{date}}",
+      "status": {
+        "Pending": "In attesa di esame",
+        "UnderReview": "In esame",
+        "Approved": "Approvata",
+        "Rejected": "Non accettata",
+        "Suspended": "Sospesa"
+      },
+      "statusBody": {
+        "Pending": "L'amministrazione ha ricevuto la tua candidatura e la leggerà.",
+        "UnderReview": "L'amministrazione sta esaminando la tua candidatura.",
+        "Approved": "Rappresenti Fadaa Iqraa. Apri la tua area di lavoro per scrivere per i tuoi paesi.",
+        "Rejected": "Questa candidatura non è stata accettata. Puoi inviarne una nuova.",
+        "Suspended": "La tua attività di rappresentante è sospesa. Contatta l'amministrazione per i dettagli."
+      },
+      "openWorkspace": "Apri la mia area di lavoro"
+    },
+    "workspace": {
+      "title": "Area del rappresentante",
+      "subtitle": "Scrivi per i paesi che rappresenti. L'amministrazione esamina ciò che invii e lo pubblica.",
+      "countries": "I tuoi paesi",
+      "publicProfile": "Il mio profilo pubblico",
+      "new": "Nuova bozza",
+      "edit": "Modifica la bozza",
+      "empty": "Non hai ancora scritto nulla",
+      "emptyHint": "Inizia con una bozza. Resta tua finché non la invii in revisione.",
+      "status": {
+        "Draft": "Bozza",
+        "InReview": "In revisione",
+        "Published": "Pubblicato",
+        "Archived": "Archiviato",
+        "Approved": "Approvata"
+      },
+      "counts": {
+        "drafts": "Bozze",
+        "inReview": "In revisione",
+        "published": "Pubblicato"
+      },
+      "submit": "Invia in revisione",
+      "withdraw": "Ritira dalla revisione",
+      "view": "Vedi sul sito",
+      "statusChanged": "Lo stato è stato aggiornato",
+      "deleteConfirm": "Eliminare la bozza «{{name}}»? Non potrà essere recuperata.",
+      "suspended": "La tua attività di rappresentante è sospesa, quindi per ora non si può modificare nulla.",
+      "notRepresentative": "Questa pagina è riservata ai rappresentanti di Fadaa Iqraa.",
+      "lockedHint": "Un invio in revisione non può essere modificato. Ritiralo prima.",
+      "listLabel": "I tuoi invii",
+      "form": {
+        "kind": "Tipo",
+        "channel": "Canale",
+        "channelHint": "Il canale su cui viene pubblicato l'elemento. L'amministrazione può cambiarlo.",
+        "thumbnail": "Collegamento all'immagine",
+        "media": "Collegamento video o audio",
+        "mediaHint": "Un collegamento a YouTube, Vimeo o a un file multimediale.",
+        "minutes": "Durata in minuti",
+        "notice": "Una bozza resta tua finché non la invii in revisione. L'amministrazione decide che cosa viene pubblicato."
+      },
+      "approvedHint": "Un revisore ha approvato questo elemento. È in attesa di pubblicazione."
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "library": {
+    "title": "Maktaba yangu",
+    "subtitle": "Kila ulichohifadhi, unachofuata na ulichoanza kutazama, mahali pamoja.",
+    "shelvesLabel": "Kilichomo kwenye maktaba yangu",
+    "shelves": {
+      "inProgress": "Zinaendelea",
+      "watchLater": "Tazama baadaye",
+      "favorites": "Vipendwa",
+      "playlists": "Orodha za kucheza",
+      "history": "Kimetazamwa",
+      "following": "Chaneli unazofuata",
+      "people": "Wanazuoni unaowafuata"
+    },
+    "empty": "Maktaba yako ni tupu",
+    "emptyHint": "Hifadhi kipengee, fuata chaneli au anza kutazama, nacho kitaonekana hapa.",
+    "continueWatching": "Endelea kutazama",
+    "recommended": "Imependekezwa kwako",
+    "recommendedHint": "Zimechaguliwa kutokana na unachofuata, unachotazama na ulichochagua kama mada."
+  },
+  "playlists": {
+    "title": "Orodha zangu za kucheza",
+    "subtitle": "Orodha za faragha unazozipanga mwenyewe. Ni wewe tu unayeweza kuziona.",
+    "empty": "Bado hakuna orodha za kucheza",
+    "emptyHint": "Unda orodha ya kucheza, kisha ongeza video na mihadhara kutoka kwenye kurasa zake.",
+    "name": "Jina la orodha ya kucheza",
+    "nameHint": "Jina ambalo hujalitumia kwa orodha nyingine ya kucheza.",
+    "rename": "Badilisha jina",
+    "delete": "Futa orodha ya kucheza",
+    "deleteBody": "Futa orodha ya kucheza “{{name}}”? Vipengee vyenyewe havifutwi.",
+    "noItems": "Orodha hii ya kucheza ni tupu",
+    "noItemsHint": "Fungua video au mhadhara kisha ubonyeze “Hifadhi kwenye orodha ya kucheza”.",
+    "position": "Na. {{formatted}}",
+    "moveUp": "Sogeza juu",
+    "moveDown": "Sogeza chini",
+    "removeItem": "Ondoa kwenye orodha ya kucheza"
+  },
+  "recommendations": {
+    "title": "Imependekezwa kwako",
+    "subtitle": "Kila kipengee kinaeleza kwa nini kinapendekezwa. Kanuni ni rahisi na unazidhibiti wewe.",
+    "manage": "Mapendeleo ya mapendekezo",
+    "empty": "Bado hakuna cha kupendekeza",
+    "emptyHint": "Fuata chaneli au wanazuoni, au chagua mada kwenye mapendeleo yako."
+  },
+  "preferences": {
+    "title": "Mapendeleo",
+    "subtitle": "Chagua unachopendekezewa na arifa unazopokea.",
+    "recommendations": "Mapendekezo",
+    "recommendationsHint": "Mapendekezo hufuata kanuni zisizobadilika: unachofuata, mada unazochagua, lugha zako, nchi yako na, ukiruhusu, ulichotazama.",
+    "languages": "Lugha za maudhui",
+    "languagesHint": "Pendekeza maudhui katika lugha hizi. Usichague yoyote ili kupata lugha zote. Hadi {{formatted}}.",
+    "topics": "Mada",
+    "topicsHint": "Mada unazotaka kuona zaidi. Hadi {{formatted}}.",
+    "country": "Nchi",
+    "countryHint": "Unapendekezewa maudhui kutoka nchi yako. Chaguo hili huhifadhiwa mara moja.",
+    "noCountry": "Hakuna nchi",
+    "useHistory": "Tumia nilichotazama",
+    "useHistoryHint": "Pendekeza vipengee vinavyofanana na ulivyotazama. Zima ili historia yako ya kutazama isitumike kwenye mapendekezo.",
+    "saveRecommendations": "Hifadhi mapendeleo ya mapendekezo",
+    "seeRecommendations": "Tazama mapendekezo yangu",
+    "notifications": "Arifa",
+    "notificationsHint": "Unaarifiwa tu kuhusu unachowasha hapa.",
+    "kinds": "Niarifu kuhusu",
+    "notify": {
+      "series": {
+        "label": "Vipindi vipya",
+        "hint": "Vya mifululizo uliyohifadhi."
+      },
+      "channels": {
+        "label": "Maudhui mapya kutoka kwenye chaneli",
+        "hint": "Kutoka kwenye chaneli unazofuata."
+      },
+      "people": {
+        "label": "Maudhui mapya kutoka kwa wanazuoni",
+        "hint": "Kutoka kwa wanazuoni na watangazaji unaowafuata."
+      },
+      "reminders": {
+        "label": "Vikumbusho vya matangazo",
+        "hint": "Matangazo uliyoomba kukumbushwa yanapoanza."
+      },
+      "allLive": {
+        "label": "Kila matangazo ya moja kwa moja",
+        "hint": "Matangazo yoyote yanaporatibiwa au kuanza."
+      },
+      "documentaries": {
+        "label": "Filamu mpya za hali halisi",
+        "hint": "Kila filamu ya hali halisi inapochapishwa."
+      },
+      "announcements": {
+        "label": "Taarifa za jukwaa",
+        "hint": "Habari muhimu kutoka Fadaa Iqraa."
+      },
+      "applications": {
+        "label": "Ombi la uwakilishi",
+        "hint": "Ombi lako la kuwakilisha Fadaa Iqraa linapojibiwa."
+      }
+    },
+    "delivery": "Jinsi zinavyonifikia",
+    "email": {
+      "label": "Pia kwa barua pepe",
+      "hint": "Barua pepe fupi kwa kila arifa, kwenye anwani ya akaunti yako.",
+      "unavailable": "Arifa za barua pepe bado hazipatikani kwenye jukwaa hili."
+    },
+    "inAppNote": "Arifa huonekana kila wakati chini ya kengele juu ya tovuti.",
+    "saveNotifications": "Hifadhi mapendeleo ya arifa"
+  },
+  "notifications": {
+    "title": "Arifa",
+    "subtitle": "Habari kuhusu unachofuata, ulichohifadhi na ulichoomba kukumbushwa.",
+    "tabs": {
+      "all": "Zote",
+      "unread": "Hazijasomwa"
+    },
+    "markRead": "Weka kuwa imesomwa",
+    "deleteRead": "Futa arifa zilizosomwa",
+    "deleteReadBody": "Futa arifa zote ulizosoma? Ambazo hazijasomwa zinabaki.",
+    "settings": "Mapendeleo ya arifa",
+    "noUnread": "Umesoma kila kitu",
+    "emptyHint": "Fuata chaneli au mwanazuoni, hifadhi mfululizo au weka kikumbusho cha matangazo ili uarifiwe hapa."
+  }
+}

@@ -14,11 +14,12 @@ import { MediaDetailsDialog } from '../components/MediaDetailsDialog';
 import { MediaTile, MediaTileList } from '../components/MediaTile';
 import { useUploadMessages } from '../hooks/useImageUpload';
 import { useMediaFileMessages } from '../hooks/useMediaFileUpload';
-import { useMediaLimits, useMediaList, useUploadMedia, useUploadMediaFile } from '../hooks/useMediaLibrary';
+import { useMediaLimits, useMediaList, useUploadMedia } from '../hooks/useMediaLibrary';
 import { isMediaKind, isMediaType, MEDIA_KINDS, MEDIA_TYPES } from '../types/media.types';
-import type { MediaType } from '../types/media.types';
-import { checkImageFile, IMAGE_INPUT_ACCEPT } from '../utils/imageFiles';
-import { checkMediaFile, MEDIA_FILE_ACCEPT, readMediaDuration } from '../utils/mediaFiles';
+import type { MediaFileType, MediaType } from '../types/media.types';
+import { uploadManager } from '../uploads/uploadManager';
+import { checkImageFile, formatBytes, IMAGE_INPUT_ACCEPT } from '../utils/imageFiles';
+import { checkMediaFile, MEDIA_FILE_ACCEPT } from '../utils/mediaFiles';
 
 const FILTER_KEYS = ['q', 'kind', 'usage', 'type'] as const;
 const PAGE_SIZE = 24;
@@ -34,10 +35,11 @@ interface UploadRow {
 /**
  * The media library: every image, sound recording and video uploaded to the platform, with search, filters and
  * paging. Several files of the type on show can be uploaded at once, by choosing them or by dropping them on the
- * page; they are sent one after another.
+ * page; they are sent one after another. Sound recordings and videos travel in parts (see `UploadTray`), so a file
+ * of several gigabytes survives a dropped connection and the page may be left while it uploads.
  */
 export function AdminMediaPage() {
-  const { t } = useTranslation(['admin', 'common']);
+  const { t, i18n } = useTranslation(['admin', 'common']);
   const format = useFormatters();
   const permissions = usePermissions();
   const canManage = permissions.has(PERMISSIONS.mediaManage);
@@ -46,7 +48,6 @@ export function AdminMediaPage() {
   const messages = useUploadMessages(limits);
   const fileMessages = useMediaFileMessages(limits);
   const upload = useUploadMedia();
-  const uploadFile = useUploadMediaFile();
   const type: MediaType = isMediaType(filters.type) ? filters.type : 'Image';
   const pictures = type === 'Image';
   const fileInput = useRef<HTMLInputElement>(null);
@@ -67,8 +68,44 @@ export function AdminMediaPage() {
 
   const patch = (id: number, change: Partial<UploadRow>) => setRows((current) => current.map((row) => (row.id === id ? { ...row, ...change } : row)));
 
+  /**
+   * Sound recordings and videos are sent in parts by the uploads of the dashboard, which go on while the person
+   * works elsewhere. Only the files that are refused before anything is sent are listed here.
+   */
+  const uploadFiles = (files: File[], fileType: MediaFileType) => {
+    const accepted: File[] = [];
+    const refused: UploadRow[] = [];
+
+    for (const file of files) {
+      const problem = checkMediaFile(file, fileType, limits, limits.maxChunkedUploadBytes);
+
+      if (problem) {
+        refused.push({
+          id: (sequence.current += 1),
+          name: file.name,
+          progress: 0,
+          status: 'failed',
+          message: problem === 'size' ? t('media.errors.size', { size: formatBytes(limits.maxChunkedUploadBytes, i18n.language) }) : fileMessages.forProblem(problem, fileType),
+        });
+      } else {
+        accepted.push(file);
+      }
+    }
+
+    setRows(refused);
+
+    if (accepted.length > 0) {
+      uploadManager.add(accepted, fileType);
+    }
+  };
+
   const uploadAll = async (files: File[]) => {
     if (files.length === 0 || busy) {
+      return;
+    }
+
+    if (type !== 'Image') {
+      uploadFiles(files, type);
       return;
     }
 
@@ -79,26 +116,6 @@ export function AdminMediaPage() {
 
     for (const { file, row } of queued) {
       const onProgress = (progress: number) => patch(row.id, { progress });
-
-      if (type !== 'Image') {
-        const problem = checkMediaFile(file, type, limits);
-
-        if (problem) {
-          patch(row.id, { status: 'failed', message: fileMessages.forProblem(problem, type) });
-          continue;
-        }
-
-        patch(row.id, { status: 'uploading' });
-
-        try {
-          await uploadFile.mutateAsync({ file, type, durationSeconds: await readMediaDuration(file, type), onProgress });
-          patch(row.id, { status: 'done', progress: 1 });
-        } catch (error) {
-          patch(row.id, { status: 'failed', message: fileMessages.forFailure(error, type) });
-        }
-
-        continue;
-      }
 
       const problem = checkImageFile(file, limits);
 
@@ -139,7 +156,7 @@ export function AdminMediaPage() {
   const uploadLabel = pictures ? t('media.upload') : type === 'Audio' ? t('media.uploadAudio') : t('media.uploadVideo');
   const formats = pictures
     ? t('media.formats', { size: messages.maxSize })
-    : t(type === 'Audio' ? 'media.audioFormats' : 'media.videoFormats', { size: fileMessages.maxSize });
+    : t(type === 'Audio' ? 'media.audioFormats' : 'media.videoFormats', { size: formatBytes(limits.maxChunkedUploadBytes, i18n.language) });
 
   return (
     <AdminPage
@@ -199,6 +216,7 @@ export function AdminMediaPage() {
         {canManage ? (
           <p className="text-sm text-ink-muted">
             {pictures ? (dragging ? t('media.dropActive') : t('media.dropHint')) : t('media.fileDropHint')} · {formats}
+            {type === 'Video' ? ` · ${limits.videoProcessing ? t('media.video.conversionHint', { height: format.number(limits.maxVideoHeight) }) : t('media.video.noConversionHint')}` : ''}
           </p>
         ) : null}
 

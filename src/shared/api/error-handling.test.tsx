@@ -4,6 +4,7 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 
 import { sessionStore } from '@/modules/authentication';
 import { changeLanguage } from '@/i18n/config';
+import arAdmin from '@/i18n/locales/ar/admin.json';
 import { adminStation, authResponse, createApiMock, fail, finishApiMock, ok, paged, renderApp, signInAs, stations, users } from '@/test/harness';
 import { mockAdminStations, mockPublicStations } from '@/test/stationApi';
 
@@ -82,6 +83,22 @@ describe('API error handling in the interface', () => {
     expect(await screen.findByText('ليست لديك صلاحية لتنفيذ هذا الإجراء.')).toBeInTheDocument();
     expect(within(screen.getByRole('table')).getByText('إقرأ للتاريخ')).toBeInTheDocument();
     expect(screen.queryByText(/do not have permission/)).not.toBeInTheDocument();
+  });
+
+  it('explains a refusal only the dashboard can meet in the language of the interface, not in the words of the server', async () => {
+    signInAs(mock, users.superAdmin);
+    mock.onDelete('/admin/stations/station-31').reply(409, fail('upload_closed', 'The upload is no longer open. Start it again.'));
+    mockAdminStations(mock);
+    finishApiMock(mock);
+    const { user } = renderApp('/admin/stations');
+
+    const table = await screen.findByRole('table');
+    const row = (await within(table).findByText('إقرأ للتاريخ')).closest('tr') as HTMLElement;
+    await user.click(within(row).getByRole('button', { name: 'حذف' }));
+    await user.click(within(screen.getByRole('dialog', { name: 'تأكيد الحذف' })).getByRole('button', { name: 'حذف' }));
+
+    expect(await screen.findByText(arAdmin.errorCodes.upload_closed)).toBeInTheDocument();
+    expect(screen.queryByText(/no longer open/)).not.toBeInTheDocument();
   });
 
   it('renews an expired access token behind the scenes and repeats the request', async () => {

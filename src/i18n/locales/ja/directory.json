@@ -1,0 +1,207 @@
+{
+  "countries": {
+    "title": "各国の Fadaa Iqraa",
+    "subtitle": "国ごとに専用のページがあり、その国のコンテンツ、学者、チャンネル、代表者を見られます。",
+    "searchLabel": "国を検索",
+    "continentLabel": "大陸",
+    "allContinents": "すべての大陸",
+    "sortLabel": "並び順",
+    "sort": {
+      "Featured": "注目を先に",
+      "Name": "名前順",
+      "Content": "コンテンツが多い順"
+    },
+    "withContentOnly": "コンテンツのある国のみ",
+    "featuredTitle": "注目の国",
+    "allTitle": "すべての国",
+    "count": "国: {{formatted}}",
+    "empty": "一致する国がありません",
+    "card": {
+      "content": "項目: {{formatted}}",
+      "channels": "チャンネル: {{formatted}}",
+      "people": "学者: {{formatted}}",
+      "representatives": "代表者: {{formatted}}"
+    },
+    "mine": {
+      "label": "あなたの国",
+      "open": "そのページを開く",
+      "forget": "選択を取り消す",
+      "choose": "国を選んでください",
+      "chooseHint": "国を選ぶと、その国のコンテンツが見つけやすくなります。選択はこの端末に保存され、ログイン中はアカウントにも保存されます。",
+      "suggest": "{{country}} にお住まいですか？",
+      "suggestHint": "ブラウザーの言語設定からの提案です。何も送信されず、位置情報も求めません。",
+      "accept": "はい、自分の国にする",
+      "decline": "今はしない"
+    }
+  },
+  "country": {
+    "title": "Fadaa Iqraa {{country}}",
+    "description": "{{country}} の Fadaa Iqraa のコンテンツ、学者、チャンネル、代表者。",
+    "makeMine": "自分の国にする",
+    "isMine": "あなたの国",
+    "announcement": "お知らせ",
+    "about": "概要",
+    "languages": "コンテンツの言語",
+    "stats": {
+      "content": "公開済みの項目",
+      "channels": "チャンネル",
+      "people": "学者と司会者",
+      "representatives": "代表者"
+    },
+    "statsTitle": "数字で見るこの国",
+    "sections": {
+      "representatives": "{{country}} の代表者",
+      "channels": "チャンネル",
+      "live": "ライブ配信",
+      "content": "{{country}} のコンテンツ",
+      "series": "シリーズとドキュメンタリー",
+      "podcasts": "ポッドキャスト",
+      "people": "学者と司会者",
+      "academies": "機関とアカデミー"
+    },
+    "emptyTitle": "{{country}} からはまだ何も公開されていません",
+    "emptyBody": "Fadaa Iqraa は各国で代表者を募集しています。ここで最初の代表者になれます。",
+    "becomeRepresentative": "代表者になる"
+  },
+  "people": {
+    "title": "学者と司会者",
+    "subtitle": "Fadaa Iqraa に登場する学者、朗誦者、教師、司会者、ゲスト。",
+    "searchLabel": "名前または専門分野で検索",
+    "kindLabel": "種類",
+    "allKinds": "すべての人",
+    "allCountries": "すべての国",
+    "languageLabel": "話す言語",
+    "allLanguages": "すべての言語",
+    "verifiedOnly": "認証済みプロフィールのみ",
+    "sortLabel": "並び順",
+    "sort": {
+      "Featured": "注目を先に",
+      "Name": "名前順",
+      "Latest": "新しい順",
+      "Followers": "フォロワーが多い順"
+    },
+    "empty": "プロフィールはまだありません",
+    "emptyHint": "編集者が追加すると、プロフィールがここに表示されます。",
+    "card": {
+      "content": "項目: {{formatted}}"
+    },
+    "verifiedHint": "Fadaa Iqraa の運営が認証しました",
+    "about": "経歴",
+    "noBio": "経歴はまだ追加されていません。",
+    "speaks": "言語",
+    "channels": "出演コンテンツ",
+    "work": "講義とコンテンツ",
+    "series": "シリーズ",
+    "podcasts": "ポッドキャスト",
+    "stats": {
+      "content": "項目",
+      "series": "シリーズ",
+      "podcasts": "ポッドキャスト"
+    },
+    "statsTitle": "数字で見るプロフィール",
+    "followed": {
+      "title": "フォロー中の学者",
+      "subtitle": "フォロー中のプロフィールを新しい順に表示します。",
+      "empty": "まだ誰もフォローしていません",
+      "emptyHint": "一覧を開いて、活動を追いたい学者をフォローしてください。",
+      "browse": "一覧を開く"
+    }
+  },
+  "representatives": {
+    "title": "Fadaa Iqraa の世界各国の代表者",
+    "subtitle": "それぞれの国で Fadaa Iqraa を代表し、そのメッセージを地域社会に届ける人々です。",
+    "searchLabel": "名前、都市、役割で検索",
+    "empty": "代表者はまだいません",
+    "emptyHint": "運営が任命すると、代表者がここに表示されます。",
+    "applyCta": "代表者に応募する",
+    "applyTeaser": "あなたの国で Fadaa Iqraa を代表しませんか？",
+    "profile": {
+      "about": "概要",
+      "expertise": "専門分野",
+      "responsibilities": "担当業務",
+      "contact": "連絡先",
+      "countries": "国",
+      "languages": "言語",
+      "channels": "チャンネル",
+      "content": "公開したコンテンツ",
+      "noBio": "経歴はまだ追加されていません。"
+    },
+    "apply": {
+      "title": "Fadaa Iqraa の代表者に応募",
+      "subtitle": "ご自身について教えてください。運営がすべての応募を読み、回答します。",
+      "privacy": "ここに書いた内容は運営だけが読みます。公開ページには一切表示されません。",
+      "email": "連絡先メールアドレス",
+      "languages": "話せる言語",
+      "background": "職歴",
+      "experience": "関連する経験",
+      "motivation": "Fadaa Iqraa の代表者になりたい理由は？",
+      "contribution": "どのような貢献を提案しますか？",
+      "documents": "補足資料へのリンク",
+      "documentsHint": "任意: 履歴書または資料フォルダーへのリンク。",
+      "send": "応募を送信",
+      "sent": "応募を送信しました",
+      "withdraw": "応募を取り下げる",
+      "withdrawn": "応募を取り下げました",
+      "withdrawConfirm": "応募を取り下げますか？ 後でもう一度応募できます。",
+      "statusTitle": "あなたの応募",
+      "submittedAt": "{{date}} に送信",
+      "status": {
+        "Pending": "審査待ち",
+        "UnderReview": "検討中",
+        "Approved": "承認済み",
+        "Rejected": "不採用",
+        "Suspended": "停止中"
+      },
+      "statusBody": {
+        "Pending": "運営が応募を受け取りました。これから内容を確認します。",
+        "UnderReview": "運営が応募を審査しています。",
+        "Approved": "あなたは Fadaa Iqraa の代表者です。担当国について書くには、ワークスペースを開いてください。",
+        "Rejected": "この応募は採用されませんでした。新しく応募を送ることができます。",
+        "Suspended": "代表者としての活動は停止されています。詳しくは運営にお問い合わせください。"
+      },
+      "openWorkspace": "ワークスペースを開く"
+    },
+    "workspace": {
+      "title": "代表者のワークスペース",
+      "subtitle": "担当する国について書いてください。送信した内容は運営が審査して公開します。",
+      "countries": "担当国",
+      "publicProfile": "自分の公開プロフィール",
+      "new": "新しい下書き",
+      "edit": "下書きを編集",
+      "empty": "まだ何も書いていません",
+      "emptyHint": "まず下書きから始めましょう。審査に送るまでは、あなただけのものです。",
+      "status": {
+        "Draft": "下書き",
+        "InReview": "審査中",
+        "Published": "公開済み",
+        "Archived": "アーカイブ済み",
+        "Approved": "承認済み"
+      },
+      "counts": {
+        "drafts": "下書き",
+        "inReview": "審査中",
+        "published": "公開済み"
+      },
+      "submit": "審査に回す",
+      "withdraw": "審査から取り戻す",
+      "view": "サイトで見る",
+      "statusChanged": "状態を更新しました",
+      "deleteConfirm": "下書き「{{name}}」を削除しますか？元に戻すことはできません。",
+      "suspended": "代表者としての活動が停止されているため、現在は何も変更できません。",
+      "notRepresentative": "このページは Fadaa Iqraa の代表者向けです。",
+      "lockedHint": "審査中の投稿は変更できません。先に取り戻してください。",
+      "listLabel": "あなたの投稿",
+      "form": {
+        "kind": "種類",
+        "channel": "チャンネル",
+        "channelHint": "項目が公開されるチャンネルです。運営が変更する場合があります。",
+        "thumbnail": "画像のリンク",
+        "media": "動画または音声のリンク",
+        "mediaHint": "YouTube、Vimeo、またはメディアファイルへのリンク。",
+        "minutes": "長さ（分）",
+        "notice": "下書きは、審査に送るまであなただけのものです。何を公開するかは運営が決めます。"
+      },
+      "approvedHint": "審査担当者がこの項目を承認しました。公開待ちです。"
+    }
+  }
+}

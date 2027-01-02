@@ -34,7 +34,8 @@
     "endedBody": "Kaydı bulunmuyor.",
     "recordingTitle": "Yayının kaydı",
     "openEpisode": "Podcast bölümünü aç",
-    "noBroadcasts": "Şu anda planlanmış yayın yok"
+    "noBroadcasts": "Şu anda planlanmış yayın yok",
+    "backToLive": "Canlı yayına dön"
   },
   "events": {
     "title": "Etkinlikler",
@@ -51,7 +52,49 @@
     "unavailableTitle": "Medya kullanılamıyor",
     "unavailableBody": "Bu içerik için henüz bir oynatma kaynağı eklenmedi.",
     "errorBody": "Bu kaynak tarayıcıda oynatılamadı.",
-    "openSource": "Kaynağı aç"
+    "openSource": "Kaynağı aç",
+    "videoTitle": "Video oynatıcı: {{title}}",
+    "loading": "Video yükleniyor…",
+    "replay": "Yeniden izle",
+    "back": "{{seconds}} saniye geri",
+    "forward": "{{seconds}} saniye ileri",
+    "volume": "Ses düzeyi",
+    "timeOf": "{{current}} / {{total}}",
+    "captions": "Altyazılar",
+    "captionsOff": "Kapalı",
+    "settings": "Ayarlar",
+    "speedNormal": "Normal",
+    "quality": "Kalite",
+    "qualityAuto": "Otomatik",
+    "qualityAutoNow": "Otomatik ({{quality}})",
+    "audio": "Ses dili",
+    "autoplayNext": "Sonraki bölümü kendiliğinden oynat",
+    "pictureInPicture": "Resim içinde resim",
+    "theatre": "Geniş görünüm",
+    "fullscreen": "Tam ekran",
+    "exitFullscreen": "Tam ekrandan çık",
+    "previousEpisode": "Önceki bölüm",
+    "nextEpisode": "Sonraki bölüm",
+    "resumed": "Kaldığı yer:",
+    "startOver": "Baştan başlat",
+    "upNext": "Sıradaki",
+    "nextIn": "{{seconds}} içinde başlıyor",
+    "playNext": "Şimdi oynat",
+    "stoppedTitle": "Video durdu",
+    "stoppedBody": "Bağlantı kesildi veya video oynatılamadı. Kaldığı yerden devam etmek için yeniden deneyin.",
+    "shortcuts": {
+      "title": "Klavye kısayolları",
+      "playPause": "Oynat veya duraklat",
+      "seek": "{{seconds}} saniye geri veya ileri",
+      "volume": "Sesi aç veya kıs",
+      "mute": "Sesi aç veya kapat",
+      "fullscreen": "Tam ekran",
+      "theatre": "Geniş görünüm",
+      "captions": "Altyazıları aç veya kapat",
+      "jump": "Videonun onda birlik bölümüne atla",
+      "speed": "Daha yavaş veya daha hızlı",
+      "episodes": "Sonraki veya önceki bölüm"
+    }
   },
   "content": {
     "searchLabel": "İçerikte ara",
@@ -72,7 +115,16 @@
     "openFile": "Dosyayı aç",
     "fileUnavailable": "Bu öğe için henüz dosya eklenmedi.",
     "latestByType": "En yeni içerikler",
-    "featured": "Öne çıkan içerikler"
+    "featured": "Öne çıkan içerikler",
+    "activeFilters": "Geldiğiniz bağlantının belirlediği filtreler",
+    "onlyStation": "Kanal: {{name}}",
+    "people": "Yer alanlar",
+    "submittedBy": "Hazırlayan",
+    "warning": "Uyarı",
+    "sourcesTitle": "Kaynak ve referanslar",
+    "references": "Kaynaklar",
+    "source": "Kaynak",
+    "surah": "{{name}} Suresi"
   },
   "podcasts": {
     "title": "Podcast",
@@ -177,5 +229,43 @@
       "replyMissing": "Yanıtladığınız yorum artık yok."
     },
     "notStarted": "Yorumlar yayın başladığında açılır."
+  },
+  "discover": {
+    "title": "Keşfet",
+    "subtitle": "Tüm katalog tek bir yerde: bir tür, kategori veya dil seçin."
+  },
+  "series": {
+    "title": "Diziler ve programlar",
+    "subtitle": "Bölüm bölüm izlenecek diziler, belgeseller ve programlar.",
+    "searchLabel": "Dizilerde ara",
+    "kindLabel": "Tür",
+    "allKinds": "Tüm türler",
+    "types": {
+      "Series": "Diziler",
+      "Documentary": "Belgesel dizisi",
+      "Program": "Program"
+    },
+    "empty": "Henüz yayımlanmış dizi yok",
+    "emptyHint": "Diziler, yönetim panelinden yayımlanır yayımlanmaz burada görünür.",
+    "seasonsCount": "Sezonlar: {{formatted}}",
+    "episodesCount": "Bölümler: {{formatted}}",
+    "episodes": "Bölümler",
+    "season": "Sezon",
+    "seasonNumber": "Sezon {{number}}",
+    "seasonEpisodes": "{{number}}. sezonun bölümleri",
+    "episodeLabel": "{{season}}. sezon, {{episode}}. bölüm",
+    "watchFirst": "İlk bölümü izle",
+    "continueEpisode": "Devam et: {{season}}. sezon, {{episode}}. bölüm",
+    "nextEpisode": "Sıradaki: {{season}}. sezon, {{episode}}. bölüm",
+    "previousEpisode": "Önceki bölüm",
+    "nextEpisodeShort": "Sonraki bölüm",
+    "nowPlaying": "Şu an oynatılıyor",
+    "watched": "İzlendi",
+    "noEpisodes": "Bu sezonda henüz yayımlanmış bölüm yok",
+    "noEpisodesHint": "Bölümler yayımlandıkça burada görünür.",
+    "about": "Dizi hakkında",
+    "similar": "Benzer diziler",
+    "trailer": "Fragman",
+    "trailerOf": "Fragman: {{title}}"
   }
 }

@@ -1,3 +1,4 @@
+import type { PersonRef } from '@/modules/people/types/people.types';
 import type { LiveBroadcast } from '@/modules/live/types/live.types';
 import type { PagedQuery } from '@/shared/api';
 import type { CategoryTranslation, NameTranslation } from '@/shared/types/translations';
@@ -61,6 +62,9 @@ export interface Podcast {
   isFeatured: boolean;
   episodeCount: number;
   latestEpisodeAt: string | null;
+  countryCode?: string | null;
+  /** Sent with a single podcast, not with a list. */
+  people?: PersonRef[];
 }
 
 export interface AdminPodcast extends Podcast {
@@ -83,6 +87,8 @@ export interface SavePodcastRequest {
   hosts: string | null;
   displayOrder: number | null;
   translations: CategoryTranslation[];
+  countryCode?: string | null;
+  personIds?: string[];
 }
 
 export interface PodcastListQuery extends PagedQuery {
@@ -91,6 +97,8 @@ export interface PodcastListQuery extends PagedQuery {
   categoryId?: string;
   featured?: boolean;
   sort?: PodcastSort;
+  country?: string;
+  personId?: string;
 }
 
 export interface AdminPodcastListQuery extends PodcastListQuery {

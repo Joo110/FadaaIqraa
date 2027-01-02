@@ -12,6 +12,7 @@ export const PERMISSIONS = {
   contentView: 'content.view',
   contentManage: 'content.manage',
   contentPublish: 'content.publish',
+  contentReview: 'content.review',
   academiesView: 'academies.view',
   academiesManage: 'academies.manage',
   coursesView: 'courses.view',
@@ -36,6 +37,23 @@ export const PERMISSIONS = {
   liveModerate: 'live.moderate',
   assistantView: 'assistant.view',
   assistantManage: 'assistant.manage',
+  feedbackView: 'feedback.view',
+  feedbackManage: 'feedback.manage',
+  countriesView: 'countries.view',
+  countriesManage: 'countries.manage',
+  peopleView: 'people.view',
+  peopleManage: 'people.manage',
+  peopleVerify: 'people.verify',
+  representativesView: 'representatives.view',
+  representativesManage: 'representatives.manage',
+  representativesSubmit: 'representatives.submit',
+  notificationsSend: 'notifications.send',
 } as const;
 
 export type PermissionCode = (typeof PERMISSIONS)[keyof typeof PERMISSIONS];
+
+/**
+ * Permissions that are used on the public site, by members who are trusted with one task. Holding only these does
+ * not make an account part of the staff: the dashboard stays closed to it.
+ */
+export const MEMBER_PERMISSIONS: ReadonlySet<string> = new Set([PERMISSIONS.representativesSubmit]);

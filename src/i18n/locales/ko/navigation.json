@@ -14,7 +14,21 @@
     "children": "어린이",
     "events": "행사",
     "search": "검색",
-    "podcasts": "팟캐스트"
+    "podcasts": "팟캐스트",
+    "discover": "둘러보기",
+    "documentaries": "다큐멘터리",
+    "knowledge": "이슬람 지식",
+    "channels": "채널",
+    "myLibrary": "내 보관함",
+    "more": "더보기",
+    "series": "시리즈",
+    "countries": "국가",
+    "scholars": "학자와 진행자",
+    "representatives": "대표",
+    "world": "전 세계",
+    "hajj": "핫즈와 움라",
+    "family": "어린이와 가족",
+    "ramadan": "라마단"
   },
   "account": {
     "login": "로그인",
@@ -25,7 +39,15 @@
     "logout": "로그아웃",
     "viewSite": "사이트 보기",
     "favorites": "내 즐겨찾기",
-    "following": "팔로우 중"
+    "following": "팔로우 중",
+    "watchLater": "나중에 보기",
+    "history": "시청 기록",
+    "representative": "대표 작업 공간",
+    "people": "내가 팔로우하는 학자",
+    "library": "라이브러리 개요",
+    "playlists": "내 재생목록",
+    "notifications": "알림",
+    "preferences": "환경설정"
   },
   "footer": {
     "about": "생방송, 다시보기, 오디오 채널, 아카데미, 디지털 도서관을 한데 모은 하나의 플랫폼.",
@@ -34,5 +56,93 @@
     "contact": "문의하기",
     "follow": "팔로우하기",
     "rights": "모든 권리 보유"
+  },
+  "menu": {
+    "discover": {
+      "title": "모든 콘텐츠",
+      "hint": "유형, 분류, 언어별로 모두 살펴보기"
+    },
+    "watch": {
+      "hint": "동영상 및 영상 프로그램"
+    },
+    "listen": {
+      "hint": "오디오 강의와 낭송"
+    },
+    "events": {
+      "hint": "콘퍼런스, 강좌, 기념 행사"
+    },
+    "children": {
+      "hint": "어린 시청자를 위한 안전한 콘텐츠"
+    },
+    "sunnah": {
+      "hint": "예언자의 순나 채널"
+    },
+    "academies": {
+      "hint": "전문 아카데미와 프로그램"
+    },
+    "learn": {
+      "hint": "수업을 단계별로 따라가는 강좌"
+    },
+    "library": {
+      "hint": "읽을 수 있는 글과 책"
+    },
+    "questions": {
+      "hint": "질문하고, 답변이 달린 질문을 읽어 보세요"
+    },
+    "favorites": {
+      "hint": "저장한 모든 항목"
+    },
+    "watchLater": {
+      "hint": "나중에 보려고 따로 둔 항목"
+    },
+    "following": {
+      "hint": "팔로우하는 채널과 새 소식"
+    },
+    "myCourses": {
+      "hint": "수강 신청한 강좌"
+    },
+    "myQuestions": {
+      "hint": "내가 한 질문"
+    },
+    "series": {
+      "hint": "시리즈와 프로그램을 에피소드별로"
+    },
+    "history": {
+      "hint": "시청한 항목과 멈춘 위치"
+    },
+    "countries": {
+      "hint": "국가별 페이지: 해당 국가의 콘텐츠, 학자, 채널"
+    },
+    "scholars": {
+      "hint": "학자, 낭송가, 교사, 진행자"
+    },
+    "representatives": {
+      "hint": "각자의 나라에서 Fadaa Iqraa를 대표하는 사람들"
+    },
+    "people": {
+      "hint": "팔로우 중인 학자와 진행자"
+    },
+    "libraryHome": {
+      "hint": "보관 중인 모든 것을 한눈에"
+    },
+    "playlists": {
+      "hint": "직접 정리하는 비공개 목록"
+    },
+    "hajj": {
+      "hint": "순례자를 위한 안내와 소식"
+    },
+    "family": {
+      "hint": "어린이와 가족을 위해 고른 콘텐츠"
+    },
+    "ramadan": {
+      "hint": "축복받은 달의 프로그램"
+    },
+    "knowledgeHub": {
+      "title": "강연과 강의",
+      "hint": "주제별, 학자별 이슬람 지식"
+    }
+  },
+  "bottomBar": {
+    "label": "빠른 탐색"
   }
 }
